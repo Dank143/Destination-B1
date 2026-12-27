@@ -1,3349 +1,2487 @@
 /* ==========================================================================
-   Destination B1 — Interactive Grammar & Vocabulary Studio (app.js)
-   Zero-dependency SPA running on window.DESTINATION_B1_DATA
+   Destination B1 — Studio · UI Proposal (prototype)
+   Runs on the real book data (../data/units-data.js) and page scans.
+   Feature parity with the current app, re-organised around a hash router,
+   a single sidebar, a command palette and a settings sheet.
    ========================================================================== */
-
-(function () {
+(() => {
   "use strict";
 
-  const STORAGE_KEY = "destination_b1_progress_v1";
-  const THEME_KEY = "destination_b1_theme";
-  const SIDEBAR_KEY = "destination_b1_sidebar_collapsed";
-  const FONT_KEY = "destination_b1_font";
-  const TOUCH_KEY = "destination_b1_touch_mode";
+  /* ---------------------------------------------------------------------- */
+  /* Data & constants                                                       */
+  /* ---------------------------------------------------------------------- */
+  const DATA = window.DESTINATION_B1_DATA || { units: [] };
+  const UNITS = DATA.units || [];
+  const BY_ID = Object.fromEntries(UNITS.map((u) => [u.id, u]));
+  const TOTAL_PAGES = DATA.totalPdfPages || 256;
+  const PAGE_DIR = "assets/pages/";
+
+  const KEYS = {
+    progress: "destination_b1_progress_v1",
+    legacy: "destination_b1_proposal_progress_v1",
+    prefs: "destination_b1_studio_prefs_v1",
+  };
 
   const FONT_STACKS = {
-    "source-serif": '"Source Serif 4", Georgia, "Times New Roman", serif',
-    lora: '"Lora", Georgia, "Times New Roman", serif',
-    merriweather: '"Merriweather", Georgia, "Times New Roman", serif',
-    literata: '"Literata", Georgia, "Times New Roman", serif',
-    "google-sans": '"Google Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+    "crimson-pro": '"Crimson Pro", Georgia, serif',
+    "dm-sans": '"DM Sans", -apple-system, "Segoe UI", sans-serif',
+    "eb-garamond": '"EB Garamond", Georgia, serif',
     inter: '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
-    jakarta: '"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
-    system: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif',
+    literata: '"Literata", Georgia, serif',
+    lora: '"Lora", Georgia, serif',
+    merriweather: '"Merriweather", Georgia, serif',
+    nunito: '"Nunito", -apple-system, "Segoe UI", sans-serif',
+    jakarta: '"Plus Jakarta Sans", -apple-system, "Segoe UI", sans-serif',
+    "roboto-slab": '"Roboto Slab", Georgia, serif',
+    "source-serif": '"Source Serif 4", Georgia, serif',
+    system: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif',
   };
 
-  // Destination B1 Essential Irregular Verbs (Companion to Book p.182)
+  const MODULES = [
+    { num: 1, title: "Present, Past & Fun and Games", sub: "Units 1–3 + Review 1", ids: ["unit-1", "unit-2", "unit-3", "review-1"] },
+    { num: 2, title: "Perfect Tenses & Learning", sub: "Units 4–6 + Review 2", ids: ["unit-4", "unit-5", "unit-6", "review-2"] },
+    { num: 3, title: "Future, Prepositions & Travel", sub: "Units 7–9 + Review 3", ids: ["unit-7", "unit-8", "unit-9", "review-3"] },
+    { num: 4, title: "The Passive & Friends", sub: "Units 10–12 + Review 4", ids: ["unit-10", "unit-11", "unit-12", "review-4"] },
+    { num: 5, title: "Nouns, Articles & Buying", sub: "Units 13–15 + Review 5", ids: ["unit-13", "unit-14", "unit-15", "review-5"] },
+    { num: 6, title: "Pronouns, Clauses & Inventions", sub: "Units 16–18 + Review 6", ids: ["unit-16", "unit-17", "unit-18", "review-6"] },
+    { num: 7, title: "Modals 1–2 & Sending", sub: "Units 19–21 + Review 7", ids: ["unit-19", "unit-20", "unit-21", "review-7"] },
+    { num: "PT1", title: "Progress Test 1", sub: "Units 1–21 · 100 marks", ids: ["progress-test-1"] },
+    { num: 8, title: "Modal Perfect, Questions & Daily Life", sub: "Units 22–24 + Review 8", ids: ["unit-22", "unit-23", "unit-24", "review-8"] },
+    { num: 9, title: "So/Such, Comparatives & Working", sub: "Units 25–27 + Review 9", ids: ["unit-25", "unit-26", "unit-27", "review-9"] },
+    { num: 10, title: "Conditionals & Body/Lifestyle", sub: "Units 28–30 + Review 10", ids: ["unit-28", "unit-29", "unit-30", "review-10"] },
+    { num: 11, title: "Reported Speech & Creating", sub: "Units 31–33 + Review 11", ids: ["unit-31", "unit-32", "unit-33", "review-11"] },
+    { num: 12, title: "Objects, Wish & Nature", sub: "Units 34–36 + Review 12", ids: ["unit-34", "unit-35", "unit-36", "review-12"] },
+    { num: 13, title: "-ing/Infinitive, Both/Neither & Emotions", sub: "Units 37–39 + Review 13", ids: ["unit-37", "unit-38", "unit-39", "review-13"] },
+    { num: 14, title: "Connectives, Causative & Problems", sub: "Units 40–42 + Review 14", ids: ["unit-40", "unit-41", "unit-42", "review-14"] },
+    { num: "PT2", title: "Progress Test 2", sub: "Units 22–42 · 100 marks", ids: ["progress-test-2"] },
+  ];
+  // Any unit not covered by MODULES is appended to a catch-all group so nothing disappears.
+  (() => {
+    const known = new Set(MODULES.flatMap((m) => m.ids));
+    const rest = UNITS.filter((u) => !known.has(u.id)).map((u) => u.id);
+    if (rest.length) MODULES.push({ num: "+", title: "More", sub: "Additional units", ids: rest });
+  })();
+  const MODULE_OF = {};
+  MODULES.forEach((m) => m.ids.forEach((id) => (MODULE_OF[id] = m)));
+
   const IRREGULAR_VERBS = [
-    ["be", "was / were", "been"],
-    ["beat", "beat", "beaten"],
-    ["become", "became", "become"],
-    ["begin", "began", "begun"],
-    ["bite", "bit", "bitten"],
-    ["blow", "blew", "blown"],
-    ["break", "broke", "broken"],
-    ["bring", "brought", "brought"],
-    ["build", "built", "built"],
-    ["burn", "burnt / burned", "burnt / burned"],
-    ["buy", "bought", "bought"],
-    ["catch", "caught", "caught"],
-    ["choose", "chose", "chosen"],
-    ["come", "came", "come"],
-    ["cost", "cost", "cost"],
-    ["cut", "cut", "cut"],
-    ["deal", "dealt", "dealt"],
-    ["dig", "dug", "dug"],
-    ["do", "did", "done"],
-    ["draw", "drew", "drawn"],
-    ["dream", "dreamt / dreamed", "dreamt / dreamed"],
-    ["drink", "drank", "drunk"],
-    ["drive", "drove", "driven"],
-    ["eat", "ate", "eaten"],
-    ["fall", "fell", "fallen"],
-    ["feed", "fed", "fed"],
-    ["feel", "felt", "felt"],
-    ["fight", "fought", "fought"],
-    ["find", "found", "found"],
-    ["fly", "flew", "flown"],
-    ["forget", "forgot", "forgotten"],
-    ["forgive", "forgave", "forgiven"],
-    ["freeze", "froze", "frozen"],
-    ["get", "got", "got"],
-    ["give", "gave", "given"],
-    ["go", "went", "gone / been"],
-    ["grow", "grew", "grown"],
-    ["hang", "hung", "hung"],
-    ["have", "had", "had"],
-    ["hear", "heard", "heard"],
-    ["hide", "hid", "hidden"],
-    ["hit", "hit", "hit"],
-    ["hold", "held", "held"],
-    ["hurt", "hurt", "hurt"],
-    ["keep", "kept", "kept"],
-    ["know", "knew", "known"],
-    ["lead", "led", "led"],
-    ["learn", "learnt / learned", "learnt / learned"],
-    ["leave", "left", "left"],
-    ["lend", "lent", "lent"],
-    ["let", "let", "let"],
-    ["lie", "lay", "lain"],
-    ["light", "lit", "lit"],
-    ["lose", "lost", "lost"],
-    ["make", "made", "made"],
-    ["mean", "meant", "meant"],
-    ["meet", "met", "met"],
-    ["pay", "paid", "paid"],
-    ["put", "put", "put"],
-    ["read", "read", "read"],
-    ["ride", "rode", "ridden"],
-    ["ring", "rang", "rung"],
-    ["rise", "rose", "risen"],
-    ["run", "ran", "run"],
-    ["say", "said", "said"],
-    ["see", "saw", "seen"],
-    ["sell", "sold", "sold"],
-    ["send", "sent", "sent"],
-    ["set", "set", "set"],
-    ["shake", "shook", "shaken"],
-    ["shine", "shone", "shone"],
-    ["shoot", "shot", "shot"],
-    ["show", "showed", "shown"],
-    ["shut", "shut", "shut"],
-    ["sing", "sang", "sung"],
-    ["sink", "sank", "sunk"],
-    ["sit", "sat", "sat"],
-    ["sleep", "slept", "slept"],
-    ["speak", "spoke", "spoken"],
-    ["spend", "spent", "spent"],
-    ["split", "split", "split"],
-    ["stand", "stood", "stood"],
-    ["steal", "stole", "stolen"],
-    ["stick", "stuck", "stuck"],
-    ["sweep", "swept", "swept"],
-    ["swim", "swam", "swum"],
-    ["take", "took", "taken"],
-    ["teach", "taught", "taught"],
-    ["tear", "tore", "torn"],
-    ["tell", "told", "told"],
-    ["think", "thought", "thought"],
-    ["throw", "threw", "thrown"],
-    ["understand", "understood", "understood"],
-    ["wake", "woke", "woken"],
-    ["wear", "wore", "worn"],
-    ["win", "won", "won"],
-    ["write", "wrote", "written"],
+    ["be", "was / were", "been"], ["beat", "beat", "beaten"], ["become", "became", "become"], ["begin", "began", "begun"],
+    ["bite", "bit", "bitten"], ["blow", "blew", "blown"], ["break", "broke", "broken"], ["bring", "brought", "brought"],
+    ["build", "built", "built"], ["burn", "burnt / burned", "burnt / burned"], ["buy", "bought", "bought"], ["catch", "caught", "caught"],
+    ["choose", "chose", "chosen"], ["come", "came", "come"], ["cost", "cost", "cost"], ["cut", "cut", "cut"], ["deal", "dealt", "dealt"],
+    ["dig", "dug", "dug"], ["do", "did", "done"], ["draw", "drew", "drawn"], ["dream", "dreamt / dreamed", "dreamt / dreamed"],
+    ["drink", "drank", "drunk"], ["drive", "drove", "driven"], ["eat", "ate", "eaten"], ["fall", "fell", "fallen"], ["feed", "fed", "fed"],
+    ["feel", "felt", "felt"], ["fight", "fought", "fought"], ["find", "found", "found"], ["fly", "flew", "flown"], ["forget", "forgot", "forgotten"],
+    ["forgive", "forgave", "forgiven"], ["freeze", "froze", "frozen"], ["get", "got", "got"], ["give", "gave", "given"], ["go", "went", "gone / been"],
+    ["grow", "grew", "grown"], ["hang", "hung", "hung"], ["have", "had", "had"], ["hear", "heard", "heard"], ["hide", "hid", "hidden"],
+    ["hit", "hit", "hit"], ["hold", "held", "held"], ["hurt", "hurt", "hurt"], ["keep", "kept", "kept"], ["know", "knew", "known"],
+    ["lead", "led", "led"], ["learn", "learnt / learned", "learnt / learned"], ["leave", "left", "left"], ["lend", "lent", "lent"],
+    ["let", "let", "let"], ["lie", "lay", "lain"], ["light", "lit", "lit"], ["lose", "lost", "lost"], ["make", "made", "made"],
+    ["mean", "meant", "meant"], ["meet", "met", "met"], ["pay", "paid", "paid"], ["put", "put", "put"], ["read", "read", "read"],
+    ["ride", "rode", "ridden"], ["ring", "rang", "rung"], ["rise", "rose", "risen"], ["run", "ran", "run"], ["say", "said", "said"],
+    ["see", "saw", "seen"], ["sell", "sold", "sold"], ["send", "sent", "sent"], ["set", "set", "set"], ["shake", "shook", "shaken"],
+    ["shine", "shone", "shone"], ["shoot", "shot", "shot"], ["show", "showed", "shown"], ["shut", "shut", "shut"], ["sing", "sang", "sung"],
+    ["sink", "sank", "sunk"], ["sit", "sat", "sat"], ["sleep", "slept", "slept"], ["speak", "spoke", "spoken"], ["spend", "spent", "spent"],
+    ["split", "split", "split"], ["stand", "stood", "stood"], ["steal", "stole", "stolen"], ["stick", "stuck", "stuck"], ["sweep", "swept", "swept"],
+    ["swim", "swam", "swum"], ["take", "took", "taken"], ["teach", "taught", "taught"], ["tear", "tore", "torn"], ["tell", "told", "told"],
+    ["think", "thought", "thought"], ["throw", "threw", "thrown"], ["understand", "understood", "understood"], ["wake", "woke", "woken"],
+    ["wear", "wore", "worn"], ["win", "won", "won"], ["write", "wrote", "written"],
   ];
 
-  const SPEAKER_SVG =
-    '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
+  const DRILLS = [
+    { id: "all", label: "Mixed practice", desc: "Everything in the selected units" },
+    { id: "grammar-tenses", label: "Grammar & tenses", desc: "Grammar-unit exercises only" },
+    { id: "phrasal", label: "Phrasal verbs", desc: "Verb + particle meanings" },
+    { id: "word-formation", label: "Word formation", desc: "Words in CAPITALS → correct form" },
+    { id: "patterns-preps", label: "Prepositions & patterns", desc: "Prepositional phrases, word patterns" },
+    { id: "transformations", label: "Key word transformations", desc: "Rewrite with a given keyword" },
+  ];
 
-  const appState = {
-    units: [],
-    currentView: "home", // home | unit | quiz | vocab-bank | mistakes | search
-    currentUnitId: null,
-    currentUnitTab: null,
-    splitMode: "none", // none | reference | pdf
-    searchQuery: "",
-    progress: loadProgress(),
-    modalPage: 1,
-    activeInputEl: null,
-    hintsShown: {}, // key: `${exKey}::${fieldId}` -> true
-    lessonFocus: { unitId: null, index: 0, showAll: false },
-    flashcard: {
-      unitId: null,
-      category: "all",
-      mode: "flip", // flip | type
-      typeFeedback: null,
-      cards: [],
-      index: 0,
-      flipped: false,
-      sourceUnits: [],
-      hostEl: null,
-    },
-    quiz: {
-      active: false,
-      questions: [],
-      index: 0,
-      answers: {},
-      finished: false,
-      selectedUnits: [],
-      drill: "all", // all | phrasal | word-formation | patterns-preps | transformations | grammar-tenses
-      count: 15,
-    },
+  /* ---------------------------------------------------------------------- */
+  /* Icons (Lucide-style, 1.75 stroke)                                      */
+  /* ---------------------------------------------------------------------- */
+  const PATHS = {
+    layers: '<path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>',
+    zap: '<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>',
+    book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>',
+    target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+    table: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>',
+    search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+    sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+    moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+    settings: '<path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/>',
+    menu: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+    sidebar: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/>',
+    chevL: '<path d="m15 18-6-6 6-6"/>',
+    chevR: '<path d="m9 18 6-6-6-6"/>',
+    x: '<path d="M18 6 6 18M6 6l12 12"/>',
+    speaker: '<path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/>',
+    check: '<path d="M20 6 9 17l-5-5"/>',
+    image: '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/>',
+    columns: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 3v18"/>',
+    square: '<rect x="3" y="3" width="18" height="18" rx="2"/>',
+    shuffle: '<path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/>',
+    rotate: '<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',
+    bulb: '<path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2.3h6c0-1.1.4-1.8 1-2.3A7 7 0 0 0 12 2z"/>',
+    eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    star: '<path d="m12 3 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.8 6.2 20.9l1.1-6.5L2.6 9.8l6.5-.9z"/>',
+    arrowR: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    arrowL: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    link: '<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>',
+    download: '<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>',
+    upload: '<path d="M12 21V9M7 14l5-5 5 5M5 3h14"/>',
+    trash: '<path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15"/>',
+    grammar: '<path d="M4 7V4h16v3M9 20h6M12 4v16"/>',
+    keyboard: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/>',
+    cards: '<rect x="2" y="6" width="14" height="14" rx="2"/><path d="M8 2h12a2 2 0 0 1 2 2v12"/>',
+    pages: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>',
+    pen: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+    trophy: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',
+    clipboardCheck: '<rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   };
+  const ic = (name, size = 18, sw = 1.75) =>
+    `<svg class="ic" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${PATHS[name] || ""}</svg>`;
 
-  /* ---- Serverless Progress Storage (localStorage + optional direct progress.json file link) ---- */
-  let progressFileHandle = null;
-  let fileSaveTimer = null;
+  /* ---------------------------------------------------------------------- */
+  /* Helpers                                                                */
+  /* ---------------------------------------------------------------------- */
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const esc = (v) =>
+    v == null ? "" : String(v).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+  const blanks = (html) => html.replace(/_{3,}/g, '<span class="blank-mark">_____</span>');
+  const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
 
-  function normalizeSession(parsed) {
-    const base = parsed && typeof parsed === "object" ? parsed : {};
-    return {
-      exercises: base.exercises || {},
-      masteredCards: base.masteredCards || {},
-      mistakes: base.mistakes || {},
-    };
+  function syncSegThumbs(root = document) {
+    $$(".segmented", root).forEach((seg) => {
+      const active = $("button.active", seg);
+      if (!active) {
+        seg.classList.remove("has-thumb");
+        return;
+      }
+      let thumb = $(".seg-thumb", seg);
+      if (!thumb) {
+        thumb = document.createElement("span");
+        thumb.className = "seg-thumb";
+        thumb.setAttribute("aria-hidden", "true");
+        seg.prepend(thumb);
+      }
+      const x = active.offsetLeft;
+      const w = active.offsetWidth;
+      if (w > 0) {
+        const first = !seg.classList.contains("has-thumb");
+        if (first) thumb.style.transition = "none";
+        thumb.style.width = `${w}px`;
+        thumb.style.transform = `translateX(${x}px)`;
+        seg.classList.add("has-thumb");
+        if (first) {
+          void thumb.offsetWidth;
+          thumb.style.transition = "";
+        }
+      }
+    });
   }
+  window.addEventListener("resize", () => syncSegThumbs());
+  window.addEventListener("load", () => syncSegThumbs());
+  if (document.fonts) {
+    document.fonts.ready.then(() => syncSegThumbs());
+    if (document.fonts.addEventListener) {
+      document.fonts.addEventListener("loadingdone", () => syncSegThumbs());
+    }
+  }
+  const shuffle = (arr) => {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  };
+  const pageSrc = (n) => {
+    const num = parseInt(String(n).replace(/\D/g, ""), 10);
+    return num >= 1 && num <= TOTAL_PAGES ? `${PAGE_DIR}page-${String(num).padStart(3, "0")}.jpg` : "";
+  };
+  const unitCode = (u) => (u.isProgressTest ? `PT${u.number}` : u.type === "review" ? `R${u.number}` : `U${u.number}`);
+  const unitLabel = (u) =>
+    u.isProgressTest ? `Progress Test ${u.number}` : u.type === "review" ? `Review ${u.number}` : `Unit ${u.number}`;
+  const typeName = (u) => (u.type === "review" ? (u.isProgressTest ? "Test" : "Review") : u.type === "grammar" ? "Grammar" : "Vocabulary");
+  const modLabel = (m) => (typeof m.num === "number" ? `Module ${m.num}` : m.num === "+" ? "More" : m.title);
 
+  /* ---------------------------------------------------------------------- */
+  /* Persistence                                                            */
+  /* ---------------------------------------------------------------------- */
+  const normProgress = (p) => {
+    const b = p && typeof p === "object" ? p : {};
+    return { exercises: b.exercises || {}, masteredCards: b.masteredCards || {}, mistakes: b.mistakes || {} };
+  };
   function loadProgress() {
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) return normalizeSession(JSON.parse(raw));
+      const raw = localStorage.getItem(KEYS.progress) || localStorage.getItem(KEYS.legacy);
+      if (raw) return normProgress(JSON.parse(raw));
     } catch (_) {}
-    return normalizeSession(null);
+    return normProgress(null);
   }
-
-  async function writeProgressToLinkedFile() {
-    if (!progressFileHandle) return;
+  function loadPrefs() {
+    const legacyTheme = localStorage.getItem("destination_b1_theme");
+    const legacyFont = localStorage.getItem("destination_b1_font");
+    const legacyTouch = localStorage.getItem("destination_b1_touch_mode");
+    const d = {
+      theme: legacyTheme || "system",
+      font: legacyFont && FONT_STACKS[legacyFont] ? legacyFont : "source-serif",
+      size: "md",
+      touch: legacyTouch === "1",
+      collapsed: localStorage.getItem("destination_b1_sidebar_collapsed") === "1",
+      showScan: false,
+      shortcuts: false,
+      lastUnit: null,
+    };
     try {
-      const writable = await progressFileHandle.createWritable();
-      await writable.write(JSON.stringify(appState.progress, null, 2) + "\n");
-      await writable.close();
+      return { ...d, ...(JSON.parse(localStorage.getItem(KEYS.prefs)) || {}) };
     } catch (_) {
-      // If file was deleted or permission revoked, unlink cleanly
-      progressFileHandle = null;
-      updateLinkFileButton();
+      return d;
     }
   }
-
-  function updateLinkFileButton() {
-    const btn = document.getElementById("btnLinkProgressFile");
-    if (!btn) return;
-    if (progressFileHandle) {
-      btn.textContent = "Linked ✓";
-      btn.style.color = "var(--success)";
-      btn.style.borderColor = "var(--success)";
-      btn.title = `Auto-saving progress to ${progressFileHandle.name}`;
-    } else {
-      btn.textContent = "Link File";
-      btn.style.color = "";
-      btn.style.borderColor = "";
-      btn.title = "Link progress.json at the app root for direct auto-save (no server)";
-    }
-  }
-
-  async function linkProgressJsonFile() {
-    if (!("showOpenFilePicker" in window)) {
-      showToast("Direct file linking requires Chrome or Edge. Use Export / Import instead.");
-      return;
-    }
+  const savePrefs = () => {
     try {
-      const [handle] = await window.showOpenFilePicker({
-        types: [{ description: "Progress JSON", accept: { "application/json": [".json"] } }],
-        multiple: false,
-      });
-      const file = await handle.getFile();
-      const text = await file.text();
-      if (text.trim()) {
-        const parsed = JSON.parse(text);
-        appState.progress = normalizeSession(parsed);
-      }
-      progressFileHandle = handle;
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(appState.progress));
-      } catch (_) {}
-      updateLinkFileButton();
-      updateSidebarProgress();
-      updateMistakesBadge();
-      renderSidebar();
-      if (appState.currentView === "home") renderHome();
-      else if (appState.currentView === "unit" && appState.currentUnitId) {
-        const u = appState.units.find((x) => x.id === appState.currentUnitId);
-        if (u) renderUnitView(u);
-      }
-      showToast(`Linked ${handle.name} — progress will auto-save directly to disk!`);
-    } catch (err) {
-      if (err && err.name !== "AbortError") {
-        showToast("Could not link progress.json.");
-      }
-    }
-  }
-
-  function saveProgress() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(appState.progress));
+      localStorage.setItem(KEYS.prefs, JSON.stringify(state.prefs));
     } catch (_) {}
-    if (progressFileHandle) {
-      clearTimeout(fileSaveTimer);
-      fileSaveTimer = setTimeout(writeProgressToLinkedFile, 250);
+  };
+
+  const state = {
+    progress: loadProgress(),
+    prefs: loadPrefs(),
+    route: { view: "home" },
+    homeFilter: "all",
+    split: "none", // none | reference | pdf
+    hints: {},
+    activeInput: null,
+    lesson: { unitId: null, index: 0, all: false },
+    fc: { key: null, category: "all", mode: "flip", cards: [], index: 0, flipped: false, feedback: null, units: [], host: null },
+    quiz: { active: false, finished: false, questions: [], index: 0, answers: {}, selected: [], drill: "all", count: 15, graded: null },
+    mistakesUi: { mode: "unit", index: 0, unitFilter: "all", openUnits: new Set() },
+    modalPage: 1,
+    fileHandle: null,
+    openModules: new Set(),
+  };
+
+  let fileTimer = null;
+  function save() {
+    try {
+      localStorage.setItem(KEYS.progress, JSON.stringify(state.progress));
+    } catch (_) {}
+    if (state.fileHandle) {
+      clearTimeout(fileTimer);
+      fileTimer = setTimeout(writeLinkedFile, 250);
     }
-    updateSidebarProgress();
-    updateMistakesBadge();
+    updateGlobalProgress();
   }
-
-  function getPref(_key, storageKey, defaultVal) {
-    return localStorage.getItem(storageKey) || defaultVal;
-  }
-
-  function setPref(_key, storageKey, val) {
-    localStorage.setItem(storageKey, val);
-  }
-
-  function renderSpeakBtn(text, label) {
-    return `<button type="button" class="speak-btn" data-speak="${escapeHtml(text)}" title="${escapeHtml(label || "Listen (UK English)")}" aria-label="Pronounce ${escapeHtml(text)}">${SPEAKER_SVG}</button>`;
-  }
-
-  function speakText(text, btnEl) {
-    if (!("speechSynthesis" in window)) {
-      showToast("Speech synthesis not supported in this browser.");
-      return;
+  async function writeLinkedFile() {
+    if (!state.fileHandle) return;
+    try {
+      const w = await state.fileHandle.createWritable();
+      await w.write(JSON.stringify(state.progress, null, 2) + "\n");
+      await w.close();
+    } catch (_) {
+      state.fileHandle = null;
+      updateLinkButton();
     }
-    const cleaned = String(text || "").replace(/\([^)]*\)/g, "").replace(/\//g, " or ").trim();
-    if (!cleaned) return;
-    window.speechSynthesis.cancel();
-    const utter = new SpeechSynthesisUtterance(cleaned);
-    const voices = window.speechSynthesis.getVoices();
-    const ukVoice =
-      voices.find((v) => v.lang === "en-GB" && /natural|google|libby|sonia|ryan|daniel/i.test(v.name)) ||
-      voices.find((v) => v.lang === "en-GB") ||
-      voices.find((v) => v.lang.startsWith("en"));
-    if (ukVoice) utter.voice = ukVoice;
-    utter.lang = "en-GB";
-    utter.rate = 0.95;
-    if (btnEl) {
-      btnEl.classList.add("speaking");
-      utter.onend = () => btnEl.classList.remove("speaking");
-      utter.onerror = () => btnEl.classList.remove("speaking");
-    }
-    window.speechSynthesis.speak(utter);
   }
 
-  function makeHintPattern(answer) {
+  /* ---------------------------------------------------------------------- */
+  /* Stats                                                                  */
+  /* ---------------------------------------------------------------------- */
+  const exKey = (unitId, letter) => `${unitId}::${letter}`;
+  const exItemCount = (ex) =>
+    ex.type === "passage-fill" ? (ex.blanks || []).length : ex.type === "match" ? (ex.left || []).length : (ex.items || []).filter((i) => !i.example).length;
+
+  function unitStats(u) {
+    const r = { totalEx: 0, doneEx: 0, items: 0, checkedItems: 0, correct: 0 };
+    (u.exercises || []).forEach((ex) => {
+      const n = exItemCount(ex);
+      r.totalEx++;
+      r.items += n;
+      const s = state.progress.exercises[exKey(u.id, ex.letter)];
+      if (s && s.checked) {
+        r.doneEx++;
+        r.checkedItems += n;
+        r.correct += s.score || 0;
+      }
+    });
+    return r;
+  }
+  function globalStats() {
+    const g = { totalEx: 0, doneEx: 0, items: 0, checkedItems: 0, correct: 0, vocab: 0 };
+    UNITS.forEach((u) => {
+      const s = unitStats(u);
+      Object.keys(s).forEach((k) => (g[k] += s[k]));
+      const v = u.vocabulary;
+      if (v) g.vocab += (v.topicVocabulary || []).length + (v.phrasalVerbs || []).length + (v.prepositionalPhrases || []).length;
+    });
+    return g;
+  }
+  const mistakeCount = () => Object.keys(state.progress.mistakes || {}).length;
+  const masteredCount = () => Object.keys(state.progress.masteredCards || {}).length;
+
+  /* ---------------------------------------------------------------------- */
+  /* Answer checking (identical rules to the current app)                   */
+  /* ---------------------------------------------------------------------- */
+  const UK_US = {
+    organize: "organise", organized: "organised", organizing: "organising", apologize: "apologise", apologized: "apologised",
+    recognize: "recognise", recognized: "recognised", memorize: "memorise", favor: "favour", harbor: "harbour",
+    neighborhood: "neighbourhood", canceled: "cancelled", traveler: "traveller", travelers: "travellers",
+    practice: "practise", practiced: "practised", practicing: "practising",
+  };
+  function normalize(str) {
+    return String(str || "")
+      .trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+      .replace(/[\u2018\u2019\u2032]/g, "'").replace(/[\u201C\u201D]/g, '"')
+      .replace(/[,;:]+/g, " ").replace(/[.!?]+$/g, "").replace(/\s+/g, " ").trim()
+      .split(" ").map((t) => UK_US[t] || t).join(" ");
+  }
+  function expand(s) {
+    return s
+      .replace(/\bcan't\b/g, "cannot").replace(/\bwon't\b/g, "will not").replace(/\bshan't\b/g, "shall not")
+      .replace(/\bi'm\b/g, "i am").replace(/\b(you|we|they)'re\b/g, "$1 are").replace(/\b(i|you|we|they)'ve\b/g, "$1 have")
+      .replace(/\b(i|you|he|she|it|we|they)'ll\b/g, "$1 will").replace(/\b(i|you|he|she|it|we|they)'d\b/g, "$1 had")
+      .replace(/\b(he|she|it|there|that|what|who)'s\b/g, "$1 is")
+      .replace(/\b(is|are|was|were|do|does|did|have|has|had|would|should|could|must)n't\b/g, "$1 not")
+      .replace(/\s+/g, " ").trim();
+  }
+  const TICK_WORDS = new Set(["✓", "✔", "tick", "correct", "ok", "yes", "right"]);
+  function matches(user, accepted, meta) {
+    const nu = normalize(user);
+    if (!nu) return false;
+    const eu = expand(nu);
+    const cands = [...(accepted || [])];
+    if (cands.some((a) => normalize(a) === "✓" || normalize(a) === "✔") && TICK_WORDS.has(nu)) return true;
+    if (meta && (meta.prefix || meta.suffix)) {
+      (accepted || []).forEach((a) => {
+        cands.push(`${meta.prefix || ""} ${a} ${meta.suffix || ""}`.trim(), `${meta.prefix || ""} ${a}`.trim(), `${a} ${meta.suffix || ""}`.trim());
+      });
+    }
+    const hasFix = (s) => s.replace(/\bis (been|already|just|dropped|opened|written|taken)\b/g, "has $1");
+    return cands.some((a) => {
+      const na = normalize(a);
+      if (na === nu) return true;
+      const ea = expand(na);
+      return ea === eu || hasFix(ea) === hasFix(eu);
+    });
+  }
+  function hintPattern(answer) {
     const clean = String(answer || "").trim();
     if (!clean) return "";
     const words = clean.split(/\s+/);
     if (words.length === 1) {
       const w = words[0];
-      if (w.length <= 2) return `${w[0]}_ (${w.length})`;
-      return `${w[0]}${"_".repeat(w.length - 1)} (${w.length} letters)`;
+      return w.length <= 2 ? `${w[0]}_ (${w.length})` : `${w[0]}${"_".repeat(w.length - 1)} (${w.length} letters)`;
     }
     return words.map((w) => `${w[0]}${"_".repeat(Math.max(1, w.length - 1))}`).join(" ") + ` (${words.length} words)`;
   }
-
-  function updateMistakesBadge() {
-    const count = Object.keys(appState.progress.mistakes || {}).length;
-    ["mistakesBadge", "bottomMistakesBadge"].forEach((id) => {
-      const badge = document.getElementById(id);
-      if (!badge) return;
-      badge.textContent = String(count);
-      badge.hidden = count === 0;
-    });
-  }
-
   function recordMistake(id, payload) {
-    if (!appState.progress.mistakes) appState.progress.mistakes = {};
-    appState.progress.mistakes[id] = {
-      ...payload,
-      id,
-      updatedAt: Date.now(),
-    };
+    state.progress.mistakes[id] = { ...payload, id, updatedAt: Date.now() };
   }
-
   function clearMistake(id) {
-    if (appState.progress.mistakes && appState.progress.mistakes[id]) {
-      delete appState.progress.mistakes[id];
-    }
+    delete state.progress.mistakes[id];
   }
 
-  function escapeHtml(str) {
-    if (str == null) return "";
-    return String(str)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;")
-      .replace(/'/g, "&#39;");
-  }
-
-  function formatInlineMarkdown(text) {
-    // Convert **bold** and *italic* safely after escaping
-    return escapeHtml(text)
-      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
-      .replace(/\*(.+?)\*/g, "<em>$1</em>");
-  }
-
-  function normalizeAnswer(str) {
-    let s = String(str || "")
-      .trim()
-      .toLowerCase()
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "") // Café -> cafe
-      .replace(/[\u2018\u2019\u2032]/g, "'")
-      .replace(/[\u201C\u201D]/g, '"')
-      .replace(/[,;:]+/g, " ") // ignore optional commas like "Every day, Helen..."
-      .replace(/[.!?]+$/g, "")
-      .replace(/\s+/g, " ")
-      .trim();
-
-    // Normalize common UK/US spelling variants so neither is penalized
-    const ukUsMap = {
-      organize: "organise",
-      organized: "organised",
-      organizing: "organising",
-      apologize: "apologise",
-      apologized: "apologised",
-      recognize: "recognise",
-      recognized: "recognised",
-      memorize: "memorise",
-      favor: "favour",
-      harbor: "harbour",
-      neighborhood: "neighbourhood",
-      canceled: "cancelled",
-      traveler: "traveller",
-      travelers: "travellers",
-      practice: "practise",
-      practiced: "practised",
-      practicing: "practising",
-    };
-    s = s
-      .split(" ")
-      .map((tok) => ukUsMap[tok] || tok)
-      .join(" ");
-
-    return s;
-  }
-
-  function expandContractions(normStr) {
-    return normStr
-      .replace(/\bcan't\b/g, "cannot")
-      .replace(/\bwon't\b/g, "will not")
-      .replace(/\bshan't\b/g, "shall not")
-      .replace(/\bi'm\b/g, "i am")
-      .replace(/\b(you|we|they)'re\b/g, "$1 are")
-      .replace(/\b(i|you|we|they)'ve\b/g, "$1 have")
-      .replace(/\b(i|you|he|she|it|we|they)'ll\b/g, "$1 will")
-      .replace(/\b(i|you|he|she|it|we|they)'d\b/g, "$1 had")
-      .replace(/\b(he|she|it|there|that|what|who)'s\b/g, "$1 is")
-      .replace(/\b(is|are|was|were|do|does|did|have|has|had|would|should|could|must)n't\b/g, "$1 not")
-      .replace(/\s+/g, " ")
-      .trim();
-  }
-
-  function checkMatches(userVal, acceptedList, itemMeta) {
-    const normUser = normalizeAnswer(userVal);
-    if (!normUser) return false;
-    const expUser = expandContractions(normUser);
-
-    const candidates = [...(acceptedList || [])];
-    // If a rewrite item has prefix/suffix, also accept typing the complete sentence
-    if (itemMeta && (itemMeta.prefix || itemMeta.suffix)) {
-      const pre = itemMeta.prefix || "";
-      const suf = itemMeta.suffix || "";
-      (acceptedList || []).forEach((ans) => {
-        candidates.push(`${pre} ${ans} ${suf}`.trim());
-        candidates.push(`${pre} ${ans}`.trim());
-        candidates.push(`${ans} ${suf}`.trim());
-      });
-    }
-
-    return candidates.some((ans) => {
-      const normAns = normalizeAnswer(ans);
-      if (normAns === normUser) return true;
-      const expAns = expandContractions(normAns);
-      if (expAns === expUser) return true;
-      // Handle "'s" ambiguity (is vs has) e.g. "he's been" vs "he has been"
-      if (expAns.replace(/\bis (been|already|just|dropped|opened|written|taken)\b/g, "has $1") ===
-          expUser.replace(/\bis (been|already|just|dropped|opened|written|taken)\b/g, "has $1")) {
-        return true;
-      }
-      return false;
-    });
-  }
-
-  function getTotalPdfPages() {
-    return (window.DESTINATION_B1_DATA && window.DESTINATION_B1_DATA.totalPdfPages) || 256;
-  }
-
-  function pageImagePath(pageNum) {
-    const num = parseInt(String(pageNum).replace(/\D/g, ""), 10);
-    const maxP = getTotalPdfPages();
-    if (!num || num < 1 || num > maxP) return "";
-    return `assets/pages/page-${String(num).padStart(3, "0")}.jpg`;
-  }
-
-  function showToast(msg) {
-    const el = document.getElementById("toast");
-    if (!el) return;
+  /* ---------------------------------------------------------------------- */
+  /* UI services: toast, speech, theme                                      */
+  /* ---------------------------------------------------------------------- */
+  function toast(msg) {
+    const el = $("#toast");
     el.textContent = msg;
     el.classList.add("show");
-    clearTimeout(showToast._t);
-    showToast._t = setTimeout(() => el.classList.remove("show"), 2600);
+    clearTimeout(toast.t);
+    toast.t = setTimeout(() => el.classList.remove("show"), 2600);
   }
-
-  function getExerciseKey(unitId, letter) {
-    return `${unitId}::${letter}`;
-  }
-
-  function getExerciseItemCount(ex) {
-    if (ex.type === "passage-fill") return (ex.blanks || []).length;
-    if (ex.type === "match") return (ex.left || []).length;
-    return (ex.items || []).filter((it) => !it.example).length;
-  }
-
-  function getUnitStats(unit) {
-    const exercises = unit.exercises || [];
-    let totalExercises = exercises.length;
-    let completedExercises = 0;
-    let totalItems = 0;
-    let correctItems = 0;
-
-    exercises.forEach((ex) => {
-      const count = getExerciseItemCount(ex);
-      totalItems += count;
-      const saved = appState.progress.exercises[getExerciseKey(unit.id, ex.letter)];
-      if (saved && saved.checked) {
-        completedExercises++;
-        correctItems += saved.score || 0;
-      }
-    });
-
-    return { totalExercises, completedExercises, totalItems, correctItems };
-  }
-
-  function getGlobalStats() {
-    let totalExercises = 0;
-    let completedExercises = 0;
-    let totalItems = 0;
-    let correctItems = 0;
-    let vocabCount = 0;
-
-    appState.units.forEach((u) => {
-      const s = getUnitStats(u);
-      totalExercises += s.totalExercises;
-      completedExercises += s.completedExercises;
-      totalItems += s.totalItems;
-      correctItems += s.correctItems;
-      if (u.vocabulary) {
-        vocabCount +=
-          (u.vocabulary.topicVocabulary || []).length +
-          (u.vocabulary.phrasalVerbs || []).length +
-          (u.vocabulary.prepositionalPhrases || []).length;
-      }
-    });
-
-    return { totalExercises, completedExercises, totalItems, correctItems, vocabCount };
-  }
-
-  /* ---- Theme & Font ---- */
-  function initTheme() {
-    const saved = getPref("theme", THEME_KEY, "light");
-    document.documentElement.setAttribute("data-theme", saved);
-    document.getElementById("themeToggle").addEventListener("click", () => {
-      const cur = document.documentElement.getAttribute("data-theme");
-      const next = cur === "dark" ? "light" : "dark";
-      document.documentElement.setAttribute("data-theme", next);
-      setPref("theme", THEME_KEY, next);
-    });
-
-    const fontSel = document.getElementById("fontSelector");
-    const applyFont = (key) => {
-      const stack = FONT_STACKS[key] || FONT_STACKS["source-serif"];
-      document.documentElement.style.setProperty("--font-sans", stack);
-      if (fontSel) fontSel.value = FONT_STACKS[key] ? key : "source-serif";
-    };
-    applyFont(getPref("font", FONT_KEY, "source-serif"));
-    if (fontSel) {
-      fontSel.addEventListener("change", () => {
-        const chosen = fontSel.value;
-        setPref("font", FONT_KEY, chosen);
-        applyFont(chosen);
-      });
+  const speakBtn = (text, label) =>
+    `<button type="button" class="speak" data-speak="${esc(text)}" title="${esc(label || "Listen (UK English)")}" aria-label="Pronounce ${esc(text)}">${ic("speaker", 15)}</button>`;
+  function speak(text, btn) {
+    if (!("speechSynthesis" in window)) return toast("Speech is not supported in this browser.");
+    const clean = String(text || "").replace(/\([^)]*\)/g, "").replace(/\//g, " or ").trim();
+    if (!clean) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(clean);
+    const voices = speechSynthesis.getVoices();
+    const v =
+      voices.find((x) => x.lang === "en-GB" && /natural|google|libby|sonia|ryan|daniel/i.test(x.name)) ||
+      voices.find((x) => x.lang === "en-GB") ||
+      voices.find((x) => x.lang.startsWith("en"));
+    if (v) u.voice = v;
+    u.lang = "en-GB";
+    u.rate = 0.95;
+    if (btn) {
+      btn.classList.add("speaking");
+      u.onend = u.onerror = () => btn.classList.remove("speaking");
     }
+    speechSynthesis.speak(u);
   }
 
-  /* ---- Modal Lightbox ---- */
-  function openPageModal(pageNum, title) {
-    const num = parseInt(String(pageNum).replace(/\D/g, ""), 10) || 1;
-    appState.modalPage = Math.max(1, Math.min(getTotalPdfPages(), num));
-    updateModalContent(title);
-    document.getElementById("pageModal").hidden = false;
+  const darkMQ = window.matchMedia("(prefers-color-scheme: dark)");
+  function applyAppearance() {
+    const p = state.prefs;
+    const theme = p.theme === "system" ? (darkMQ.matches ? "dark" : "light") : p.theme;
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.dataset.size = p.size;
+    const fontStack = FONT_STACKS[p.font] || FONT_STACKS.inter;
+    document.documentElement.style.setProperty("--font-ui", fontStack);
+    document.documentElement.style.setProperty("--font-read", fontStack);
+    $('meta[name="theme-color"]').setAttribute("content", theme === "dark" ? "#0f131f" : "#3b4cca");
+    document.body.classList.toggle("touch", !!p.touch);
+    document.body.classList.toggle("show-shortcuts", !!p.shortcuts);
+    document.body.classList.toggle("sb-collapsed", !!p.collapsed);
+    $$("#themeSeg [data-theme-opt]").forEach((b) => b.classList.toggle("active", b.dataset.themeOpt === p.theme));
+    $$("#sizeSeg [data-size-opt]").forEach((b) => b.classList.toggle("active", b.dataset.sizeOpt === p.size));
+    $("#fontSel").value = p.font;
+    $("#touchSwitch").checked = !!p.touch;
+    const sc = $("#shortcutsSwitch");
+    if (sc) sc.checked = !!p.shortcuts;
+    const scanSw = $("#scanSwitch");
+    if (scanSw) scanSw.checked = !!p.showScan;
   }
 
-  function updateModalContent(customTitle) {
-    const p = appState.modalPage;
-    document.getElementById("modalTitle").textContent = customTitle || `Destination B1 — PDF Page ${p}`;
-    document.getElementById("modalSubtitle").textContent = `Page ${p} of ${getTotalPdfPages()} (Scanned original)`;
-    document.getElementById("modalImage").src = pageImagePath(p);
+  /* ---------------------------------------------------------------------- */
+  /* Router                                                                 */
+  /* ---------------------------------------------------------------------- */
+  function parseHash() {
+    const [v, a, b] = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
+    if (v === "unit" && BY_ID[a]) return { view: "unit", unitId: a, tab: b };
+    if (["quiz", "vocab", "mistakes"].includes(v)) return { view: v };
+    return { view: "home" };
   }
-
-  function closePageModal() {
-    document.getElementById("pageModal").hidden = true;
+  function go(path) {
+    if (location.hash === `#${path}`) render();
+    else location.hash = path;
   }
-
-  /* ---- Irregular Verbs Modal ---- */
-  function openVerbsModal() {
-    const modal = document.getElementById("verbsModal");
-    modal.hidden = false;
-    const inp = document.getElementById("verbsSearchInput");
-    inp.value = "";
-    renderVerbsTable("");
-    setTimeout(() => inp.focus(), 30);
-  }
-
-  function closeVerbsModal() {
-    document.getElementById("verbsModal").hidden = true;
-  }
-
-  function renderVerbsTable(query) {
-    const q = (query || "").trim().toLowerCase();
-    const rows = q
-      ? IRREGULAR_VERBS.filter((r) => r.some((cell) => cell.toLowerCase().includes(q)))
-      : IRREGULAR_VERBS;
-    document.getElementById("verbsCountLabel").textContent = `${rows.length} of ${IRREGULAR_VERBS.length} verbs`;
-    document.getElementById("verbsTableHost").innerHTML = rows.length
-      ? `<table class="data-table">
-          <thead>
-            <tr>
-              <th>Base form (Infinitive)</th>
-              <th>Past simple</th>
-              <th>Past participle</th>
-              <th class="verbs-audio-col" aria-label="Pronunciation"></th>
-            </tr>
-          </thead>
-          <tbody>
-            ${rows
-              .map(
-                ([v1, v2, v3]) => `
-              <tr>
-                <td><strong>${escapeHtml(v1)}</strong></td>
-                <td>${escapeHtml(v2)}</td>
-                <td>${escapeHtml(v3)}</td>
-                <td class="verbs-audio-col">${renderSpeakBtn(`${v1}, ${v2.split("/")[0].trim()}, ${v3.split("/")[0].trim()}`, `Pronounce ${v1} - ${v2} - ${v3}`)}</td>
-              </tr>`
-              )
-              .join("")}
-          </tbody>
-        </table>`
-      : `<div style="padding:20px; color:var(--text-muted); text-align:center;">No irregular verbs match "${escapeHtml(query)}".</div>`;
-  }
-
-  function initModal() {
-    document.getElementById("modalClose").addEventListener("click", closePageModal);
-    document.getElementById("modalPrevPage").addEventListener("click", () => {
-      if (appState.modalPage > 1) {
-        appState.modalPage--;
-        updateModalContent();
-      }
-    });
-    document.getElementById("modalNextPage").addEventListener("click", () => {
-      if (appState.modalPage < getTotalPdfPages()) {
-        appState.modalPage++;
-        updateModalContent();
-      }
-    });
-    document.getElementById("pageModal").addEventListener("click", (e) => {
-      if (e.target.id === "pageModal") closePageModal();
-    });
-
-    document.getElementById("verbsModalClose").addEventListener("click", closeVerbsModal);
-    document.getElementById("verbsModal").addEventListener("click", (e) => {
-      if (e.target.id === "verbsModal") closeVerbsModal();
-    });
-    document.getElementById("verbsSearchInput").addEventListener("input", (e) => {
-      renderVerbsTable(e.target.value);
-    });
-
-    // Global delegated click handler for pronunciation speaker buttons
-    document.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-speak]");
-      if (!btn) return;
-      e.stopPropagation();
-      speakText(btn.dataset.speak, btn);
-    });
-
-    document.addEventListener("keydown", (e) => {
-      const verbsModal = document.getElementById("verbsModal");
-      if (verbsModal && !verbsModal.hidden) {
-        if (e.key === "Escape") closeVerbsModal();
-        return;
-      }
-
-      const modal = document.getElementById("pageModal");
-      if (!modal.hidden) {
-        if (e.key === "Escape") closePageModal();
-        if (e.key === "ArrowLeft" && appState.modalPage > 1) {
-          appState.modalPage--;
-          updateModalContent();
-        }
-        if (e.key === "ArrowRight" && appState.modalPage < getTotalPdfPages()) {
-          appState.modalPage++;
-          updateModalContent();
-        }
-        return;
-      }
-
-      const typingInField =
-        document.activeElement &&
-        (document.activeElement.tagName === "INPUT" ||
-          document.activeElement.tagName === "TEXTAREA" ||
-          document.activeElement.tagName === "SELECT");
-
-      if (e.key === "/" && !typingInField) {
-        e.preventDefault();
-        document.getElementById("globalSearch").focus();
-        return;
-      }
-
-      // Flashcard keyboard shortcuts (when in flashcards mode and not typing)
-      const inFlashcards =
-        !typingInField &&
-        appState.flashcard.mode === "flip" &&
-        (appState.currentView === "vocab-bank" ||
-          (appState.currentView === "unit" && appState.currentUnitTab === "flashcards"));
-      if (inFlashcards && appState.flashcard.cards.length) {
-        if (e.code === "Space") {
-          e.preventDefault();
-          const el = document.getElementById("flashcardEl");
-          if (el) el.click();
-        } else if (e.key === "ArrowRight") {
-          const btn = document.getElementById("fcNext");
-          if (btn) btn.click();
-        } else if (e.key === "ArrowLeft") {
-          const btn = document.getElementById("fcPrev");
-          if (btn) btn.click();
-        } else if (e.key.toLowerCase() === "m") {
-          const btn = document.getElementById("fcMaster");
-          if (btn) btn.click();
-        } else if (e.key.toLowerCase() === "s") {
-          const card = appState.flashcard.cards[appState.flashcard.index];
-          if (card) speakText(card.front);
-        }
-        return;
-      }
-
-      // Quiz Lab keyboard shortcuts (1-4 for choice options, Enter for Next)
-      if (!typingInField && appState.currentView === "quiz" && appState.quiz.active && !appState.quiz.finished) {
-        const num = parseInt(e.key, 10);
-        if (num >= 1 && num <= 4) {
-          const btns = document.querySelectorAll("[data-q-opt]");
-          if (btns[num - 1]) btns[num - 1].click();
-        } else if (e.key === "Enter") {
-          const nextBtn = document.getElementById("quizNextQ");
-          if (nextBtn) nextBtn.click();
-        }
-      }
-    });
-  }
-
-  const BOOK_MODULES = [
-    { num: 1, title: "Module 1 — Present, Past & Fun and Games", sub: "Units 1–3 + Review 1", ids: ["unit-1", "unit-2", "unit-3", "review-1"] },
-    { num: 2, title: "Module 2 — Perfect Tenses & Learning", sub: "Units 4–6 + Review 2", ids: ["unit-4", "unit-5", "unit-6", "review-2"] },
-    { num: 3, title: "Module 3 — Future, Prepositions & Travel", sub: "Units 7–9 + Review 3", ids: ["unit-7", "unit-8", "unit-9", "review-3"] },
-    { num: 4, title: "Module 4 — The Passive & Friends", sub: "Units 10–12 + Review 4", ids: ["unit-10", "unit-11", "unit-12", "review-4"] },
-    { num: 5, title: "Module 5 — Nouns, Articles & Buying", sub: "Units 13–15 + Review 5", ids: ["unit-13", "unit-14", "unit-15", "review-5"] },
-    { num: 6, title: "Module 6 — Pronouns, Clauses & Inventions", sub: "Units 16–18 + Review 6", ids: ["unit-16", "unit-17", "unit-18", "review-6"] },
-    { num: 7, title: "Module 7 — Modals 1–2 & Sending", sub: "Units 19–21 + Review 7", ids: ["unit-19", "unit-20", "unit-21", "review-7"] },
-    { num: "PT1", title: "Progress Test 1 — Mid-Book Assessment", sub: "Units 1–21 · 100 Marks", ids: ["progress-test-1"] },
-    { num: 8, title: "Module 8 — Modal Perfect, Questions & Daily Life", sub: "Units 22–24 + Review 8", ids: ["unit-22", "unit-23", "unit-24", "review-8"] },
-    { num: 9, title: "Module 9 — So/Such, Comparatives & Working", sub: "Units 25–27 + Review 9", ids: ["unit-25", "unit-26", "unit-27", "review-9"] },
-    { num: 10, title: "Module 10 — Conditionals & Body/Lifestyle", sub: "Units 28–30 + Review 10", ids: ["unit-28", "unit-29", "unit-30", "review-10"] },
-    { num: 11, title: "Module 11 — Reported Speech & Creating", sub: "Units 31–33 + Review 11", ids: ["unit-31", "unit-32", "unit-33", "review-11"] },
-    { num: 12, title: "Module 12 — Objects, Wish & Nature", sub: "Units 34–36 + Review 12", ids: ["unit-34", "unit-35", "unit-36", "review-12"] },
-    { num: 13, title: "Module 13 — -ing/Infinitive, Both/Neither & Emotions", sub: "Units 37–39 + Review 13", ids: ["unit-37", "unit-38", "unit-39", "review-13"] },
-    { num: 14, title: "Module 14 — Connectives, Causative & Problems", sub: "Units 40–42 + Review 14", ids: ["unit-40", "unit-41", "unit-42", "review-14"] },
-    { num: "PT2", title: "Progress Test 2 — Final Assessment", sub: "Units 22–42 · 100 Marks", ids: ["progress-test-2"] },
-  ];
-
-  /* ---- Sidebar ---- */
-  function renderSidebar() {
-    const nav = document.getElementById("sidebarNav");
-    const groups = BOOK_MODULES.map((m) => ({
-      label: typeof m.num === "number" ? `Module ${m.num} · ${m.sub.split(" + ")[0]}` : m.title.split(" — ")[0],
-      ids: m.ids,
-    }));
-
-    const byId = Object.fromEntries(appState.units.map((u) => [u.id, u]));
-    let html = "";
-
-    groups.forEach((g) => {
-      const items = g.ids.map((id) => byId[id]).filter(Boolean);
-      if (!items.length) return;
-      html += `<div class="nav-group-label">${escapeHtml(g.label)}</div>`;
-      items.forEach((u) => {
-        const stats = getUnitStats(u);
-        const isActive = appState.currentView === "unit" && appState.currentUnitId === u.id;
-        const badgeText = u.isProgressTest ? `PT${u.number}` : u.type === "review" ? `R${u.number}` : `U${u.number}`;
-        const doneAll = stats.totalExercises > 0 && stats.completedExercises === stats.totalExercises;
-        html += `
-          <button class="sidebar-item ${isActive ? "active" : ""}" data-unit-id="${u.id}">
-            <span class="unit-pill ${u.type}">${badgeText}</span>
-            <span class="sidebar-item-text">
-              <span class="sidebar-item-title">${escapeHtml(u.title)}</span>
-              <span class="sidebar-item-meta">${u.type === "review" ? (u.subtitle || "Review") : u.type} · p.${escapeHtml(u.bookPages || "")}</span>
-            </span>
-            <span class="sidebar-item-status ${doneAll ? "done" : ""}">${stats.completedExercises}/${stats.totalExercises}</span>
-          </button>`;
-      });
-    });
-
-    nav.innerHTML = html;
-    nav.querySelectorAll(".sidebar-item").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        closeMobileSidebar();
-        navigateToUnit(btn.dataset.unitId);
-      });
-    });
-
-    updateSidebarProgress();
-  }
-
-  function updateSidebarProgress() {
-    const g = getGlobalStats();
-    const pct = g.totalExercises ? Math.round((g.completedExercises / g.totalExercises) * 100) : 0;
-    const pctEl = document.getElementById("sidebarMasteryPct");
-    const barEl = document.getElementById("sidebarMasteryBar");
-    const subEl = document.getElementById("sidebarMasterySub");
-    if (pctEl) pctEl.textContent = `${pct}%`;
-    if (barEl) barEl.style.width = `${pct}%`;
-    if (subEl) subEl.textContent = `${g.completedExercises} / ${g.totalExercises} exercises checked`;
-  }
-
-  function closeMobileSidebar() {
-    document.getElementById("sidebar").classList.remove("open");
-    document.getElementById("sidebarBackdrop").classList.remove("open");
-  }
-
-  function updateTopNavActive() {
-    document.querySelectorAll(".nav-pill").forEach((btn) => {
-      btn.classList.toggle("active", btn.dataset.view === appState.currentView);
-    });
-    document.querySelectorAll(".bottom-nav-item").forEach((btn) => {
-      const match =
-        btn.dataset.bnav === appState.currentView ||
-        (btn.dataset.bnav === "home" && appState.currentView === "unit");
-      btn.classList.toggle("active", match);
-    });
-  }
-
-  /* ---- Navigation ---- */
-  function navigateToHome() {
-    appState.currentView = "home";
-    appState.currentUnitId = null;
-    updateTopNavActive();
-    renderSidebar();
-    renderHome();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  function navigateToUnit(unitId, preferredTab) {
-    const unit = appState.units.find((u) => u.id === unitId);
-    if (!unit) return navigateToHome();
-    appState.currentView = "unit";
-    appState.currentUnitId = unitId;
-    appState.currentUnitTab =
-      preferredTab || (unit.type === "review" ? "exercises" : "lesson");
-    updateTopNavActive();
-    renderSidebar();
-    renderUnitView(unit);
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  function navigateToQuiz() {
-    appState.currentView = "quiz";
-    appState.currentUnitId = null;
-    if (!appState.quiz.selectedUnits.length) {
-      appState.quiz.selectedUnits = appState.units.map((u) => u.id);
-    }
-    updateTopNavActive();
-    renderSidebar();
-    renderQuizView();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  function navigateToVocabBank() {
-    appState.currentView = "vocab-bank";
-    appState.currentUnitId = null;
-    updateTopNavActive();
-    renderSidebar();
-    renderVocabBank();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  function navigateToMistakes() {
-    appState.currentView = "mistakes";
-    appState.currentUnitId = null;
-    updateTopNavActive();
-    renderSidebar();
-    renderMistakesView();
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-
-  /* ---- Home / Dashboard ---- */
-  function renderHome() {
-    const main = document.getElementById("mainContent");
-    const g = getGlobalStats();
-    const accuracy = g.totalItems > 0 && g.completedExercises > 0
-      ? Math.round((g.correctItems / Math.max(1, g.totalItems)) * 100)
-      : 0;
-
-    const modules = BOOK_MODULES;
-    const byId = Object.fromEntries(appState.units.map((u) => [u.id, u]));
-
-    let modulesHtml = "";
-    modules.forEach((m) => {
-      const units = m.ids.map((id) => byId[id]).filter(Boolean);
-      if (!units.length) return;
-      modulesHtml += `
-        <section class="module-section">
-          <div class="module-header">
-            <h2>${escapeHtml(m.title)}</h2>
-            <span>${escapeHtml(m.sub)}</span>
-          </div>
-          <div class="unit-grid">
-            ${units.map((u) => {
-              const st = getUnitStats(u);
-              const pct = st.totalExercises ? Math.round((st.completedExercises / st.totalExercises) * 100) : 0;
-              const label = u.isProgressTest ? `Progress Test ${u.number}` : u.type === "review" ? `Review ${u.number}` : `Unit ${u.number} · ${u.type}`;
-              return `
-                <article class="unit-card" data-open-unit="${u.id}">
-                  <div class="unit-card-top">
-                    <span class="type-badge ${u.type}">${escapeHtml(label)}</span>
-                    <span class="unit-card-pages">p. ${escapeHtml(u.bookPages || "")}</span>
-                  </div>
-                  <h3>${escapeHtml(u.title)}</h3>
-                  <div class="progress-bar-track" style="height:5px;">
-                    <div class="progress-bar-fill" style="width:${pct}%"></div>
-                  </div>
-                  <div class="unit-card-footer">
-                    <span>${st.totalExercises} exercises · ${st.totalItems} items</span>
-                    <strong>${st.completedExercises}/${st.totalExercises} done</strong>
-                  </div>
-                </article>`;
-            }).join("")}
-          </div>
-        </section>`;
-    });
-
-    main.innerHTML = `
-      <section class="hero-banner">
-        <div>
-          <span class="hero-kicker">Interactive Study Companion · Extracted from PDF</span>
-          <h1>Destination B1: Grammar &amp; Vocabulary</h1>
-          <p>Study structured grammar tables, flip interactive vocabulary flashcards, practice every exercise with instant answer checking, and test yourself in the Quiz Lab.</p>
-          <div class="hero-actions">
-            <button class="btn btn-accent" id="heroStartU1">Start Unit 1 &rarr;</button>
-            <button class="btn btn-secondary" id="heroOpenQuiz">Launch Quiz Lab</button>
-            <button class="btn btn-secondary" id="heroOpenVocab">Vocabulary Flashcards</button>
-          </div>
-        </div>
-        <img class="hero-cover" src="assets/pages/page-001.jpg" alt="Destination B1 Book Cover" id="heroCoverImg" title="Click to inspect scanned book cover" />
-      </section>
-
-      <section class="stats-grid">
-        <div class="stat-card">
-          <div class="stat-value">${appState.units.length}</div>
-          <div class="stat-label">Units &amp; Reviews (Units 1–${Math.max(...appState.units.filter((u) => u.type !== "review").map((u) => u.number), 12)})</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-value">${g.totalItems}</div>
-          <div class="stat-label">Interactive Questions</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-value">${g.vocabCount}</div>
-          <div class="stat-label">Vocabulary &amp; Phrases</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-value">${g.completedExercises}/${g.totalExercises}</div>
-          <div class="stat-label">Exercises Checked (${accuracy}% mastery)</div>
-        </div>
-      </section>
-
-      ${modulesHtml}
-    `;
-
-    document.getElementById("heroStartU1").addEventListener("click", () => navigateToUnit("unit-1"));
-    document.getElementById("heroOpenQuiz").addEventListener("click", navigateToQuiz);
-    document.getElementById("heroOpenVocab").addEventListener("click", navigateToVocabBank);
-    document.getElementById("heroCoverImg").addEventListener("click", () => openPageModal(1, "Destination B1 Cover"));
-
-    main.querySelectorAll("[data-open-unit]").forEach((card) => {
-      card.addEventListener("click", () => navigateToUnit(card.dataset.openUnit));
-    });
-  }
-
-  /* ---- Unit View ---- */
-  function renderUnitView(unit) {
-    const main = document.getElementById("mainContent");
-    const stats = getUnitStats(unit);
+  function unitTabs(u) {
+    const n = (u.exercises || []).length;
     const tabs = [];
-    if (unit.type === "grammar") {
-      tabs.push({ id: "lesson", label: "Grammar Guide" });
-      tabs.push({ id: "exercises", label: `Exercises (${(unit.exercises || []).length})` });
-    } else if (unit.type === "vocabulary") {
-      tabs.push({ id: "lesson", label: "Vocabulary Reference" });
-      tabs.push({ id: "flashcards", label: "Flashcards" });
-      tabs.push({ id: "exercises", label: `Exercises (${(unit.exercises || []).length})` });
-    } else {
-      tabs.push({ id: "exercises", label: `Review Exercises (${(unit.exercises || []).length})` });
-    }
-    tabs.push({ id: "pages", label: `Original PDF Pages (${(unit.pdfPages || []).length})` });
-
-    const label = unit.isProgressTest
-      ? `Progress Test ${unit.number} · ${unit.subtitle || ""}`
-      : unit.type === "review"
-        ? `Review ${unit.number} · ${unit.subtitle || ""}`
-        : `Unit ${unit.number} · ${unit.type}`;
-    const idx = appState.units.findIndex((u) => u.id === unit.id);
-    const prevUnit = idx > 0 ? appState.units[idx - 1] : null;
-    const nextUnit = idx < appState.units.length - 1 ? appState.units[idx + 1] : null;
-    const canSplitRef = unit.type === "grammar" || unit.type === "vocabulary";
-    if (!canSplitRef && appState.splitMode === "reference") {
-      appState.splitMode = "none";
-    }
-
-    main.innerHTML = `
-      <div class="unit-hero">
-        <div class="unit-hero-top">
-          <div>
-            <span class="type-badge ${unit.type}">${escapeHtml(label)}</span>
-            <h1>${escapeHtml(unit.title)}</h1>
-            <div class="unit-hero-meta">
-              Book pages ${escapeHtml(unit.bookPages || "—")} · ${stats.completedExercises}/${stats.totalExercises} exercises checked
-              ${unit.totalMarks ? ` · Total marks: ${unit.totalMarks}` : ""}
-            </div>
-          </div>
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            ${prevUnit ? `<button class="btn btn-secondary btn-sm" id="btnPrevUnit">&larr; Prev</button>` : ""}
-            ${nextUnit ? `<button class="btn btn-secondary btn-sm" id="btnNextUnit">Next &rarr;</button>` : ""}
-            ${(unit.pdfPages && unit.pdfPages.length) ? `<button class="btn btn-secondary btn-sm" id="btnViewUnitPdf">View PDF Scan</button>` : ""}
-          </div>
-        </div>
-        <div class="unit-tabs">
-          <div class="unit-tabs-left">
-            ${tabs.map((t) => `<button class="tab-btn ${appState.splitMode === "none" && appState.currentUnitTab === t.id ? "active" : ""}" data-tab="${t.id}">${escapeHtml(t.label)}</button>`).join("")}
-          </div>
-          <div class="split-toggle-group" title="Side-by-side layout for wide screens">
-            ${canSplitRef ? `<button class="split-btn ${appState.splitMode === "reference" ? "active" : ""}" data-split="reference">Split: Guide + Exercises</button>` : ""}
-            <button class="split-btn ${appState.splitMode === "pdf" ? "active" : ""}" data-split="pdf">Split: PDF + Exercises</button>
-          </div>
-        </div>
-      </div>
-      <div id="unitTabContent"></div>
-    `;
-
-    if (prevUnit) document.getElementById("btnPrevUnit").addEventListener("click", () => navigateToUnit(prevUnit.id));
-    if (nextUnit) document.getElementById("btnNextUnit").addEventListener("click", () => navigateToUnit(nextUnit.id));
-    if (unit.pdfPages && unit.pdfPages.length) {
-      document.getElementById("btnViewUnitPdf").addEventListener("click", () =>
-        openPageModal(unit.pdfPages[0], `${unit.title} — Book p.${unit.bookPages}`)
-      );
-    }
-
-    main.querySelectorAll(".tab-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        appState.splitMode = "none";
-        appState.currentUnitTab = btn.dataset.tab;
-        renderUnitView(unit);
-      });
-    });
-
-    main.querySelectorAll("[data-split]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const mode = btn.dataset.split;
-        appState.splitMode = appState.splitMode === mode ? "none" : mode;
-        if (appState.splitMode === "none") appState.currentUnitTab = "exercises";
-        renderUnitView(unit);
-      });
-    });
-
-    const container = document.getElementById("unitTabContent");
-    if (appState.splitMode === "reference" && canSplitRef) {
-      container.innerHTML = `<div class="split-workspace"><div class="split-pane-left" id="splitLeft"></div><div class="split-pane-right" id="splitRight"></div></div>`;
-      if (unit.type === "grammar") renderGrammarLesson(document.getElementById("splitLeft"), unit, true);
-      else renderVocabLesson(document.getElementById("splitLeft"), unit, true);
-      renderExercisesList(document.getElementById("splitRight"), unit, false);
-    } else if (appState.splitMode === "pdf") {
-      container.innerHTML = `<div class="split-workspace"><div class="split-pane-left" id="splitLeft"></div><div class="split-pane-right" id="splitRight"></div></div>`;
-      renderOriginalPages(document.getElementById("splitLeft"), unit);
-      renderExercisesList(document.getElementById("splitRight"), unit, false);
-    } else if (appState.currentUnitTab === "lesson") {
-      if (unit.type === "grammar") renderGrammarLesson(container, unit, false);
-      else if (unit.type === "vocabulary") renderVocabLesson(container, unit, false);
-    } else if (appState.currentUnitTab === "flashcards") {
-      renderUnitFlashcards(container, unit);
-    } else if (appState.currentUnitTab === "exercises") {
-      renderExercisesList(container, unit, true);
-    } else if (appState.currentUnitTab === "pages") {
-      renderOriginalPages(container, unit);
-    }
+    if (u.type === "grammar") tabs.push({ id: "lesson", label: "Guide", icon: "grammar" });
+    if (u.type === "vocabulary") tabs.push({ id: "lesson", label: "Reference", icon: "book" }, { id: "flashcards", label: "Flashcards", icon: "cards" });
+    tabs.push({ id: "exercises", label: "Exercises", icon: "pen", n });
+    if (u.type === "grammar") tabs.push({ id: "split", label: "Guide + exercises", icon: "columns" });
+    if (u.type === "vocabulary") tabs.push({ id: "split", label: "Words + exercises", icon: "columns" });
+    tabs.push({ id: "pages", label: "Book pages", icon: "pages", n: (u.pdfPages || []).length });
+    return tabs;
   }
 
-  /* ---- Grammar Lesson Renderer ---- */
-  function renderGrammarLesson(container, unit, inSplit) {
-    const lessons = unit.lessons || [];
-    if (!lessons.length) {
-      container.innerHTML = `<div class="lesson-card"><div class="lesson-card-body">No grammar notes found.</div></div>`;
+  function render() {
+    const prevView = state.route.view;
+    const prevUnit = state.route.unitId;
+    state.route = parseHash();
+    const r = state.route;
+    closeDrawer();
+    const main = $("#main");
+    main.classList.remove("wide", "is-split");
+
+    if (r.view === "unit") {
+      const u = BY_ID[r.unitId];
+      const tabs = unitTabs(u);
+      if (!tabs.some((t) => t.id === r.tab)) r.tab = u.type === "review" ? "exercises" : "lesson";
+      if (prevUnit !== r.unitId) state.split = "none";
+      state.prefs.lastUnit = u.id;
+      savePrefs();
+      state.openModules.add(MODULE_OF[u.id]);
+      renderUnit(u, r.tab);
+    } else if (r.view === "quiz") renderQuiz();
+    else if (r.view === "vocab") renderVocabBank();
+    else if (r.view === "mistakes") renderMistakes();
+    else renderHome();
+
+    renderSidebar();
+    renderCrumbs();
+    $$("[data-nav]").forEach((el) => el.classList.toggle("active", el.dataset.nav === (r.view === "unit" ? "home" : r.view)));
+    if (prevView !== r.view || prevUnit !== r.unitId || r.view === "unit") window.scrollTo({ top: 0 });
+  }
+
+  function renderCrumbs() {
+    const r = state.route;
+    const parts = [`<a href="#/">Dashboard</a>`];
+    if (r.view === "unit") {
+      const u = BY_ID[r.unitId];
+      const m = MODULE_OF[u.id];
+      if (m) parts.push(`<span class="sep">/</span><span>${esc(modLabel(m))}</span>`);
+      parts.push(`<span class="sep">/</span><span class="cur">${esc(unitLabel(u))} · ${esc(u.title)}</span>`);
+    } else if (r.view === "quiz") parts.push(`<span class="sep">/</span><span class="cur">Quiz Lab</span>`);
+    else if (r.view === "vocab") parts.push(`<span class="sep">/</span><span class="cur">Vocabulary</span>`);
+    else if (r.view === "mistakes") parts.push(`<span class="sep">/</span><span class="cur">Mistakes</span>`);
+    else parts[0] = `<span class="cur">Dashboard</span>`;
+    $("#crumbs").innerHTML = parts.join("");
+  }
+
+  /* ---------------------------------------------------------------------- */
+  /* Sidebar                                                                */
+  /* ---------------------------------------------------------------------- */
+  function renderSidebar() {
+    const curId = state.route.view === "unit" ? state.route.unitId : null;
+    $("#sbUnits").innerHTML = MODULES.map((m, mi) => {
+      const units = m.ids.map((id) => BY_ID[id]).filter(Boolean);
+      if (!units.length) return "";
+      const open = state.openModules.has(m);
+      const agg = units.reduce((a, u) => {
+        const s = unitStats(u);
+        a.t += s.totalEx;
+        a.d += s.doneEx;
+        return a;
+      }, { t: 0, d: 0 });
+      const p = pct(agg.d, agg.t);
+      if (typeof m.num !== "number" && units.length === 1) {
+        const u = units[0];
+        return `<div class="sb-mod">
+          <a href="#/unit/${u.id}" class="sb-mod-btn sb-mod-link ${u.id === curId ? "active" : ""}" title="${esc(u.title)}">
+            <span class="sb-mod-flag">${ic("clipboardCheck", 14)}</span>
+            <span class="sb-mod-title">${esc(modLabel(m))}</span>
+            <span class="ring sm ${p === 100 ? "done" : ""}" style="--p:${p}" title="${p}% complete"></span>
+          </a>
+        </div>`;
+      }
+      return `<div class="sb-mod ${open ? "open" : ""}">
+        <button type="button" class="sb-mod-btn" data-mod="${mi}" aria-expanded="${open}">
+          <span class="chev">${ic("chevR", 14)}</span>
+          <span class="sb-mod-title">${esc(modLabel(m))}${typeof m.num === "number" ? ` <span class="muted">· ${esc(m.title)}</span>` : ""}</span>
+          <span class="ring sm ${p === 100 ? "done" : ""}" style="--p:${p}" title="${p}% complete"></span>
+        </button>
+        <div class="sb-mod-list">
+          ${units.map((u) => {
+            const s = unitStats(u);
+            const up = pct(s.doneEx, s.totalEx);
+            return `<a href="#/unit/${u.id}" class="sb-unit ${u.id === curId ? "active" : ""}" title="${esc(u.title)}">
+              <span class="code code-${u.type}">${unitCode(u)}</span>
+              <span class="sb-unit-title">${esc(u.title)}</span>
+              <span class="ring sm ${up === 100 ? "done" : ""}" style="--p:${up}"></span>
+            </a>`;
+          }).join("")}
+        </div>
+      </div>`;
+    }).join("");
+    updateGlobalProgress();
+  }
+
+  function updateGlobalProgress() {
+    const g = globalStats();
+    const p = pct(g.doneEx, g.totalEx);
+    $("#sbPct").textContent = `${p}%`;
+    $("#sbBar").style.width = `${p}%`;
+    $("#sbSub").textContent = `${g.doneEx} / ${g.totalEx} exercises checked`;
+    const mc = mistakeCount();
+    ["#sbMistakes", "#bnMistakes"].forEach((s) => {
+      const b = $(s);
+      b.textContent = mc > 99 ? "99+" : String(mc);
+      b.hidden = mc === 0;
+    });
+  }
+
+  const isDrawerMode = () => window.innerWidth <= 960 || state.prefs.touch || window.matchMedia("(pointer: coarse)").matches;
+  function closeDrawer() {
+    document.body.classList.remove("drawer-open");
+  }
+
+  /* ---------------------------------------------------------------------- */
+  /* Home                                                                   */
+  /* ---------------------------------------------------------------------- */
+  function renderHome() {
+    const g = globalStats();
+    const overall = pct(g.doneEx, g.totalEx);
+    const acc = pct(g.correct, g.checkedItems);
+    const h = new Date().getHours();
+    const greet = h < 5 ? "Good night" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+
+    const cont =
+      BY_ID[state.prefs.lastUnit] ||
+      UNITS.find((u) => {
+        const s = unitStats(u);
+        return s.totalEx && s.doneEx < s.totalEx;
+      }) ||
+      UNITS[0];
+    const cs = cont ? unitStats(cont) : null;
+    const started = !!BY_ID[state.prefs.lastUnit];
+
+    const f = state.homeFilter;
+    const counts = {
+      all: UNITS.length,
+      grammar: UNITS.filter((u) => u.type === "grammar").length,
+      vocabulary: UNITS.filter((u) => u.type === "vocabulary").length,
+      review: UNITS.filter((u) => u.type === "review").length,
+    };
+    const filters = [["all", "All"], ["grammar", "Grammar"], ["vocabulary", "Vocabulary"], ["review", "Reviews & tests"]];
+
+    const modulesHtml = MODULES.map((m) => {
+      const units = m.ids.map((id) => BY_ID[id]).filter((u) => u && (f === "all" || u.type === f));
+      if (!units.length) return "";
+      const all = m.ids.map((id) => BY_ID[id]).filter(Boolean);
+      const agg = all.reduce((a, u) => {
+        const s = unitStats(u);
+        a.t += s.totalEx;
+        a.d += s.doneEx;
+        return a;
+      }, { t: 0, d: 0 });
+      const mp = pct(agg.d, agg.t);
+      return `<section class="card module">
+        <header class="module-head">
+          <span class="module-num">${typeof m.num === "number" ? String(m.num).padStart(2, "0") : esc(m.num)}</span>
+          <div><h3>${esc(m.title)}</h3><p>${esc(m.sub)}</p></div>
+          <div class="module-prog"><div class="bar thin"><i style="width:${mp}%"></i></div><span>${mp}%</span></div>
+        </header>
+        ${units.map((u) => {
+          const s = unitStats(u);
+          const up = pct(s.doneEx, s.totalEx);
+          return `<a class="unit-row" href="#/unit/${u.id}">
+            <span class="code code-${u.type}">${unitCode(u)}</span>
+            <span class="unit-row-main">
+              <span class="unit-row-title">${esc(u.title)}</span>
+              <span class="unit-row-meta">${typeName(u)} · p. ${esc(u.bookPages || "—")} · ${s.totalEx} exercises</span>
+            </span>
+            <span class="unit-row-stat">${s.doneEx}/${s.totalEx}</span>
+            <span class="ring ${up === 100 ? "done" : ""}" style="--p:${up}"></span>
+            <span class="chev">${ic("chevR", 16)}</span>
+          </a>`;
+        }).join("")}
+      </section>`;
+    }).join("");
+
+    const main = $("#main");
+    const existingSeg = $("#homeFilterSeg", main);
+    const existingMods = $(".modules", main);
+    if (existingSeg && existingMods) {
+      $$("[data-filter]", existingSeg).forEach((b) => b.classList.toggle("active", b.dataset.filter === f));
+      syncSegThumbs(existingSeg.parentElement);
+      existingMods.innerHTML = modulesHtml;
       return;
     }
 
-    if (appState.lessonFocus.unitId !== unit.id) {
-      appState.lessonFocus = { unitId: unit.id, index: 0, showAll: false };
-    }
-    const lf = appState.lessonFocus;
-    if (lf.index >= lessons.length) lf.index = 0;
+    main.innerHTML = `
+      <section class="page-head">
+        <div class="eyebrow">Destination B1 · Grammar &amp; Vocabulary</div>
+        <h1>${greet}.</h1>
+        <p class="lead">${UNITS.length} units and reviews, every exercise checkable, with the original book scans one click away.</p>
+      </section>
 
-    const renderSingleLessonCard = (lesson) => {
-      const formsHtml =
-        lesson.forms && lesson.forms.length
-          ? `<div class="forms-grid">
-              ${lesson.forms
-                .map((f) => {
-                  const lines = String(f.text || "")
-                    .split(/\s*\|\s*/)
-                    .map((seg) => `<div class="form-line">${formatInlineMarkdown(seg)}</div>`)
-                    .join("");
-                  return `
-                    <div class="form-box">
-                      <div class="form-label">${escapeHtml(f.label)}</div>
-                      <div class="form-text">${lines}</div>
-                    </div>`;
-                })
-                .join("")}
-            </div>`
-          : "";
-
-          const usesHtml =
-            lesson.uses && lesson.uses.length
-              ? `<table class="data-table">
-                  <thead><tr><th style="width:36%">Use</th><th>Example</th></tr></thead>
-                  <tbody>
-                    ${lesson.uses
-                      .map(
-                        (u) => `
-                      <tr>
-                        <td><strong>${escapeHtml(u.use)}</strong></td>
-                        <td>${formatInlineMarkdown(u.example)}</td>
-                      </tr>`
-                      )
-                      .join("")}
-                  </tbody>
-                </table>`
-              : "";
-
-          const extraTableHtml =
-            lesson.extraTable && lesson.extraTable.rows && lesson.extraTable.rows.length
-              ? `<table class="data-table">
-                  <thead><tr>${lesson.extraTable.headers.map((h) => `<th>${escapeHtml(h)}</th>`).join("")}</tr></thead>
-                  <tbody>
-                    ${lesson.extraTable.rows
-                      .map(
-                        (row) => `<tr>${row.map((cell) => `<td>${formatInlineMarkdown(cell)}</td>`).join("")}</tr>`
-                      )
-                      .join("")}
-                  </tbody>
-                </table>`
-              : "";
-
-          const wordListHtml =
-            lesson.wordList && lesson.wordList.length
-              ? `<div>
-                  <div class="form-label" style="margin-bottom:8px;">Common verbs / words</div>
-                  <div class="word-chips">${lesson.wordList.map((w) => `<span class="word-chip">${escapeHtml(w)}</span>`).join("")}</div>
-                </div>`
-              : "";
-
-          const renderHintBlock = (h) => {
-            if (typeof h === "string") {
-              return `<p class="hint-line">${formatInlineMarkdown(h)}</p>`;
-            }
-            if (h.type === "chips") {
-              return `
-                <div class="hint-block">
-                  ${h.intro ? `<div class="hint-intro">${formatInlineMarkdown(h.intro)}</div>` : ""}
-                  ${(h.groups || [])
-                    .map(
-                      (g) => `
-                    <div class="hint-chip-group">
-                      ${g.label ? `<span class="hint-group-label">${escapeHtml(g.label)}</span>` : ""}
-                      <div class="hint-chips">
-                        ${(g.items || []).map((item) => `<span class="hint-pill">${escapeHtml(item)}</span>`).join("")}
-                      </div>
-                    </div>`
-                    )
-                    .join("")}
-                </div>`;
-            }
-            if (h.type === "note") {
-              return `
-                <div class="hint-note">
-                  <div>${formatInlineMarkdown(h.text || "")}</div>
-                  ${
-                    h.examples && h.examples.length
-                      ? `<ul class="hint-examples">${h.examples.map((ex) => `<li>${formatInlineMarkdown(ex)}</li>`).join("")}</ul>`
-                      : ""
-                  }
-                </div>`;
-            }
-            if (h.type === "pairs") {
-              return `
-                <div class="hint-block">
-                  ${h.intro ? `<div class="hint-intro">${formatInlineMarkdown(h.intro)}</div>` : ""}
-                  <div class="hint-pairs">
-                    ${(h.rows || [])
-                      .map(
-                        ([kw, ex]) => `
-                      <div class="hint-pair-row">
-                        <span class="hint-pill">${escapeHtml(kw)}</span>
-                        <span class="hint-pair-ex">${formatInlineMarkdown(ex)}</span>
-                      </div>`
-                      )
-                      .join("")}
-                  </div>
-                </div>`;
-            }
-            if (h.type === "steps") {
-              return `
-                <div class="hint-block">
-                  ${h.intro ? `<div class="hint-intro">${formatInlineMarkdown(h.intro)}</div>` : ""}
-                  <ol class="hint-steps">${(h.items || []).map((s) => `<li>${formatInlineMarkdown(s)}</li>`).join("")}</ol>
-                </div>`;
-            }
-            return "";
-          };
-
-          const hintsHtml =
-            lesson.helpfulHints && lesson.helpfulHints.length
-              ? `<div class="callout hints">
-                  <div class="callout-title">Helpful Hints</div>
-                  <div class="hints-body">${lesson.helpfulHints.map(renderHintBlock).join("")}</div>
-                </div>`
-              : "";
-
-          const watchOutHtml =
-            lesson.watchOut && lesson.watchOut.length
-              ? `<div class="callout watchout">
-                  <div class="callout-title">Watch Out!</div>
-                  <ul>${lesson.watchOut
-                    .map((w) => {
-                      const htmlW = formatInlineMarkdown(w).replace(
-                        /See page 182\.?/gi,
-                        '<a href="#" class="open-verbs-link"><strong>Open Irregular Verbs (p.182) &rarr;</strong></a>'
-                      );
-                      return `<li>${htmlW}</li>`;
-                    })
-                    .join("")}</ul>
-                </div>`
-              : "";
-
-      return `
-        <section class="lesson-card">
-          <div class="lesson-card-header">
-            <h2>${escapeHtml(lesson.heading)}</h2>
+      <section class="home-top">
+        ${cont ? `<article class="card continue-card">
+          <div class="eyebrow">${started ? "Continue where you left off" : "Start here"}</div>
+          <div class="continue-meta"><span class="tag tag-${cont.type}">${esc(unitLabel(cont))} · ${typeName(cont)}</span><span>p. ${esc(cont.bookPages || "—")}</span></div>
+          <h2>${esc(cont.title)}</h2>
+          <div class="continue-prog"><div class="bar"><i style="width:${pct(cs.doneEx, cs.totalEx)}%"></i></div><span>${cs.doneEx}/${cs.totalEx} exercises</span></div>
+          <div class="continue-actions">
+            <a class="btn btn-primary" href="#/unit/${cont.id}">${started ? "Resume" : "Start unit"} ${ic("arrowR", 16)}</a>
+            <a class="btn btn-secondary" href="#/quiz">${ic("zap", 16)} Quiz Lab</a>
+            <a class="btn btn-ghost" href="#/vocab">${ic("cards", 16)} Flashcards</a>
           </div>
-          <div class="lesson-card-body">
-            ${formsHtml}
-            ${usesHtml}
-            ${extraTableHtml}
-            ${wordListHtml}
-            ${hintsHtml}
-            ${watchOutHtml}
-          </div>
-        </section>`;
+        </article>` : ""}
+        <div class="stat-grid">
+          <div class="card stat"><span class="stat-label">${ic("trophy", 14)} Progress</span><span class="stat-value">${overall}<small> %</small></span><div class="bar thin"><i style="width:${overall}%"></i></div><span class="stat-foot">${g.doneEx} / ${g.totalEx} exercises checked</span></div>
+          <div class="card stat"><span class="stat-label">${ic("check", 14)} Accuracy</span><span class="stat-value">${g.checkedItems ? acc : "—"}${g.checkedItems ? "<small> %</small>" : ""}</span><div class="bar thin"><i style="width:${g.checkedItems ? acc : 0}%"></i></div><span class="stat-foot">${g.correct} / ${g.checkedItems} answers correct</span></div>
+          <a class="card stat" href="#/mistakes"><span class="stat-label">${ic("target", 14)} To review</span><span class="stat-value">${mistakeCount()}</span><div class="bar thin"><i style="width:${g.checkedItems ? pct(mistakeCount(), g.checkedItems) : 0}%;background:var(--bad)"></i></div><span class="stat-foot">missed questions saved</span></a>
+          <a class="card stat" href="#/vocab"><span class="stat-label">${ic("star", 14)} Words mastered</span><span class="stat-value">${masteredCount()}<small> / ${g.vocab}</small></span><div class="bar thin"><i style="width:${pct(masteredCount(), g.vocab)}%"></i></div><span class="stat-foot">flashcards marked</span></a>
+        </div>
+      </section>
+
+      <div class="section-head">
+        <div><h2>Course</h2><p>${g.items.toLocaleString()} interactive questions across ${MODULES.length} modules</p></div>
+        <div class="segmented" id="homeFilterSeg" role="tablist">
+          ${filters.map(([id, l]) => `<button data-filter="${id}" class="${f === id ? "active" : ""}">${l} <span class="n">${counts[id]}</span></button>`).join("")}
+        </div>
+      </div>
+      <div class="modules">${modulesHtml}</div>`;
+
+    syncSegThumbs(main);
+    $$("[data-filter]", main).forEach((b) =>
+      b.addEventListener("click", () => {
+        state.homeFilter = b.dataset.filter;
+        renderHome();
+      })
+    );
+  }
+
+  /* ---------------------------------------------------------------------- */
+  /* Unit view                                                              */
+  /* ---------------------------------------------------------------------- */
+  function renderUnit(u, tab) {
+    const main = $("#main");
+    const s = unitStats(u);
+    const tabs = unitTabs(u);
+    const idx = UNITS.indexOf(u);
+    const prev = UNITS[idx - 1];
+    const next = UNITS[idx + 1];
+    const canRef = u.type === "grammar" || u.type === "vocabulary";
+    const isSplit = tab === "split" && canRef;
+    state.split = isSplit ? "reference" : "none";
+    main.classList.add("wide");
+    main.classList.toggle("is-split", isSplit);
+
+    const existingBody = $("#unitBody", main);
+    const sameUnit = existingBody && main.dataset.unitId === u.id && $("#unitTabSeg", main);
+
+    const renderUnitBody = (body) => {
+      if (isSplit) {
+        body.innerHTML = `<div class="split"><div class="pane" id="paneL"></div><div class="pane-main" id="paneR"></div></div>`;
+        if (u.type === "grammar") renderLesson($("#paneL"), u, true);
+        else renderVocabRef($("#paneL"), u, true);
+        renderExercises($("#paneR"), u, false);
+      } else if (tab === "lesson") {
+        if (u.type === "grammar") renderLesson(body, u, false);
+        else renderVocabRef(body, u, false);
+      } else if (tab === "flashcards") {
+        const key = u.id;
+        if (state.fc.key !== key) resetFlashcards(key, [u]);
+        renderFlashcards(body);
+      } else if (tab === "exercises") renderExercises(body, u, state.prefs.showScan);
+      else renderPages(body, u);
     };
 
-    if (inSplit) {
-      container.innerHTML = `<div class="lessons-grid">${lessons.map(renderSingleLessonCard).join("")}</div>`;
-    } else {
-      const hasMultiple = lessons.length > 1;
-      const showSingle = hasMultiple && !lf.showAll;
-      const stepperHtml = hasMultiple
-        ? `<div class="lesson-stepper-bar">
-            <div class="lesson-step-pills">
-              ${lessons
-                .map(
-                  (l, idx) =>
-                    `<button type="button" class="lesson-step-pill ${!lf.showAll && lf.index === idx ? "active" : ""}" data-lesson-idx="${idx}">
-                      <span class="step-num">${idx + 1}</span>
-                      <span>${escapeHtml(l.heading)}</span>
-                    </button>`
-                )
-                .join("")}
-            </div>
-            <button type="button" class="btn-ghost-sm" id="btnToggleShowAllLessons">${lf.showAll ? "Focus 1 at a time" : "Show all"}</button>
-          </div>`
-        : "";
-
-      const visibleLessons = showSingle ? [lessons[lf.index]] : lessons;
-      const nextLesson = showSingle && lf.index < lessons.length - 1 ? lessons[lf.index + 1] : null;
-      const prevLesson = showSingle && lf.index > 0 ? lessons[lf.index - 1] : null;
-
-      const footerNavHtml = showSingle
-        ? `<div class="lesson-footer-nav">
-            <div>
-              ${prevLesson ? `<button class="btn btn-secondary" id="btnPrevLesson">&larr; ${escapeHtml(prevLesson.heading)}</button>` : `<button class="btn btn-secondary" id="btnSplitStudy">Split View: Guide + Exercises</button>`}
-            </div>
-            <span class="lesson-step-counter">Topic ${lf.index + 1} of ${lessons.length}</span>
-            <div>
-              ${
-                nextLesson
-                  ? `<button class="btn btn-primary" id="btnNextLesson">Next: ${escapeHtml(nextLesson.heading)} &rarr;</button>`
-                  : `<button class="btn btn-primary" id="btnGoToExercises">Practice Unit ${unit.number} Exercises &rarr;</button>`
-              }
-            </div>
-          </div>`
-        : `<div class="lesson-footer-nav" style="justify-content:flex-end; gap:10px;">
-            <button class="btn btn-secondary" id="btnSplitStudy">Split View: Guide + Exercises</button>
-            <button class="btn btn-primary" id="btnGoToExercises">Practice Unit ${unit.number} Exercises &rarr;</button>
-          </div>`;
-
-      container.innerHTML = `
-        <div class="lesson-focus-wrap">
-          ${stepperHtml}
-          <div class="lessons-grid">${visibleLessons.map(renderSingleLessonCard).join("")}</div>
-          ${footerNavHtml}
-        </div>`;
-
-      container.querySelectorAll("[data-lesson-idx]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          lf.index = parseInt(btn.dataset.lessonIdx, 10);
-          lf.showAll = false;
-          renderGrammarLesson(container, unit, false);
-        });
-      });
-
-      const toggleAllBtn = document.getElementById("btnToggleShowAllLessons");
-      if (toggleAllBtn) {
-        toggleAllBtn.addEventListener("click", () => {
-          lf.showAll = !lf.showAll;
-          renderGrammarLesson(container, unit, false);
-        });
-      }
-      const prevBtn = document.getElementById("btnPrevLesson");
-      if (prevBtn) {
-        prevBtn.addEventListener("click", () => {
-          lf.index = Math.max(0, lf.index - 1);
-          renderGrammarLesson(container, unit, false);
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        });
-      }
-      const nextBtn = document.getElementById("btnNextLesson");
-      if (nextBtn) {
-        nextBtn.addEventListener("click", () => {
-          lf.index = Math.min(lessons.length - 1, lf.index + 1);
-          renderGrammarLesson(container, unit, false);
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        });
-      }
+    if (sameUnit) {
+      $$("[data-tab]", main).forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
+      syncSegThumbs(main);
+      renderUnitBody(existingBody);
+      return;
     }
 
-    container.querySelectorAll(".open-verbs-link").forEach((a) => {
-      a.addEventListener("click", (e) => {
-        e.preventDefault();
-        openVerbsModal();
-      });
-    });
+    main.dataset.unitId = u.id;
+    main.innerHTML = `
+      <header class="unit-head">
+        <div class="unit-head-top">
+          <div class="unit-head-tags"><span class="tag tag-${u.type}">${esc(unitLabel(u))} · ${typeName(u)}</span>${u.subtitle && u.type === "review" ? `<span>${esc(u.subtitle)}</span>` : ""}</div>
+          <div class="unit-nav">
+            ${prev ? `<a class="btn btn-secondary btn-sm unit-nav-btn" href="#/unit/${prev.id}" title="Previous: ${esc(prev.title)}">${ic("chevL", 15)}<span>${esc(unitLabel(prev))}</span></a>` : ""}
+            ${next ? `<a class="btn btn-secondary btn-sm unit-nav-btn" href="#/unit/${next.id}" title="Next: ${esc(next.title)}"><span>${esc(unitLabel(next))}</span>${ic("chevR", 15)}</a>` : ""}
+          </div>
+        </div>
+        <h1>${esc(u.title)}</h1>
+        <div class="unit-head-bottom">
+          <div class="unit-head-meta">
+            <span>Book p. ${esc(u.bookPages || "—")}</span><span>·</span>
+            <div class="bar thin"><i id="unitBar" style="width:${pct(s.doneEx, s.totalEx)}%"></i></div>
+            <span id="unitProg">${s.doneEx}/${s.totalEx} exercises checked</span>
+            ${u.totalMarks ? `<span>· ${u.totalMarks} marks</span>` : ""}
+          </div>
+          <div class="segmented" id="unitTabSeg" role="tablist">
+            ${tabs.map((t) => `<button data-tab="${t.id}" class="${tab === t.id ? "active" : ""}">${ic(t.icon, 15)}${t.label}</button>`).join("")}
+          </div>
+        </div>
+      </header>
+      <div id="unitBody"></div>`;
 
-    const btn = document.getElementById("btnGoToExercises");
-    if (btn) {
-      btn.addEventListener("click", () => {
-        appState.currentUnitTab = "exercises";
-        renderUnitView(unit);
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
-    }
-    const splitBtn = document.getElementById("btnSplitStudy");
-    if (splitBtn) {
-      splitBtn.addEventListener("click", () => {
-        appState.splitMode = "reference";
-        renderUnitView(unit);
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
-    }
+    $$("[data-tab]", main).forEach((b) =>
+      b.addEventListener("click", () => {
+        go(`/unit/${u.id}/${b.dataset.tab}`);
+      })
+    );
+
+    syncSegThumbs(main);
+    const uh = $(".unit-head", main);
+    if (uh) main.style.setProperty("--unit-head-h", `${uh.offsetHeight}px`);
+    renderUnitBody($("#unitBody", main));
   }
 
-  /* ---- Vocabulary Reference Renderer ---- */
-  function renderVocabLesson(container, unit, inSplit) {
-    const v = unit.vocabulary || {};
+  /* ----- Grammar guide ----- */
+  function hintBlock(h) {
+    if (typeof h === "string") return `<p>${md(h)}</p>`;
+    const intro = h.intro ? `<div class="hint-intro">${md(h.intro)}</div>` : "";
+    if (h.type === "chips")
+      return `<div class="hint-block">${intro}${(h.groups || []).map((g) => `<div class="hint-group">${g.label ? `<span class="hint-group-label">${esc(g.label)}</span>` : ""}<div class="hint-pills">${(g.items || []).map((i) => `<span class="hint-pill">${esc(i)}</span>`).join("")}</div></div>`).join("")}</div>`;
+    if (h.type === "note")
+      return `<div class="hint-block"><div>${md(h.text || "")}</div>${h.examples && h.examples.length ? `<ul>${h.examples.map((e) => `<li>${md(e)}</li>`).join("")}</ul>` : ""}</div>`;
+    if (h.type === "pairs")
+      return `<div class="hint-block">${intro}${(h.rows || []).map(([k, e]) => `<div class="hint-pair"><span class="hint-pill">${esc(k)}</span><span>${md(e)}</span></div>`).join("")}</div>`;
+    if (h.type === "steps") return `<div class="hint-block">${intro}<ol>${(h.items || []).map((s) => `<li>${md(s)}</li>`).join("")}</ol></div>`;
+    return "";
+  }
+  function lessonCard(l) {
+    const forms = l.forms && l.forms.length
+      ? `<div class="forms">${l.forms.map((f) => `<div class="form"><div class="form-label">${esc(f.label)}</div>${String(f.text || "").split(/\s*\|\s*/).map((x) => `<div class="form-line">${md(x)}</div>`).join("")}</div>`).join("")}</div>`
+      : "";
+    const uses = l.uses && l.uses.length
+      ? `<div class="table-wrap"><table class="table"><thead><tr><th style="width:36%">Use</th><th>Example</th></tr></thead><tbody>${l.uses.map((x) => `<tr><td>${esc(x.use)}</td><td>${md(x.example)}</td></tr>`).join("")}</tbody></table></div>`
+      : "";
+    const extra = l.extraTable && l.extraTable.rows && l.extraTable.rows.length
+      ? `<div class="table-wrap"><table class="table"><thead><tr>${l.extraTable.headers.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${l.extraTable.rows.map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
+      : "";
+    const words = l.wordList && l.wordList.length
+      ? `<div><div class="form-label">Common verbs / words</div><div class="word-chips">${l.wordList.map((w) => `<span class="word-chip">${esc(w)}</span>`).join("")}</div></div>`
+      : "";
+    const hints = l.helpfulHints && l.helpfulHints.length
+      ? `<div class="callout callout-hint"><div class="callout-title">${ic("bulb", 15)} Helpful hints</div>${l.helpfulHints.map(hintBlock).join("")}</div>`
+      : "";
+    const watch = l.watchOut && l.watchOut.length
+      ? `<div class="callout callout-watch"><div class="callout-title">${ic("target", 15)} Watch out</div><ul>${l.watchOut.map((w) => `<li>${md(w).replace(/See page 182\.?/gi, '<a href="#" class="open-verbs-link" data-open-verbs>Open irregular verbs (p.182) →</a>')}</li>`).join("")}</ul></div>`
+      : "";
+    return `<section class="card lesson"><h2>${esc(l.heading)}</h2>${forms}${uses}${extra}${words}${hints}${watch}</section>`;
+  }
+  function renderLesson(el, u, inSplit) {
+    const lessons = u.lessons || [];
+    if (!lessons.length) {
+      el.innerHTML = `<div class="card empty"><p>No grammar notes for this unit.</p></div>`;
+      return;
+    }
+    if (state.lesson.unitId !== u.id) state.lesson = { unitId: u.id, index: 0, all: false };
+    const L = state.lesson;
+    const multi = lessons.length > 1;
+
+    if (inSplit) {
+      el.innerHTML = `
+        ${multi ? `<div class="topic-bar topic-bar-sticky">
+          ${lessons.map((l, i) => `<button class="topic-chip ${L.index === i ? "active" : ""}" data-topic="${i}"><span class="num">${i + 1}</span>${esc(l.heading)}</button>`).join("")}
+        </div>` : ""}
+        <div class="lessons">${lessons.map((l, i) => `<div id="split-topic-${i}" data-topic-sec="${i}">${lessonCard(l)}</div>`).join("")}</div>`;
+
+      const setActive = (idx) => {
+        L.index = idx;
+        $$("[data-topic]", el).forEach((b) => b.classList.toggle("active", +b.dataset.topic === idx));
+      };
+      $$("[data-topic]", el).forEach((b) =>
+        b.addEventListener("click", () => {
+          const idx = +b.dataset.topic;
+          setActive(idx);
+          const target = $(`#split-topic-${idx}`, el);
+          if (target) {
+            const bar = $(".topic-bar-sticky", el);
+            const offset = bar ? bar.offsetHeight + 12 : 0;
+            el.scrollTo({ top: Math.max(0, target.offsetTop - offset), behavior: "smooth" });
+          }
+        })
+      );
+      if (multi) {
+        let ticking = false;
+        el.onscroll = () => {
+          if (ticking) return;
+          ticking = true;
+          requestAnimationFrame(() => {
+            const bar = $(".topic-bar-sticky", el);
+            const threshold = el.scrollTop + (bar ? bar.offsetHeight : 0) + 40;
+            let active = 0;
+            $$("[data-topic-sec]", el).forEach((sec) => {
+              if (sec.offsetTop <= threshold) active = +sec.dataset.topicSec;
+            });
+            if (active !== L.index) setActive(active);
+            ticking = false;
+          });
+        };
+      } else {
+        el.onscroll = null;
+      }
+      return;
+    }
+
+    const single = multi && !L.all;
+    const visible = single ? [lessons[L.index]] : lessons;
+    const prevL = single && L.index > 0 ? lessons[L.index - 1] : null;
+    const nextL = single && L.index < lessons.length - 1 ? lessons[L.index + 1] : null;
+
+    el.innerHTML = `
+      ${multi ? `<div class="topic-bar">
+        ${lessons.map((l, i) => `<button class="topic-chip ${single && L.index === i ? "active" : ""}" data-topic="${i}"><span class="num">${i + 1}</span>${esc(l.heading)}</button>`).join("")}
+        <span class="spacer"></span>
+        <button class="btn btn-ghost btn-sm" data-topic-all>${L.all ? "One topic at a time" : "Show all topics"}</button>
+      </div>` : ""}
+      <div class="lessons">${visible.map(lessonCard).join("")}</div>
+      <div class="lesson-foot">
+        <div>${prevL ? `<button class="btn btn-secondary" data-topic="${L.index - 1}">${ic("arrowL", 16)} ${esc(prevL.heading)}</button>` : `<button class="btn btn-ghost" data-split-ref>${ic("columns", 16)} Study side by side</button>`}</div>
+        ${single ? `<span class="counter">Topic ${L.index + 1} of ${lessons.length}</span>` : ""}
+        <div>${nextL ? `<button class="btn btn-primary" data-topic="${L.index + 1}">Next: ${esc(nextL.heading)} ${ic("arrowR", 16)}</button>` : `<a class="btn btn-primary" href="#/unit/${u.id}/exercises">Practise exercises ${ic("arrowR", 16)}</a>`}</div>
+      </div>`;
+
+    $$("[data-topic]", el).forEach((b) =>
+      b.addEventListener("click", () => {
+        L.index = +b.dataset.topic;
+        L.all = false;
+        renderLesson(el, u, false);
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      })
+    );
+    const all = $("[data-topic-all]", el);
+    if (all) all.addEventListener("click", () => ((L.all = !L.all), renderLesson(el, u, false)));
+    const sp = $("[data-split-ref]", el);
+    if (sp) sp.addEventListener("click", () => go(`/unit/${u.id}/split`));
+  }
+
+  /* ----- Vocabulary reference ----- */
+  function renderVocabRef(el, u, inSplit) {
+    const v = u.vocabulary || {};
+    const table = (title, head, rows) =>
+      `<section class="card vocab-section"><div class="vocab-section-head"><h2>${title}</h2><span class="muted">${rows.length}</span></div><div class="table-wrap"><table class="table"><thead><tr>${head.map((h, i) => `<th${i === 0 ? ' style="width:38%"' : ""}>${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div></section>`;
     let html = "";
-    let secondaryHtml = "";
-
+    const posAbbr = (pos) => {
+      if (!pos) return "";
+      const map = {
+        verb: "v",
+        noun: "n",
+        adjective: "adj",
+        adverb: "adv",
+        "noun phrase": "n phr",
+        "verb phrase": "v phr",
+        "adjective phrase": "adj phr",
+        preposition: "prep",
+        conjunction: "conj",
+        pronoun: "pron",
+      };
+      return pos
+        .split(",")
+        .map((p) => {
+          const k = p.trim().toLowerCase();
+          return map[k] || p.trim();
+        })
+        .join(", ");
+    };
     if (v.topicVocabulary && v.topicVocabulary.length) {
-      html += `
-        <section class="vocab-section-card">
-          <h2>
-            Topic Vocabulary
-            <span style="display:inline-flex; align-items:center; gap:10px; font-size:12.5px; color:var(--text-muted); font-weight:500;">
-              <span>${v.topicVocabulary.length} words · click a word to expand</span>
-              <button type="button" class="btn-ghost-sm" id="btnToggleAllVocab">Expand all</button>
-            </span>
-          </h2>
-          <div class="vocab-grid">
-            ${v.topicVocabulary
-              .map(
-                (item) => `
-              <div class="vocab-item-card" tabindex="0" role="button" aria-expanded="false">
-                <div class="vocab-word-row">
-                  <span style="display:inline-flex; align-items:center; gap:4px; min-width:0;">
-                    <span class="vocab-word">${escapeHtml(item.word)}</span>
-                    ${renderSpeakBtn(item.word)}
-                  </span>
-                  <span class="vocab-pos">${escapeHtml(item.pos || "")}</span>
-                </div>
-                <div class="vocab-details">
-                  ${item.ipa ? `<div class="vocab-ipa">${escapeHtml(item.ipa)}</div>` : ""}
-                  <div class="vocab-def">${escapeHtml(item.definition || "")}</div>
-                </div>
-              </div>`
-              )
-              .join("")}
-          </div>
-        </section>`;
+      html += `<section class="card vocab-section">
+        <div class="vocab-section-head"><h2>Topic vocabulary</h2><span class="muted">${v.topicVocabulary.length} words · tap to reveal meaning</span><button class="btn btn-ghost btn-sm" data-expand-all>Expand all</button></div>
+        <div class="vocab-grid">${v.topicVocabulary.map((w) => {
+          const shortPos = posAbbr(w.pos);
+          return `
+          <div class="word" tabindex="0" role="button" aria-expanded="false">
+            <div class="word-top">
+              <span class="word-term">${esc(w.word)}${shortPos ? ` <span class="word-pos-inline">(${esc(shortPos)})</span>` : ""}</span>
+              ${speakBtn(w.word)}
+            </div>
+            <div class="word-detail">
+              ${w.pos ? `<div class="word-pos-full">${esc(w.pos)}</div>` : ""}
+              ${w.ipa ? `<div class="word-ipa">${esc(w.ipa)}</div>` : ""}
+              ${esc(w.definition || "")}
+            </div>
+          </div>`;
+        }).join("")}</div>
+      </section>`;
     }
-
-    if (v.phrasalVerbs && v.phrasalVerbs.length) {
-      secondaryHtml += `
-        <section class="vocab-section-card">
-          <h2>Phrasal Verbs</h2>
-          <table class="data-table">
-            <thead><tr><th style="width:36%">Phrasal Verb</th><th>Meaning</th></tr></thead>
-            <tbody>
-              ${v.phrasalVerbs
-                .map((p) => `<tr><td><span style="display:inline-flex; align-items:center; gap:5px;"><strong>${escapeHtml(p.verb)}</strong>${renderSpeakBtn(p.verb)}</span></td><td>${escapeHtml(p.meaning)}</td></tr>`)
-                .join("")}
-            </tbody>
-          </table>
-        </section>`;
-    }
-
-    if (v.prepositionalPhrases && v.prepositionalPhrases.length) {
-      secondaryHtml += `
-        <section class="vocab-section-card">
-          <h2>Prepositional Phrases</h2>
-          <table class="data-table">
-            <thead><tr><th style="width:36%">Phrase</th><th>Example</th></tr></thead>
-            <tbody>
-              ${v.prepositionalPhrases
-                .map((p) => `<tr><td><span style="display:inline-flex; align-items:center; gap:5px;"><strong>${escapeHtml(p.phrase)}</strong>${renderSpeakBtn(p.phrase)}</span></td><td>${escapeHtml(p.example || "")}</td></tr>`)
-                .join("")}
-            </tbody>
-          </table>
-        </section>`;
-    }
-
-    if (v.wordFormation && v.wordFormation.length) {
-      secondaryHtml += `
-        <section class="vocab-section-card">
-          <h2>Word Formation</h2>
-          <table class="data-table">
-            <thead><tr><th style="width:26%">Root Word</th><th>Derived Forms</th></tr></thead>
-            <tbody>
-              ${v.wordFormation
-                .map(
-                  (w) => `<tr><td><strong>${escapeHtml(w.root)}</strong></td><td><div class="word-chips">${(w.forms || [])
-                    .map((f) => `<span class="word-chip">${escapeHtml(f)}</span>`)
-                    .join("")}</div></td></tr>`
-                )
-                .join("")}
-            </tbody>
-          </table>
-        </section>`;
-    }
-
+    const cols = [];
+    if (v.phrasalVerbs && v.phrasalVerbs.length)
+      cols.push(table("Phrasal verbs", ["Phrasal verb", "Meaning"], v.phrasalVerbs.map((p) => `<tr><td><span class="inline-term">${esc(p.verb)}${speakBtn(p.verb)}</span></td><td>${esc(p.meaning)}</td></tr>`)));
+    if (v.prepositionalPhrases && v.prepositionalPhrases.length)
+      cols.push(table("Prepositional phrases", ["Phrase", "Example"], v.prepositionalPhrases.map((p) => `<tr><td><span class="inline-term">${esc(p.phrase)}${speakBtn(p.phrase)}</span></td><td>${esc(p.example || "")}</td></tr>`)));
+    if (v.wordFormation && v.wordFormation.length)
+      cols.push(table("Word formation", ["Root", "Derived forms"], v.wordFormation.map((w) => `<tr><td>${esc(w.root)}</td><td><div class="word-chips">${(w.forms || []).map((f) => `<span class="word-chip">${esc(f)}</span>`).join("")}</div></td></tr>`)));
     if (v.wordPatterns && v.wordPatterns.length) {
       const grouped = {};
-      v.wordPatterns.forEach((wp) => {
-        const cat = wp.category || "other";
-        if (!grouped[cat]) grouped[cat] = [];
-        grouped[cat].push(wp.pattern);
-      });
-      secondaryHtml += `
-        <section class="vocab-section-card">
-          <h2>Word Patterns</h2>
-          <div class="forms-grid">
-            ${Object.entries(grouped)
-              .map(
-                ([cat, pats]) => `
-              <div class="form-box">
-                <div class="form-label">${escapeHtml(cat)}</div>
-                <div class="word-chips" style="margin-top:6px;">${pats.map((p) => `<span class="word-chip">${escapeHtml(p)}</span>`).join("")}</div>
-              </div>`
-              )
-              .join("")}
-          </div>
-        </section>`;
+      v.wordPatterns.forEach((p) => (grouped[p.category || "other"] ||= []).push(p.pattern));
+      cols.push(`<section class="card vocab-section"><div class="vocab-section-head"><h2>Word patterns</h2><span class="muted">${v.wordPatterns.length}</span></div><div class="forms">${Object.entries(grouped).map(([c, ps]) => `<div class="form"><div class="form-label">${esc(c)}</div><div class="word-chips">${ps.map((p) => `<span class="word-chip">${esc(p)}</span>`).join("")}</div></div>`).join("")}</div></section>`);
     }
+    if (cols.length) html += inSplit ? cols.join("") : `<div class="vocab-cols">${cols.join("")}</div>`;
+    if (!inSplit)
+      html += `<div class="lesson-foot"><a class="btn btn-ghost" href="#/unit/${u.id}/flashcards">${ic("cards", 16)} Study flashcards</a><a class="btn btn-primary" href="#/unit/${u.id}/exercises">Practise exercises ${ic("arrowR", 16)}</a></div>`;
+    el.innerHTML = html || `<div class="card empty"><p>No vocabulary for this unit.</p></div>`;
 
-    if (secondaryHtml) {
-      html += `<div class="vocab-secondary-grid">${secondaryHtml}</div>`;
-    }
-
-    if (!inSplit) {
-      html += `
-        <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:16px;">
-          <button class="btn btn-secondary" id="btnGoToFlashcards">Study Flashcards</button>
-          <button class="btn btn-secondary" id="btnVocabSplit">Split View: Vocab + Exercises</button>
-          <button class="btn btn-primary" id="btnGoToVocabEx">Practice Exercises &rarr;</button>
-        </div>`;
-    }
-
-    container.innerHTML = html;
-    // Click-to-expand vocab cards (ignore speaker button clicks)
-    const vocabCards = Array.from(container.querySelectorAll(".vocab-item-card"));
-    vocabCards.forEach((card) => {
-      const toggle = () => {
-        const exp = card.classList.toggle("expanded");
-        card.setAttribute("aria-expanded", exp ? "true" : "false");
-      };
-      card.addEventListener("click", (e) => {
-        if (e.target.closest("[data-speak]")) return;
-        toggle();
-      });
-      card.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          toggle();
-        }
-      });
+    const words = $$(".word", el);
+    words.forEach((w) => {
+      const t = () => w.setAttribute("aria-expanded", w.classList.toggle("open"));
+      w.addEventListener("click", (e) => !e.target.closest("[data-speak]") && t());
+      w.addEventListener("keydown", (e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), t()));
     });
-    const toggleAllBtn = document.getElementById("btnToggleAllVocab");
-    if (toggleAllBtn) {
-      toggleAllBtn.addEventListener("click", () => {
-        const anyCollapsed = vocabCards.some((c) => !c.classList.contains("expanded"));
-        vocabCards.forEach((c) => {
-          c.classList.toggle("expanded", anyCollapsed);
-          c.setAttribute("aria-expanded", anyCollapsed ? "true" : "false");
-        });
-        toggleAllBtn.textContent = anyCollapsed ? "Collapse all" : "Expand all";
+    const ea = $("[data-expand-all]", el);
+    if (ea)
+      ea.addEventListener("click", () => {
+        const any = words.some((w) => !w.classList.contains("open"));
+        words.forEach((w) => w.classList.toggle("open", any));
+        ea.textContent = any ? "Collapse all" : "Expand all";
       });
-    }
-    const fcBtn = document.getElementById("btnGoToFlashcards");
-    if (fcBtn) {
-      fcBtn.addEventListener("click", () => {
-        appState.currentUnitTab = "flashcards";
-        renderUnitView(unit);
-      });
-    }
-    const splitBtn = document.getElementById("btnVocabSplit");
-    if (splitBtn) {
-      splitBtn.addEventListener("click", () => {
-        appState.splitMode = "reference";
-        renderUnitView(unit);
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      });
-    }
-    const exBtn = document.getElementById("btnGoToVocabEx");
-    if (exBtn) {
-      exBtn.addEventListener("click", () => {
-        appState.currentUnitTab = "exercises";
-        renderUnitView(unit);
-      });
-    }
   }
 
-  /* ---- Flashcards Builder & Renderer ---- */
-  function buildFlashcardsForUnits(units, category = "all") {
+  /* ----- Flashcards ----- */
+  function buildCards(units, cat) {
     const cards = [];
     units.forEach((u) => {
       const v = u.vocabulary;
       if (!v) return;
-      if (category === "all" || category === "topic") {
-        (v.topicVocabulary || []).forEach((item) => {
-          cards.push({
-            id: `${u.id}:topic:${item.word}`,
-            unitTitle: `Unit ${u.number}: ${u.title}`,
-            category: "Topic Vocabulary",
-            front: item.word,
-            ipa: item.ipa || "",
-            sub: item.pos || "",
-            back: item.definition || "",
-          });
-        });
-      }
-      if (category === "all" || category === "phrasal") {
-        (v.phrasalVerbs || []).forEach((item) => {
-          cards.push({
-            id: `${u.id}:phrasal:${item.verb}`,
-            unitTitle: `Unit ${u.number}: ${u.title}`,
-            category: "Phrasal Verb",
-            front: item.verb,
-            sub: "phrasal verb",
-            back: item.meaning || "",
-          });
-        });
-      }
-      if (category === "all" || category === "prepositional") {
-        (v.prepositionalPhrases || []).forEach((item) => {
-          cards.push({
-            id: `${u.id}:prep:${item.phrase}`,
-            unitTitle: `Unit ${u.number}: ${u.title}`,
-            category: "Prepositional Phrase",
-            front: item.phrase,
-            sub: "prepositional phrase",
-            back: item.example || "Use in a sentence",
-          });
-        });
-      }
-      if (category === "all" || category === "formation") {
-        (v.wordFormation || []).forEach((item) => {
-          cards.push({
-            id: `${u.id}:form:${item.root}`,
-            unitTitle: `Unit ${u.number}: ${u.title}`,
-            category: "Word Formation",
-            front: item.root.toUpperCase(),
-            sub: "root word",
-            back: (item.forms || []).join(", "),
-          });
-        });
-      }
+      const ut = `Unit ${u.number}`;
+      if (cat === "all" || cat === "topic")
+        (v.topicVocabulary || []).forEach((i) => cards.push({ id: `${u.id}:topic:${i.word}`, unit: ut, cat: "Topic vocabulary", front: i.word, ipa: i.ipa || "", sub: i.pos || "", back: i.definition || "" }));
+      if (cat === "all" || cat === "phrasal")
+        (v.phrasalVerbs || []).forEach((i) => cards.push({ id: `${u.id}:phrasal:${i.verb}`, unit: ut, cat: "Phrasal verb", front: i.verb, sub: "phrasal verb", back: i.meaning || "" }));
+      if (cat === "all" || cat === "prepositional")
+        (v.prepositionalPhrases || []).forEach((i) => cards.push({ id: `${u.id}:prep:${i.phrase}`, unit: ut, cat: "Prepositional phrase", front: i.phrase, sub: "prepositional phrase", back: i.example || "Use it in a sentence" }));
+      if (cat === "all" || cat === "formation")
+        (v.wordFormation || []).forEach((i) => cards.push({ id: `${u.id}:form:${i.root}`, unit: ut, cat: "Word formation", front: i.root.toUpperCase(), sub: "root word", back: (i.forms || []).join(", ") }));
     });
     return cards;
   }
-
-  function renderUnitFlashcards(container, unit) {
-    if (appState.flashcard.unitId !== unit.id) {
-      appState.flashcard.unitId = unit.id;
-      appState.flashcard.category = "all";
-      appState.flashcard.cards = buildFlashcardsForUnits([unit], "all");
-      appState.flashcard.index = 0;
-      appState.flashcard.flipped = false;
-    }
-    renderFlashcardWidget(container, [unit]);
+  function resetFlashcards(key, units) {
+    Object.assign(state.fc, { key, units, category: "all", cards: buildCards(units, "all"), index: 0, flipped: false, feedback: null });
   }
-
-  function renderFlashcardWidget(container, sourceUnits) {
-    const fc = appState.flashcard;
-    fc.sourceUnits = sourceUnits;
-    fc.hostEl = container;
+  function renderFlashcards(host) {
+    const fc = state.fc;
+    fc.host = host;
     const card = fc.cards[fc.index];
-    const masteredCount = fc.cards.filter((c) => appState.progress.masteredCards[c.id]).length;
-    const isMastered = card && appState.progress.masteredCards[card.id];
+    const mastered = fc.cards.filter((c) => state.progress.masteredCards[c.id]).length;
+    const isM = card && state.progress.masteredCards[card.id];
+    const cats = [["all", "All"], ["topic", "Topic"], ["phrasal", "Phrasal verbs"], ["prepositional", "Prepositional"], ["formation", "Word formation"]];
 
-    const cats = [
-      { id: "all", label: "All Cards" },
-      { id: "topic", label: "Topic Vocab" },
-      { id: "phrasal", label: "Phrasal Verbs" },
-      { id: "prepositional", label: "Prepositional Phrases" },
-      { id: "formation", label: "Word Formation" },
-    ];
-
-    let cardStageHtml = `<div class="vocab-section-card">No flashcards in this category.</div>`;
+    let stage = `<div class="card empty" style="width:100%;max-width:720px"><p>No cards in this category.</p></div>`;
     if (card && fc.mode === "flip") {
-      cardStageHtml = `
-        <div class="flashcard ${fc.flipped ? "flipped" : ""}" id="flashcardEl">
-          <div class="flashcard-inner">
-            <div class="flashcard-face flashcard-front">
-              <span class="flashcard-cat">${escapeHtml(card.category)} · ${escapeHtml(card.unitTitle)}</span>
-              <div style="display:flex; align-items:center; gap:8px;">
-                <div class="flashcard-term">${escapeHtml(card.front)}</div>
-                ${renderSpeakBtn(card.front, "Listen (Shortcut: S)")}
-              </div>
-              ${card.ipa ? `<div class="flashcard-ipa">${escapeHtml(card.ipa)}</div>` : ""}
-              ${card.sub ? `<div class="vocab-pos">${escapeHtml(card.sub)}</div>` : ""}
-              <div class="flashcard-hint">Click card or press Space to flip</div>
-            </div>
-            <div class="flashcard-face flashcard-back">
-              <span class="flashcard-cat">${escapeHtml(card.category)}</span>
-              <div class="flashcard-meaning">${escapeHtml(card.back)}</div>
-              <div class="flashcard-hint">${isMastered ? "Marked as mastered ✓" : "Click to flip back"}</div>
-            </div>
+      stage = `<div class="flashcard ${fc.flipped ? "flipped" : ""}" id="fcCard" role="button" tabindex="0" aria-label="Flip card">
+        <div class="flashcard-inner">
+          <div class="fc-face">
+            <div class="fc-meta"><span>${esc(card.cat)}</span><span>${esc(card.unit)}</span></div>
+            <div style="display:flex;align-items:center;gap:8px"><div class="fc-term">${esc(card.front)}</div>${speakBtn(card.front, "Listen (S)")}</div>
+            ${card.ipa ? `<div class="fc-ipa">${esc(card.ipa)}</div>` : ""}
+            ${card.sub ? `<div class="fc-sub">${esc(card.sub)}</div>` : ""}
+            <div class="fc-hint">Tap or press Space to flip</div>
           </div>
-        </div>`;
+          <div class="fc-face fc-back">
+            <div class="fc-meta"><span>${esc(card.cat)}</span><span>${isM ? "Mastered ✓" : esc(card.unit)}</span></div>
+            <div class="fc-meaning">${esc(card.back)}</div>
+            <div class="fc-hint">${esc(card.front)}</div>
+          </div>
+        </div>
+      </div>`;
     } else if (card && fc.mode === "type") {
-      const fb = fc.typeFeedback;
-      const isSolved = fb && fb.kind === "ok";
-      const inputVal = isSolved ? card.front : (fb && fb.typed) || "";
-      const inputCls = isSolved ? "rewrite-input correct" : fb && fb.kind === "err" ? "rewrite-input wrong" : "rewrite-input";
-      cardStageHtml = `
-        <div class="fc-type-box">
-          <span class="flashcard-cat">${escapeHtml(card.category)} · ${escapeHtml(card.unitTitle)}</span>
-          <div class="flashcard-meaning" style="text-align:center;">${escapeHtml(card.back)}</div>
-          ${card.sub ? `<div class="vocab-pos">Hint: ${escapeHtml(card.sub)} · ${escapeHtml(makeHintPattern(card.front.replace(/\([^)]*\)/g, "").trim()))}</div>` : ""}
-          <div style="display:flex; gap:8px; width:100%; max-width:420px;">
-            <input type="text" id="fcTypeInput" class="${inputCls}" style="margin-top:0;" value="${escapeHtml(inputVal)}" ${isSolved ? "readonly" : ""} placeholder="Type the English word or phrase..." autocomplete="off" />
-            <button type="button" class="btn ${isSolved ? "btn-accent" : "btn-primary"} btn-sm" style="height:38px; white-space:nowrap;" id="fcTypeCheck">${isSolved ? "Next &rarr;" : "Check"}</button>
-          </div>
-          <div class="fc-type-feedback ${fb ? fb.kind : ""}" id="fcTypeFeedback">${fb ? escapeHtml(fb.text) : ""}</div>
-        </div>`;
+      const fb = fc.feedback;
+      const solved = fb && fb.kind === "ok";
+      const val = solved ? card.front : (fb && fb.typed) || "";
+      stage = `<div class="card fc-type">
+        <div class="eyebrow">${esc(card.cat)} · ${esc(card.unit)}</div>
+        <div class="fc-meaning">${esc(card.back)}</div>
+        ${card.sub ? `<div class="fc-sub">${esc(card.sub)} · <span style="font-family:var(--font-mono);font-style:normal">${esc(hintPattern(card.front.replace(/\([^)]*\)/g, "").trim()))}</span></div>` : ""}
+        <div class="fc-type-row">
+          <input id="fcInput" class="field ${solved ? "ok" : fb && fb.kind === "err" ? "bad" : ""}" style="margin:0" value="${esc(val)}" ${solved ? "readonly" : ""} placeholder="Type the English word or phrase…" autocomplete="off" />
+          <button class="btn ${solved ? "btn-soft" : "btn-primary"}" id="fcCheck">${solved ? "Next" : "Check"}</button>
+        </div>
+        <div class="feedback ${fb ? fb.kind : ""}">${fb ? esc(fb.text) : ""}</div>
+      </div>`;
     }
 
-    container.innerHTML = `
-      <div class="flashcard-stage">
-        <div class="fc-mode-bar">
-          <button class="split-btn ${fc.mode === "flip" ? "active" : ""}" data-fc-mode="flip">Flip Cards</button>
-          <button class="split-btn ${fc.mode === "type" ? "active" : ""}" data-fc-mode="type">Type to Recall (Spelling)</button>
+    host.innerHTML = `<div class="fc">
+      <div class="fc-toolbar">
+        <div class="segmented">
+          <button data-fc-mode="flip" class="${fc.mode === "flip" ? "active" : ""}">${ic("cards", 15)} Flip</button>
+          <button data-fc-mode="type" class="${fc.mode === "type" ? "active" : ""}">${ic("keyboard", 15)} Type to recall</button>
         </div>
-        <div class="flashcard-filters">
-          ${cats.map((c) => `<button class="filter-chip ${fc.category === c.id ? "active" : ""}" data-fc-cat="${c.id}">${c.label}</button>`).join("")}
-        </div>
-        <div style="font-size:13px; color:var(--text-muted); margin-bottom:10px;">
-          Card <strong>${fc.cards.length ? fc.index + 1 : 0}</strong> of <strong>${fc.cards.length}</strong> · Mastered: <strong>${masteredCount}/${fc.cards.length}</strong>
-        </div>
-        ${cardStageHtml}
-        ${
-          card
-            ? `<div class="flashcard-controls">
-                <button class="btn btn-secondary btn-sm" id="fcPrev">&larr; Previous</button>
-                <button class="btn ${isMastered ? "btn-accent" : "btn-secondary"} btn-sm" id="fcMaster">${isMastered ? "Mastered ✓" : "Mark Mastered"}</button>
-                <button class="btn btn-secondary btn-sm" id="fcShuffle">Shuffle</button>
-                <button class="btn btn-primary btn-sm" id="fcNext">Next &rarr;</button>
-              </div>
-              ${
-                fc.mode === "flip"
-                  ? `<div class="kbd-hint-bar">
-                      <span><kbd>Space</kbd> Flip</span>
-                      <span><kbd>&larr;</kbd> <kbd>&rarr;</kbd> Navigate</span>
-                      <span><kbd>S</kbd> Pronounce</span>
-                      <span><kbd>M</kbd> Mastered</span>
-                    </div>`
-                  : ""
-              }`
-            : ""
-        }
+        <div class="fc-cats">${cats.map(([id, l]) => `<button class="chip ${fc.category === id ? "active" : ""}" data-fc-cat="${id}">${l}</button>`).join("")}</div>
       </div>
-    `;
+      <div class="fc-count">
+        <span>Card <strong>${fc.cards.length ? fc.index + 1 : 0}</strong> / ${fc.cards.length}</span>
+        <div class="bar thin"><i style="width:${pct(mastered, fc.cards.length)}%"></i></div>
+        <span>${mastered} mastered</span>
+      </div>
+      ${stage}
+      ${card ? `<div class="fc-controls">
+        <button class="btn btn-secondary" id="fcPrev" aria-label="Previous">${ic("arrowL", 16)}</button>
+        <button class="btn ${isM ? "btn-soft" : "btn-secondary"}" id="fcMaster">${ic(isM ? "check" : "star", 16)} ${isM ? "Mastered" : "Mark mastered"}</button>
+        <button class="btn btn-secondary" id="fcShuffle">${ic("shuffle", 16)} Shuffle</button>
+        <button class="btn btn-primary" id="fcNext">Next ${ic("arrowR", 16)}</button>
+      </div>
+      ${fc.mode === "flip" ? `<div class="kbd-hints"><span><kbd>Space</kbd> flip</span><span><kbd>←</kbd><kbd>→</kbd> navigate</span><span><kbd>S</kbd> speak</span><span><kbd>M</kbd> mastered</span></div>` : ""}` : ""}
+    </div>`;
 
-    container.querySelectorAll("[data-fc-mode]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        fc.mode = btn.dataset.fcMode;
-        fc.typeFeedback = null;
-        fc.flipped = false;
-        renderFlashcardWidget(container, sourceUnits);
-      });
-    });
-
-    container.querySelectorAll("[data-fc-cat]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        fc.category = btn.dataset.fcCat;
-        fc.cards = buildFlashcardsForUnits(sourceUnits, fc.category);
+    const rerender = () => renderFlashcards(host);
+    const step = (d) => {
+      fc.index = (fc.index + d + fc.cards.length) % fc.cards.length;
+      fc.flipped = false;
+      fc.feedback = null;
+      rerender();
+    };
+    $$("[data-fc-mode]", host).forEach((b) => b.addEventListener("click", () => ((fc.mode = b.dataset.fcMode), (fc.feedback = null), (fc.flipped = false), rerender())));
+    $$("[data-fc-cat]", host).forEach((b) =>
+      b.addEventListener("click", () => {
+        fc.category = b.dataset.fcCat;
+        fc.cards = buildCards(fc.units, fc.category);
         fc.index = 0;
         fc.flipped = false;
-        fc.typeFeedback = null;
-        renderFlashcardWidget(container, sourceUnits);
+        fc.feedback = null;
+        rerender();
+      })
+    );
+    if (!card) return;
+    const el = $("#fcCard", host);
+    if (el) {
+      el.addEventListener("click", (e) => {
+        if (e.target.closest("[data-speak]")) return;
+        fc.flipped = !fc.flipped;
+        el.classList.toggle("flipped", fc.flipped);
       });
-    });
-
-    if (card) {
-      const cardEl = document.getElementById("flashcardEl");
-      if (cardEl) {
-        cardEl.addEventListener("click", (e) => {
-          if (e.target.closest("[data-speak]")) return;
-          fc.flipped = !fc.flipped;
-          cardEl.classList.toggle("flipped", fc.flipped);
-        });
-        // Touch swipe left/right to navigate flashcards on phone/tablet
-        let touchStartX = 0;
-        let touchStartY = 0;
-        cardEl.addEventListener(
-          "touchstart",
-          (e) => {
-            if (e.touches.length !== 1) return;
-            touchStartX = e.touches[0].clientX;
-            touchStartY = e.touches[0].clientY;
-          },
-          { passive: true }
-        );
-        cardEl.addEventListener(
-          "touchend",
-          (e) => {
-            if (!e.changedTouches.length) return;
-            const dx = e.changedTouches[0].clientX - touchStartX;
-            const dy = e.changedTouches[0].clientY - touchStartY;
-            if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-              if (dx < 0) document.getElementById("fcNext")?.click();
-              else document.getElementById("fcPrev")?.click();
-            }
-          },
-          { passive: true }
-        );
-      }
-
-      const typeInput = document.getElementById("fcTypeInput");
-      if (typeInput) {
-        const isSolved = fc.typeFeedback && fc.typeFeedback.kind === "ok";
-        typeInput.focus();
-        if (!isSolved && typeInput.value) typeInput.select();
-        const goNextCard = () => {
-          fc.index = (fc.index + 1) % fc.cards.length;
-          fc.flipped = false;
-          fc.typeFeedback = null;
-          renderFlashcardWidget(container, sourceUnits);
-        };
-        const checkTyped = () => {
-          if (isSolved) {
-            goNextCard();
-            return;
-          }
-          const expectedClean = card.front.replace(/\([^)]*\)/g, "").trim();
-          const ok = checkMatches(typeInput.value, [card.front, expectedClean]);
-          if (ok) {
-            fc.typeFeedback = { kind: "ok", text: `Correct! "${card.front}" ✓ · Press Enter for next card` };
-            speakText(card.front);
-            appState.progress.masteredCards[card.id] = true;
-            saveProgress();
-          } else {
-            fc.typeFeedback = { kind: "err", typed: typeInput.value, text: `Not quite — Answer: "${card.front}"` };
-          }
-          renderFlashcardWidget(container, sourceUnits);
-        };
-        document.getElementById("fcTypeCheck").addEventListener("click", checkTyped);
-        typeInput.addEventListener("keydown", (e) => {
-          if (e.key === "Enter") {
-            e.preventDefault();
-            checkTyped();
-          }
-        });
-      }
-
-      document.getElementById("fcPrev").addEventListener("click", () => {
-        fc.index = (fc.index - 1 + fc.cards.length) % fc.cards.length;
-        fc.flipped = false;
-        fc.typeFeedback = null;
-        renderFlashcardWidget(container, sourceUnits);
-      });
-      document.getElementById("fcNext").addEventListener("click", () => {
-        fc.index = (fc.index + 1) % fc.cards.length;
-        fc.flipped = false;
-        fc.typeFeedback = null;
-        renderFlashcardWidget(container, sourceUnits);
-      });
-      document.getElementById("fcShuffle").addEventListener("click", () => {
-        for (let i = fc.cards.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [fc.cards[i], fc.cards[j]] = [fc.cards[j], fc.cards[i]];
-        }
-        fc.index = 0;
-        fc.flipped = false;
-        fc.typeFeedback = null;
-        showToast("Flashcards shuffled!");
-        renderFlashcardWidget(container, sourceUnits);
-      });
-      document.getElementById("fcMaster").addEventListener("click", () => {
-        if (appState.progress.masteredCards[card.id]) {
-          delete appState.progress.masteredCards[card.id];
-        } else {
-          appState.progress.masteredCards[card.id] = true;
-        }
-        saveProgress();
-        renderFlashcardWidget(container, sourceUnits);
-      });
+      let sx = 0, sy = 0;
+      el.addEventListener("touchstart", (e) => ((sx = e.touches[0].clientX), (sy = e.touches[0].clientY)), { passive: true });
+      el.addEventListener("touchend", (e) => {
+        const dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) step(dx < 0 ? 1 : -1);
+      }, { passive: true });
     }
+    const inp = $("#fcInput", host);
+    if (inp) {
+      const solved = fc.feedback && fc.feedback.kind === "ok";
+      inp.focus();
+      const check = () => {
+        if (solved) return step(1);
+        const clean = card.front.replace(/\([^)]*\)/g, "").trim();
+        if (matches(inp.value, [card.front, clean])) {
+          fc.feedback = { kind: "ok", text: `Correct — “${card.front}”. Press Enter for the next card.` };
+          speak(card.front);
+          state.progress.masteredCards[card.id] = true;
+          save();
+        } else fc.feedback = { kind: "err", typed: inp.value, text: `Not quite — answer: “${card.front}”` };
+        rerender();
+      };
+      $("#fcCheck", host).addEventListener("click", check);
+      inp.addEventListener("keydown", (e) => e.key === "Enter" && (e.preventDefault(), check()));
+    }
+    $("#fcPrev", host).addEventListener("click", () => step(-1));
+    $("#fcNext", host).addEventListener("click", () => step(1));
+    $("#fcShuffle", host).addEventListener("click", () => {
+      shuffle(fc.cards);
+      fc.index = 0;
+      fc.flipped = false;
+      fc.feedback = null;
+      toast("Cards shuffled");
+      rerender();
+    });
+    $("#fcMaster", host).addEventListener("click", () => {
+      if (state.progress.masteredCards[card.id]) delete state.progress.masteredCards[card.id];
+      else state.progress.masteredCards[card.id] = true;
+      save();
+      rerender();
+    });
   }
 
-  /* ---- Interactive Exercises Renderer ---- */
-  function getExercisePdfPage(unit, ex, exIndex) {
+  /* ----- Exercises ----- */
+  function exPage(u, ex, i) {
     if (ex && ex.imageRef) {
       const n = parseInt(String(ex.imageRef).replace(/\D/g, ""), 10);
       if (n) return n;
     }
-    const pages = unit.pdfPages || [];
-    if (!pages.length) return 1;
-    // For grammar & vocabulary units, page[0] is the reference page and remaining pages are exercises
-    const exPages = unit.type === "review" || pages.length <= 1 ? pages : pages.slice(1);
-    const totalEx = Math.max(1, (unit.exercises || []).length);
-    const idx = Math.min(exPages.length - 1, Math.floor((exIndex / totalEx) * exPages.length));
-    return exPages[idx];
+    const pages = u.pdfPages || [];
+    if (!pages.length) return null;
+    const exPages = u.type === "review" || pages.length <= 1 ? pages : pages.slice(1);
+    const total = Math.max(1, (u.exercises || []).length);
+    return exPages[Math.min(exPages.length - 1, Math.floor((i / total) * exPages.length))];
   }
+  const jumpClass = (u, ex) => {
+    const s = state.progress.exercises[exKey(u.id, ex.letter)];
+    if (!s || !s.checked) return "";
+    return s.score === exItemCount(ex) ? "perfect" : "checked";
+  };
 
-  function renderExercisesList(container, unit, showCompanionPage = true) {
-    const exercises = unit.exercises || [];
-    if (!exercises.length) {
-      container.innerHTML = `<div class="exercise-card">No exercises found for this unit.</div>`;
+  function renderExercises(el, u, withScan) {
+    const exs = u.exercises || [];
+    if (!exs.length) {
+      el.innerHTML = `<div class="card empty"><p>No exercises in this unit.</p></div>`;
       return;
     }
-
-    const cardsHtml = exercises
-      .map((ex, idx) => renderSingleExerciseCard(unit, ex, getExercisePdfPage(unit, ex, idx)))
-      .join("");
-
-    const hasPages = showCompanionPage && unit.pdfPages && unit.pdfPages.length > 0;
-    if (!hasPages) {
-      container.innerHTML = `<div class="exercises-grid">${cardsHtml}</div>`;
-      bindExerciseInteractions(container, unit);
-      return;
-    }
-
-    const initialPage = getExercisePdfPage(unit, exercises[0], 0);
-    const unitPages = unit.pdfPages;
-
-    container.innerHTML = `
-      <div class="exercises-with-page">
-        <div class="exercises-grid" id="exercisesColumn">${cardsHtml}</div>
-        <aside class="exercise-page-aside" id="exercisePageAside">
-          <div class="exercise-page-aside-header">
-            <div>
-              <div class="exercise-page-aside-title" id="asidePageTitle">Exercise ${escapeHtml(exercises[0].letter)} · Book Scan</div>
-              <div class="exercise-page-aside-sub" id="asidePageSub">PDF Page ${initialPage}</div>
-            </div>
-            <div style="display:flex; gap:5px;">
-              <button type="button" class="btn-ghost-sm" id="asidePrevPage" title="Previous page">&larr;</button>
-              <button type="button" class="btn-ghost-sm" id="asideNextPage" title="Next page">&rarr;</button>
-              <button type="button" class="btn-ghost-sm" id="asideZoomPage" title="Open full size">Zoom</button>
+    const hasScan = withScan && (u.pdfPages || []).length > 0;
+    const firstPage = exPage(u, exs[0], 0);
+    el.innerHTML = `
+      <div class="ex-layout ${hasScan ? "" : "no-scan"}">
+        <div class="ex-list" id="exList">
+          <div class="ex-jump">
+            <span class="lbl">Jump to</span>
+            ${exs.map((ex) => `<button class="jump ${jumpClass(u, ex)}" data-jump="${esc(ex.letter)}" title="${esc(ex.instruction)}">${esc(ex.letter)}</button>`).join("")}
+          </div>
+          ${exs.map((ex, i) => exerciseCard(u, ex, exPage(u, ex, i))).join("")}
+        </div>
+        ${hasScan ? `<aside class="card scan" id="scan">
+          <div class="scan-head">
+            <div><strong id="scanTitle">Exercise ${esc(exs[0].letter)}</strong><span class="muted" id="scanSub">Book scan · page ${firstPage}</span></div>
+            <div style="display:flex">
+              <button class="icon-btn sm" id="scanPrev" aria-label="Previous page">${ic("chevL", 16)}</button>
+              <button class="icon-btn sm" id="scanNext" aria-label="Next page">${ic("chevR", 16)}</button>
+              <button class="icon-btn sm" id="scanZoom" aria-label="Open full size">${ic("eye", 16)}</button>
             </div>
           </div>
-          <div class="exercise-page-aside-body">
-            <img id="asidePageImg" src="${pageImagePath(initialPage)}" alt="Corresponding Destination B1 book page" />
-          </div>
-        </aside>
+          <div class="scan-body"><img id="scanImg" src="${pageSrc(firstPage)}" alt="Book page for the current exercise" /></div>
+        </aside>` : ""}
       </div>`;
 
-    bindExerciseInteractions(document.getElementById("exercisesColumn"), unit);
+    const list = $("#exList", el);
+    bindExercises(list, u);
 
-    let currentAsidePage = initialPage;
-    const setAsidePage = (pageNum, exLetter) => {
-      if (!pageNum) return;
-      currentAsidePage = pageNum;
-      const img = document.getElementById("asidePageImg");
-      const titleEl = document.getElementById("asidePageTitle");
-      const subEl = document.getElementById("asidePageSub");
-      if (img && img.getAttribute("src") !== pageImagePath(pageNum)) {
-        img.src = pageImagePath(pageNum);
-      }
-      if (titleEl) {
-        titleEl.textContent = exLetter ? `Exercise ${exLetter} · Book Scan` : `${unit.title} · Book Scan`;
-      }
-      if (subEl) subEl.textContent = `PDF Page ${pageNum}`;
+    $$("[data-jump]", el).forEach((b) =>
+      b.addEventListener("click", () => {
+        const card = list.querySelector(`.ex-card[data-letter="${CSS.escape(b.dataset.jump)}"]`);
+        if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
+      })
+    );
+
+    if (!hasScan) return;
+    let cur = firstPage;
+    const pages = u.pdfPages;
+    const setPage = (p, letter) => {
+      if (!p) return;
+      cur = p;
+      const img = $("#scanImg", el);
+      if (img && img.getAttribute("src") !== pageSrc(p)) img.src = pageSrc(p);
+      $("#scanTitle", el).textContent = letter ? `Exercise ${letter}` : u.title;
+      $("#scanSub", el).textContent = `Book scan · page ${p}`;
+    };
+    list._onCard = (card) => card.dataset.page && setPage(+card.dataset.page, card.dataset.letter);
+    $("#scanImg", el).addEventListener("click", () => openPage(cur, `${u.title}`));
+    $("#scanZoom", el).addEventListener("click", () => openPage(cur, `${u.title}`));
+    $("#scanPrev", el).addEventListener("click", () => {
+      const i = pages.indexOf(cur);
+      setPage(i > 0 ? pages[i - 1] : Math.max(1, cur - 1));
+    });
+    $("#scanNext", el).addEventListener("click", () => {
+      const i = pages.indexOf(cur);
+      setPage(i >= 0 && i < pages.length - 1 ? pages[i + 1] : Math.min(TOTAL_PAGES, cur + 1));
+    });
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries) => {
+        const vis = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+        if (vis && vis.target.dataset.page) setPage(+vis.target.dataset.page, vis.target.dataset.letter);
+      }, { rootMargin: "-15% 0px -45% 0px", threshold: [0.15, 0.4, 0.7] });
+      $$(".ex-card", list).forEach((c) => io.observe(c));
+      list._io = io;
+    }
+  }
+
+  function exerciseCard(u, ex, page) {
+    const key = exKey(u.id, ex.letter);
+    const saved = state.progress.exercises[key] || { values: {}, checked: false, score: 0 };
+    const total = exItemCount(ex);
+    const perfect = saved.checked && saved.score === total;
+    const bank = ex.wordBank && ex.wordBank.length
+      ? `<div class="bank"><span class="bank-label">Word bank</span>${ex.wordBank.map((w) => `<button type="button" class="chip bank-chip" data-bank="${esc(w)}">${esc(w)}</button>`).join("")}</div>`
+      : "";
+    const body = BODIES[ex.type] ? BODIES[ex.type](ex, saved, key) : `<p class="muted">Unsupported exercise type “${esc(ex.type)}”.</p>`;
+    const canHint = ["fill-blank", "rewrite", "passage-fill", "passage-error"].includes(ex.type) && !ex.openEnded;
+    return `<section class="card ex-card ${perfect ? "is-perfect" : ""}" data-key="${esc(key)}" data-letter="${esc(ex.letter)}" data-page="${page || ""}">
+      <header class="ex-head">
+        <span class="ex-letter">${esc(ex.letter)}</span>
+        <div class="ex-title">${ex.section ? `<div class="eyebrow">${esc(ex.section)}</div>` : ""}<h3>${esc(ex.instruction)}</h3></div>
+        <span class="pill ${perfect ? "pill-ok" : saved.checked ? "pill-warn" : ""}">${saved.checked ? `${saved.score} / ${total}` : `${total} items`}</span>
+      </header>
+      ${bank}
+      <div class="ex-body">${body}</div>
+      <footer class="ex-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-act="check">${ic("check", 15)} Check</button>
+        ${canHint ? `<button type="button" class="btn btn-ghost btn-sm" data-act="hint">${ic("bulb", 15)} Hint</button>` : ""}
+        <button type="button" class="btn btn-ghost btn-sm" data-act="reveal">${ic("eye", 15)} Answers</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-act="reset">${ic("rotate", 15)} Reset</button>
+        <span class="spacer"></span>
+        ${page ? `<button type="button" class="btn btn-ghost btn-sm" data-zoom="${page}">${ic("image", 15)} Page ${page}</button>` : ""}
+      </footer>
+    </section>`;
+  }
+
+  const rowCls = (saved, ok) => (saved.checked ? (ok ? "is-ok" : "is-bad") : "");
+  const inCls = (saved, ok) => (saved.checked ? (ok ? "ok" : "bad") : "");
+  const isTickEx = (ex) => /(tick|✓|✔)/i.test(ex.instruction || "");
+  const isTickVal = (v) => TICK_WORDS.has(normalize(v));
+  const tickBtn = (f, v) => `<button type="button" class="tick-btn ${isTickVal(v) ? "active" : ""}" data-tick="${f}" title="Mark as correct (✓)" aria-label="Mark as correct">✓</button>`;
+  const exampleRow = (num, inner) => `<div class="q is-example"><span class="q-num">${num}</span><div class="q-body"><span class="example-badge">Example</span>${inner}</div></div>`;
+
+  const BODIES = {
+    "fill-blank"(ex, saved, key) {
+      const showTick = isTickEx(ex);
+      return `<div class="qs">${(ex.items || []).map((item) => {
+        const ans = item.answers || [];
+        const parts = esc(item.prompt).split("___");
+        const hint = item.hint ? `<span class="tag-hint">${esc(item.hint)}</span>` : "";
+        if (item.example) {
+          let out = parts[0];
+          for (let i = 1; i < parts.length; i++) out += `<span class="example-answer">${esc((ans[i - 1] && ans[i - 1][0]) || "")}</span>${parts[i]}`;
+          return exampleRow(item.num, out + hint);
+        }
+        let out = parts[0];
+        const clues = [];
+        for (let i = 1; i < parts.length; i++) {
+          const f = `${item.num}_${i - 1}`;
+          const v = (saved.values && saved.values[f]) || "";
+          if (state.hints[`${key}::${f}`] && ans[i - 1] && ans[i - 1][0]) clues.push(hintPattern(ans[i - 1][0]));
+          out += `<input type="text" class="blank ${inCls(saved, matches(v, ans[i - 1] || []))}" data-field="${f}" value="${esc(v)}" placeholder="…" autocomplete="off" spellcheck="false" />${showTick && parts.length === 2 ? tickBtn(f, v) : ""}${parts[i]}`;
+        }
+        const ok = ans.length > 0 && ans.every((b, i) => matches((saved.values || {})[`${item.num}_${i}`] || "", b));
+        return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body">${out}${hint}${!saved.checked && clues.length ? `<span class="clue">${esc(clues.join(" / "))}</span>` : ""}${saved.checked && !ok ? `<span class="reveal">→ ${esc(ans.map((b) => b[0]).join(" / "))}</span>` : ""}</div></div>`;
+      }).join("")}</div>`;
+    },
+    choice(ex, saved) {
+      return `<div class="qs">${(ex.items || []).map((item) => {
+        const kw = item.keyword ? `<span class="kw">${esc(item.keyword)}</span>` : "";
+        if (item.example) {
+          const s = (item.answers && item.answers[0]) || item.answer || "";
+          return exampleRow(item.num, `${md(item.prompt)}${kw}<div class="example-line">${esc(item.prefix ? `${item.prefix} ${s} ${item.suffix || ""}`.trim() : s)}</div>`);
+        }
+        const f = `${item.num}`;
+        const chosen = (saved.values && saved.values[f]) || "";
+        const ok = normalize(chosen) === normalize(item.answer);
+        const opts = (item.options || []).map((o) => {
+          let c = "opt";
+          if (chosen === o) c += " selected";
+          if (saved.checked) {
+            if (normalize(o) === normalize(item.answer)) c += " ok";
+            else if (chosen === o) c += " bad";
+          }
+          return `<button type="button" class="${c}" data-choice="${f}" data-val="${esc(o)}">${esc(o)}</button>`;
+        }).join("");
+        return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body"><div>${blanks(md(item.prompt))}</div><div class="opts">${opts}</div></div></div>`;
+      }).join("")}</div>`;
+    },
+    rewrite(ex, saved, key) {
+      const showTick = isTickEx(ex);
+      const passage = ex.passage ? `<div class="passage">${ex.title ? `<h4>${esc(ex.title)}</h4>` : ""}${esc(ex.passage).replace(/\n/g, "<br><br>")}</div>` : "";
+      return passage + `<div class="qs">${(ex.items || []).map((item) => {
+        const kw = item.keyword ? `<span class="kw">${esc(item.keyword)}</span>` : "";
+        if (item.example) {
+          const s = (item.answers && item.answers[0]) || "";
+          return exampleRow(item.num, `${md(item.prompt)}${kw}<div class="example-line">${esc(item.prefix ? `${item.prefix} ${s} ${item.suffix || ""}`.trim() : s)}</div>`);
+        }
+        const f = `${item.num}`;
+        const v = (saved.values && saved.values[f]) || "";
+        const ok = ex.openEnded ? v.trim().length > 0 : matches(v, item.answers || [], item);
+        const clue = !saved.checked && state.hints[`${key}::${f}`] && item.answers && item.answers[0]
+          ? `<span class="clue" style="display:block;margin:4px 0 0">Hint: ${esc(hintPattern(item.answers[0]))}</span>` : "";
+        const tBtn = showTick ? tickBtn(f, v) : "";
+        const input = item.prefix || item.suffix
+          ? `<div>${esc(item.prefix || "")}<input type="text" class="blank ${inCls(saved, ok)}" style="min-width:200px" data-field="${f}" value="${esc(v)}" placeholder="your answer" autocomplete="off" />${tBtn}${esc(item.suffix || "")}</div>`
+          : `<div class="field-row"><input type="text" class="field ${inCls(saved, ok)}" data-field="${f}" value="${esc(v)}" placeholder="Write your answer…" autocomplete="off" />${tBtn}</div>`;
+        const rev = saved.checked && (!ok || ex.openEnded) ? `<span class="reveal block">${ex.openEnded ? "Sample answer: " : "Answer: "}${esc((item.answers || [])[0] || "")}</span>` : "";
+        return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body"><div>${md(item.prompt)}${kw}</div>${input}${clue}${rev}</div></div>`;
+      }).join("")}</div>`;
+    },
+    "passage-fill"(ex, saved, key) {
+      const byNum = Object.fromEntries((ex.blanks || []).map((b) => [String(b.num), b]));
+      const html = esc(ex.passage || "").replace(/\n/g, "<br><br>").replace(/\((\d+)\)\s*___/g, (_, n) => {
+        const b = byNum[n];
+        const v = (saved.values && saved.values[n]) || "";
+        const ok = b && matches(v, b.answers || []);
+        const hint = b && b.hint ? `<span class="tag-hint">${esc(b.hint)}</span>` : "";
+        const clue = !saved.checked && state.hints[`${key}::${n}`] && b && b.answers && b.answers[0] ? `<span class="clue">${esc(hintPattern(b.answers[0]))}</span>` : "";
+        const rev = saved.checked && !ok && b ? `<span class="reveal">(${esc((b.answers || [])[0] || "")})</span>` : "";
+        return `<strong>(${n})</strong><input type="text" class="blank ${inCls(saved, ok)}" data-field="${n}" value="${esc(v)}" autocomplete="off" />${hint}${clue}${rev}`;
+      });
+      return `<div class="passage">${ex.title ? `<h4>${esc(ex.title)}</h4>` : ""}<div>${html}</div></div>`;
+    },
+    match(ex, saved) {
+      const right = ex.right || [];
+      const left = (ex.left || []).map((item) => {
+        const f = String(item.num);
+        const v = (saved.values && saved.values[f]) || "";
+        const exp = (ex.answers && ex.answers[f]) || "";
+        const ok = v === exp;
+        return `<div class="match-row ${rowCls(saved, ok)}"><span><strong>${item.num}.</strong> ${esc(item.text)}</span><span style="display:flex;align-items:center;gap:6px">
+          <select class="select" data-match="${f}"><option value="">—</option>${right.map((r) => `<option value="${esc(r.key)}" ${v === r.key ? "selected" : ""}>${esc(r.key)}</option>`).join("")}</select>
+          ${saved.checked && !ok ? `<span class="reveal">${esc(exp)}</span>` : ""}</span></div>`;
+      }).join("");
+      return `<div class="match"><div>${left}</div><div class="match-right">${right.map((r) => `<div><span class="match-key">${esc(r.key)}</span>${esc(r.text)}</div>`).join("")}</div></div>`;
+    },
+    "passage-error"(ex, saved, key) {
+      const showTick = isTickEx(ex);
+      return `<div class="passage">${esc(ex.passage || "")}</div><div class="qs">${(ex.items || []).map((item) => {
+        if (item.example)
+          return exampleRow(item.num, `<span class="muted">${esc(item.wrong)}</span> → <span class="example-answer">${esc((item.answers && item.answers[0]) || "")}</span>`);
+        const f = `${item.num}`;
+        const v = (saved.values && saved.values[f]) || "";
+        const ok = matches(v, item.answers || []);
+        const clue = !saved.checked && state.hints[`${key}::${f}`] && item.answers && item.answers[0] ? `<span class="clue">${esc(hintPattern(item.answers[0]))}</span>` : "";
+        const rev = saved.checked && !ok ? `<span class="reveal">→ ${esc((item.answers || [])[0] || "")}</span>` : "";
+        return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body"><span class="wrong-word">${esc(item.wrong)}</span>→<input type="text" class="blank ${inCls(saved, ok)}" data-field="${f}" value="${esc(v)}" placeholder="correct form" autocomplete="off" />${showTick ? tickBtn(f, v) : ""}${clue}${rev}</div></div>`;
+      }).join("")}</div>`;
+    },
+  };
+
+  function updateBank(card) {
+    const chips = $$(".bank-chip", card);
+    if (!chips.length) return;
+    const entered = $$("input[data-field]", card).map((i) => normalize(i.value)).filter(Boolean);
+    chips.forEach((c) => {
+      const w = normalize(c.dataset.bank);
+      const stem = w.length >= 4 ? w.slice(0, Math.max(3, w.length - 1)) : w;
+      c.classList.toggle("used", entered.some((v) => {
+        const t = v.split(/\s+/);
+        return v === w || t.includes(w) || (stem.length >= 3 && t.some((x) => x.startsWith(stem)));
+      }));
+    });
+  }
+
+  function bindExercises(root, u) {
+    const exBy = Object.fromEntries((u.exercises || []).map((e) => [e.letter, e]));
+    const ensure = (k) => (state.progress.exercises[k] ||= { values: {}, checked: false, score: 0 });
+    $$(".ex-card", root).forEach(updateBank);
+
+    const rerenderCard = (card) => {
+      const ex = exBy[card.dataset.letter];
+      const tmp = document.createElement("div");
+      tmp.innerHTML = exerciseCard(u, ex, card.dataset.page);
+      const fresh = tmp.firstElementChild;
+      card.replaceWith(fresh);
+      updateBank(fresh);
+      if (root._io) root._io.observe(fresh);
+      return fresh;
+    };
+    const afterProgress = () => {
+      const s = unitStats(u);
+      const bar = $("#unitBar"), lab = $("#unitProg");
+      if (bar) bar.style.width = `${pct(s.doneEx, s.totalEx)}%`;
+      if (lab) lab.textContent = `${s.doneEx}/${s.totalEx} exercises checked`;
+      $$("[data-jump]").forEach((j) => {
+        const ex = exBy[j.dataset.jump];
+        if (ex) j.className = `jump ${jumpClass(u, ex)}`;
+      });
+      renderSidebar();
     };
 
-    const imgEl = document.getElementById("asidePageImg");
-    if (imgEl) imgEl.addEventListener("click", () => openPageModal(currentAsidePage, `${unit.title} — PDF Page ${currentAsidePage}`));
-    document.getElementById("asideZoomPage").addEventListener("click", () =>
-      openPageModal(currentAsidePage, `${unit.title} — PDF Page ${currentAsidePage}`)
-    );
-    document.getElementById("asidePrevPage").addEventListener("click", () => {
-      const idx = unitPages.indexOf(currentAsidePage);
-      const next = idx > 0 ? unitPages[idx - 1] : Math.max(1, currentAsidePage - 1);
-      setAsidePage(next, null);
+    root.addEventListener("focusin", (e) => {
+      const inp = e.target.closest("input[data-field]");
+      if (inp) state.activeInput = inp;
+      const card = e.target.closest(".ex-card");
+      if (card && root._onCard) root._onCard(card);
     });
-    document.getElementById("asideNextPage").addEventListener("click", () => {
-      const idx = unitPages.indexOf(currentAsidePage);
-      const next = idx >= 0 && idx < unitPages.length - 1 ? unitPages[idx + 1] : Math.min(getTotalPdfPages(), currentAsidePage + 1);
-      setAsidePage(next, null);
+    root.addEventListener("input", (e) => {
+      const inp = e.target.closest("input[data-field]");
+      if (!inp) return;
+      const card = inp.closest(".ex-card");
+      const s = ensure(card.dataset.key);
+      s.values[inp.dataset.field] = inp.value;
+      s.checked = false;
+      inp.classList.remove("ok", "bad");
+      save();
+      updateBank(card);
     });
+    root.addEventListener("change", (e) => {
+      const sel = e.target.closest("select[data-match]");
+      if (!sel) return;
+      const s = ensure(sel.closest(".ex-card").dataset.key);
+      s.values[sel.dataset.match] = sel.value;
+      s.checked = false;
+      save();
+    });
+    root.addEventListener("keydown", (e) => {
+      const inp = e.target.closest("input[data-field]");
+      if (!inp || e.key !== "Enter") return;
+      e.preventDefault();
+      const card = inp.closest(".ex-card");
+      const inputs = $$("input[data-field]", card);
+      const i = inputs.indexOf(inp);
+      if (i < inputs.length - 1) inputs[i + 1].focus();
+      else card.querySelector('[data-act="check"]').click();
+    });
+    root.addEventListener("click", (e) => {
+      const card = e.target.closest(".ex-card");
+      if (!card) return;
+      if (root._onCard) root._onCard(card);
+      const key = card.dataset.key;
+      const ex = exBy[card.dataset.letter];
 
-    // Auto-sync right-side scanned page as user scrolls or focuses an exercise
-    const exCol = document.getElementById("exercisesColumn");
-    exCol.addEventListener("focusin", (e) => {
-      const card = e.target.closest(".exercise-card");
-      if (card && card.dataset.exPage) {
-        setAsidePage(parseInt(card.dataset.exPage, 10), card.dataset.exLetter);
+      const tb = e.target.closest("[data-tick]");
+      if (tb) {
+        const inp = card.querySelector(`input[data-field="${CSS.escape(tb.dataset.tick)}"]`);
+        if (inp) {
+          const next = isTickVal(inp.value) ? "" : "✓";
+          inp.value = next;
+          tb.classList.toggle("active", Boolean(next));
+          inp.dispatchEvent(new Event("input", { bubbles: true }));
+        }
+        return;
       }
-    });
-    exCol.addEventListener("click", (e) => {
-      const card = e.target.closest(".exercise-card");
-      if (card && card.dataset.exPage) {
-        setAsidePage(parseInt(card.dataset.exPage, 10), card.dataset.exLetter);
+      const chip = e.target.closest("[data-bank]");
+      if (chip) {
+        let t = state.activeInput && card.contains(state.activeInput) ? state.activeInput : null;
+        if (!t) t = $$("input[data-field]", card).find((i) => !i.value.trim()) || card.querySelector("input[data-field]");
+        if (t) {
+          t.value = chip.dataset.bank;
+          t.dispatchEvent(new Event("input", { bubbles: true }));
+          t.focus();
+        }
+        return;
       }
-    });
-
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver(
-        (entries) => {
-          const visible = entries
-            .filter((en) => en.isIntersecting)
-            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-          if (visible && visible.target.dataset.exPage) {
-            setAsidePage(parseInt(visible.target.dataset.exPage, 10), visible.target.dataset.exLetter);
-          }
-        },
-        { rootMargin: "-15% 0px -45% 0px", threshold: [0.15, 0.4, 0.7] }
-      );
-      exCol.querySelectorAll(".exercise-card").forEach((c) => observer.observe(c));
-    }
-  }
-
-  function renderSingleExerciseCard(unit, ex, mappedPage) {
-    const key = getExerciseKey(unit.id, ex.letter);
-    const saved = appState.progress.exercises[key] || { values: {}, checked: false, score: 0 };
-    const total = getExerciseItemCount(ex);
-    const scoreText = saved.checked ? `Score: ${saved.score} / ${total}` : `${total} items`;
-    const isPerfect = saved.checked && saved.score === total;
-
-    const wordBankHtml =
-      ex.wordBank && ex.wordBank.length
-        ? `<div class="word-bank">
-            <span class="word-bank-label">Word Bank:</span>
-            ${ex.wordBank.map((w) => `<button type="button" class="bank-chip" data-bank-word="${escapeHtml(w)}">${escapeHtml(w)}</button>`).join("")}
-          </div>`
-        : "";
-
-    let bodyHtml = "";
-    if (ex.type === "fill-blank") bodyHtml = renderFillBlankBody(ex, saved, key);
-    else if (ex.type === "choice") bodyHtml = renderChoiceBody(ex, saved);
-    else if (ex.type === "rewrite") bodyHtml = renderRewriteBody(ex, saved, key);
-    else if (ex.type === "passage-fill") bodyHtml = renderPassageFillBody(ex, saved, key);
-    else if (ex.type === "match") bodyHtml = renderMatchBody(ex, saved);
-    else if (ex.type === "passage-error") bodyHtml = renderPassageErrorBody(ex, saved, key);
-
-    const firstPage = mappedPage || ex.imageRef || (unit.pdfPages && unit.pdfPages[0]);
-    const supportsHint = ["fill-blank", "rewrite", "passage-fill", "passage-error"].includes(ex.type) && !ex.openEnded;
-
-    return `
-      <section class="exercise-card" data-ex-key="${escapeHtml(key)}" data-ex-letter="${escapeHtml(ex.letter)}" data-ex-page="${escapeHtml(firstPage || "")}">
-        <div class="exercise-header">
-          <div class="exercise-title-group">
-            <span class="exercise-letter">${escapeHtml(ex.letter)}</span>
-            <div>
-              ${ex.section ? `<div class="exercise-section-tag">${escapeHtml(ex.section)}</div>` : ""}
-              <h3 class="exercise-instruction">${escapeHtml(ex.instruction)}</h3>
-            </div>
-          </div>
-          <span class="exercise-score-pill ${isPerfect ? "perfect" : ""}" data-score-pill>${escapeHtml(scoreText)}</span>
-        </div>
-        ${wordBankHtml}
-        ${bodyHtml}
-        <div class="exercise-actions">
-          <div class="exercise-actions-left">
-            <button type="button" class="btn btn-primary btn-sm" data-action="check">Check Answers</button>
-            ${supportsHint ? `<button type="button" class="btn btn-secondary btn-sm" data-action="hint" title="Reveal a letter-pattern clue for the next unanswered blank">Hint</button>` : ""}
-            <button type="button" class="btn btn-secondary btn-sm" data-action="reveal">Show Answers</button>
-            <button type="button" class="btn btn-secondary btn-sm" data-action="reset">Reset</button>
-          </div>
-          ${firstPage ? `<button type="button" class="btn btn-secondary btn-sm" data-zoom-page="${escapeHtml(firstPage)}">View Book Page</button>` : ""}
-        </div>
-      </section>
-    `;
-  }
-
-  function renderFillBlankBody(ex, saved, exKey) {
-    return `<div class="question-list">
-      ${(ex.items || [])
-        .map((item) => {
-          const blanks = item.answers || [];
-          if (item.example) {
-            let blankIdx = 0;
-            const parts = escapeHtml(item.prompt).split("___");
-            let rendered = parts[0];
-            for (let i = 1; i < parts.length; i++) {
-              const sample = (blanks[blankIdx] && blanks[blankIdx][0]) || "";
-              rendered += `<span class="example-answer-inline">${escapeHtml(sample)}</span>`;
-              blankIdx++;
-              rendered += parts[i];
-            }
-            const hintHtml = item.hint ? `<span class="hint-tag">${escapeHtml(item.hint)}</span>` : "";
-            return `
-              <div class="question-row is-example">
-                <span class="q-num">${item.num}.</span>
-                <div class="q-body"><span class="example-badge">Example</span>${rendered}${hintHtml}</div>
-              </div>`;
-          }
-          let blankIdx = 0;
-          const parts = escapeHtml(item.prompt).split("___");
-          let rendered = parts[0];
-          const itemHintClues = [];
-          for (let i = 1; i < parts.length; i++) {
-            const fieldId = `${item.num}_${blankIdx}`;
-            const val = (saved.values && saved.values[fieldId]) || "";
-            const cls = saved.checked
-              ? checkMatches(val, blanks[blankIdx] || [])
-                ? "correct"
-                : "wrong"
-              : "";
-            if (appState.hintsShown[`${exKey}::${fieldId}`] && blanks[blankIdx] && blanks[blankIdx][0]) {
-              itemHintClues.push(makeHintPattern(blanks[blankIdx][0]));
-            }
-            rendered += `<input type="text" class="inline-input ${cls}" data-field="${fieldId}" value="${escapeHtml(val)}" placeholder="..." autocomplete="off" />`;
-            blankIdx++;
-            rendered += parts[i];
-          }
-          const hintHtml = item.hint ? `<span class="hint-tag">${escapeHtml(item.hint)}</span>` : "";
-          const clueHtml = !saved.checked && itemHintClues.length ? `<span class="hint-reveal">${escapeHtml(itemHintClues.join(" / "))}</span>` : "";
-          const rowCorrect =
-            saved.checked &&
-            blanks.length > 0 &&
-            blanks.every((b, idx) => checkMatches((saved.values && saved.values[`${item.num}_${idx}`]) || "", b));
-          const rowCls = saved.checked ? (rowCorrect ? "is-correct" : "is-wrong") : "";
-          const revealHtml =
-            saved.checked && !rowCorrect
-              ? `<span class="answer-reveal">&rarr; ${escapeHtml(blanks.map((b) => b[0]).join(" / "))}</span>`
-              : "";
-
-          return `
-            <div class="question-row ${rowCls}">
-              <span class="q-num">${item.num}.</span>
-              <div class="q-body">${rendered}${hintHtml}${clueHtml}${revealHtml}</div>
-            </div>`;
-        })
-        .join("")}
-    </div>`;
-  }
-
-  function renderChoiceBody(ex, saved) {
-    return `<div class="question-list">
-      ${(ex.items || [])
-        .map((item) => {
-          if (item.example) {
-            const sample = (item.answers && item.answers[0]) || "";
-            const kwHtml = item.keyword ? `<span class="keyword-badge">${escapeHtml(item.keyword)}</span>` : "";
-            return `
-              <div class="question-row is-example">
-                <span class="q-num">${item.num}.</span>
-                <div class="q-body">
-                  <div><span class="example-badge">Example</span>${formatInlineMarkdown(item.prompt)}${kwHtml}</div>
-                  <div class="example-answer-line">${escapeHtml(item.prefix ? `${item.prefix} ${sample} ${item.suffix || ""}`.trim() : sample)}</div>
-                </div>
-              </div>`;
-          }
-          const fieldId = `${item.num}`;
-          const chosen = (saved.values && saved.values[fieldId]) || "";
-          const isCorrect = saved.checked && normalizeAnswer(chosen) === normalizeAnswer(item.answer);
-          const rowCls = saved.checked ? (isCorrect ? "is-correct" : "is-wrong") : "";
-          const promptHtml = formatInlineMarkdown(item.prompt).replace(/___/g, '<strong style="color:var(--primary)">_____</strong>');
-
-          const optionsHtml = (item.options || [])
-            .map((opt) => {
-              let cls = "choice-btn";
-              if (chosen === opt) cls += " selected";
-              if (saved.checked) {
-                if (normalizeAnswer(opt) === normalizeAnswer(item.answer)) cls += " correct";
-                else if (chosen === opt) cls += " wrong";
-              }
-              return `<button type="button" class="${cls}" data-choice-field="${fieldId}" data-choice-val="${escapeHtml(opt)}">${escapeHtml(opt)}</button>`;
-            })
-            .join("");
-
-          return `
-            <div class="question-row ${rowCls}">
-              <span class="q-num">${item.num}.</span>
-              <div class="q-body">
-                <div>${promptHtml}</div>
-                <div class="choice-options">${optionsHtml}</div>
-              </div>
-            </div>`;
-        })
-        .join("")}
-    </div>`;
-  }
-
-  function renderRewriteBody(ex, saved, exKey) {
-    const passageHtml = ex.passage
-      ? `<div class="passage-box" style="margin-bottom:14px;">
-          ${ex.title ? `<h4 class="passage-title">${escapeHtml(ex.title)}</h4>` : ""}
-          ${escapeHtml(ex.passage).replace(/\n/g, "<br><br>")}
-        </div>`
-      : "";
-
-    return (
-      passageHtml +
-      `<div class="question-list">
-      ${(ex.items || [])
-        .map((item) => {
-          if (item.example) {
-            const sample = (item.answers && item.answers[0]) || "";
-            const kwHtml = item.keyword ? `<span class="keyword-badge">${escapeHtml(item.keyword)}</span>` : "";
-            return `
-              <div class="question-row is-example">
-                <span class="q-num">${item.num}.</span>
-                <div class="q-body">
-                  <div><span class="example-badge">Example</span>${formatInlineMarkdown(item.prompt)}${kwHtml}</div>
-                  <div class="example-answer-line">${escapeHtml(item.prefix ? `${item.prefix} ${sample} ${item.suffix || ""}`.trim() : sample)}</div>
-                </div>
-              </div>`;
-          }
-          const fieldId = `${item.num}`;
-          const val = (saved.values && saved.values[fieldId]) || "";
-          const isCorrect = saved.checked && (ex.openEnded ? val.trim().length > 0 : checkMatches(val, item.answers || [], item));
-          const rowCls = saved.checked ? (isCorrect ? "is-correct" : "is-wrong") : "";
-          const inputCls = saved.checked ? (isCorrect ? "correct" : "wrong") : "";
-          const kwHtml = item.keyword ? `<span class="keyword-badge">${escapeHtml(item.keyword)}</span>` : "";
-          const clueHtml =
-            !saved.checked && appState.hintsShown[`${exKey}::${fieldId}`] && item.answers && item.answers[0]
-              ? `<div class="hint-reveal" style="margin-left:0; margin-top:4px;">Hint: ${escapeHtml(makeHintPattern(item.answers[0]))}</div>`
-              : "";
-
-          const hasPrefixSuffix = item.prefix || item.suffix;
-          const inputBlock = hasPrefixSuffix
-            ? `<div style="margin-top:6px;">
-                <span>${escapeHtml(item.prefix || "")}</span>
-                <input type="text" class="inline-input ${inputCls}" style="min-width:200px;" data-field="${fieldId}" value="${escapeHtml(val)}" placeholder="Type your answer..." autocomplete="off" />
-                <span>${escapeHtml(item.suffix || "")}</span>
-              </div>`
-            : `<input type="text" class="rewrite-input ${inputCls}" data-field="${fieldId}" value="${escapeHtml(val)}" placeholder="Write your answer here..." autocomplete="off" />`;
-
-          const revealHtml =
-            saved.checked && (!isCorrect || ex.openEnded)
-              ? `<div class="answer-reveal" style="margin-left:0; margin-top:4px;">${ex.openEnded ? "Sample answer: " : "Answer: "}${escapeHtml((item.answers || [])[0] || "")}</div>`
-              : "";
-
-          return `
-            <div class="question-row ${rowCls}">
-              <span class="q-num">${item.num}.</span>
-              <div class="q-body">
-                <div>${formatInlineMarkdown(item.prompt)}${kwHtml}</div>
-                ${inputBlock}
-                ${clueHtml}
-                ${revealHtml}
-              </div>
-            </div>`;
-        })
-        .join("")}
-    </div>`
-    );
-  }
-
-  function renderPassageFillBody(ex, saved, exKey) {
-    const blanksByNum = Object.fromEntries((ex.blanks || []).map((b) => [String(b.num), b]));
-    let htmlPassage = escapeHtml(ex.passage || "").replace(/\n/g, "<br><br>");
-
-    htmlPassage = htmlPassage.replace(/\((\d+)\)\s*___/g, (_, numStr) => {
-      const b = blanksByNum[numStr];
-      const fieldId = numStr;
-      const val = (saved.values && saved.values[fieldId]) || "";
-      const ok = saved.checked && b && checkMatches(val, b.answers || []);
-      const cls = saved.checked ? (ok ? "correct" : "wrong") : "";
-      const hint = b && b.hint ? `<span class="hint-tag">${escapeHtml(b.hint)}</span>` : "";
-      const clue = !saved.checked && appState.hintsShown[`${exKey}::${fieldId}`] && b && b.answers && b.answers[0]
-        ? `<span class="hint-reveal">${escapeHtml(makeHintPattern(b.answers[0]))}</span>`
-        : "";
-      const rev = saved.checked && !ok && b ? `<span class="answer-reveal">(${escapeHtml((b.answers || [])[0] || "")})</span>` : "";
-      return `<strong>(${numStr})</strong> <input type="text" class="inline-input ${cls}" style="min-width:110px;" data-field="${fieldId}" value="${escapeHtml(val)}" autocomplete="off" />${hint}${clue}${rev}`;
-    });
-
-    return `
-      <div class="passage-box">
-        ${ex.title ? `<h4 class="passage-title">${escapeHtml(ex.title)}</h4>` : ""}
-        <div>${htmlPassage}</div>
-      </div>`;
-  }
-
-  function renderMatchBody(ex, saved) {
-    const rightOpts = ex.right || [];
-    const leftHtml = (ex.left || [])
-      .map((item) => {
-        const fieldId = String(item.num);
-        const val = (saved.values && saved.values[fieldId]) || "";
-        const expected = (ex.answers && ex.answers[fieldId]) || "";
-        const ok = saved.checked && val === expected;
-        const rowCls = saved.checked ? (ok ? "is-correct" : "is-wrong") : "";
-        return `
-          <div class="match-row ${rowCls}">
-            <span><strong>${item.num}.</strong> ${escapeHtml(item.text)}</span>
-            <div style="display:flex; align-items:center; gap:6px;">
-              <select class="match-select" data-match-field="${fieldId}">
-                <option value="">—</option>
-                ${rightOpts.map((r) => `<option value="${escapeHtml(r.key)}" ${val === r.key ? "selected" : ""}>${escapeHtml(r.key)}</option>`).join("")}
-              </select>
-              ${saved.checked && !ok ? `<span class="answer-reveal">${escapeHtml(expected)}</span>` : ""}
-            </div>
-          </div>`;
-      })
-      .join("");
-
-    const rightHtml = `
-      <div class="match-right-card">
-        ${rightOpts.map((r) => `<div class="match-right-item"><span class="match-key">${escapeHtml(r.key)}</span>${escapeHtml(r.text)}</div>`).join("")}
-      </div>`;
-
-    return `<div class="match-grid"><div>${leftHtml}</div>${rightHtml}</div>`;
-  }
-
-  function renderPassageErrorBody(ex, saved, exKey) {
-    return `
-      <div class="passage-box" style="margin-bottom:14px;">
-        ${escapeHtml(ex.passage || "")}
-      </div>
-      <div class="question-list">
-        ${(ex.items || [])
-          .map((item) => {
-            if (item.example) {
-              const sample = (item.answers && item.answers[0]) || "";
-              return `
-                <div class="question-row is-example">
-                  <span class="q-num">${item.num}.</span>
-                  <div class="q-body">
-                    <span class="example-badge">Example</span>
-                    <span style="color:var(--text-muted); margin-right:8px;">${escapeHtml(item.wrong)}</span>
-                    &rarr;
-                    <span class="example-answer-inline">${escapeHtml(sample)}</span>
-                  </div>
-                </div>`;
-            }
-            const fieldId = `${item.num}`;
-            const val = (saved.values && saved.values[fieldId]) || "";
-            const ok = saved.checked && checkMatches(val, item.answers || []);
-            const rowCls = saved.checked ? (ok ? "is-correct" : "is-wrong") : "";
-            const inputCls = saved.checked ? (ok ? "correct" : "wrong") : "";
-            const clue = !saved.checked && appState.hintsShown[`${exKey}::${fieldId}`] && item.answers && item.answers[0]
-              ? `<span class="hint-reveal">${escapeHtml(makeHintPattern(item.answers[0]))}</span>`
-              : "";
-            const rev = saved.checked && !ok ? `<span class="answer-reveal">&rarr; ${escapeHtml((item.answers || [])[0] || "")}</span>` : "";
-            return `
-              <div class="question-row ${rowCls}">
-                <span class="q-num">${item.num}.</span>
-                <div class="q-body">
-                  <span style="color:var(--danger); text-decoration:line-through; margin-right:8px;">${escapeHtml(item.wrong)}</span>
-                  &rarr;
-                  <input type="text" class="inline-input ${inputCls}" data-field="${fieldId}" value="${escapeHtml(val)}" placeholder="correct form" autocomplete="off" />
-                  ${clue}${rev}
-                </div>
-              </div>`;
-          })
-          .join("")}
-      </div>`;
-  }
-
-  function updateWordBankUsedState(card) {
-    const chips = card.querySelectorAll(".bank-chip");
-    if (!chips.length) return;
-    const entered = Array.from(card.querySelectorAll("input[data-field]"))
-      .map((i) => normalizeAnswer(i.value))
-      .filter(Boolean);
-    chips.forEach((chip) => {
-      const w = normalizeAnswer(chip.dataset.bankWord);
-      const stem = w.length >= 4 ? w.slice(0, Math.max(3, w.length - 1)) : w;
-      const isUsed = entered.some((val) => {
-        const tokens = val.split(/\s+/);
-        return val === w || tokens.includes(w) || (stem.length >= 3 && tokens.some((t) => t.startsWith(stem)));
-      });
-      chip.classList.toggle("used", isUsed);
-    });
-  }
-
-  function bindExerciseInteractions(container, unit) {
-    const exByLetter = Object.fromEntries((unit.exercises || []).map((e) => [e.letter, e]));
-
-    // Initial word bank used state per card
-    container.querySelectorAll(".exercise-card").forEach(updateWordBankUsedState);
-
-    // Track active text input + Enter-to-advance + smart word bank updates
-    container.querySelectorAll("input[data-field]").forEach((inp) => {
-      inp.addEventListener("focus", () => {
-        appState.activeInputEl = inp;
-      });
-      inp.addEventListener("input", () => {
-        const card = inp.closest(".exercise-card");
-        const key = card.dataset.exKey;
-        if (!appState.progress.exercises[key]) appState.progress.exercises[key] = { values: {}, checked: false, score: 0 };
-        appState.progress.exercises[key].values[inp.dataset.field] = inp.value;
-        appState.progress.exercises[key].checked = false;
-        saveProgress();
-        updateWordBankUsedState(card);
-      });
-      inp.addEventListener("keydown", (e) => {
-        if (e.key !== "Enter") return;
-        e.preventDefault();
-        const card = inp.closest(".exercise-card");
-        const inputs = Array.from(card.querySelectorAll("input[data-field]"));
-        const idx = inputs.indexOf(inp);
-        if (idx >= 0 && idx < inputs.length - 1) {
-          inputs[idx + 1].focus();
-        } else {
-          const checkBtn = card.querySelector('[data-action="check"]');
-          if (checkBtn) checkBtn.click();
-        }
-      });
-    });
-
-    // Word bank chips
-    container.querySelectorAll(".bank-chip").forEach((chip) => {
-      chip.addEventListener("click", () => {
-        const card = chip.closest(".exercise-card");
-        let target = appState.activeInputEl && card.contains(appState.activeInputEl) ? appState.activeInputEl : null;
-        if (!target) {
-          target = Array.from(card.querySelectorAll("input[data-field]")).find((i) => !i.value.trim()) || card.querySelector("input[data-field]");
-        }
-        if (target) {
-          target.value = chip.dataset.bankWord;
-          target.dispatchEvent(new Event("input", { bubbles: true }));
-          target.focus();
-        }
-      });
-    });
-
-    // Choice buttons
-    container.querySelectorAll("[data-choice-field]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const card = btn.closest(".exercise-card");
-        const key = card.dataset.exKey;
-        const field = btn.dataset.choiceField;
-        const val = btn.dataset.choiceVal;
-        if (!appState.progress.exercises[key]) appState.progress.exercises[key] = { values: {}, checked: false, score: 0 };
-        appState.progress.exercises[key].values[field] = val;
-        appState.progress.exercises[key].checked = false;
-        saveProgress();
-        card.querySelectorAll(`[data-choice-field="${field}"]`).forEach((b) => {
-          b.classList.remove("selected", "correct", "wrong");
-          if (b === btn) b.classList.add("selected");
+      const opt = e.target.closest("[data-choice]");
+      if (opt) {
+        const s = ensure(key);
+        s.values[opt.dataset.choice] = opt.dataset.val;
+        s.checked = false;
+        save();
+        $$(`[data-choice="${opt.dataset.choice}"]`, card).forEach((b) => {
+          b.classList.remove("selected", "ok", "bad");
+          b.classList.toggle("selected", b === opt);
         });
-      });
-    });
+        return;
+      }
+      const zoom = e.target.closest("[data-zoom]");
+      if (zoom) return openPage(zoom.dataset.zoom, u.title);
 
-    // Match selects
-    container.querySelectorAll("[data-match-field]").forEach((sel) => {
-      sel.addEventListener("change", () => {
-        const card = sel.closest(".exercise-card");
-        const key = card.dataset.exKey;
-        if (!appState.progress.exercises[key]) appState.progress.exercises[key] = { values: {}, checked: false, score: 0 };
-        appState.progress.exercises[key].values[sel.dataset.matchField] = sel.value;
-        appState.progress.exercises[key].checked = false;
-        saveProgress();
-      });
-    });
-
-    // Zoom page buttons
-    container.querySelectorAll("[data-zoom-page]").forEach((el) => {
-      el.addEventListener("click", () => openPageModal(el.dataset.zoomPage, `${unit.title} — Original Page`));
-    });
-
-    // Check / Hint / Reveal / Reset buttons
-    container.querySelectorAll("[data-action]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const card = btn.closest(".exercise-card");
-        const letter = card.dataset.exLetter;
-        const key = card.dataset.exKey;
-        const ex = exByLetter[letter];
-        if (!ex) return;
-
-        const action = btn.dataset.action;
-        if (!appState.progress.exercises[key]) appState.progress.exercises[key] = { values: {}, checked: false, score: 0 };
-        const state = appState.progress.exercises[key];
-
-        if (action === "reset") {
-          delete appState.progress.exercises[key];
-          Object.keys(appState.hintsShown).forEach((hk) => {
-            if (hk.startsWith(`${key}::`)) delete appState.hintsShown[hk];
-          });
-          saveProgress();
-          rerenderSingleCard(card, unit, ex);
-          showToast(`Exercise ${letter} reset`);
-          return;
-        }
-
-        if (action === "hint") {
-          const inputs = Array.from(card.querySelectorAll("input[data-field]"));
-          const nextUnanswered =
-            inputs.find((inp) => !inp.value.trim() && !appState.hintsShown[`${key}::${inp.dataset.field}`]) ||
-            inputs.find((inp) => !appState.hintsShown[`${key}::${inp.dataset.field}`]);
-          if (nextUnanswered) {
-            appState.hintsShown[`${key}::${nextUnanswered.dataset.field}`] = true;
-            state.checked = false;
-            rerenderSingleCard(card, unit, ex);
-            showToast("Revealed a letter-pattern hint!");
-          } else {
-            showToast("All hints for this exercise are already shown.");
-          }
-          return;
-        }
-
-        if (action === "reveal") {
-          fillCorrectAnswers(ex, state);
-          state.checked = true;
-          state.score = getExerciseItemCount(ex);
-          saveProgress();
-          rerenderSingleCard(card, unit, ex);
-          showToast(`Showing answers for Exercise ${letter}`);
-          return;
-        }
-
-        if (action === "check") {
-          const score = gradeExercise(ex, state.values || {}, unit);
-          const total = getExerciseItemCount(ex);
-          state.checked = true;
-          state.score = score;
-          saveProgress();
-          rerenderSingleCard(card, unit, ex);
-          renderSidebar();
-          const missed = total - score;
-          showToast(
-            missed > 0
-              ? `Exercise ${letter}: ${score}/${total} correct · ${missed} saved to Mistakes`
-              : `Exercise ${letter}: Perfect ${score}/${total}!`
-          );
-        }
-      });
+      const act = e.target.closest("[data-act]");
+      if (!act || !ex) return;
+      const s = ensure(key);
+      const a = act.dataset.act;
+      if (a === "reset") {
+        delete state.progress.exercises[key];
+        Object.keys(state.hints).forEach((h) => h.startsWith(`${key}::`) && delete state.hints[h]);
+        save();
+        rerenderCard(card);
+        afterProgress();
+        toast(`Exercise ${ex.letter} reset`);
+      } else if (a === "hint") {
+        const inputs = $$("input[data-field]", card);
+        const target = inputs.find((i) => !i.value.trim() && !state.hints[`${key}::${i.dataset.field}`]) || inputs.find((i) => !state.hints[`${key}::${i.dataset.field}`]);
+        if (target) {
+          state.hints[`${key}::${target.dataset.field}`] = true;
+          s.checked = false;
+          const fresh = rerenderCard(card);
+          const f = fresh.querySelector(`input[data-field="${CSS.escape(target.dataset.field)}"]`);
+          if (f) f.focus();
+          toast("Letter-pattern hint revealed");
+        } else toast("All hints for this exercise are shown");
+      } else if (a === "reveal") {
+        fillAnswers(ex, s);
+        s.checked = true;
+        s.score = exItemCount(ex);
+        save();
+        rerenderCard(card);
+        afterProgress();
+        toast(`Showing answers for exercise ${ex.letter}`);
+      } else if (a === "check") {
+        const score = grade(ex, s.values || {}, u);
+        const total = exItemCount(ex);
+        s.checked = true;
+        s.score = score;
+        save();
+        rerenderCard(card);
+        afterProgress();
+        const missed = total - score;
+        toast(missed ? `Exercise ${ex.letter}: ${score}/${total} · ${missed} saved to Mistakes` : `Exercise ${ex.letter}: perfect ${score}/${total}!`);
+      }
     });
   }
 
-  function rerenderSingleCard(cardEl, unit, ex) {
-    const wrapper = document.createElement("div");
-    const mappedPage = cardEl.dataset.exPage ? parseInt(cardEl.dataset.exPage, 10) : null;
-    wrapper.innerHTML = renderSingleExerciseCard(unit, ex, mappedPage);
-    const newCard = wrapper.firstElementChild;
-    cardEl.replaceWith(newCard);
-    bindExerciseInteractions(newCard.parentElement, unit);
-  }
-
-  function gradeExercise(ex, values, unit) {
+  function grade(ex, values, u) {
     let score = 0;
-    const unitLabel = unit ? (unit.type === "review" ? `Review ${unit.number}` : `Unit ${unit.number}: ${unit.title}`) : "";
-    const unitId = unit ? unit.id : "";
-
+    const label = u.type === "review" ? unitLabel(u) : `Unit ${u.number}: ${u.title}`;
+    const base = (item) => ({ unitId: u.id, unitLabel: `${label} · Ex ${ex.letter}`, instruction: ex.instruction });
+    const mid = (item) => `${u.id}::${ex.letter}::${item.num}`;
     if (ex.type === "fill-blank") {
       (ex.items || []).forEach((item) => {
         if (item.example) return;
-        const blanks = item.answers || [];
-        const ok = blanks.length > 0 && blanks.every((b, idx) => checkMatches(values[`${item.num}_${idx}`] || "", b));
-        const mid = `${unitId}::${ex.letter}::${item.num}`;
-        if (ok) {
-          score++;
-          clearMistake(mid);
-        } else if (blanks.length === 1 && unitId) {
-          recordMistake(mid, {
-            kind: "input",
-            unitId,
-            unitLabel: `${unitLabel} · Ex ${ex.letter}`,
-            instruction: ex.instruction,
-            prompt: item.prompt,
-            hint: item.hint || (ex.wordBank ? `Box: ${ex.wordBank.join(", ")}` : ""),
-            answers: blanks[0],
-            lastWrong: values[`${item.num}_0`] || "",
-          });
-        }
+        const ans = item.answers || [];
+        const ok = ans.length > 0 && ans.every((b, i) => matches(values[`${item.num}_${i}`] || "", b));
+        if (ok) (score++, clearMistake(mid(item)));
+        else if (ans.length === 1)
+          recordMistake(mid(item), { ...base(item), kind: "input", prompt: item.prompt, hint: item.hint || (ex.wordBank ? `Box: ${ex.wordBank.join(", ")}` : ""), answers: ans[0], lastWrong: values[`${item.num}_0`] || "" });
       });
     } else if (ex.type === "choice") {
       (ex.items || []).forEach((item) => {
-        const ok = normalizeAnswer(values[`${item.num}`] || "") === normalizeAnswer(item.answer);
-        const mid = `${unitId}::${ex.letter}::${item.num}`;
-        if (ok) {
-          score++;
-          clearMistake(mid);
-        } else if (unitId) {
-          recordMistake(mid, {
-            kind: "choice",
-            unitId,
-            unitLabel: `${unitLabel} · Ex ${ex.letter}`,
-            instruction: ex.instruction,
-            prompt: item.prompt,
-            options: item.options,
-            answer: item.answer,
-            lastWrong: values[`${item.num}`] || "",
-          });
-        }
+        if (item.example) return;
+        const ok = normalize(values[`${item.num}`] || "") === normalize(item.answer);
+        if (ok) (score++, clearMistake(mid(item)));
+        else recordMistake(mid(item), { ...base(item), kind: "choice", prompt: item.prompt, options: item.options, answer: item.answer, lastWrong: values[`${item.num}`] || "" });
       });
     } else if (ex.type === "rewrite") {
       (ex.items || []).forEach((item) => {
         if (item.example) return;
-        const val = values[`${item.num}`] || "";
-        const ok = ex.openEnded ? val.trim().length > 0 : checkMatches(val, item.answers || [], item);
-        const mid = `${unitId}::${ex.letter}::${item.num}`;
-        if (ok) {
-          score++;
-          clearMistake(mid);
-        } else if (!ex.openEnded && unitId) {
-          const fullPrompt = item.prefix || item.suffix
-            ? `${item.prompt} → ${item.prefix || ""} ___ ${item.suffix || ""}`.trim()
-            : item.prompt;
-          recordMistake(mid, {
-            kind: "input",
-            unitId,
-            unitLabel: `${unitLabel} · Ex ${ex.letter}`,
-            instruction: ex.instruction,
-            prompt: fullPrompt,
-            hint: item.keyword ? `Keyword: ${item.keyword}` : "",
-            answers: item.answers || [],
-            lastWrong: val,
-          });
+        const v = values[`${item.num}`] || "";
+        const ok = ex.openEnded ? v.trim().length > 0 : matches(v, item.answers || [], item);
+        if (ok) (score++, clearMistake(mid(item)));
+        else if (!ex.openEnded) {
+          const prompt = item.prefix || item.suffix ? `${item.prompt} → ${item.prefix || ""} ___ ${item.suffix || ""}`.trim() : item.prompt;
+          recordMistake(mid(item), { ...base(item), kind: "input", prompt, hint: item.keyword ? `Keyword: ${item.keyword}` : "", answers: item.answers || [], lastWrong: v });
         }
       });
     } else if (ex.type === "passage-fill") {
-      (ex.blanks || []).forEach((b) => {
-        if (checkMatches(values[String(b.num)] || "", b.answers || [])) score++;
-      });
+      (ex.blanks || []).forEach((b) => matches(values[String(b.num)] || "", b.answers || []) && score++);
     } else if (ex.type === "match") {
-      (ex.left || []).forEach((item) => {
-        const key = String(item.num);
-        if ((values[key] || "") === ((ex.answers && ex.answers[key]) || "")) score++;
-      });
+      (ex.left || []).forEach((item) => (values[String(item.num)] || "") === ((ex.answers && ex.answers[String(item.num)]) || "") && score++);
     } else if (ex.type === "passage-error") {
       (ex.items || []).forEach((item) => {
         if (item.example) return;
-        const ok = checkMatches(values[`${item.num}`] || "", item.answers || []);
-        const mid = `${unitId}::${ex.letter}::${item.num}`;
-        if (ok) {
-          score++;
-          clearMistake(mid);
-        } else if (unitId) {
-          recordMistake(mid, {
-            kind: "input",
-            unitId,
-            unitLabel: `${unitLabel} · Ex ${ex.letter}`,
-            instruction: ex.instruction,
-            prompt: `Fix: "${item.wrong}"`,
-            hint: "",
-            answers: item.answers || [],
-            lastWrong: values[`${item.num}`] || "",
-          });
-        }
+        const ok = matches(values[`${item.num}`] || "", item.answers || []);
+        if (ok) (score++, clearMistake(mid(item)));
+        else recordMistake(mid(item), { ...base(item), kind: "input", prompt: `Fix: "${item.wrong}"`, hint: "", answers: item.answers || [], lastWrong: values[`${item.num}`] || "" });
       });
     }
     return score;
   }
-
-  function fillCorrectAnswers(ex, state) {
-    state.values = {};
-    if (ex.type === "fill-blank") {
-      (ex.items || []).forEach((item) => {
-        (item.answers || []).forEach((b, idx) => {
-          state.values[`${item.num}_${idx}`] = b[0] || "";
-        });
-      });
-    } else if (ex.type === "choice") {
-      (ex.items || []).forEach((item) => {
-        state.values[`${item.num}`] = item.answer || "";
-      });
-    } else if (ex.type === "rewrite" || ex.type === "passage-error") {
-      (ex.items || []).forEach((item) => {
-        state.values[`${item.num}`] = (item.answers || [])[0] || "";
-      });
-    } else if (ex.type === "passage-fill") {
-      (ex.blanks || []).forEach((b) => {
-        state.values[String(b.num)] = (b.answers || [])[0] || "";
-      });
-    } else if (ex.type === "match") {
-      Object.entries(ex.answers || {}).forEach(([k, v]) => {
-        state.values[k] = v;
-      });
-    }
+  function fillAnswers(ex, s) {
+    s.values = {};
+    if (ex.type === "fill-blank") (ex.items || []).forEach((it) => (it.answers || []).forEach((b, i) => (s.values[`${it.num}_${i}`] = b[0] || "")));
+    else if (ex.type === "choice") (ex.items || []).forEach((it) => (s.values[`${it.num}`] = it.answer || ""));
+    else if (ex.type === "rewrite" || ex.type === "passage-error") (ex.items || []).forEach((it) => (s.values[`${it.num}`] = (it.answers || [])[0] || ""));
+    else if (ex.type === "passage-fill") (ex.blanks || []).forEach((b) => (s.values[String(b.num)] = (b.answers || [])[0] || ""));
+    else if (ex.type === "match") Object.entries(ex.answers || {}).forEach(([k, v]) => (s.values[k] = v));
   }
 
-  /* ---- Original Pages Gallery ---- */
-  function renderOriginalPages(container, unit) {
-    const pages = unit.pdfPages || [];
-    container.innerHTML = `
-      <div class="pages-grid">
-        ${pages
-          .map(
-            (p) => `
-          <div class="page-thumb-card" data-open-page="${p}">
-            <img src="${pageImagePath(p)}" alt="PDF Page ${p}" loading="lazy" />
-            <div class="page-thumb-cap">PDF Page ${p} · Click to enlarge</div>
-          </div>`
-          )
-          .join("")}
-      </div>`;
-    container.querySelectorAll("[data-open-page]").forEach((el) => {
-      el.addEventListener("click", () => openPageModal(el.dataset.openPage, `${unit.title} — PDF Page ${el.dataset.openPage}`));
-    });
+  /* ----- Book pages ----- */
+  function renderPages(el, u) {
+    const pages = u.pdfPages || [];
+    el.innerHTML = pages.length
+      ? `<div class="pages">${pages.map((p) => `<button class="card page-thumb" data-page="${p}"><img src="${pageSrc(p)}" alt="Book page ${p}" loading="lazy" /><span>Page ${p}</span></button>`).join("")}</div>`
+      : `<div class="card empty"><p>No scanned pages linked to this unit.</p></div>`;
+    $$("[data-page]", el).forEach((b) => b.addEventListener("click", () => openPage(b.dataset.page, u.title)));
   }
 
-  /* ---- Vocab Bank View (All Units) ---- */
+  /* ---------------------------------------------------------------------- */
+  /* Vocabulary bank                                                        */
+  /* ---------------------------------------------------------------------- */
   function renderVocabBank() {
-    const main = document.getElementById("mainContent");
-    const vocabUnits = appState.units.filter((u) => u.type === "vocabulary");
-
-    if (appState.flashcard.unitId !== "ALL") {
-      appState.flashcard.unitId = "ALL";
-      appState.flashcard.category = "all";
-      appState.flashcard.cards = buildFlashcardsForUnits(vocabUnits, "all");
-      appState.flashcard.index = 0;
-      appState.flashcard.flipped = false;
-    }
-
-    main.innerHTML = `
-      <div class="unit-hero">
-        <span class="type-badge vocabulary">Vocabulary Bank</span>
-        <h1>All Vocabulary &amp; Flashcards (${vocabUnits.length} Units)</h1>
-        <div class="unit-hero-meta">Flip cards across all extracted vocabulary units, or jump to any unit's reference table.</div>
-      </div>
-      <div id="globalFlashcardHost"></div>
-      <div class="unit-grid" style="margin-top:20px;">
-        ${vocabUnits
-          .map(
-            (u) => `
-          <article class="unit-card" data-jump-unit="${u.id}">
-            <span class="type-badge vocabulary">Unit ${u.number}</span>
-            <h3>${escapeHtml(u.title)}</h3>
-            <div class="unit-card-footer">
-              <span>${(u.vocabulary.topicVocabulary || []).length} topic words · ${(u.vocabulary.phrasalVerbs || []).length} phrasal verbs</span>
-              <strong>Open &rarr;</strong>
-            </div>
-          </article>`
-          )
-          .join("")}
-      </div>
-    `;
-
-    renderFlashcardWidget(document.getElementById("globalFlashcardHost"), vocabUnits);
-    main.querySelectorAll("[data-jump-unit]").forEach((el) => {
-      el.addEventListener("click", () => navigateToUnit(el.dataset.jumpUnit, "lesson"));
-    });
+    const vu = UNITS.filter((u) => u.type === "vocabulary");
+    if (state.fc.key !== "ALL") resetFlashcards("ALL", vu);
+    $("#main").innerHTML = `
+      <section class="page-head page-head-row">
+        <div>
+          <div class="eyebrow">Vocabulary</div>
+          <h1>All words &amp; flashcards</h1>
+          <p class="lead">Review every topic word, phrasal verb, prepositional phrase and word-formation root from ${vu.length} vocabulary units.</p>
+        </div>
+        <a class="btn btn-secondary" href="#/">${ic("arrowL", 16)} Back</a>
+      </section>
+      <div id="vbFc"></div>
+      <div class="section-head"><div><h2>By unit</h2><p>Open a unit's full reference list</p></div></div>
+      <div class="vb-grid">${vu.map((u) => {
+        const v = u.vocabulary || {};
+        return `<a class="card vb-card" href="#/unit/${u.id}/lesson">
+          <span class="code code-vocabulary" style="align-self:flex-start">${unitCode(u)}</span>
+          <h3>${esc(u.title)}</h3>
+          <span class="muted">${(v.topicVocabulary || []).length} words · ${(v.phrasalVerbs || []).length} phrasal verbs · ${(v.prepositionalPhrases || []).length} phrases</span>
+        </a>`;
+      }).join("")}</div>`;
+    renderFlashcards($("#vbFc"));
   }
 
-  /* ---- Mistakes Notebook View ---- */
-  function renderMistakesView() {
-    const main = document.getElementById("mainContent");
-    const mistakes = Object.values(appState.progress.mistakes || {}).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
-
-    if (!mistakes.length) {
+  /* ---------------------------------------------------------------------- */
+  /* Mistakes                                                               */
+  /* ---------------------------------------------------------------------- */
+  function renderMistakes() {
+    const main = $("#main");
+    const ui = state.mistakesUi;
+    const allList = Object.values(state.progress.mistakes || {}).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+    if (!allList.length) {
+      ui.unitFilter = "all";
+      ui.index = 0;
       main.innerHTML = `
-        <div class="unit-hero">
-          <span class="type-badge vocabulary">Mistake Notebook</span>
-          <h1>Your Weak Spots Queue is Clear!</h1>
-          <div class="unit-hero-meta">Whenever you miss a question in any exercise or Quiz Lab, it will automatically appear here for easy review.</div>
+        <section class="page-head page-head-row">
+          <div><div class="eyebrow">Mistakes</div><h1>Nothing to review</h1></div>
+          <a class="btn btn-secondary" href="#/">${ic("arrowL", 16)} Back</a>
+        </section>
+        <div class="card empty">
+          <div class="empty-icon">${ic("check", 26)}</div>
+          <h3>Your review queue is clear</h3>
+          <p>Questions you miss in any exercise or Quiz Lab session are saved here automatically, so you can come back and fix them.</p>
+          <div class="row"><a class="btn btn-primary" href="#/">Browse units</a><a class="btn btn-secondary" href="#/quiz">Open Quiz Lab</a></div>
+        </div>`;
+      return;
+    }
+
+    const unitOrder = new Map(UNITS.map((u, i) => [u.id, i]));
+    const groupMap = new Map();
+    allList.forEach((m) => {
+      const gid = m.unitId || "other";
+      if (!groupMap.has(gid)) {
+        const u = BY_ID[gid];
+        groupMap.set(gid, {
+          id: gid,
+          label: u ? unitLabel(u) : (m.unitLabel || "Other").split("·")[0].trim(),
+          title: u ? u.title : "",
+          order: unitOrder.has(gid) ? unitOrder.get(gid) : 9999,
+          items: [],
+        });
+      }
+      groupMap.get(gid).items.push(m);
+    });
+    const groups = Array.from(groupMap.values()).sort((a, b) => a.order - b.order);
+
+    if (ui.unitFilter !== "all" && !groupMap.has(ui.unitFilter)) {
+      ui.unitFilter = "all";
+      ui.index = 0;
+    }
+    const list = ui.unitFilter === "all" ? allList : groupMap.get(ui.unitFilter).items;
+    if (ui.index >= list.length) ui.index = Math.max(0, list.length - 1);
+    if (ui.index < 0) ui.index = 0;
+
+    const mistakeCardHtml = (m, focus = false) => {
+      const exp = m.kind === "choice" ? m.answer : (m.answers && m.answers[0]) || "";
+      const controls = m.kind === "choice"
+        ? `<div class="opts" style="margin-top:12px">${(m.options || []).map((o) => `<button class="opt" data-mopt="${esc(o)}">${esc(o)}</button>`).join("")}</div>`
+        : `<div class="mistake-row">
+            <input class="field" data-minput placeholder="Try again…" autocomplete="off" />
+            <button class="btn btn-primary btn-sm" data-mcheck>Check</button>
+          </div>
+          <div class="mistake-sub-actions">
+            <button type="button" class="btn-link" data-mhint="${esc(hintPattern(exp))}">${ic("bulb", 14)} Hint</button>
+            <button type="button" class="btn-link" data-mreveal="${esc(exp)}">${ic("eye", 14)} Answer</button>
+          </div>`;
+      if (focus) {
+        return `<article class="card mistake mistake-focus" data-mid="${esc(m.id)}">
+          <div class="mistake-meta">
+            <span><strong>${esc(m.unitLabel || "")}</strong>${m.instruction ? ` · ${esc(m.instruction)}` : ""}</span>
+            <span class="mistake-actions">
+              ${m.unitId ? `<a class="btn btn-secondary btn-sm" href="#/unit/${esc(m.unitId)}/exercises">${ic("arrowR", 14)} Go to unit</a>` : ""}
+              <button class="icon-btn sm" data-dismiss title="Dismiss mistake" aria-label="Dismiss mistake">${ic("x", 16)}</button>
+            </span>
+          </div>
+          <div class="mistake-prompt">${blanks(md(m.prompt))}${m.hint ? `<span class="tag-hint">${esc(m.hint)}</span>` : ""}</div>
+          ${m.lastWrong ? `<div class="mistake-last">Last answer: ${esc(m.lastWrong)}</div>` : ""}
+          ${controls}
+          <div class="feedback" data-mfb></div>
+        </article>`;
+      }
+      return `<article class="mistake mistake-item" data-mid="${esc(m.id)}">
+        <div class="mistake-prompt-row">
+          <div class="mistake-prompt">${blanks(md(m.prompt))}${m.hint ? `<span class="tag-hint">${esc(m.hint)}</span>` : ""}</div>
+          <button class="icon-btn sm mistake-dismiss" data-dismiss title="Dismiss mistake" aria-label="Dismiss mistake">${ic("x", 16)}</button>
         </div>
-        <div class="quiz-setup-card" style="text-align:center; padding:40px 24px;">
-          <h3 style="margin-top:0;">No mistakes to review right now</h3>
-          <p style="color:var(--text-muted); max-width:460px; margin:0 auto 18px;">Practice any unit exercise or run a custom quiz in Quiz Lab — missed items are saved here automatically so you can master them faster.</p>
-          <div style="display:flex; justify-content:center; gap:10px;">
-            <button class="btn btn-primary" id="mistakesGoUnits">Browse Units</button>
-            <button class="btn btn-secondary" id="mistakesGoQuiz">Open Quiz Lab</button>
+        ${m.lastWrong ? `<div class="mistake-last">Last answer: ${esc(m.lastWrong)}</div>` : ""}
+        ${controls}
+        <div class="feedback" data-mfb></div>
+      </article>`;
+    };
+
+    const drillLabel = ui.unitFilter === "all" ? "Practise all" : `Practise ${list.length}`;
+    let bodyHtml = "";
+    if (ui.mode === "focus") {
+      const m = list[ui.index];
+      const progressPct = Math.round(((ui.index + 1) / list.length) * 100);
+      bodyHtml = `
+        <div class="m-focus-wrap">
+          <div class="m-focus-head">
+            <span><strong>${ui.index + 1}</strong> of ${list.length}</span>
+            <span class="muted">${esc(m.unitLabel || "")}</span>
+          </div>
+          <div class="bar"><i style="width:${progressPct}%"></i></div>
+          ${mistakeCardHtml(m, true)}
+          <div class="m-focus-nav">
+            <button class="btn btn-secondary" id="mPrev" ${ui.index === 0 ? "disabled" : ""}>${ic("arrowL", 16)} Previous</button>
+            <button class="btn btn-secondary" id="mNext" ${ui.index >= list.length - 1 ? "disabled" : ""}>Skip ${ic("arrowR", 16)}</button>
           </div>
         </div>`;
-      document.getElementById("mistakesGoUnits").addEventListener("click", navigateToHome);
-      document.getElementById("mistakesGoQuiz").addEventListener("click", navigateToQuiz);
+    } else {
+      const visibleGroups = ui.unitFilter === "all" ? groups : groups.filter((g) => g.id === ui.unitFilter);
+      const singleGroup = visibleGroups.length === 1;
+      bodyHtml = `<div class="m-groups">${visibleGroups.map((g) => {
+        const open = singleGroup || ui.openUnits.has(g.id);
+        let groupBody = "";
+        if (open) {
+          const exGroups = new Map();
+          g.items.forEach((m) => {
+            const exPart = (m.unitLabel || "").split("·").slice(1).join("·").trim() || "Exercise";
+            const exKey = `${exPart}||${m.instruction || ""}`;
+            if (!exGroups.has(exKey)) exGroups.set(exKey, { label: exPart, instruction: m.instruction || "", items: [] });
+            exGroups.get(exKey).items.push(m);
+          });
+          groupBody = `<div class="m-group-body">${Array.from(exGroups.values()).map((eg) => `
+            <div class="m-ex-head"><strong>${esc(eg.label)}</strong>${eg.instruction ? ` · ${esc(eg.instruction)}` : ""}</div>
+            ${eg.items.map((m) => mistakeCardHtml(m, false)).join("")}
+          `).join("")}</div>`;
+        }
+        return `<section class="card m-group ${open ? "open" : ""}" data-mg="${esc(g.id)}">
+          <div class="m-group-head">
+            <button class="m-group-toggle" data-mtoggle="${esc(g.id)}" aria-expanded="${open}">
+              <span class="m-group-chev">${ic("chevR", 15)}</span>
+              <span class="m-group-name"><strong>${esc(g.label)}</strong>${g.title && g.title !== g.label ? `<span class="m-group-sub"> · ${esc(g.title)}</span>` : ""}</span>
+              <span class="m-group-count">${g.items.length}</span>
+            </button>
+            <div class="m-group-actions">
+              ${g.id !== "other" ? `<a class="btn btn-secondary btn-sm" href="#/unit/${esc(g.id)}/exercises">${ic("arrowR", 14)} Go to unit</a>` : ""}
+            </div>
+          </div>
+          ${groupBody}
+        </section>`;
+      }).join("")}</div>`;
+    }
+
+    let mBody = $("#mBody", main);
+    const hasShell = mBody && $("#mSeg", main) && $("#mUnitFilter", main);
+
+    const bindMistakeBody = () => {
+      if (ui.mode === "focus") {
+        const prevBtn = $("#mPrev", mBody);
+        const nextBtn = $("#mNext", mBody);
+        if (prevBtn) prevBtn.addEventListener("click", () => { if (ui.index > 0) { ui.index--; renderMistakes(); } });
+        if (nextBtn) nextBtn.addEventListener("click", () => { if (ui.index < list.length - 1) { ui.index++; renderMistakes(); } });
+      } else {
+        $$("[data-mtoggle]", mBody).forEach((b) =>
+          b.addEventListener("click", () => {
+            const gid = b.dataset.mtoggle;
+            if (ui.openUnits.has(gid)) ui.openUnits.delete(gid);
+            else ui.openUnits.add(gid);
+            renderMistakes();
+          })
+        );
+        $$("[data-mdrill-unit]", mBody).forEach((b) =>
+          b.addEventListener("click", () => {
+            const g = groupMap.get(b.dataset.mdrillUnit);
+            if (g && g.items.length) startDrill(g.items);
+          })
+        );
+      }
+      $$(".mistake", mBody).forEach((card) => {
+        const id = card.dataset.mid;
+        const m = state.progress.mistakes[id];
+        if (!m) return;
+        const fb = $("[data-mfb]", card);
+        const fixed = () => {
+          clearMistake(id);
+          save();
+          toast("Fixed — removed from Mistakes ✓");
+          renderMistakes();
+        };
+        $("[data-dismiss]", card).addEventListener("click", () => {
+          clearMistake(id);
+          save();
+          renderMistakes();
+        });
+        $$("[data-mopt]", card).forEach((b) =>
+          b.addEventListener("click", () => {
+            if (normalize(b.dataset.mopt) === normalize(m.answer)) return fixed();
+            b.classList.add("bad");
+            fb.className = "feedback err";
+            fb.textContent = "Not quite — try another option.";
+          })
+        );
+        const inp = $("[data-minput]", card);
+        if (inp) {
+          const hBtn = $("[data-mhint]", card);
+          const rBtn = $("[data-mreveal]", card);
+          const check = () => {
+            if (matches(inp.value, m.answers || [])) return fixed();
+            inp.classList.add("bad");
+            hBtn.classList.remove("active");
+            rBtn.classList.remove("active");
+            fb.className = "feedback err";
+            fb.textContent = "Not quite — try again or use a hint.";
+          };
+          $("[data-mcheck]", card).addEventListener("click", check);
+          inp.addEventListener("keydown", (e) => e.key === "Enter" && check());
+          inp.addEventListener("input", () => inp.classList.remove("bad"));
+          hBtn.addEventListener("click", () => {
+            const on = hBtn.classList.contains("active");
+            hBtn.classList.toggle("active", !on);
+            rBtn.classList.remove("active");
+            if (on) {
+              fb.className = "feedback";
+              fb.textContent = "";
+            } else {
+              fb.className = "feedback hint";
+              fb.textContent = `Hint: ${hBtn.dataset.mhint}`;
+            }
+          });
+          rBtn.addEventListener("click", () => {
+            const on = rBtn.classList.contains("active");
+            rBtn.classList.toggle("active", !on);
+            hBtn.classList.remove("active");
+            if (on) {
+              fb.className = "feedback";
+              fb.textContent = "";
+            } else {
+              fb.className = "feedback ok";
+              fb.textContent = `Answer: ${rBtn.dataset.mreveal}`;
+            }
+          });
+        }
+      });
+    };
+
+    const startDrill = (items) => {
+      Object.assign(state.quiz, { questions: items.map((m) => ({ ...m })), index: 0, answers: {}, finished: false, active: true, graded: null });
+      go("/quiz");
+    };
+
+    if (hasShell) {
+      const seg = $("#mSeg", main);
+      if (seg.dataset.mode !== ui.mode) {
+        seg.dataset.mode = ui.mode;
+        $$("[data-mmode]", seg).forEach((b) => b.classList.toggle("active", b.dataset.mmode === ui.mode));
+        syncSegThumbs(seg.parentElement);
+        mBody.classList.remove("m-body-anim");
+        void mBody.offsetWidth;
+        mBody.classList.add("m-body-anim");
+      }
+      const h1 = $("section.page-head h1", main);
+      if (h1) h1.textContent = `${allList.length} to review`;
+      const drillBtn = $("#mDrill", main);
+      if (drillBtn) drillBtn.innerHTML = `${ic("zap", 16)} ${esc(drillLabel)}`;
+      const sel = $("#mUnitFilter", main);
+      if (sel) {
+        sel.innerHTML = `<option value="all"${ui.unitFilter === "all" ? " selected" : ""}>All units (${allList.length})</option>
+          ${groups.map((g) => `<option value="${esc(g.id)}"${ui.unitFilter === g.id ? " selected" : ""}>${esc(g.label)} (${g.items.length})</option>`).join("")}`;
+      }
+      mBody.innerHTML = bodyHtml;
+      bindMistakeBody();
       return;
     }
 
     main.innerHTML = `
-      <div class="unit-hero" style="padding-bottom:18px;">
-        <div class="unit-hero-top">
-          <div>
-            <span class="type-badge review">Mistake Notebook</span>
-            <h1>Weak Spots to Review (${mistakes.length})</h1>
-            <div class="unit-hero-meta">Answer any item correctly below to clear it from your list, or drill them all in Quiz Mode.</div>
-          </div>
-          <div style="display:flex; gap:8px; flex-wrap:wrap;">
-            <button class="btn btn-primary btn-sm" id="btnDrillMistakes">Practice All in Quiz Mode &rarr;</button>
-            <button class="btn btn-secondary btn-sm" id="btnClearAllMistakes">Clear All</button>
-          </div>
+      <section class="page-head page-head-row">
+        <div>
+          <div class="eyebrow">Mistakes</div>
+          <h1>${allList.length} to review</h1>
+          <p class="lead">Fix one at a time, browse by unit, or drill them as a quiz.</p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+          <button class="btn btn-primary" id="mDrill">${ic("zap", 16)} ${esc(drillLabel)}</button>
+          <button class="btn btn-ghost" id="mClear">${ic("trash", 16)} Clear all</button>
+          <a class="btn btn-secondary" href="#/">${ic("arrowL", 16)} Back</a>
+        </div>
+      </section>
+      <div class="m-toolbar">
+        <div class="segmented" id="mSeg" data-mode="${ui.mode}" role="tablist" aria-label="Mistakes view mode">
+          <button class="${ui.mode === "unit" ? "active" : ""}" data-mmode="unit">${ic("layers", 14)} By unit</button>
+          <button class="${ui.mode === "focus" ? "active" : ""}" data-mmode="focus">${ic("square", 14)} Focus</button>
+        </div>
+        <div class="m-filter-wrap">
+          <select class="select" id="mUnitFilter" aria-label="Filter by unit">
+            <option value="all"${ui.unitFilter === "all" ? " selected" : ""}>All units (${allList.length})</option>
+            ${groups.map((g) => `<option value="${esc(g.id)}"${ui.unitFilter === g.id ? " selected" : ""}>${esc(g.label)} (${g.items.length})</option>`).join("")}
+          </select>
         </div>
       </div>
-      <div id="mistakesListHost">
-        ${mistakes
-          .map((m) => {
-            const expected = m.kind === "choice" ? m.answer : (m.answers && m.answers[0]) || "";
-            return `
-              <div class="mistake-card" data-mistake-id="${escapeHtml(m.id)}">
-                <div class="mistake-meta">
-                  <span><strong>${escapeHtml(m.unitLabel || "")}</strong> · ${escapeHtml(m.instruction || "")}</span>
-                  <div style="display:flex; gap:8px;">
-                    ${m.unitId ? `<button type="button" class="btn-ghost-sm" data-open-mistake-unit="${escapeHtml(m.unitId)}">Go to Unit</button>` : ""}
-                    <button type="button" class="btn-ghost-sm" data-dismiss-mistake="${escapeHtml(m.id)}">Dismiss</button>
-                  </div>
-                </div>
-                <div style="font-size:15px; font-weight:600;">
-                  ${formatInlineMarkdown(m.prompt).replace(/___/g, '<strong style="color:var(--primary)">_____</strong>')}
-                  ${m.hint ? `<span class="hint-tag">${escapeHtml(m.hint)}</span>` : ""}
-                </div>
-                ${
-                  m.kind === "choice"
-                    ? `<div class="choice-options">
-                        ${(m.options || [])
-                          .map((opt) => `<button type="button" class="choice-btn" data-m-choice="${escapeHtml(opt)}">${escapeHtml(opt)}</button>`)
-                          .join("")}
-                      </div>`
-                    : `<div class="mistake-practice-row">
-                        <input type="text" class="rewrite-input" data-m-input placeholder="Try again..." autocomplete="off" />
-                        <button type="button" class="btn btn-primary btn-sm" data-m-check>Check</button>
-                        <button type="button" class="btn btn-secondary btn-sm" data-m-hint="${escapeHtml(makeHintPattern(expected))}">Hint</button>
-                        <button type="button" class="btn btn-secondary btn-sm" data-m-reveal="${escapeHtml(expected)}">Show Answer</button>
-                      </div>`
-                }
-                <div class="fc-type-feedback" data-m-fb style="min-height:0; font-size:13px;"></div>
-              </div>`;
-          })
-          .join("")}
-      </div>
-    `;
+      <div id="mBody">${bodyHtml}</div>`;
 
-    document.getElementById("btnDrillMistakes").addEventListener("click", () => {
-      const q = appState.quiz;
-      q.questions = mistakes.map((m) => ({ ...m }));
-      q.index = 0;
-      q.answers = {};
-      q.finished = false;
-      q.active = true;
-      appState.currentView = "quiz";
-      updateTopNavActive();
-      renderQuizView();
+    mBody = $("#mBody", main);
+    $("#mDrill").addEventListener("click", () => {
+      const curList = ui.unitFilter === "all" ? Object.values(state.progress.mistakes || {}).sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0)) : (Object.values(state.progress.mistakes || {}).filter((m) => (m.unitId || "other") === ui.unitFilter));
+      startDrill(curList);
+    });
+    $("#mClear").addEventListener("click", () => {
+      if (!confirm("Clear every item from your Mistakes list?")) return;
+      state.progress.mistakes = {};
+      ui.openUnits.clear();
+      ui.index = 0;
+      ui.unitFilter = "all";
+      save();
+      renderMistakes();
+      toast("Mistakes cleared");
     });
 
-    document.getElementById("btnClearAllMistakes").addEventListener("click", () => {
-      if (confirm("Clear all items from your Mistake Notebook?")) {
-        appState.progress.mistakes = {};
-        saveProgress();
-        renderMistakesView();
-        showToast("Mistake Notebook cleared.");
-      }
+    $$("[data-mmode]", main).forEach((b) =>
+      b.addEventListener("click", () => {
+        if (ui.mode === b.dataset.mmode) return;
+        ui.mode = b.dataset.mmode;
+        renderMistakes();
+      })
+    );
+    $("#mUnitFilter").addEventListener("change", (e) => {
+      ui.unitFilter = e.target.value;
+      ui.index = 0;
+      renderMistakes();
     });
 
-    main.querySelectorAll("[data-open-mistake-unit]").forEach((btn) => {
-      btn.addEventListener("click", () => navigateToUnit(btn.dataset.openMistakeUnit, "exercises"));
-    });
-
-    main.querySelectorAll("[data-dismiss-mistake]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        clearMistake(btn.dataset.dismissMistake);
-        saveProgress();
-        renderMistakesView();
-      });
-    });
-
-    main.querySelectorAll(".mistake-card").forEach((card) => {
-      const id = card.dataset.mistakeId;
-      const m = appState.progress.mistakes[id];
-      if (!m) return;
-      const fb = card.querySelector("[data-m-fb]");
-
-      card.querySelectorAll("[data-m-choice]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          if (normalizeAnswer(btn.dataset.mChoice) === normalizeAnswer(m.answer)) {
-            clearMistake(id);
-            saveProgress();
-            showToast("Fixed! Removed from Mistakes ✓");
-            renderMistakesView();
-          } else {
-            btn.classList.add("wrong");
-            fb.className = "fc-type-feedback err";
-            fb.textContent = "Not quite — try another option!";
-          }
-        });
-      });
-
-      const inp = card.querySelector("[data-m-input]");
-      const checkBtn = card.querySelector("[data-m-check]");
-      if (inp && checkBtn) {
-        const doCheck = () => {
-          if (checkMatches(inp.value, m.answers || [])) {
-            clearMistake(id);
-            saveProgress();
-            showToast("Fixed! Removed from Mistakes ✓");
-            renderMistakesView();
-          } else {
-            inp.classList.add("wrong");
-            fb.className = "fc-type-feedback err";
-            fb.textContent = "Not quite — try again or click Hint!";
-          }
-        };
-        checkBtn.addEventListener("click", doCheck);
-        inp.addEventListener("keydown", (e) => {
-          if (e.key === "Enter") doCheck();
-        });
-      }
-
-      const hintBtn = card.querySelector("[data-m-hint]");
-      if (hintBtn) {
-        hintBtn.addEventListener("click", () => {
-          fb.className = "fc-type-feedback";
-          fb.style.color = "var(--warning)";
-          fb.textContent = `Hint: ${hintBtn.dataset.mHint}`;
-        });
-      }
-
-      const revBtn = card.querySelector("[data-m-reveal]");
-      if (revBtn) {
-        revBtn.addEventListener("click", () => {
-          fb.className = "fc-type-feedback ok";
-          fb.style.color = "";
-          fb.textContent = `Answer: ${revBtn.dataset.mReveal}`;
-        });
-      }
-    });
+    syncSegThumbs(main);
+    bindMistakeBody();
   }
 
-  /* ---- Quiz Lab ---- */
-  function matchesDrillFilter(unit, ex, drill) {
-    if (drill === "all") return true;
+  /* ---------------------------------------------------------------------- */
+  /* Quiz Lab                                                               */
+  /* ---------------------------------------------------------------------- */
+  function drillMatch(u, ex, d) {
+    if (d === "all") return true;
     const sec = (ex.section || "").toLowerCase();
-    const inst = (ex.instruction || "").toLowerCase();
-    if (drill === "phrasal") return sec.includes("phrasal") || inst.includes("phrasal");
-    if (drill === "word-formation") return sec.includes("word formation") || inst.includes("capitals");
-    if (drill === "patterns-preps") return sec.includes("pattern") || sec.includes("prepositional") || unit.id === "unit-8";
-    if (drill === "transformations") return ex.type === "rewrite" && (inst.includes("similar meaning") || inst.includes("between two and five"));
-    if (drill === "grammar-tenses") return unit.type === "grammar" && unit.id !== "unit-8";
+    const ins = (ex.instruction || "").toLowerCase();
+    if (d === "phrasal") return sec.includes("phrasal") || ins.includes("phrasal");
+    if (d === "word-formation") return sec.includes("word formation") || ins.includes("capitals");
+    if (d === "patterns-preps") return sec.includes("pattern") || sec.includes("prepositional") || u.id === "unit-8";
+    if (d === "transformations") return ex.type === "rewrite" && (ins.includes("similar meaning") || ins.includes("between two and five"));
+    if (d === "grammar-tenses") return u.type === "grammar" && u.id !== "unit-8";
     return true;
   }
-
-  function buildQuizPool(unitIds, drill = "all") {
+  function quizPool(ids, d) {
     const pool = [];
-    appState.units
-      .filter((u) => unitIds.includes(u.id))
-      .forEach((u) => {
-        (u.exercises || []).forEach((ex) => {
-          if (ex.imageRef || ex.openEnded) return;
-          if (!matchesDrillFilter(u, ex, drill)) return;
-          const unitLabel = u.type === "review" ? `Review ${u.number}` : `Unit ${u.number}`;
-          if (ex.type === "choice") {
-            (ex.items || []).forEach((item) => {
-              pool.push({
-                id: `${u.id}::${ex.letter}::${item.num}`,
-                unitId: u.id,
-                kind: "choice",
-                unitLabel: `${unitLabel} · Ex ${ex.letter}`,
-                instruction: ex.instruction,
-                prompt: item.prompt,
-                options: item.options,
-                answer: item.answer,
-              });
-            });
-          } else if (ex.type === "fill-blank") {
-            (ex.items || []).forEach((item) => {
-              if ((item.answers || []).length === 1) {
-                pool.push({
-                  id: `${u.id}::${ex.letter}::${item.num}`,
-                  unitId: u.id,
-                  kind: "input",
-                  unitLabel: `${unitLabel} · Ex ${ex.letter}`,
-                  instruction: ex.instruction,
-                  prompt: item.prompt,
-                  hint: item.hint || (ex.wordBank ? `Box: ${ex.wordBank.join(", ")}` : ""),
-                  answers: item.answers[0],
-                });
-              }
-            });
-          } else if (ex.type === "rewrite" && (ex.instruction || "").toLowerCase().includes("similar meaning")) {
-            (ex.items || []).forEach((item) => {
-              const prompt = item.prefix || item.suffix
-                ? `${item.prompt}\n→ ${item.prefix || ""} ___ ${item.suffix || ""}`.trim()
-                : item.prompt;
-              pool.push({
-                id: `${u.id}::${ex.letter}::${item.num}`,
-                unitId: u.id,
-                kind: "input",
-                unitLabel: `${unitLabel} · Ex ${ex.letter}`,
-                instruction: ex.instruction,
-                prompt,
-                hint: item.keyword ? `Keyword: ${item.keyword}` : "",
-                answers: item.answers || [],
-              });
-            });
-          }
-        });
+    UNITS.filter((u) => ids.includes(u.id)).forEach((u) => {
+      (u.exercises || []).forEach((ex) => {
+        if (ex.imageRef || ex.openEnded || !drillMatch(u, ex, d)) return;
+        const base = { unitId: u.id, unitLabel: `${unitLabel(u)} · Ex ${ex.letter}`, instruction: ex.instruction };
+        if (ex.type === "choice")
+          (ex.items || []).forEach((it) => !it.example && pool.push({ ...base, id: `${u.id}::${ex.letter}::${it.num}`, kind: "choice", prompt: it.prompt, options: it.options, answer: it.answer }));
+        else if (ex.type === "fill-blank")
+          (ex.items || []).forEach((it) => !it.example && (it.answers || []).length === 1 && pool.push({ ...base, id: `${u.id}::${ex.letter}::${it.num}`, kind: "input", prompt: it.prompt, hint: it.hint || (ex.wordBank ? `Box: ${ex.wordBank.join(", ")}` : ""), answers: it.answers[0] }));
+        else if (ex.type === "rewrite" && (ex.instruction || "").toLowerCase().includes("similar meaning"))
+          (ex.items || []).forEach((it) => !it.example && pool.push({ ...base, id: `${u.id}::${ex.letter}::${it.num}`, kind: "input", prompt: it.prefix || it.suffix ? `${it.prompt}\n→ ${it.prefix || ""} ___ ${it.suffix || ""}`.trim() : it.prompt, hint: it.keyword ? `Keyword: ${it.keyword}` : "", answers: it.answers || [] }));
       });
+    });
     return pool;
   }
 
-  function renderQuizView() {
-    const main = document.getElementById("mainContent");
-    const q = appState.quiz;
+  function renderQuiz() {
+    const main = $("#main");
+    const q = state.quiz;
 
     if (!q.active) {
-      const drills = [
-        { id: "all", label: "All Mixed" },
-        { id: "grammar-tenses", label: "Grammar & Tenses" },
-        { id: "phrasal", label: "Phrasal Verbs" },
-        { id: "word-formation", label: "Word Formation" },
-        { id: "patterns-preps", label: "Prepositions & Patterns" },
-        { id: "transformations", label: "Key Word Transformations" },
-      ];
-      const availableCount = buildQuizPool(q.selectedUnits, q.drill).length;
-
+      const available = quizPool(q.selected, q.drill).length;
       main.innerHTML = `
-        <div class="unit-hero" style="padding-bottom:18px;">
-          <span class="type-badge review">Quiz Lab</span>
-          <h1>Custom Mixed Practice &amp; Targeted Drills</h1>
-          <div class="unit-hero-meta">Focus on a specific B1 exam skill or mix everything across Units 1–12. Missed questions are saved to your Mistake Notebook automatically.</div>
-        </div>
-        <div class="quiz-setup-card">
-          <h3 style="margin:0 0 6px;">1. Choose Focus Drill</h3>
-          <div class="drill-presets">
-            ${drills.map((d) => `<button type="button" class="drill-chip ${q.drill === d.id ? "active" : ""}" data-drill="${d.id}">${escapeHtml(d.label)}</button>`).join("")}
+        <section class="page-head page-head-row">
+          <div>
+            <div class="eyebrow">Quiz Lab</div><h1>Build a practice session</h1>
+            <p class="lead">Target one exam skill or mix everything. Missed questions go straight to your Mistakes list.</p>
           </div>
-
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-            <h3 style="margin:0;">2. Select Units to Include</h3>
-            <div style="display:flex; gap:8px;">
-              <button class="btn btn-secondary btn-sm" id="quizSelectAll">Select All</button>
-              <button class="btn btn-secondary btn-sm" id="quizSelectNone">Clear</button>
+          <a class="btn btn-secondary" href="#/">${ic("arrowL", 16)} Back</a>
+        </section>
+        <div class="card quiz-setup">
+          <div><div class="step-head"><span class="step-num">1</span><h3>Focus</h3></div>
+            <div class="drills">${DRILLS.map((d) => `<button class="drill ${q.drill === d.id ? "active" : ""}" data-drill="${d.id}"><strong>${esc(d.label)}</strong><span>${esc(d.desc)}</span></button>`).join("")}</div></div>
+          <div><div class="step-head"><span class="step-num">2</span><h3>Units <span class="muted" style="font-weight:500">· ${q.selected.length} selected</span></h3>
+              <button class="btn btn-ghost btn-sm" id="qAll">Select all</button><button class="btn btn-ghost btn-sm" id="qNone">Clear</button></div>
+            <div class="quiz-mods">${MODULES.map((m) => {
+              const us = m.ids.map((id) => BY_ID[id]).filter(Boolean);
+              if (!us.length) return "";
+              return `<div class="quiz-mod"><span class="quiz-mod-label">${esc(typeof m.num === "number" ? `Module ${m.num}` : m.num)}</span><div class="chips">${us.map((u) => `<button class="chip ${q.selected.includes(u.id) ? "active" : ""}" data-qu="${u.id}" title="${esc(u.title)}">${unitCode(u)} <span class="n">${esc(u.title.length > 26 ? u.title.slice(0, 24) + "…" : u.title)}</span></button>`).join("")}</div></div>`;
+            }).join("")}</div></div>
+          <div class="quiz-start">
+            <div class="step-head" style="margin:0"><span class="step-num">3</span><h3>Number of Questions</h3></div>
+            <div class="segmented" id="qCountSeg">
+              ${[10, 15, 20, 30, 50, 100].map((n) => `<button data-qc="${n}" class="${q.count === n ? "active" : ""}">${n}</button>`).join("")}
             </div>
+            <span class="spacer"></span>
+            <span class="muted">${available} matching questions</span>
+            <button class="btn btn-primary btn-lg" id="qStart" ${available ? "" : "disabled"}>Start ${Math.min(q.count, available)} questions ${ic("arrowR", 16)}</button>
           </div>
-          <div class="quiz-unit-checks">
-            ${appState.units
-              .map(
-                (u) => `
-              <label class="unit-check-label">
-                <input type="checkbox" value="${u.id}" ${q.selectedUnits.includes(u.id) ? "checked" : ""} />
-                <span><strong>${u.type === "review" ? `R${u.number}` : `U${u.number}`}</strong> ${escapeHtml(u.title)}</span>
-              </label>`
-              )
-              .join("")}
-          </div>
-          <div style="display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
-            <label style="font-weight:600; font-size:14px;">3. Questions:
-              <select id="quizCountSel" class="match-select" style="margin-left:8px;">
-                ${[10, 15, 20, 30].map((n) => `<option value="${n}" ${q.count === n ? "selected" : ""}>${n} questions</option>`).join("")}
-              </select>
-            </label>
-            <button class="btn btn-primary" id="btnStartQuiz">Start Quiz (${Math.min(q.count, availableCount)} of ${availableCount} matching) &rarr;</button>
-          </div>
-        </div>
-      `;
-
-      main.querySelectorAll("[data-drill]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          q.drill = btn.dataset.drill;
-          renderQuizView();
-        });
-      });
-      main.querySelectorAll(".quiz-unit-checks input").forEach((cb) => {
-        cb.addEventListener("change", () => {
-          q.selectedUnits = Array.from(main.querySelectorAll(".quiz-unit-checks input:checked")).map((i) => i.value);
-          renderQuizView();
-        });
-      });
-      document.getElementById("quizSelectAll").addEventListener("click", () => {
-        q.selectedUnits = appState.units.map((u) => u.id);
-        renderQuizView();
-      });
-      document.getElementById("quizSelectNone").addEventListener("click", () => {
-        q.selectedUnits = [];
-        renderQuizView();
-      });
-      document.getElementById("quizCountSel").addEventListener("change", (e) => {
-        q.count = parseInt(e.target.value, 10);
-        renderQuizView();
-      });
-      document.getElementById("btnStartQuiz").addEventListener("click", () => {
-        const pool = buildQuizPool(q.selectedUnits, q.drill);
-        if (!pool.length) {
-          showToast("No questions match that drill + unit selection. Try selecting more units!");
-          return;
-        }
-        // Shuffle pool
-        for (let i = pool.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [pool[i], pool[j]] = [pool[j], pool[i]];
-        }
-        q.questions = pool.slice(0, Math.min(q.count, pool.length));
-        q.index = 0;
-        q.answers = {};
-        q.finished = false;
-        q.active = true;
-        renderQuizView();
+        </div>`;
+      syncSegThumbs(main);
+      $$("[data-drill]", main).forEach((b) => b.addEventListener("click", () => ((q.drill = b.dataset.drill), renderQuiz())));
+      $$("[data-qu]", main).forEach((b) =>
+        b.addEventListener("click", () => {
+          const id = b.dataset.qu;
+          q.selected = q.selected.includes(id) ? q.selected.filter((x) => x !== id) : [...q.selected, id];
+          renderQuiz();
+        })
+      );
+      $$("[data-qc]", main).forEach((b) =>
+        b.addEventListener("click", () => {
+          q.count = +b.dataset.qc;
+          const seg = $("#qCountSeg", main);
+          $$("[data-qc]", seg).forEach((x) => x.classList.toggle("active", x === b));
+          syncSegThumbs(seg.parentElement);
+          const btn = $("#qStart", main);
+          if (btn) btn.innerHTML = `Start ${Math.min(q.count, available)} questions ${ic("arrowR", 16)}`;
+        })
+      );
+      $("#qAll").addEventListener("click", () => ((q.selected = UNITS.map((u) => u.id)), renderQuiz()));
+      $("#qNone").addEventListener("click", () => ((q.selected = []), renderQuiz()));
+      $("#qStart").addEventListener("click", () => {
+        const pool = shuffle(quizPool(q.selected, q.drill));
+        if (!pool.length) return toast("No questions match — try selecting more units.");
+        Object.assign(q, { questions: pool.slice(0, q.count), index: 0, answers: {}, finished: false, active: true, graded: null });
+        renderQuiz();
       });
       return;
     }
 
     if (q.finished) {
-      let score = 0;
-      let newlySavedMistakes = 0;
-      const rows = q.questions.map((item, idx) => {
-        const userAns = q.answers[idx] || "";
-        const ok =
-          item.kind === "choice"
-            ? normalizeAnswer(userAns) === normalizeAnswer(item.answer)
-            : checkMatches(userAns, item.answers);
-        if (ok) {
-          score++;
-          if (item.id) clearMistake(item.id);
-        } else if (item.id) {
-          newlySavedMistakes++;
-          recordMistake(item.id, { ...item, lastWrong: userAns });
-        }
-        const expected = item.kind === "choice" ? item.answer : item.answers[0];
-        return `
-          <div class="question-row ${ok ? "is-correct" : "is-wrong"}">
-            <span class="q-num">${idx + 1}.</span>
-            <div class="q-body">
-              <div style="font-size:12px; color:var(--text-muted);">${escapeHtml(item.unitLabel)}</div>
-              <div>${formatInlineMarkdown(item.prompt)}</div>
-              <div style="font-size:13px; margin-top:4px;">
-                Your answer: <strong>${escapeHtml(userAns || "(blank)")}</strong>
-                ${!ok ? `<span class="answer-reveal">&rarr; ${escapeHtml(expected)}</span>` : ""}
+      if (!q.graded) {
+        let score = 0, saved = 0;
+        const rows = q.questions.map((it, i) => {
+          const ua = q.answers[i] || "";
+          const ok = it.kind === "choice" ? normalize(ua) === normalize(it.answer) : matches(ua, it.answers);
+          if (ok) (score++, it.id && clearMistake(it.id));
+          else if (it.id) (saved++, recordMistake(it.id, { ...it, lastWrong: ua }));
+          return { it, ua, ok };
+        });
+        save();
+        q.graded = { score, saved, rows };
+      }
+      const { score, saved, rows } = q.graded;
+      const p = pct(score, q.questions.length);
+      main.innerHTML = `
+        <div class="quiz-live">
+          <section class="card result-hero">
+            <div class="result-ring" style="--p:${p}"><div>${p}%</div></div>
+            <div style="flex:1;min-width:220px">
+              <div class="eyebrow">Session complete</div>
+              <h1>${score} of ${q.questions.length} correct</h1>
+              <p>${saved ? `${saved} missed question${saved > 1 ? "s" : ""} added to Mistakes.` : "Clean sweep — no mistakes!"}</p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <button class="btn btn-primary" id="qNew">${ic("rotate", 16)} New quiz</button>
+                ${saved ? `<a class="btn btn-secondary" href="#/mistakes">${ic("target", 16)} Review mistakes</a>` : ""}
+                <a class="btn btn-ghost" href="#/">Back to dashboard</a>
               </div>
             </div>
-          </div>`;
-      });
-      saveProgress();
-
-      const pct = Math.round((score / Math.max(1, q.questions.length)) * 100);
-      main.innerHTML = `
-        <div class="quiz-card">
-          <span class="type-badge ${pct >= 70 ? "vocabulary" : "review"}">Quiz Complete</span>
-          <h1 style="margin:10px 0 4px;">You scored ${score} / ${q.questions.length} (${pct}%)</h1>
-          <p style="color:var(--text-muted); margin-top:0;">${newlySavedMistakes ? `${newlySavedMistakes} missed question(s) added to your Mistake Notebook.` : "Clean sweep — zero mistakes!"}</p>
-          <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px;">
-            <button class="btn btn-primary" id="quizNewBtn">New Quiz</button>
-            ${newlySavedMistakes ? `<button class="btn btn-accent" id="quizReviewMistakesBtn">Review Mistakes</button>` : ""}
-            <button class="btn btn-secondary" id="quizHomeBtn">Back to Units</button>
-          </div>
-          <div class="question-list">${rows.join("")}</div>
+          </section>
+          <div class="card result-list qs">${rows.map(({ it, ua, ok }, i) => `
+            <div class="q ${ok ? "is-ok" : "is-bad"}"><span class="q-num">${i + 1}</span><div class="q-body">
+              <div class="small-muted">${esc(it.unitLabel)}</div>
+              <div style="white-space:pre-line">${blanks(md(it.prompt))}</div>
+              <div class="small-muted" style="margin-top:4px">Your answer: <strong style="color:var(--text)">${esc(ua || "(blank)")}</strong>${ok ? "" : `<span class="reveal">→ ${esc(it.kind === "choice" ? it.answer : it.answers[0])}</span>`}</div>
+            </div></div>`).join("")}</div>
         </div>`;
-
-      document.getElementById("quizNewBtn").addEventListener("click", () => {
-        q.active = false;
-        renderQuizView();
-      });
-      const revMisBtn = document.getElementById("quizReviewMistakesBtn");
-      if (revMisBtn) {
-        revMisBtn.addEventListener("click", () => {
-          q.active = false;
-          navigateToMistakes();
-        });
-      }
-      document.getElementById("quizHomeBtn").addEventListener("click", navigateToHome);
+      $("#qNew").addEventListener("click", () => ((q.active = false), renderQuiz()));
       return;
     }
 
-    // Active question screen
-    const item = q.questions[q.index];
-    const currentAns = q.answers[q.index] || "";
-    const pct = Math.round(((q.index + 1) / q.questions.length) * 100);
-
+    const it = q.questions[q.index];
+    const cur = q.answers[q.index] || "";
+    const last = q.index === q.questions.length - 1;
     main.innerHTML = `
-      <div class="quiz-live-header">
-        <div><strong>Question ${q.index + 1} of ${q.questions.length}</strong> · <span style="color:var(--text-muted);">${escapeHtml(item.unitLabel)}</span></div>
-        <button class="btn btn-secondary btn-sm" id="quizQuitBtn">Exit Quiz</button>
-      </div>
-      <div class="progress-bar-track" style="margin-bottom:18px;">
-        <div class="progress-bar-fill" style="width:${pct}%"></div>
-      </div>
-      <div class="quiz-card">
-        <div style="font-size:13px; color:var(--text-muted); margin-bottom:8px;">${escapeHtml(item.instruction)}</div>
-        <div style="font-size:19px; font-weight:600; margin-bottom:14px; line-height:1.5; white-space:pre-line;">
-          ${formatInlineMarkdown(item.prompt).replace(/___/g, '<strong style="color:var(--primary)">_____</strong>')}
+      <div class="quiz-live">
+        <div class="quiz-live-head">
+          <span><strong>Question ${q.index + 1}</strong> <span class="muted">of ${q.questions.length} · ${esc(it.unitLabel)}</span></span>
+          <button class="btn btn-ghost btn-sm" id="qQuit">${ic("x", 15)} Exit</button>
         </div>
-        ${item.hint ? `<div style="margin-bottom:14px;"><span class="hint-tag">${escapeHtml(item.hint)}</span></div>` : ""}
-        ${
-          item.kind === "choice"
-            ? `<div class="choice-options" style="gap:10px;">
-                ${item.options
-                  .map(
-                    (opt, idx) =>
-                      `<button type="button" class="choice-btn ${currentAns === opt ? "selected" : ""}" data-q-opt="${escapeHtml(opt)}"><span style="opacity:0.55; margin-right:5px;">${idx + 1}.</span>${escapeHtml(opt)}</button>`
-                  )
-                  .join("")}
-              </div>`
-            : `<input type="text" id="quizTextInput" class="rewrite-input" value="${escapeHtml(currentAns)}" placeholder="Type your answer and press Enter..." autocomplete="off" />`
-        }
-        <div style="display:flex; justify-content:space-between; margin-top:22px;">
-          <button class="btn btn-secondary" id="quizPrevQ" ${q.index === 0 ? "disabled" : ""}>&larr; Previous</button>
-          <button class="btn btn-primary" id="quizNextQ">${q.index === q.questions.length - 1 ? "Finish &amp; Grade" : "Next &rarr;"}</button>
+        <div class="bar"><i style="width:${pct(q.index + 1, q.questions.length)}%"></i></div>
+        <div class="card quiz-card">
+          <div class="quiz-instr">${esc(it.instruction)}</div>
+          <div class="quiz-prompt">${blanks(md(it.prompt))}</div>
+          ${it.hint ? `<div style="margin:-6px 0 16px"><span class="tag-hint" style="margin:0">${esc(it.hint)}</span></div>` : ""}
+          ${it.kind === "choice"
+            ? `<div class="quiz-opts">${(it.options || []).map((o, i) => `<button class="opt ${cur === o ? "selected" : ""}" data-qopt="${esc(o)}"><span class="k">${i + 1}</span>${esc(o)}</button>`).join("")}</div>`
+            : `<input id="qInput" class="field" value="${esc(cur)}" placeholder="Type your answer and press Enter…" autocomplete="off" />`}
+          <div class="quiz-nav">
+            <button class="btn btn-secondary" id="qPrev" ${q.index === 0 ? "disabled" : ""}>${ic("arrowL", 16)} Previous</button>
+            <button class="btn btn-primary" id="qNext">${last ? "Finish & grade" : "Next"} ${ic(last ? "check" : "arrowR", 16)}</button>
+          </div>
+          ${it.kind === "choice" ? `<div class="kbd-hints" style="margin-top:16px"><span><kbd>1</kbd>–<kbd>4</kbd> choose</span><span><kbd>Enter</kbd> next</span></div>` : ""}
         </div>
-        ${
-          item.kind === "choice"
-            ? `<div class="kbd-hint-bar"><span><kbd>1</kbd>–<kbd>4</kbd> Select option</span><span><kbd>Enter</kbd> Next</span></div>`
-            : ""
-        }
-      </div>
-    `;
-
-    document.getElementById("quizQuitBtn").addEventListener("click", () => {
-      q.active = false;
-      renderQuizView();
+      </div>`;
+    $("#qQuit").addEventListener("click", () => ((q.active = false), renderQuiz()));
+    $("#qPrev").addEventListener("click", () => q.index > 0 && (q.index--, renderQuiz()));
+    $("#qNext").addEventListener("click", () => {
+      if (last) q.finished = true;
+      else q.index++;
+      renderQuiz();
     });
-    document.getElementById("quizPrevQ").addEventListener("click", () => {
-      if (q.index > 0) {
-        q.index--;
-        renderQuizView();
-      }
-    });
-    document.getElementById("quizNextQ").addEventListener("click", () => {
-      if (q.index < q.questions.length - 1) {
-        q.index++;
-        renderQuizView();
-      } else {
-        q.finished = true;
-        renderQuizView();
-      }
-    });
-
-    if (item.kind === "choice") {
-      main.querySelectorAll("[data-q-opt]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          q.answers[q.index] = btn.dataset.qOpt;
-          main.querySelectorAll("[data-q-opt]").forEach((b) => b.classList.toggle("selected", b === btn));
-        });
-      });
-    } else {
-      const inp = document.getElementById("quizTextInput");
+    $$("[data-qopt]", main).forEach((b) =>
+      b.addEventListener("click", () => {
+        q.answers[q.index] = b.dataset.qopt;
+        $$("[data-qopt]", main).forEach((x) => x.classList.toggle("selected", x === b));
+      })
+    );
+    const inp = $("#qInput");
+    if (inp) {
       inp.focus();
-      inp.addEventListener("input", () => {
-        q.answers[q.index] = inp.value;
-      });
-      inp.addEventListener("keydown", (e) => {
-        if (e.key === "Enter") document.getElementById("quizNextQ").click();
-      });
+      inp.addEventListener("input", () => (q.answers[q.index] = inp.value));
+      inp.addEventListener("keydown", (e) => e.key === "Enter" && $("#qNext").click());
     }
   }
 
-  /* ---- Global Search ---- */
-  function renderSearchResults(query) {
-    const main = document.getElementById("mainContent");
+  /* ---------------------------------------------------------------------- */
+  /* Command palette (global search)                                        */
+  /* ---------------------------------------------------------------------- */
+  let paletteItems = [];
+  let paletteSel = 0;
+  function openPalette(prefill = "") {
+    $("#palette").hidden = false;
+    const inp = $("#paletteInput");
+    inp.value = prefill;
+    runPalette(prefill);
+    setTimeout(() => inp.focus(), 20);
+  }
+  const closePalette = () => ($("#palette").hidden = true);
+  const hl = (text, q) => {
+    const s = esc(text);
+    if (!q) return s;
+    const i = s.toLowerCase().indexOf(esc(q).toLowerCase());
+    return i < 0 ? s : `${s.slice(0, i)}<mark>${s.slice(i, i + esc(q).length)}</mark>${s.slice(i + esc(q).length)}`;
+  };
+  function runPalette(query) {
     const q = query.trim().toLowerCase();
-    if (!q) return navigateToHome();
-
-    appState.currentView = "search";
-    updateTopNavActive();
-    const hits = [];
-
-    appState.units.forEach((u) => {
-      if (u.title.toLowerCase().includes(q)) {
-        hits.push({ unitId: u.id, tab: u.type === "review" ? "exercises" : "lesson", badge: u.type, title: `Unit ${u.number}: ${u.title}`, detail: `Book pages ${u.bookPages}` });
-      }
-      (u.lessons || []).forEach((l) => {
-        if (l.heading.toLowerCase().includes(q) || (l.wordList || []).some((w) => w.toLowerCase().includes(q))) {
-          hits.push({ unitId: u.id, tab: "lesson", badge: "grammar", title: l.heading, detail: `Unit ${u.number} · ${u.title}` });
-        }
+    const items = [];
+    if (!q) {
+      const last = BY_ID[state.prefs.lastUnit];
+      if (last) items.push({ group: "Jump back in", icon: "clock", title: `${unitLabel(last)} · ${last.title}`, detail: "Last opened", run: () => go(`/unit/${last.id}`) });
+      items.push(
+        { group: "Go to", icon: "layers", title: "Dashboard", detail: "All modules and units", run: () => go("/") },
+        { group: "Go to", icon: "zap", title: "Quiz Lab", detail: "Build a practice session", run: () => go("/quiz") },
+        { group: "Go to", icon: "book", title: "Vocabulary & flashcards", detail: "All vocabulary units", run: () => go("/vocab") },
+        { group: "Go to", icon: "target", title: "Mistakes", detail: `${mistakeCount()} to review`, run: () => go("/mistakes") },
+        { group: "Go to", icon: "table", title: "Irregular verbs", detail: "Reference table, p.182", run: () => openVerbs() },
+        { group: "Actions", icon: "moon", title: "Toggle dark mode", detail: "Switch light / dark", run: () => toggleTheme() },
+        { group: "Actions", icon: "settings", title: "Settings & progress", detail: "Font, text size, export / import", run: () => openSettings() }
+      );
+    } else {
+      UNITS.forEach((u) => {
+        if (u.title.toLowerCase().includes(q) || unitLabel(u).toLowerCase().includes(q))
+          items.push({ group: "Units", icon: u.type === "grammar" ? "grammar" : u.type === "vocabulary" ? "book" : "pen", title: u.title, detail: `${unitLabel(u)} · p. ${u.bookPages}`, run: () => go(`/unit/${u.id}`) });
+        (u.lessons || []).forEach((l) => {
+          if (l.heading.toLowerCase().includes(q) || (l.wordList || []).some((w) => w.toLowerCase().includes(q)))
+            items.push({ group: "Grammar", icon: "grammar", title: l.heading, detail: `Unit ${u.number} · ${u.title}`, run: () => go(`/unit/${u.id}/lesson`) });
+        });
+        const v = u.vocabulary;
+        if (!v) return;
+        (v.topicVocabulary || []).forEach((w) => {
+          if (w.word.toLowerCase().includes(q) || (w.definition || "").toLowerCase().includes(q))
+            items.push({ group: "Vocabulary", icon: "book", title: `${w.word}${w.pos ? ` (${w.pos})` : ""}`, detail: `${w.definition || ""} — Unit ${u.number}`, run: () => go(`/unit/${u.id}/lesson`) });
+        });
+        (v.phrasalVerbs || []).forEach((p) => {
+          if (p.verb.toLowerCase().includes(q) || (p.meaning || "").toLowerCase().includes(q))
+            items.push({ group: "Phrasal verbs", icon: "book", title: p.verb, detail: `${p.meaning} — Unit ${u.number}`, run: () => go(`/unit/${u.id}/lesson`) });
+        });
+        (v.prepositionalPhrases || []).forEach((p) => {
+          if (p.phrase.toLowerCase().includes(q))
+            items.push({ group: "Phrases & patterns", icon: "book", title: p.phrase, detail: `Prepositional phrase — Unit ${u.number}`, run: () => go(`/unit/${u.id}/lesson`) });
+        });
+        (v.wordFormation || []).forEach((w) => {
+          if (w.root.toLowerCase().includes(q) || (w.forms || []).some((f) => f.toLowerCase().includes(q)))
+            items.push({ group: "Phrases & patterns", icon: "book", title: `${w.root} → ${(w.forms || []).join(", ")}`, detail: `Word formation — Unit ${u.number}`, run: () => go(`/unit/${u.id}/lesson`) });
+        });
+        (v.wordPatterns || []).forEach((w) => {
+          if (w.pattern.toLowerCase().includes(q))
+            items.push({ group: "Phrases & patterns", icon: "book", title: w.pattern, detail: `Word pattern (${w.category}) — Unit ${u.number}`, run: () => go(`/unit/${u.id}/lesson`) });
+        });
       });
-      if (u.vocabulary) {
-        (u.vocabulary.topicVocabulary || []).forEach((v) => {
-          if (v.word.toLowerCase().includes(q) || (v.definition || "").toLowerCase().includes(q)) {
-            hits.push({ unitId: u.id, tab: "lesson", badge: "vocabulary", title: `${v.word} (${v.pos})`, detail: `${v.definition} — Unit ${u.number}` });
-          }
-        });
-        (u.vocabulary.phrasalVerbs || []).forEach((p) => {
-          if (p.verb.toLowerCase().includes(q) || p.meaning.toLowerCase().includes(q)) {
-            hits.push({ unitId: u.id, tab: "lesson", badge: "vocabulary", title: p.verb, detail: `Phrasal verb: ${p.meaning} — Unit ${u.number}` });
-          }
-        });
-        (u.vocabulary.prepositionalPhrases || []).forEach((p) => {
-          if (p.phrase.toLowerCase().includes(q)) {
-            hits.push({ unitId: u.id, tab: "lesson", badge: "vocabulary", title: p.phrase, detail: `Prepositional phrase — Unit ${u.number}` });
-          }
-        });
-        (u.vocabulary.wordFormation || []).forEach((w) => {
-          if (w.root.toLowerCase().includes(q) || (w.forms || []).some((f) => f.toLowerCase().includes(q))) {
-            hits.push({ unitId: u.id, tab: "lesson", badge: "vocabulary", title: `${w.root} → ${(w.forms || []).join(", ")}`, detail: `Word formation — Unit ${u.number}` });
-          }
-        });
-        (u.vocabulary.wordPatterns || []).forEach((w) => {
-          if (w.pattern.toLowerCase().includes(q)) {
-            hits.push({ unitId: u.id, tab: "lesson", badge: "vocabulary", title: w.pattern, detail: `Word pattern (${w.category}) — Unit ${u.number}` });
-          }
-        });
-      }
-    });
-
-    main.innerHTML = `
-      <div class="unit-hero">
-        <span class="type-badge grammar">Search Results</span>
-        <h1>"${escapeHtml(query)}" (${hits.length} matches)</h1>
-      </div>
-      ${
-        hits.length
-          ? hits
-              .slice(0, 50)
-              .map(
-                (h) => `
-            <div class="search-result-card" data-hit-unit="${h.unitId}" data-hit-tab="${h.tab}">
-              <div>
-                <div style="font-weight:700; font-size:15px;">${escapeHtml(h.title)}</div>
-                <div style="font-size:13px; color:var(--text-muted);">${escapeHtml(h.detail)}</div>
-              </div>
-              <span class="type-badge ${h.badge}">${escapeHtml(h.badge)}</span>
-            </div>`
-              )
-              .join("")
-          : `<div class="exercise-card">No matching grammar rules or vocabulary entries found for "${escapeHtml(query)}".</div>`
-      }
-    `;
-
-    main.querySelectorAll("[data-hit-unit]").forEach((el) => {
-      el.addEventListener("click", () => {
-        document.getElementById("globalSearch").value = "";
-        navigateToUnit(el.dataset.hitUnit, el.dataset.hitTab);
-      });
-    });
+      IRREGULAR_VERBS.filter((r) => r.some((c) => c.toLowerCase().includes(q))).slice(0, 6).forEach(([a, b, c]) =>
+        items.push({ group: "Irregular verbs", icon: "table", title: `${a} — ${b} — ${c}`, detail: "Irregular verbs table", run: () => openVerbs(a) })
+      );
+    }
+    paletteItems = items.slice(0, 60);
+    paletteSel = 0;
+    const host = $("#paletteResults");
+    if (!paletteItems.length) {
+      host.innerHTML = `<div class="palette-empty">No results for “${esc(query)}”.</div>`;
+      return;
+    }
+    let lastGroup = "";
+    host.innerHTML = paletteItems.map((it, i) => {
+      const g = it.group !== lastGroup ? `<div class="palette-group">${esc(it.group)}</div>` : "";
+      lastGroup = it.group;
+      return `${g}<button class="p-item ${i === 0 ? "sel" : ""}" data-pi="${i}"><span class="p-ic">${ic(it.icon, 16)}</span><span class="p-main"><span class="p-title">${hl(it.title, q)}</span><span class="p-detail">${hl(it.detail, q)}</span></span></button>`;
+    }).join("");
+  }
+  function movePalette(d) {
+    if (!paletteItems.length) return;
+    paletteSel = (paletteSel + d + paletteItems.length) % paletteItems.length;
+    $$(".p-item").forEach((b) => b.classList.toggle("sel", +b.dataset.pi === paletteSel));
+    const el = $(`.p-item[data-pi="${paletteSel}"]`);
+    if (el) el.scrollIntoView({ block: "nearest" });
+  }
+  function runPaletteItem(i) {
+    const it = paletteItems[i];
+    if (!it) return;
+    closePalette();
+    it.run();
   }
 
-  /* ---- Bootstrap ---- */
+  /* ---------------------------------------------------------------------- */
+  /* Modals: page viewer, verbs, settings                                   */
+  /* ---------------------------------------------------------------------- */
+  function openPage(n, title) {
+    state.modalPage = Math.max(1, Math.min(TOTAL_PAGES, parseInt(String(n).replace(/\D/g, ""), 10) || 1));
+    state.modalTitle = title || "Book page";
+    updatePage();
+    $("#pageModal").hidden = false;
+  }
+  function updatePage() {
+    const p = state.modalPage;
+    $("#pageTitle").textContent = state.modalTitle;
+    $("#pageSub").textContent = `Page ${p} of ${TOTAL_PAGES} · scanned original`;
+    $("#pageImg").src = pageSrc(p);
+    $("#pagePrev").disabled = p <= 1;
+    $("#pageNext").disabled = p >= TOTAL_PAGES;
+  }
+  const stepPage = (d) => {
+    const n = state.modalPage + d;
+    if (n >= 1 && n <= TOTAL_PAGES) {
+      state.modalPage = n;
+      updatePage();
+    }
+  };
+
+  function openVerbs(q = "") {
+    $("#verbsModal").hidden = false;
+    const inp = $("#verbsInput");
+    inp.value = q;
+    renderVerbs(q);
+    setTimeout(() => inp.focus(), 20);
+  }
+  function renderVerbs(query) {
+    const q = (query || "").trim().toLowerCase();
+    const rows = q ? IRREGULAR_VERBS.filter((r) => r.some((c) => c.toLowerCase().includes(q))) : IRREGULAR_VERBS;
+    $("#verbsCount").textContent = `${rows.length} of ${IRREGULAR_VERBS.length}`;
+    $("#verbsHost").innerHTML = rows.length
+      ? `<table class="table"><thead><tr><th>Base form</th><th>Past simple</th><th>Past participle</th><th style="width:48px"></th></tr></thead><tbody>${rows.map(([a, b, c]) => `<tr><td>${hl(a, q)}</td><td>${hl(b, q)}</td><td>${hl(c, q)}</td><td>${speakBtn(`${a}, ${b.split("/")[0].trim()}, ${c.split("/")[0].trim()}`, `Pronounce ${a} – ${b} – ${c}`)}</td></tr>`).join("")}</tbody></table>`
+      : `<div class="palette-empty">No irregular verbs match “${esc(query)}”.</div>`;
+  }
+
+  function openSettings() {
+    applyAppearance();
+    updateLinkButton();
+    $("#settings").hidden = false;
+  }
+  function toggleTheme() {
+    const cur = document.documentElement.dataset.theme;
+    state.prefs.theme = cur === "dark" ? "light" : "dark";
+    savePrefs();
+    applyAppearance();
+  }
+  function updateLinkButton() {
+    const b = $("#btnLink");
+    b.classList.toggle("linked", !!state.fileHandle);
+    $("#btnLinkLabel").textContent = state.fileHandle ? "Linked ✓" : "Link file";
+    b.title = state.fileHandle ? `Auto-saving to ${state.fileHandle.name}` : "Link progress.json for direct auto-save";
+  }
+  async function linkFile() {
+    if (!("showOpenFilePicker" in window)) return toast("File linking needs Chrome or Edge — use Export / Import instead.");
+    try {
+      const [h] = await window.showOpenFilePicker({ types: [{ description: "Progress JSON", accept: { "application/json": [".json"] } }] });
+      const text = await (await h.getFile()).text();
+      if (text.trim()) state.progress = normProgress(JSON.parse(text));
+      state.fileHandle = h;
+      save();
+      updateLinkButton();
+      render();
+      toast(`Linked ${h.name} — progress auto-saves to disk`);
+    } catch (err) {
+      if (err && err.name !== "AbortError") toast("Could not link that file.");
+    }
+  }
+
+  const anyOverlayOpen = () => $$(".overlay").some((o) => !o.hidden);
+  function closeTopOverlay() {
+    const open = $$(".overlay").filter((o) => !o.hidden);
+    if (open.length) open[open.length - 1].hidden = true;
+  }
+
+  /* ---------------------------------------------------------------------- */
+  /* Boot                                                                   */
+  /* ---------------------------------------------------------------------- */
   function init() {
-    appState.units = (window.DESTINATION_B1_DATA && window.DESTINATION_B1_DATA.units) || [];
-    initTheme();
-    initModal();
+    // Static icons in markup
+    $$("[data-icon]").forEach((el) => (el.outerHTML = ic(el.dataset.icon)));
 
-    document.getElementById("brandHomeLink").addEventListener("click", (e) => {
-      e.preventDefault();
-      navigateToHome();
-    });
-    document.getElementById("btnNavHome").addEventListener("click", navigateToHome);
-    document.getElementById("btnNavQuiz").addEventListener("click", navigateToQuiz);
-    document.getElementById("btnNavVocab").addEventListener("click", navigateToVocabBank);
-    document.getElementById("btnNavMistakes").addEventListener("click", navigateToMistakes);
-    document.getElementById("btnOpenVerbs").addEventListener("click", openVerbsModal);
+    applyAppearance();
+    darkMQ.addEventListener && darkMQ.addEventListener("change", () => state.prefs.theme === "system" && applyAppearance());
 
-    // Collapsible Sidebar (Desktop Focus Mode + Mobile/Touch Drawer)
-    if (getPref("sidebarCollapsed", SIDEBAR_KEY, "0") === "1" && window.innerWidth > 960) {
-      document.body.classList.add("sidebar-collapsed");
-    }
-    document.getElementById("sidebarToggle").addEventListener("click", () => {
-      if (window.innerWidth <= 960 || document.body.classList.contains("touch-mode")) {
-        document.getElementById("sidebar").classList.toggle("open");
-        document.getElementById("sidebarBackdrop").classList.toggle("open");
-      } else {
-        const collapsed = document.body.classList.toggle("sidebar-collapsed");
-        setPref("sidebarCollapsed", SIDEBAR_KEY, collapsed ? "1" : "0");
+    // Navigation chrome
+    $("#menuBtn").addEventListener("click", () => {
+      if (isDrawerMode()) document.body.classList.toggle("drawer-open");
+      else {
+        state.prefs.collapsed = !state.prefs.collapsed;
+        savePrefs();
+        applyAppearance();
       }
     });
-    document.getElementById("sidebarBackdrop").addEventListener("click", closeMobileSidebar);
+    $("#scrim").addEventListener("click", closeDrawer);
+    $("#sbUnits").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-mod]");
+      if (!b) return;
+      const m = MODULES[+b.dataset.mod];
+      state.openModules.has(m) ? state.openModules.delete(m) : state.openModules.add(m);
+      b.parentElement.classList.toggle("open");
+      b.setAttribute("aria-expanded", b.parentElement.classList.contains("open"));
+    });
+    window.addEventListener("scroll", () => document.body.classList.toggle("scrolled", window.scrollY > 4), { passive: true });
 
-    // Phone / Tablet Touch Mode Toggle
-    const touchBtn = document.getElementById("touchModeToggle");
-    const applyTouchMode = (on) => {
-      document.body.classList.toggle("touch-mode", on);
-      if (touchBtn) touchBtn.classList.toggle("active", on);
-      if (on) {
-        closeMobileSidebar();
-        appState.splitMode = "none";
+    // Global delegated actions
+    document.addEventListener("click", (e) => {
+      const sp = e.target.closest("[data-speak]");
+      if (sp) {
+        e.stopPropagation();
+        return speak(sp.dataset.speak, sp);
       }
-    };
-    applyTouchMode(localStorage.getItem(TOUCH_KEY) === "1");
-    if (touchBtn) {
-      touchBtn.addEventListener("click", () => {
-        const next = !document.body.classList.contains("touch-mode");
-        localStorage.setItem(TOUCH_KEY, next ? "1" : "0");
-        applyTouchMode(next);
-        showToast(next ? "Phone / Tablet Touch Mode ON" : "Desktop Mode ON");
-      });
-    }
-
-    // Bottom Navigation Bar
-    document.querySelectorAll("[data-bnav]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        closeMobileSidebar();
-        const target = btn.dataset.bnav;
-        if (target === "home") navigateToHome();
-        else if (target === "quiz") navigateToQuiz();
-        else if (target === "vocab-bank") navigateToVocabBank();
-        else if (target === "mistakes") navigateToMistakes();
-        else if (target === "verbs") openVerbsModal();
-      });
+      const vb = e.target.closest("[data-open-verbs]");
+      if (vb) {
+        e.preventDefault();
+        closeDrawer();
+        return openVerbs();
+      }
+      if (e.target.closest("[data-close]")) return (e.target.closest(".overlay").hidden = true);
+      if (e.target.classList.contains("overlay")) e.target.hidden = true;
     });
 
-    // Direct progress.json file linking (File System Access API — 100% serverless)
-    const linkBtn = document.getElementById("btnLinkProgressFile");
-    if (linkBtn) linkBtn.addEventListener("click", linkProgressJsonFile);
-    updateLinkFileButton();
+    // Search
+    $("#sbSearch").addEventListener("click", () => (closeDrawer(), openPalette()));
+    $("#paletteInput").addEventListener("input", (e) => runPalette(e.target.value));
+    $("#paletteInput").addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown") (e.preventDefault(), movePalette(1));
+      else if (e.key === "ArrowUp") (e.preventDefault(), movePalette(-1));
+      else if (e.key === "Enter") (e.preventDefault(), runPaletteItem(paletteSel));
+    });
+    $("#paletteResults").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-pi]");
+      if (b) runPaletteItem(+b.dataset.pi);
+    });
+    $("#paletteResults").addEventListener("mousemove", (e) => {
+      const b = e.target.closest("[data-pi]");
+      if (b && +b.dataset.pi !== paletteSel) {
+        paletteSel = +b.dataset.pi;
+        $$(".p-item").forEach((x) => x.classList.toggle("sel", x === b));
+      }
+    });
 
-    // Export / Import Progress JSON
-    document.getElementById("btnExportProgress").addEventListener("click", () => {
-      const blob = new Blob([JSON.stringify(appState.progress, null, 2) + "\n"], { type: "application/json" });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement("a");
-      a.href = url;
-      a.download = "progress.json";
+    // Page modal / verbs
+    $("#pagePrev").addEventListener("click", () => stepPage(-1));
+    $("#pageNext").addEventListener("click", () => stepPage(1));
+    $("#verbsInput").addEventListener("input", (e) => renderVerbs(e.target.value));
+
+    // Settings
+    $("#topSettings").addEventListener("click", () => (closeDrawer(), openSettings()));
+    $("#themeBtn").addEventListener("click", toggleTheme);
+    $$("[data-theme-opt]").forEach((b) => b.addEventListener("click", () => ((state.prefs.theme = b.dataset.themeOpt), savePrefs(), applyAppearance())));
+    $$("[data-size-opt]").forEach((b) => b.addEventListener("click", () => ((state.prefs.size = b.dataset.sizeOpt), savePrefs(), applyAppearance())));
+    $("#fontSel").addEventListener("change", (e) => ((state.prefs.font = e.target.value), savePrefs(), applyAppearance()));
+    $("#touchSwitch").addEventListener("change", (e) => {
+      state.prefs.touch = e.target.checked;
+      if (state.prefs.touch) state.split = "none";
+      savePrefs();
+      applyAppearance();
+      toast(state.prefs.touch ? "Touch mode on" : "Touch mode off");
+    });
+    $("#shortcutsSwitch").addEventListener("change", (e) => {
+      state.prefs.shortcuts = e.target.checked;
+      savePrefs();
+      applyAppearance();
+      toast(state.prefs.shortcuts ? "Keyboard shortcuts shown" : "Keyboard shortcuts hidden");
+    });
+    $("#scanSwitch").addEventListener("change", (e) => {
+      state.prefs.showScan = e.target.checked;
+      savePrefs();
+      if (state.route.view === "unit") render();
+      toast(state.prefs.showScan ? "Scan + practice on" : "Scan + practice off");
+    });
+    $("#btnLink").addEventListener("click", linkFile);
+    $("#btnExport").addEventListener("click", () => {
+      const url = URL.createObjectURL(new Blob([JSON.stringify(state.progress, null, 2) + "\n"], { type: "application/json" }));
+      const a = Object.assign(document.createElement("a"), { href: url, download: "progress.json" });
       a.click();
       URL.revokeObjectURL(url);
-      showToast("progress.json downloaded!");
+      toast("progress.json downloaded");
     });
-
-    const importFileInput = document.getElementById("importProgressFile");
-    document.getElementById("btnImportProgress").addEventListener("click", () => importFileInput.click());
-    importFileInput.addEventListener("change", (e) => {
+    $("#btnImport").addEventListener("click", () => $("#importFile").click());
+    $("#importFile").addEventListener("change", (e) => {
       const file = e.target.files && e.target.files[0];
       if (!file) return;
-      const reader = new FileReader();
-      reader.onload = () => {
+      const r = new FileReader();
+      r.onload = () => {
         try {
-          const parsed = JSON.parse(String(reader.result || ""));
-          if (!parsed || typeof parsed !== "object") throw new Error("Invalid file");
-          appState.progress = normalizeSession(parsed);
-          saveProgress();
-          renderSidebar();
-          navigateToHome();
-          showToast("progress.json loaded!");
+          const parsed = JSON.parse(String(r.result || ""));
+          if (!parsed || typeof parsed !== "object") throw new Error();
+          state.progress = normProgress(parsed);
+          save();
+          render();
+          toast("Progress imported");
         } catch (_) {
-          showToast("Invalid progress.json file.");
+          toast("That isn't a valid progress.json file.");
         }
-        importFileInput.value = "";
+        e.target.value = "";
       };
-      reader.readAsText(file);
+      r.readAsText(file);
+    });
+    $("#btnReset").addEventListener("click", () => {
+      if (!confirm("Reset all saved answers, mistakes and flashcard progress?")) return;
+      state.progress = normProgress(null);
+      state.hints = {};
+      save();
+      render();
+      toast("Progress reset");
     });
 
-    document.getElementById("btnResetAllProgress").addEventListener("click", () => {
-      if (confirm("Reset all saved exercise answers, mistakes, and flashcard progress?")) {
-        appState.progress = normalizeSession(null);
-        appState.hintsShown = {};
-        localStorage.removeItem(STORAGE_KEY);
-        if (progressFileHandle) writeProgressToLinkedFile();
-        updateSidebarProgress();
-        updateMistakesBadge();
-        renderSidebar();
-        navigateToHome();
-        showToast("Progress reset.");
+    // Keyboard
+    document.addEventListener("keydown", (e) => {
+      const typing = ["INPUT", "TEXTAREA", "SELECT"].includes((document.activeElement || {}).tagName);
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        return $("#palette").hidden ? openPalette() : closePalette();
+      }
+      if (e.key === "Escape") {
+        if (anyOverlayOpen()) return closeTopOverlay();
+        if (document.body.classList.contains("drawer-open")) return closeDrawer();
+      }
+      if (!$("#pageModal").hidden) {
+        if (e.key === "ArrowLeft") stepPage(-1);
+        if (e.key === "ArrowRight") stepPage(1);
+        return;
+      }
+      if (anyOverlayOpen() || typing) return;
+      if (e.key === "/") {
+        e.preventDefault();
+        return openPalette();
+      }
+      const r = state.route;
+      const inFc = state.fc.mode === "flip" && state.fc.cards.length && (r.view === "vocab" || (r.view === "unit" && r.tab === "flashcards" && state.split === "none"));
+      if (inFc) {
+        if (e.code === "Space") (e.preventDefault(), $("#fcCard") && $("#fcCard").click());
+        else if (e.key === "ArrowRight") $("#fcNext") && $("#fcNext").click();
+        else if (e.key === "ArrowLeft") $("#fcPrev") && $("#fcPrev").click();
+        else if (e.key.toLowerCase() === "m") $("#fcMaster") && $("#fcMaster").click();
+        else if (e.key.toLowerCase() === "s") {
+          const c = state.fc.cards[state.fc.index];
+          if (c) speak(c.front);
+        }
+        return;
+      }
+      const q = state.quiz;
+      if (r.view === "quiz" && q.active && !q.finished) {
+        const n = parseInt(e.key, 10);
+        if (n >= 1 && n <= 9) {
+          const b = $$("[data-qopt]")[n - 1];
+          if (b) b.click();
+        } else if (e.key === "Enter") $("#qNext") && $("#qNext").click();
       }
     });
 
-    const searchInput = document.getElementById("globalSearch");
-    const mobileSearchBtn = document.getElementById("mobileSearchToggle");
-    const searchWrap = document.getElementById("topbarSearchWrap");
-    if (mobileSearchBtn && searchWrap) {
-      mobileSearchBtn.addEventListener("click", () => {
-        const opened = searchWrap.classList.toggle("mobile-open");
-        if (opened) setTimeout(() => searchInput.focus(), 30);
-      });
-    }
-    searchInput.addEventListener("input", (e) => {
-      const val = e.target.value;
-      if (val.trim().length >= 2) renderSearchResults(val);
-      else if (val.trim().length === 0 && appState.currentView === "search") navigateToHome();
-    });
-
-    updateMistakesBadge();
-    renderSidebar();
-    navigateToHome();
+    window.addEventListener("hashchange", render);
+    render();
   }
 
   document.addEventListener("DOMContentLoaded", init);
 })();
-
