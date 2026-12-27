@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#3b4cca" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Destination B1" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <title>Destination B1 — Interactive Grammar & Vocabulary Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:wght@400;500;600;700;800&family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header / Navigation -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="sidebarToggle" class="icon-btn" aria-label="Toggle Sidebar" title="Collapse / expand unit sidebar">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+        <a href="#home" class="brand" id="brandHomeLink">
+          <div class="brand-text">
+            <strong>Destination B1</strong>
+            <span>Grammar &amp; Vocabulary</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="topbar-center">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="globalSearch" placeholder="Search grammar, vocab, phrasal verbs, word patterns..." autocomplete="off" />
+          <kbd class="search-kbd">/</kbd>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button class="nav-pill" id="btnNavHome" data-view="home">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span>Units</span>
+        </button>
+        <button class="nav-pill" id="btnNavQuiz" data-view="quiz">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Quiz Lab</span>
+        </button>
+        <button class="nav-pill" id="btnNavVocab" data-view="vocab-bank">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Vocab Bank</span>
+        </button>
+        <button class="nav-pill" id="btnNavMistakes" data-view="mistakes" title="Review and fix questions you missed">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <span>Mistakes</span>
+          <span class="nav-badge" id="mistakesBadge" hidden>0</span>
+        </button>
+        <button class="nav-pill" id="btnOpenVerbs" title="Destination B1 Irregular Verbs Reference (p.182)">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+          <span>Irregular Verbs</span>
+        </button>
+        <select id="fontSelector" class="font-select" aria-label="Select font" title="Switch reading font">
+          <option value="source-serif">Source Serif 4</option>
+          <option value="lora">Lora</option>
+          <option value="merriweather">Merriweather</option>
+          <option value="literata">Literata</option>
+          <option value="google-sans">Google Sans</option>
+          <option value="inter">Inter</option>
+          <option value="jakarta">Plus Jakarta Sans</option>
+          <option value="system">System Default</option>
+        </select>
+        <button id="touchModeToggle" class="icon-btn" aria-label="Toggle Phone/Tablet Touch Mode" title="Phone / Tablet Touch Mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+        </button>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <!-- Sidebar Unit Navigator -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <div class="sidebar-progress-card">
+            <div class="progress-row">
+              <span class="progress-label">Overall Mastery</span>
+              <span class="progress-pct" id="sidebarMasteryPct">0%</span>
+            </div>
+            <div class="progress-bar-track">
+              <div class="progress-bar-fill" id="sidebarMasteryBar" style="width: 0%"></div>
+            </div>
+            <div class="progress-sub" id="sidebarMasterySub">0 / 0 exercises completed</div>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebarNav" aria-label="Book units"></nav>
+
+        <div class="sidebar-footer">
+          <div class="sidebar-footer-actions">
+            <button class="btn-ghost-sm" id="btnLinkProgressFile" title="Link progress.json at the app root for direct auto-save (no server)">Link File</button>
+            <button class="btn-ghost-sm" id="btnExportProgress" title="Download progress.json">Export</button>
+            <button class="btn-ghost-sm" id="btnImportProgress" title="Load progress.json">Import</button>
+            <input type="file" id="importProgressFile" accept=".json" hidden />
+          </div>
+          <button class="btn-ghost-sm btn-danger-ghost" id="btnResetAllProgress" title="Reset all saved answers and progress">
+            Reset
+          </button>
+        </div>
+      </aside>
+      <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+      <!-- Main Content Stage -->
+      <main class="main-content" id="mainContent">
+        <!-- Rendered dynamically by app.js -->
+      </main>
+    </div>
+
+    <!-- Bottom Navigation Bar (Phone / Tablet & Touch Mode) -->
+    <nav class="bottom-nav" id="bottomNav" aria-label="Mobile navigation">
+      <button class="bottom-nav-item" data-bnav="home">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        <span>Units</span>
+      </button>
+      <button class="bottom-nav-item" data-bnav="quiz">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        <span>Quiz</span>
+      </button>
+      <button class="bottom-nav-item" data-bnav="vocab-bank">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span>Vocab</span>
+      </button>
+      <button class="bottom-nav-item" data-bnav="mistakes">
+        <span class="bottom-nav-icon-wrap">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <span class="nav-badge bottom-badge" id="bottomMistakesBadge" hidden>0</span>
+        </span>
+        <span>Mistakes</span>
+      </button>
+      <button class="bottom-nav-item" data-bnav="verbs">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+        <span>Verbs</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Original PDF Page Lightbox Modal -->
+  <div class="modal-overlay" id="pageModal" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="modalTitle">Original Book Page</h3>
+          <span id="modalSubtitle" class="modal-sub"></span>
+        </div>
+        <div class="modal-controls">
+          <button class="icon-btn" id="modalPrevPage" title="Previous page">&larr;</button>
+          <button class="icon-btn" id="modalNextPage" title="Next page">&rarr;</button>
+          <button class="icon-btn" id="modalClose" title="Close">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <img id="modalImage" src="" alt="Scanned Destination B1 book page" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Irregular Verbs Reference Modal (Page 182 Companion) -->
+  <div class="modal-overlay" id="verbsModal" hidden>
+    <div class="modal-dialog verbs-dialog">
+      <div class="modal-header">
+        <div>
+          <h3>Irregular Verbs Reference (B1 Essential List)</h3>
+          <span class="modal-sub">Companion to Destination B1 p.182 · Click any speaker icon to hear UK pronunciation</span>
+        </div>
+        <div class="modal-controls">
+          <button class="icon-btn" id="verbsModalClose" title="Close">&times;</button>
+        </div>
+      </div>
+      <div class="verbs-search-bar">
+        <input type="search" id="verbsSearchInput" placeholder="Filter verbs (e.g. go, went, gone, buy, speak)..." autocomplete="off" />
+        <span id="verbsCountLabel" class="modal-sub"></span>
+      </div>
+      <div class="modal-body verbs-body" id="verbsTableHost"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Data & App Scripts -->
+  <script src="data/units-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
