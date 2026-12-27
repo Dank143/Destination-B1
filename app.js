@@ -345,8 +345,10 @@
   }
 
   function formatInlineMarkdown(text) {
-    // Convert **bold** safely after escaping
-    return escapeHtml(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    // Convert **bold** and *italic* safely after escaping
+    return escapeHtml(text)
+      .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+      .replace(/\*(.+?)\*/g, "<em>$1</em>");
   }
 
   function normalizeAnswer(str) {
@@ -1098,11 +1100,70 @@
                 </div>`
               : "";
 
+          const renderHintBlock = (h) => {
+            if (typeof h === "string") {
+              return `<p class="hint-line">${formatInlineMarkdown(h)}</p>`;
+            }
+            if (h.type === "chips") {
+              return `
+                <div class="hint-block">
+                  ${h.intro ? `<div class="hint-intro">${formatInlineMarkdown(h.intro)}</div>` : ""}
+                  ${(h.groups || [])
+                    .map(
+                      (g) => `
+                    <div class="hint-chip-group">
+                      ${g.label ? `<span class="hint-group-label">${escapeHtml(g.label)}</span>` : ""}
+                      <div class="hint-chips">
+                        ${(g.items || []).map((item) => `<span class="hint-pill">${escapeHtml(item)}</span>`).join("")}
+                      </div>
+                    </div>`
+                    )
+                    .join("")}
+                </div>`;
+            }
+            if (h.type === "note") {
+              return `
+                <div class="hint-note">
+                  <div>${formatInlineMarkdown(h.text || "")}</div>
+                  ${
+                    h.examples && h.examples.length
+                      ? `<ul class="hint-examples">${h.examples.map((ex) => `<li>${formatInlineMarkdown(ex)}</li>`).join("")}</ul>`
+                      : ""
+                  }
+                </div>`;
+            }
+            if (h.type === "pairs") {
+              return `
+                <div class="hint-block">
+                  ${h.intro ? `<div class="hint-intro">${formatInlineMarkdown(h.intro)}</div>` : ""}
+                  <div class="hint-pairs">
+                    ${(h.rows || [])
+                      .map(
+                        ([kw, ex]) => `
+                      <div class="hint-pair-row">
+                        <span class="hint-pill">${escapeHtml(kw)}</span>
+                        <span class="hint-pair-ex">${formatInlineMarkdown(ex)}</span>
+                      </div>`
+                      )
+                      .join("")}
+                  </div>
+                </div>`;
+            }
+            if (h.type === "steps") {
+              return `
+                <div class="hint-block">
+                  ${h.intro ? `<div class="hint-intro">${formatInlineMarkdown(h.intro)}</div>` : ""}
+                  <ol class="hint-steps">${(h.items || []).map((s) => `<li>${formatInlineMarkdown(s)}</li>`).join("")}</ol>
+                </div>`;
+            }
+            return "";
+          };
+
           const hintsHtml =
             lesson.helpfulHints && lesson.helpfulHints.length
               ? `<div class="callout hints">
                   <div class="callout-title">Helpful Hints</div>
-                  <ul>${lesson.helpfulHints.map((h) => `<li>${formatInlineMarkdown(h)}</li>`).join("")}</ul>
+                  <div class="hints-body">${lesson.helpfulHints.map(renderHintBlock).join("")}</div>
                 </div>`
               : "";
 

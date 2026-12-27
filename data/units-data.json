@@ -51,8 +51,40 @@
             }
           ],
           "helpfulHints": [
-            "The present simple is often used with the following words and phrases: adverbs (always, usually, often, sometimes, rarely, never); phrases (every Monday/week/etc, each Monday/week/etc, once/twice a week/month/etc, three times a week/month/etc).",
-            "Remember that these adverbs usually go before the verb, but after the verb be. (I often play football with my friends. / I am often late for my piano lessons.)"
+            {
+              "type": "chips",
+              "intro": "Often used with:",
+              "groups": [
+                {
+                  "label": "Adverbs",
+                  "items": [
+                    "always",
+                    "usually",
+                    "often",
+                    "sometimes",
+                    "rarely",
+                    "never"
+                  ]
+                },
+                {
+                  "label": "Phrases",
+                  "items": [
+                    "every Monday/week/etc",
+                    "each Monday/week/etc",
+                    "once/twice a week/month/etc",
+                    "three times a week/month/etc"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "note",
+              "text": "Adverbs usually go **before** the verb, but **after** the verb *be*:",
+              "examples": [
+                "I **often** play football with my friends.",
+                "I am **often** late for my piano lessons."
+              ]
+            }
           ],
           "watchOut": [
             "The verbs be and have have irregular present forms. See page 182."
@@ -89,7 +121,22 @@
             }
           ],
           "helpfulHints": [
-            "The present continuous is often used with the following words and phrases: now, right now, at the moment, today, this week/month/etc."
+            {
+              "type": "chips",
+              "intro": "Often used with:",
+              "groups": [
+                {
+                  "label": "",
+                  "items": [
+                    "now",
+                    "right now",
+                    "at the moment",
+                    "today",
+                    "this week/month/etc"
+                  ]
+                }
+              ]
+            }
           ],
           "watchOut": []
         },
@@ -690,7 +737,21 @@
             }
           ],
           "helpfulHints": [
-            "The past simple is often used with the following words and phrases: yesterday, last week/summer/year/etc, in January/2001/etc, an hour/a week/a year ago."
+            {
+              "type": "chips",
+              "intro": "Often used with:",
+              "groups": [
+                {
+                  "label": "",
+                  "items": [
+                    "yesterday",
+                    "last week/summer/year/etc",
+                    "in January/2001/etc",
+                    "an hour/a week/a year ago"
+                  ]
+                }
+              ]
+            }
           ],
           "watchOut": [
             "Some verbs have irregular past simple forms. See page 182."
@@ -727,7 +788,20 @@
             }
           ],
           "helpfulHints": [
-            "The past continuous is often used with the following words and phrases: at that moment, at one/two/etc o'clock, while."
+            {
+              "type": "chips",
+              "intro": "Often used with:",
+              "groups": [
+                {
+                  "label": "",
+                  "items": [
+                    "at that moment",
+                    "at one/two/etc o'clock",
+                    "while"
+                  ]
+                }
+              ]
+            }
           ],
           "watchOut": [
             "When one action in the past happens in the middle of another, we use the past simple and the past continuous together. (✓ The phone rang while I was watching a DVD.)",
@@ -2803,15 +2877,44 @@
             }
           ],
           "helpfulHints": [
-            "The present perfect simple is often used with the following words and phrases:",
-            "for: She's taught German here for over five years.",
-            "since: Mr Gray has taught French here since 2006.",
-            "just: We've just done this exercise.",
-            "already: We've already done this exercise.",
-            "yet: We haven't checked the answers yet.",
-            "ever: Have you ever had guitar lessons?",
-            "never: I've never understood why they give us so much homework!",
-            "it's the first time: It's the first time we've watched a video in class."
+            {
+              "type": "pairs",
+              "intro": "Often used with:",
+              "rows": [
+                [
+                  "for",
+                  "She's taught German here **for** over five years."
+                ],
+                [
+                  "since",
+                  "Mr Gray has taught French here **since** 2006."
+                ],
+                [
+                  "just",
+                  "We've **just** done this exercise."
+                ],
+                [
+                  "already",
+                  "We've **already** done this exercise."
+                ],
+                [
+                  "yet",
+                  "We haven't checked the answers **yet**."
+                ],
+                [
+                  "ever",
+                  "Have you **ever** had guitar lessons?"
+                ],
+                [
+                  "never",
+                  "I've **never** understood why they give us so much homework!"
+                ],
+                [
+                  "it's the first time",
+                  "**It's the first time** we've watched a video in class."
+                ]
+              ]
+            }
           ],
           "watchOut": [
             "We don't use the present perfect simple when we want to say when something happened in the past. We use the past simple. (✓ I did my homework last night.)",
@@ -2847,10 +2950,24 @@
             }
           ],
           "helpfulHints": [
-            "The present perfect continuous is often used with the following words:",
-            "for: I've been learning English for over three years.",
-            "since: He's been learning Chinese since 2004.",
-            "just: I've just been reading the school newspaper."
+            {
+              "type": "pairs",
+              "intro": "Often used with:",
+              "rows": [
+                [
+                  "for",
+                  "I've been learning English **for** over three years."
+                ],
+                [
+                  "since",
+                  "He's been learning Chinese **since** 2004."
+                ],
+                [
+                  "just",
+                  "I've **just** been reading the school newspaper."
+                ]
+              ]
+            }
           ],
           "watchOut": [
             "The present perfect simple often emphasises the result of an action: ✓ She's written an article for the school newspaper. (= She's finished it.)",
@@ -3385,13 +3502,36 @@
             }
           ],
           "helpfulHints": [
-            "The past perfect simple is often used with the following words and phrases:",
-            "by: I'd finished my homework by eight o'clock.",
-            "by the time: By the time I got to class, the lesson had started.",
-            "before: The teacher had checked the answers before the lesson.",
-            "after: I left after I'd finished the test.",
-            "just: Simon had just finished the test when the bell rang.",
-            "when: I left when I'd finished the test."
+            {
+              "type": "pairs",
+              "intro": "Often used with:",
+              "rows": [
+                [
+                  "by",
+                  "I'd finished my homework **by** eight o'clock."
+                ],
+                [
+                  "by the time",
+                  "**By the time** I got to class, the lesson had started."
+                ],
+                [
+                  "before",
+                  "The teacher had checked the answers **before** the lesson."
+                ],
+                [
+                  "after",
+                  "I left **after** I'd finished the test."
+                ],
+                [
+                  "just",
+                  "Simon had **just** finished the test when the bell rang."
+                ],
+                [
+                  "when",
+                  "I left **when** I'd finished the test."
+                ]
+              ]
+            }
           ],
           "watchOut": [
             "Whether we use the past simple or the past perfect simple can change the meaning of a sentence. ✓ The lesson started when I arrived. (= I arrived and then the lesson started.) ✓ The lesson had started when I arrived. (= The lesson started and then I arrived.)",
@@ -3426,11 +3566,28 @@
             }
           ],
           "helpfulHints": [
-            "The past perfect continuous is often used with the following words and phrases:",
-            "for: Tony had been studying for hours, so he had a headache.",
-            "since: She'd been hoping to win the competition since the summer.",
-            "before: We'd been talking about the Internet before the lesson started.",
-            "all day/night/etc: I'd been studying all day."
+            {
+              "type": "pairs",
+              "intro": "Often used with:",
+              "rows": [
+                [
+                  "for",
+                  "Tony had been studying **for** hours, so he had a headache."
+                ],
+                [
+                  "since",
+                  "She'd been hoping to win the competition **since** the summer."
+                ],
+                [
+                  "before",
+                  "We'd been talking about the Internet **before** the lesson started."
+                ],
+                [
+                  "all day/night/etc",
+                  "I'd been studying **all day**."
+                ]
+              ]
+            }
           ],
           "watchOut": [
             "The past perfect simple often emphasises the result of an action: ✓ She'd written an article for the school newspaper. (= She'd finished it.)",
@@ -6028,7 +6185,21 @@
           "forms": [],
           "uses": [],
           "helpfulHints": [
-            "We also use in in the following phrases: in a minute/an hour, in front of, in the middle (of), in the future."
+            {
+              "type": "chips",
+              "intro": "Also used in these phrases:",
+              "groups": [
+                {
+                  "label": "",
+                  "items": [
+                    "in a minute/an hour",
+                    "in front of",
+                    "in the middle (of)",
+                    "in the future"
+                  ]
+                }
+              ]
+            }
           ],
           "watchOut": [
             "With verbs of motion (come, go, move, run, walk, etc), we usually use to instead of in, on or at. ✓ Was it hot when you went to Japan?"
@@ -6098,7 +6269,20 @@
           "forms": [],
           "uses": [],
           "helpfulHints": [
-            "We also use on in the following phrases: on the beach, on the left/right, on my birthday."
+            {
+              "type": "chips",
+              "intro": "Also used in these phrases:",
+              "groups": [
+                {
+                  "label": "",
+                  "items": [
+                    "on the beach",
+                    "on the left/right",
+                    "on my birthday"
+                  ]
+                }
+              ]
+            }
           ],
           "watchOut": [
             "We say in the morning/afternoon/evening, but on Monday morning/Wednesday evening/etc. ✓ We're flying to Washington in the morning / on Tuesday morning.",
@@ -6149,7 +6333,21 @@
           "forms": [],
           "uses": [],
           "helpfulHints": [
-            "We also use at in the following phrases: at the moment, at night, at the top/bottom, at the door/window."
+            {
+              "type": "chips",
+              "intro": "Also used in these phrases:",
+              "groups": [
+                {
+                  "label": "",
+                  "items": [
+                    "at the moment",
+                    "at night",
+                    "at the top/bottom",
+                    "at the door/window"
+                  ]
+                }
+              ]
+            }
           ],
           "watchOut": [
             "Compare how we use in and at for places. We use in for larger areas that are all around us when we are there. We use at for smaller places and points on a journey. ✓ We're spending our next holiday in the countryside. ✓ Let's meet at the train station."
@@ -8254,12 +8452,17 @@
             }
           ],
           "helpfulHints": [
-            "If you are not sure how to form a passive sentence, think of the active sentence first. Active sentence: Someone stole my sister's bike yesterday. → Passive sentence: My sister's bike was stolen yesterday.",
-            "Look at the active sentence. The verb is stole and the object is my sister's bike.",
-            "The object of the active sentence (my sister's bike) becomes the subject of the passive sentence. My sister's bike ...",
-            "Then we need the verb be in the same tense as the verb in the active sentence. Here, stole is past simple, so we need was. My sister's bike was ...",
-            "Then we need the past participle of the verb in the active sentence. The past participle of steal is stolen. My sister's bike was stolen ...",
-            "Finally, we finish the sentence in the right way. My sister's bike was stolen yesterday."
+            {
+              "type": "steps",
+              "intro": "How to build a passive sentence (think of the active sentence first):",
+              "items": [
+                "Active: *Someone **stole** my sister's bike yesterday.*",
+                "Move the object to the front: **My sister's bike** ...",
+                "Add **be** in the same tense (*stole* = past simple → **was**): *My sister's bike **was** ...*",
+                "Add the past participle (*steal* → **stolen**): *My sister's bike was **stolen** ...*",
+                "Finish the sentence: **My sister's bike was stolen yesterday.**"
+              ]
+            }
           ],
           "watchOut": [
             "When the verb in a passive sentence is a phrasal verb, don't forget to include the particle. They picked up the broken glass. → The broken glass was picked up.",
