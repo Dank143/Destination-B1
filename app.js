@@ -3139,6 +3139,14 @@
     });
 
     const searchInput = document.getElementById("globalSearch");
+    const mobileSearchBtn = document.getElementById("mobileSearchToggle");
+    const searchWrap = document.getElementById("topbarSearchWrap");
+    if (mobileSearchBtn && searchWrap) {
+      mobileSearchBtn.addEventListener("click", () => {
+        const opened = searchWrap.classList.toggle("mobile-open");
+        if (opened) setTimeout(() => searchInput.focus(), 30);
+      });
+    }
     searchInput.addEventListener("input", (e) => {
       const val = e.target.value;
       if (val.trim().length >= 2) renderSearchResults(val);

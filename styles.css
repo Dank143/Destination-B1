@@ -311,6 +311,7 @@ a { color: var(--primary); text-decoration: none; }
 [data-theme="dark"] .icon-moon { display: none; }
 
 .mobile-only { display: none; }
+.mobile-search-btn { display: none; }
 
 /* ---- Layout ---- */
 .workspace {
@@ -2166,11 +2167,52 @@ body.touch-mode .toast {
 }
 
 @media (max-width: 640px) {
-  .topbar { padding: 0 10px; gap: 8px; }
+  .topbar {
+    padding: 0 10px;
+    gap: 6px;
+    height: 56px;
+  }
+  :root { --topbar-h: 56px; }
+  .topbar-left { gap: 6px; min-width: 0; }
+  .topbar-right { gap: 6px; flex-shrink: 0; }
+  .brand-text strong { font-size: 14.5px; white-space: nowrap; }
   .brand-text span { display: none; }
-  .font-select { max-width: 110px; font-size: 11.5px; padding: 0 6px; }
-  .hero-banner { padding: 20px 18px; }
-  .hero-banner h1 { font-size: 21px; }
+  #touchModeToggle { display: none; }
+  .mobile-search-btn { display: inline-flex; }
+  .topbar-center {
+    display: none;
+    position: fixed;
+    top: var(--topbar-h);
+    left: 0;
+    right: 0;
+    max-width: none;
+    padding: 10px 12px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+    z-index: 39;
+  }
+  .topbar-center.mobile-open { display: block; }
+  .icon-btn { width: 36px; height: 36px; flex-shrink: 0; }
+  .font-select { max-width: 118px; height: 36px; font-size: 12px; padding: 0 8px; }
+
+  .hero-banner { padding: 18px 16px; margin-bottom: 16px; border-radius: 14px; }
+  .hero-kicker { font-size: 10px; padding: 3px 9px; letter-spacing: 0.05em; }
+  .hero-banner h1 { font-size: 20px; margin-bottom: 6px; }
+  .hero-banner p { font-size: 13.5px; margin-bottom: 14px; line-height: 1.5; }
+  .hero-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .hero-actions #heroStartU1 { grid-column: 1 / -1; }
+  .hero-actions .btn { width: 100%; padding: 0 10px; font-size: 13px; }
+
+  .stats-grid { gap: 10px; margin-bottom: 20px; }
+  .stat-card { padding: 12px 14px; }
+  .stat-value { font-size: 22px; }
+  .stat-label { font-size: 11.5px; line-height: 1.35; }
+
   .unit-hero { padding: 14px 16px 0; }
   .unit-hero h1 { font-size: 19px; }
   .exercise-card { padding: 14px 14px; }
