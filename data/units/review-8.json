@@ -1,0 +1,264 @@
+{
+  "id": "review-8",
+  "number": 8,
+  "type": "review",
+  "title": "Review 8",
+  "subtitle": "Units 22, 23 and 24",
+  "unitsCovered": [22, 23, 24],
+  "bookPages": "104-105",
+  "pdfPages": [103, 104],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You should ___ me you were going to be late!",
+          "options": ["tell", "have told", "to tell", "to have told"],
+          "answer": "have told"
+        },
+        {
+          "num": 2,
+          "prompt": "The football match ___ have finished by now. It started over four hours ago!",
+          "options": ["must", "ought", "can't", "wouldn't"],
+          "answer": "must"
+        },
+        {
+          "num": 3,
+          "prompt": "I wonder if you know where ___",
+          "options": [
+            "is the post office?",
+            "is the post office.",
+            "the post office is?",
+            "the post office is."
+          ],
+          "answer": "the post office is."
+        },
+        {
+          "num": 4,
+          "prompt": "You don't eat meat, ___ you?",
+          "options": ["are", "eat", "have", "do"],
+          "answer": "do"
+        },
+        {
+          "num": 5,
+          "prompt": "Let's see what's on at the cinema, ___?",
+          "options": ["do we", "shall us", "shall we", "let us"],
+          "answer": "shall we"
+        },
+        {
+          "num": 6,
+          "prompt": "She ___ have bought the tickets today, but I can't be sure.",
+          "options": ["must", "might", "can't", "shouldn't"],
+          "answer": "might"
+        },
+        {
+          "num": 7,
+          "prompt": "Could you tell us ___",
+          "options": [
+            "when you were born?",
+            "when you were born.",
+            "when were you born?",
+            "when were you born."
+          ],
+          "answer": "when you were born?"
+        },
+        {
+          "num": 8,
+          "prompt": "I'm sleeping in Jim's room tonight, ___ I?",
+          "options": ["am not", "don't", "aren't", "isn't"],
+          "answer": "aren't"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        { "num": 9, "text": "Someone broke" },
+        { "num": 10, "text": "I'll just put" },
+        { "num": 11, "text": "Mum always wakes me" },
+        { "num": 12, "text": "If you wash these plates" },
+        { "num": 13, "text": "The flat is empty, so you can move" },
+        { "num": 14, "text": "If you don't get" }
+      ],
+      "right": [
+        { "key": "A", "text": "up at half past seven." },
+        { "key": "B", "text": "into our neighbour's house yesterday." },
+        { "key": "C", "text": "in whenever you like." },
+        { "key": "D", "text": "up soon, you'll be late for school." },
+        { "key": "E", "text": "these things away and then I'll be ready." },
+        { "key": "F", "text": "up, I'll start cooking dinner." }
+      ],
+      "answers": {
+        "9": "B",
+        "10": "E",
+        "11": "A",
+        "12": "F",
+        "13": "C",
+        "14": "D"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 15,
+          "prompt": "I'm almost certain I didn't leave my wallet in the café.",
+          "keyword": "can't",
+          "prefix": "I",
+          "suffix": "my wallet in the café.",
+          "answers": ["can't have left", "cannot have left"]
+        },
+        {
+          "num": 16,
+          "prompt": "They'll find out that you've lied to them about your age.",
+          "keyword": "away",
+          "prefix": "You won't",
+          "suffix": "lying to them about your age.",
+          "answers": ["get away with"]
+        },
+        {
+          "num": 17,
+          "prompt": "Todd lost my favourite CD, but I've forgiven him.",
+          "keyword": "for",
+          "prefix": "I've forgiven",
+          "suffix": "my favourite CD.",
+          "answers": ["Todd for losing"]
+        },
+        {
+          "num": 18,
+          "prompt": "The woman said that my uncle was a thief!",
+          "keyword": "accused",
+          "prefix": "The woman",
+          "suffix": "a thief!",
+          "answers": ["accused my uncle of being"]
+        },
+        {
+          "num": 19,
+          "prompt": "Why didn't you check the time of the film?",
+          "keyword": "should",
+          "prefix": "You",
+          "suffix": "the time of the film!",
+          "answers": ["should have checked"]
+        },
+        {
+          "num": 20,
+          "prompt": "It'll be difficult to reach the others as they're a long way ahead.",
+          "keyword": "up",
+          "prefix": "It'll be difficult to",
+          "suffix": "the others as they're a long way ahead.",
+          "answers": ["catch up with"]
+        },
+        {
+          "num": 21,
+          "prompt": "Everyone said that I'd stolen the money!",
+          "keyword": "blamed",
+          "prefix": "Everyone",
+          "suffix": "stealing the money.",
+          "answers": ["blamed me for"]
+        },
+        {
+          "num": 22,
+          "prompt": "It's possible that Jean saw Don in the town centre.",
+          "keyword": "may",
+          "prefix": "Jean",
+          "suffix": "Don in the town centre.",
+          "answers": ["may have seen"]
+        },
+        {
+          "num": 23,
+          "prompt": "Our teacher thought that Trudy was responsible for the damage, but she wasn't.",
+          "keyword": "blamed",
+          "prefix": "Our teacher",
+          "suffix": "Trudy, but she didn't do it.",
+          "answers": ["blamed the damage on"]
+        },
+        {
+          "num": 24,
+          "prompt": "It was wrong of you to take that money.",
+          "keyword": "have",
+          "prefix": "You",
+          "suffix": "that money.",
+          "answers": [
+            "ought not to have taken",
+            "oughtn't to have taken",
+            "shouldn't have taken",
+            "should not have taken"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": ["age", "card", "club", "law", "public", "response", "teens", "touch"],
+      "items": [
+        {
+          "num": 25,
+          "prompt": "I've got a passport, but I haven't got an identity ___.",
+          "answers": [["card"]]
+        },
+        {
+          "num": 26,
+          "prompt": "That kind of behaviour is okay in private, but not in ___!",
+          "answers": [["public"]]
+        },
+        {
+          "num": 27,
+          "prompt": "I learnt to ride a bike at the ___ of three.",
+          "answers": [["age"]]
+        },
+        {
+          "num": 28,
+          "prompt": "It's against the ___ to drive a car without a driving licence.",
+          "answers": [["law"]]
+        },
+        {
+          "num": 29,
+          "prompt": "Could you put me in ___ with someone who knows about starting a website?",
+          "answers": [["touch"]]
+        },
+        {
+          "num": 30,
+          "prompt": "Shall we go to the youth ___ tonight?",
+          "answers": [["club"]]
+        },
+        {
+          "num": 31,
+          "prompt": "When I was in my ___, I wanted to break all the rules!",
+          "answers": [["teens"]]
+        },
+        {
+          "num": 32,
+          "prompt": "I am writing in ___ to your letter of 15th November.",
+          "answers": [["response"]]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "A politician speaks ...",
+      "passage": "It's my (33) ___ that we all have some very important questions to ask in this (34) ___. What kind of a country do we want to live in? How can we achieve (35) ___ for everyone? How can we all live (36) ___ with each other? I think that everyone here who was (37) ___ 20 or 30 years ago will be in complete (38) ___ that life is better now than it was then. But there are still many local and (39) ___ problems to solve. Who's going to solve them? My political party, or the other parties? I want you, the voter, to be (40) ___ and vote for the only person who can really make a difference. Me!",
+      "blanks": [
+        { "num": 33, "hint": "BELIEVE", "answers": ["belief"] },
+        { "num": 34, "hint": "ELECT", "answers": ["election"] },
+        { "num": 35, "hint": "EQUAL", "answers": ["equality"] },
+        { "num": 36, "hint": "PEACE", "answers": ["peacefully"] },
+        { "num": 37, "hint": "LIVE", "answers": ["alive", "living"] },
+        { "num": 38, "hint": "AGREE", "answers": ["agreement"] },
+        { "num": 39, "hint": "NATION", "answers": ["national", "international"] },
+        { "num": 40, "hint": "COURAGE", "answers": ["courageous"] }
+      ]
+    }
+  ]
+}

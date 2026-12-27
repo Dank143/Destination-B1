@@ -439,10 +439,15 @@
     });
   }
 
+  function getTotalPdfPages() {
+    return (window.DESTINATION_B1_DATA && window.DESTINATION_B1_DATA.totalPdfPages) || 256;
+  }
+
   function pageImagePath(pageNum) {
     const num = parseInt(String(pageNum).replace(/\D/g, ""), 10);
-    if (!num || num < 1 || num > 53) return "";
-    return `assets/pages/page-${String(num).padStart(2, "0")}.jpg`;
+    const maxP = getTotalPdfPages();
+    if (!num || num < 1 || num > maxP) return "";
+    return `assets/pages/page-${String(num).padStart(3, "0")}.jpg`;
   }
 
   function showToast(msg) {
@@ -538,7 +543,7 @@
   /* ---- Modal Lightbox ---- */
   function openPageModal(pageNum, title) {
     const num = parseInt(String(pageNum).replace(/\D/g, ""), 10) || 1;
-    appState.modalPage = Math.max(1, Math.min(53, num));
+    appState.modalPage = Math.max(1, Math.min(getTotalPdfPages(), num));
     updateModalContent(title);
     document.getElementById("pageModal").hidden = false;
   }
@@ -546,7 +551,7 @@
   function updateModalContent(customTitle) {
     const p = appState.modalPage;
     document.getElementById("modalTitle").textContent = customTitle || `Destination B1 — PDF Page ${p}`;
-    document.getElementById("modalSubtitle").textContent = `Page ${p} of 53 (Scanned original)`;
+    document.getElementById("modalSubtitle").textContent = `Page ${p} of ${getTotalPdfPages()} (Scanned original)`;
     document.getElementById("modalImage").src = pageImagePath(p);
   }
 
@@ -610,7 +615,7 @@
       }
     });
     document.getElementById("modalNextPage").addEventListener("click", () => {
-      if (appState.modalPage < 53) {
+      if (appState.modalPage < getTotalPdfPages()) {
         appState.modalPage++;
         updateModalContent();
       }
@@ -649,7 +654,7 @@
           appState.modalPage--;
           updateModalContent();
         }
-        if (e.key === "ArrowRight" && appState.modalPage < 53) {
+        if (e.key === "ArrowRight" && appState.modalPage < getTotalPdfPages()) {
           appState.modalPage++;
           updateModalContent();
         }
@@ -709,15 +714,30 @@
     });
   }
 
+  const BOOK_MODULES = [
+    { num: 1, title: "Module 1 — Present, Past & Fun and Games", sub: "Units 1–3 + Review 1", ids: ["unit-1", "unit-2", "unit-3", "review-1"] },
+    { num: 2, title: "Module 2 — Perfect Tenses & Learning", sub: "Units 4–6 + Review 2", ids: ["unit-4", "unit-5", "unit-6", "review-2"] },
+    { num: 3, title: "Module 3 — Future, Prepositions & Travel", sub: "Units 7–9 + Review 3", ids: ["unit-7", "unit-8", "unit-9", "review-3"] },
+    { num: 4, title: "Module 4 — The Passive & Friends", sub: "Units 10–12 + Review 4", ids: ["unit-10", "unit-11", "unit-12", "review-4"] },
+    { num: 5, title: "Module 5 — Nouns, Articles & Buying", sub: "Units 13–15 + Review 5", ids: ["unit-13", "unit-14", "unit-15", "review-5"] },
+    { num: 6, title: "Module 6 — Pronouns, Clauses & Inventions", sub: "Units 16–18 + Review 6", ids: ["unit-16", "unit-17", "unit-18", "review-6"] },
+    { num: 7, title: "Module 7 — Modals 1–2 & Sending", sub: "Units 19–21 + Review 7", ids: ["unit-19", "unit-20", "unit-21", "review-7"] },
+    { num: 8, title: "Module 8 — Modal Perfect, Questions & Daily Life", sub: "Units 22–24 + Review 8", ids: ["unit-22", "unit-23", "unit-24", "review-8"] },
+    { num: 9, title: "Module 9 — So/Such, Comparatives & Working", sub: "Units 25–27 + Review 9", ids: ["unit-25", "unit-26", "unit-27", "review-9"] },
+    { num: 10, title: "Module 10 — Conditionals & Body/Lifestyle", sub: "Units 28–30 + Review 10", ids: ["unit-28", "unit-29", "unit-30", "review-10"] },
+    { num: 11, title: "Module 11 — Reported Speech & Creating", sub: "Units 31–33 + Review 11", ids: ["unit-31", "unit-32", "unit-33", "review-11"] },
+    { num: 12, title: "Module 12 — Objects, Wish & Nature", sub: "Units 34–36 + Review 12", ids: ["unit-34", "unit-35", "unit-36", "review-12"] },
+    { num: 13, title: "Module 13 — -ing/Infinitive, Both/Neither & Emotions", sub: "Units 37–39 + Review 13", ids: ["unit-37", "unit-38", "unit-39", "review-13"] },
+    { num: 14, title: "Module 14 — Connectives, Causative & Problems", sub: "Units 40–42 + Review 14", ids: ["unit-40", "unit-41", "unit-42", "review-14"] },
+  ];
+
   /* ---- Sidebar ---- */
   function renderSidebar() {
     const nav = document.getElementById("sidebarNav");
-    const groups = [
-      { label: "Module 1 · Units 1–3", ids: ["unit-1", "unit-2", "unit-3", "review-1"] },
-      { label: "Module 2 · Units 4–6", ids: ["unit-4", "unit-5", "unit-6", "review-2"] },
-      { label: "Module 3 · Units 7–9", ids: ["unit-7", "unit-8", "unit-9", "review-3"] },
-      { label: "Module 4 · Units 10–12", ids: ["unit-10", "unit-11", "unit-12", "review-4"] },
-    ];
+    const groups = BOOK_MODULES.map((m) => ({
+      label: `Module ${m.num} · ${m.sub.split(" + ")[0]}`,
+      ids: m.ids,
+    }));
 
     const byId = Object.fromEntries(appState.units.map((u) => [u.id, u]));
     let html = "";
@@ -843,17 +863,13 @@
       ? Math.round((g.correctItems / Math.max(1, g.totalItems)) * 100)
       : 0;
 
-    const modules = [
-      { title: "Module 1 — Present, Past & Fun and Games", sub: "Units 1–3 + Review 1", ids: ["unit-1", "unit-2", "unit-3", "review-1"] },
-      { title: "Module 2 — Perfect Tenses & Learning", sub: "Units 4–6 + Review 2", ids: ["unit-4", "unit-5", "unit-6", "review-2"] },
-      { title: "Module 3 — Future, Prepositions & Travel", sub: "Units 7–9 + Review 3", ids: ["unit-7", "unit-8", "unit-9", "review-3"] },
-      { title: "Module 4 — The Passive & Friends", sub: "Units 10–12 + Review 4", ids: ["unit-10", "unit-11", "unit-12", "review-4"] },
-    ];
+    const modules = BOOK_MODULES;
     const byId = Object.fromEntries(appState.units.map((u) => [u.id, u]));
 
     let modulesHtml = "";
     modules.forEach((m) => {
       const units = m.ids.map((id) => byId[id]).filter(Boolean);
+      if (!units.length) return;
       modulesHtml += `
         <section class="module-section">
           <div class="module-header">
@@ -897,13 +913,13 @@
             <button class="btn btn-secondary" id="heroOpenVocab">Vocabulary Flashcards</button>
           </div>
         </div>
-        <img class="hero-cover" src="assets/pages/page-01.jpg" alt="Destination B1 Book Cover" id="heroCoverImg" title="Click to inspect scanned book cover" />
+        <img class="hero-cover" src="assets/pages/page-001.jpg" alt="Destination B1 Book Cover" id="heroCoverImg" title="Click to inspect scanned book cover" />
       </section>
 
       <section class="stats-grid">
         <div class="stat-card">
           <div class="stat-value">${appState.units.length}</div>
-          <div class="stat-label">Units &amp; Reviews (Units 1–12)</div>
+          <div class="stat-label">Units &amp; Reviews (Units 1–${Math.max(...appState.units.filter((u) => u.type !== "review").map((u) => u.number), 12)})</div>
         </div>
         <div class="stat-card">
           <div class="stat-value">${g.totalItems}</div>
@@ -1789,7 +1805,7 @@
     });
     document.getElementById("asideNextPage").addEventListener("click", () => {
       const idx = unitPages.indexOf(currentAsidePage);
-      const next = idx >= 0 && idx < unitPages.length - 1 ? unitPages[idx + 1] : Math.min(53, currentAsidePage + 1);
+      const next = idx >= 0 && idx < unitPages.length - 1 ? unitPages[idx + 1] : Math.min(getTotalPdfPages(), currentAsidePage + 1);
       setAsidePage(next, null);
     });
 
@@ -2504,7 +2520,7 @@
     main.innerHTML = `
       <div class="unit-hero">
         <span class="type-badge vocabulary">Vocabulary Bank</span>
-        <h1>All Vocabulary &amp; Flashcards (Units 3, 6, 9, 12)</h1>
+        <h1>All Vocabulary &amp; Flashcards (${vocabUnits.length} Units)</h1>
         <div class="unit-hero-meta">Flip cards across all extracted vocabulary units, or jump to any unit's reference table.</div>
       </div>
       <div id="globalFlashcardHost"></div>

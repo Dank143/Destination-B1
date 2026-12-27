@@ -1,0 +1,771 @@
+{
+  "id": "unit-39",
+  "number": 39,
+  "type": "vocabulary",
+  "title": "Laughing and crying",
+  "bookPages": "160-163",
+  "pdfPages": [159, 160, 161, 162],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "amusing",
+        "pos": "adjective",
+        "ipa": "/əˈmjuːzɪŋ/",
+        "definition": "funny and entertaining"
+      },
+      {
+        "word": "annoy",
+        "pos": "verb",
+        "ipa": "/əˈnɔɪ/",
+        "definition": "to make someone feel slightly angry or impatient"
+      },
+      {
+        "word": "attitude",
+        "pos": "noun",
+        "ipa": "/ˈætɪtjuːd/",
+        "definition": "the opinions and feelings that you usually have about something"
+      },
+      {
+        "word": "bad-tempered",
+        "pos": "adjective",
+        "ipa": "/ˌbæd ˈtempəd/",
+        "definition": "made annoyed or angry very easily"
+      },
+      {
+        "word": "behave",
+        "pos": "verb",
+        "ipa": "/bɪˈheɪv/",
+        "definition": "to act in a particular way"
+      },
+      {
+        "word": "bully",
+        "pos": "verb",
+        "ipa": "/ˈbʊli/",
+        "definition": "to frighten or hurt someone who is smaller or weaker than you"
+      },
+      {
+        "word": "calm",
+        "pos": "adjective",
+        "ipa": "/kɑːm/",
+        "definition": "not affected by strong emotions such as excitement, anger, shock, or fear"
+      },
+      {
+        "word": "celebrate",
+        "pos": "verb",
+        "ipa": "/ˈselɪbreɪt/",
+        "definition": "to do something enjoyable in order to show that an occasion or event is special"
+      },
+      {
+        "word": "character",
+        "pos": "noun",
+        "ipa": "/ˈkærəktə(r)/",
+        "definition": "the qualities that make up someone's personality"
+      },
+      {
+        "word": "depressed",
+        "pos": "adjective",
+        "ipa": "/dɪˈprest/",
+        "definition": "very unhappy and without any feelings of hope or enthusiasm"
+      },
+      {
+        "word": "embarrassing",
+        "pos": "adjective",
+        "ipa": "/ɪmˈbærəsɪŋ/",
+        "definition": "making you feel nervous, ashamed, or stupid"
+      },
+      {
+        "word": "emotion",
+        "pos": "noun",
+        "ipa": "/ɪˈməʊʃn/",
+        "definition": "a strong feeling such as love, fear, or anger"
+      },
+      {
+        "word": "enthusiastic",
+        "pos": "adjective",
+        "ipa": "/ɪnˌθjuːziˈæstɪk/",
+        "definition": "very interested in something, or excited by it"
+      },
+      {
+        "word": "feeling",
+        "pos": "noun",
+        "ipa": "/ˈfiːlɪŋ/",
+        "definition": "an emotional state, such as anger or happiness"
+      },
+      {
+        "word": "glad",
+        "pos": "adjective",
+        "ipa": "/ɡlæd/",
+        "definition": "happy and pleased about something"
+      },
+      {
+        "word": "hurt",
+        "pos": "verb, adjective",
+        "ipa": "/hɜːt/",
+        "definition": "to cause pain or upset someone; injured or emotionally upset"
+      },
+      {
+        "word": "miserable",
+        "pos": "adjective",
+        "ipa": "/ˈmɪzrəbl/",
+        "definition": "extremely unhappy"
+      },
+      {
+        "word": "naughty",
+        "pos": "adjective",
+        "ipa": "/ˈnɔːti/",
+        "definition": "behaving badly and not obeying rules, especially used about children"
+      },
+      {
+        "word": "noisy",
+        "pos": "adjective",
+        "ipa": "/ˈnɔɪzi/",
+        "definition": "making a lot of noise, or full of noise"
+      },
+      {
+        "word": "polite",
+        "pos": "adjective",
+        "ipa": "/pəˈlaɪt/",
+        "definition": "behaving towards other people in a pleasant way that follows social rules"
+      },
+      {
+        "word": "react",
+        "pos": "verb",
+        "ipa": "/riˈækt/",
+        "definition": "to behave in a particular way because of things that are happening around you"
+      },
+      {
+        "word": "regret",
+        "pos": "verb, noun",
+        "ipa": "/rɪˈɡret/",
+        "definition": "to feel sorry or sad about something that has happened; a feeling of sadness about a mistake"
+      },
+      {
+        "word": "ridiculous",
+        "pos": "adjective",
+        "ipa": "/rɪˈdɪkjələs/",
+        "definition": "silly or unreasonable and deserving to be laughed at"
+      },
+      {
+        "word": "romantic",
+        "pos": "adjective",
+        "ipa": "/rəʊˈmæntɪk/",
+        "definition": "involving love, or making you have feelings of love"
+      },
+      {
+        "word": "rude",
+        "pos": "adjective",
+        "ipa": "/ruːd/",
+        "definition": "not polite"
+      },
+      {
+        "word": "sense of humour",
+        "pos": "noun phrase",
+        "ipa": "/ˌsens əv ˈhjuːmə(r)/",
+        "definition": "the ability to laugh at things and recognise when they are funny"
+      },
+      {
+        "word": "shy",
+        "pos": "adjective",
+        "ipa": "/ʃaɪ/",
+        "definition": "nervous and embarrassed in the company of other people, especially people you do not know"
+      },
+      {
+        "word": "stress",
+        "pos": "noun",
+        "ipa": "/stres/",
+        "definition": "a worried or nervous feeling that stops you relaxing, caused by pressure or difficult situations"
+      },
+      {
+        "word": "tell a joke",
+        "pos": "verb phrase",
+        "ipa": "/ˌtel ə ˈdʒəʊk/",
+        "definition": "to say a funny story or trick to make people laugh"
+      },
+      {
+        "word": "upset",
+        "pos": "verb, adjective",
+        "ipa": "/ʌpˈset/",
+        "definition": "to make someone feel sad, worried, or angry; sad, worried, or angry about something"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "calm down",
+        "meaning": "become/make calmer"
+      },
+      {
+        "verb": "cheer up",
+        "meaning": "become/make happier"
+      },
+      {
+        "verb": "come on",
+        "meaning": "be quicker"
+      },
+      {
+        "verb": "go on",
+        "meaning": "continue happening or doing sth; do sth after doing sth else"
+      },
+      {
+        "verb": "hang on",
+        "meaning": "wait"
+      },
+      {
+        "verb": "run away (from)",
+        "meaning": "escape by running"
+      },
+      {
+        "verb": "shut up",
+        "meaning": "stop talking, stop making a noise"
+      },
+      {
+        "verb": "speak up",
+        "meaning": "talk more loudly so sb can hear you"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "at first",
+        "example": "I didn't like Ted at first, but after a while I realised he was nice."
+      },
+      {
+        "phrase": "at least",
+        "example": "I've told that joke at least ten times."
+      },
+      {
+        "phrase": "at times",
+        "example": "I like living here, but at times I miss my old friends."
+      },
+      {
+        "phrase": "in secret",
+        "example": "Their parents didn't approve, so they had to meet in secret."
+      },
+      {
+        "phrase": "in spite of",
+        "example": "Alfie seemed quite happy, in spite of failing the exam."
+      },
+      {
+        "phrase": "in tears",
+        "example": "Kate found Peter in tears and asked him what was wrong."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "bore",
+        "forms": ["boring", "bored"]
+      },
+      {
+        "root": "comedy",
+        "forms": ["comedian"]
+      },
+      {
+        "root": "emotion",
+        "forms": ["emotional"]
+      },
+      {
+        "root": "energy",
+        "forms": ["energetic"]
+      },
+      {
+        "root": "excite",
+        "forms": ["excitement", "exciting", "excited"]
+      },
+      {
+        "root": "feel",
+        "forms": ["felt", "feeling(s)"]
+      },
+      {
+        "root": "happy",
+        "forms": ["unhappy", "(un)happiness"]
+      },
+      {
+        "root": "hate",
+        "forms": ["hatred"]
+      },
+      {
+        "root": "noise",
+        "forms": ["noisy", "noisily"]
+      },
+      {
+        "root": "sympathy",
+        "forms": ["sympathise", "sympathetic"]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "ashamed of"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "embarrassed about"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "frightened of"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "happy about/with"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "nervous about"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "scared of"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "sorry about/for"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "surprised at/by"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "tired of"
+      },
+      {
+        "category": "verbs",
+        "pattern": "congratulate sb on"
+      },
+      {
+        "category": "verbs",
+        "pattern": "laugh at"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a joke about"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Complete the crossword.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 5,
+          "prompt": "My younger brother can be really ___ and he often gets into trouble.",
+          "hint": "Across (7)",
+          "answers": [["naughty"]]
+        },
+        {
+          "num": 9,
+          "prompt": "Ben is really serious and I don't think he has a ___.",
+          "hint": "Across (5, 2, 6)",
+          "answers": [["sense of humour", "sense of humor"]]
+        },
+        {
+          "num": 11,
+          "prompt": "I passed my exam! Let's go out and ___.",
+          "hint": "Across (9)",
+          "answers": [["celebrate"]]
+        },
+        {
+          "num": 1,
+          "prompt": "Harry isn't very good at volleyball, but he's really ___. He puts a lot of energy into it.",
+          "hint": "Down (12)",
+          "answers": [["enthusiastic"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Jack is quite confident now, but he used to be really ___ and didn't like meeting new people.",
+          "hint": "Down (3)",
+          "answers": [["shy"]]
+        },
+        {
+          "num": 3,
+          "prompt": "You look ___ with that hat on. Take it off!",
+          "hint": "Down (10)",
+          "answers": [["ridiculous"]]
+        },
+        {
+          "num": 4,
+          "prompt": "I didn't have enough money to pay for the meal! It was really ___.",
+          "hint": "Down (12)",
+          "answers": [["embarrassing"]]
+        },
+        {
+          "num": 6,
+          "prompt": "I'm trying to work, and that loud music is beginning to ___ me!",
+          "hint": "Down (5)",
+          "answers": [["annoy"]]
+        },
+        {
+          "num": 7,
+          "prompt": "The Petersons moved house because living on a main road was very ___.",
+          "hint": "Down (5)",
+          "answers": [["noisy"]]
+        },
+        {
+          "num": 8,
+          "prompt": "You gave Jane a dozen roses on her birthday? Oh, that's so ___!",
+          "hint": "Down (8)",
+          "answers": [["romantic"]]
+        },
+        {
+          "num": 10,
+          "prompt": "It was very ___ of Nicky not to thank you for her present.",
+          "hint": "Down (4)",
+          "answers": [["rude"]]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Match to make dialogues.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "'Alice seems a bit depressed.'"
+        },
+        {
+          "num": 2,
+          "text": "'Mary is very polite.'"
+        },
+        {
+          "num": 3,
+          "text": "'Diane seems like a calm person.'"
+        },
+        {
+          "num": 4,
+          "text": "'Gemma seems a bit bad-tempered today.'"
+        },
+        {
+          "num": 5,
+          "text": "'Megan is amusing.'"
+        },
+        {
+          "num": 6,
+          "text": "'Janice looks glad about something.'"
+        },
+        {
+          "num": 7,
+          "text": "'Nina was hurt by what you said.'"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "'Oh, yes. Nothing ever upsets her.'"
+        },
+        {
+          "key": "B",
+          "text": "'I know. She always makes me laugh.'"
+        },
+        {
+          "key": "C",
+          "text": "'Well, maybe I should apologise, then.'"
+        },
+        {
+          "key": "D",
+          "text": "'Maybe she's had some bad news.'"
+        },
+        {
+          "key": "E",
+          "text": "'I think it's because she's won some money.'"
+        },
+        {
+          "key": "F",
+          "text": "'Yes. She's definitely angry about something.'"
+        },
+        {
+          "key": "G",
+          "text": "'Yes, she always says \"thank you\".'"
+        }
+      ],
+      "answers": {
+        "1": "D",
+        "2": "G",
+        "3": "A",
+        "4": "F",
+        "5": "B",
+        "6": "E",
+        "7": "C"
+      }
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My grandfather had a very strong ___ and everyone respected him.",
+          "options": ["bully", "character"],
+          "answer": "character"
+        },
+        {
+          "num": 2,
+          "prompt": "Have you noticed that Caroline has started to ___ a bit strangely recently?",
+          "options": ["behave", "regret"],
+          "answer": "behave"
+        },
+        {
+          "num": 3,
+          "prompt": "Dad has been under a lot of ___ at work, so try not to annoy him.",
+          "options": ["feeling", "stress"],
+          "answer": "stress"
+        },
+        {
+          "num": 4,
+          "prompt": "Whenever I try to ___ a joke, I can never remember it!",
+          "options": ["react", "tell"],
+          "answer": "tell"
+        },
+        {
+          "num": 5,
+          "prompt": "My ___ towards life is that you should enjoy yourself and not worry too much about the future.",
+          "options": ["attitude", "emotion"],
+          "answer": "attitude"
+        },
+        {
+          "num": 6,
+          "prompt": "After three weeks of rain and wintry weather, we were all starting to feel a bit ___.",
+          "options": ["miserable", "upset"],
+          "answer": "miserable"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using a phrasal verb in the correct form to replace the words in bold.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You'll have to ___. I can't hear what you're saying.",
+          "hint": "talk more loudly",
+          "answers": [["speak up"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Let's try to ___ Jimmy ___ by having a surprise party!",
+          "hint": "make happier",
+          "answers": [["cheer"], ["up"]]
+        },
+        {
+          "num": 3,
+          "prompt": "Could you please tell the children to ___? I'm trying to sleep!",
+          "hint": "stop making a noise",
+          "answers": [["shut up"]]
+        },
+        {
+          "num": 4,
+          "prompt": "If you're upset, try taking long, deep breaths to ___.",
+          "hint": "become calmer",
+          "answers": [["calm down"]]
+        },
+        {
+          "num": 5,
+          "prompt": "Roger first ___ from home when he was only thirteen years old.",
+          "hint": "escaped by running",
+          "answers": [["ran away"]]
+        },
+        {
+          "num": 6,
+          "prompt": "After drying her eyes, Molly ___ telling us why she was so unhappy.",
+          "hint": "continued",
+          "answers": [["went on"]]
+        },
+        {
+          "num": 7,
+          "prompt": "And then the man said ... oh, ___ a second! I've forgotten the ending to the joke!",
+          "hint": "wait",
+          "answers": [["hang on"]]
+        },
+        {
+          "num": 8,
+          "prompt": "___ and get ready or we're going to be late.",
+          "hint": "be quicker",
+          "answers": [["Come on", "come on"]]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Prepositional phrases",
+      "instruction": "Complete using the phrases in the box.",
+      "type": "fill-blank",
+      "wordBank": ["at first", "at least", "at times", "in secret", "in spite of", "in tears"],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We moved to a new town and I like it here a lot, but ___ I miss my old friends.",
+          "answers": [["at times"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Kate found Peter ___ and asked him what was wrong.",
+          "answers": [["in tears"]]
+        },
+        {
+          "num": 3,
+          "prompt": "I didn't like Ted ___, but after a while I realised that he was a really nice person.",
+          "answers": [["at first"]]
+        },
+        {
+          "num": 4,
+          "prompt": "Rob and Christine's parents didn't approve of their relationship, so they had to meet ___.",
+          "answers": [["in secret"]]
+        },
+        {
+          "num": 5,
+          "prompt": "I've told that joke ___ ten times and everyone always laughs at it!",
+          "answers": [["at least"]]
+        },
+        {
+          "num": 6,
+          "prompt": "Alfie seemed quite happy, ___ failing the exam.",
+          "answers": [["in spite of"]]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "Charlie Chaplin",
+      "passage": "During the First World War, at a time when there was lots of (1) ___ in the world, one man did more than anyone else to spread (2) ___. That man was the (3) ___, Charlie Chaplin. Audiences around the world watched his films and each new one caused a lot of (4) ___. Chaplin created the character of the little tramp and people (5) ___ with this poor man. Up until then, film comedies had been (6) ___ and very fast. Although they were fun and (7) ___, the audiences became (8) ___ with seeing the same situations. Chaplin produced a different kind of comedy. It was slower and more (9) ___. His films both made people laugh and touched their (10) ___. Even today, his films are enjoyed by many people of all ages.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "HATE",
+          "answers": ["hatred"]
+        },
+        {
+          "num": 2,
+          "hint": "HAPPY",
+          "answers": ["happiness"]
+        },
+        {
+          "num": 3,
+          "hint": "COMEDY",
+          "answers": ["comedian"]
+        },
+        {
+          "num": 4,
+          "hint": "EXCITE",
+          "answers": ["excitement"]
+        },
+        {
+          "num": 5,
+          "hint": "SYMPATHY",
+          "answers": ["sympathised", "sympathized"]
+        },
+        {
+          "num": 6,
+          "hint": "NOISE",
+          "answers": ["noisy"]
+        },
+        {
+          "num": 7,
+          "hint": "ENERGY",
+          "answers": ["energetic"]
+        },
+        {
+          "num": 8,
+          "hint": "BORE",
+          "answers": ["bored"]
+        },
+        {
+          "num": 9,
+          "hint": "EMOTION",
+          "answers": ["emotional"]
+        },
+        {
+          "num": 10,
+          "hint": "FEEL",
+          "answers": ["feelings"]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "passage": "Hans: Hello?\nSam: Hans? It's Sam.\nHans: Oh, hi, Sam! How are you?\nSam: I was thinking about the exam next week. I'm a bit nervous (1) ___ it, to be honest.\nHans: So am I. But you? I'm surprised (2) ___ that. I thought you studied a lot.\nSam: I do. But my parents put so much pressure on me that I'm scared (3) ___ failing.\nHans: I don't think you should be frightened (4) ___ failure. Just you wait. In a month's time, I'll be congratulating you (5) ___ passing with flying colours!\nSam: I guess you're right. I'm sure I'll look back and laugh (6) ___ myself. Anyway, what have you been doing today?\nHans: Me? Oh, you know, a bit of revision ...",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": ["about"]
+        },
+        {
+          "num": 2,
+          "answers": ["at", "by"]
+        },
+        {
+          "num": 3,
+          "answers": ["of"]
+        },
+        {
+          "num": 4,
+          "answers": ["of"]
+        },
+        {
+          "num": 5,
+          "answers": ["on"]
+        },
+        {
+          "num": 6,
+          "answers": ["at"]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word patterns",
+      "instruction": "Each of the words in bold is wrong. Write the correct word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Look at Jenny! She's either happy ___ her exam results, or she's won the lottery!",
+          "hint": "wrong word: from",
+          "answers": [["about", "with"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Jodie and Marshall are splitting up because they're tired ___ arguing so much.",
+          "hint": "wrong word: from",
+          "answers": [["of"]]
+        },
+        {
+          "num": 3,
+          "prompt": "There's no need to be embarrassed ___ crying. Everyone does it.",
+          "hint": "wrong word: in",
+          "answers": [["about"]]
+        },
+        {
+          "num": 4,
+          "prompt": "Kathy was ashamed ___ herself for stealing the money.",
+          "hint": "wrong word: with",
+          "answers": [["of"]]
+        },
+        {
+          "num": 5,
+          "prompt": "Debbie is sorry ___ what we said to you, and so am I.",
+          "hint": "wrong word: on",
+          "answers": [["about", "for"]]
+        },
+        {
+          "num": 6,
+          "prompt": "Have you heard the joke ___ the man with a frog on his head?",
+          "hint": "wrong word: for",
+          "answers": [["about"]]
+        }
+      ]
+    }
+  ]
+}

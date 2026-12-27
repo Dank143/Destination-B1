@@ -1,0 +1,1685 @@
+{
+  "units": [
+    {
+      "id": "unit-16",
+      "number": 16,
+      "type": "grammar",
+      "title": "Pronouns and possessive determiners",
+      "bookPages": "66-68",
+      "pdfPages": [65, 66, 67],
+      "lessons": [
+        {
+          "heading": "Subject pronouns",
+          "forms": [
+            {
+              "label": "form",
+              "text": "I / you / he / she / it / we / they"
+            }
+          ],
+          "uses": [
+            {
+              "use": "The subject of a verb",
+              "example": "**They** built the first aeroplane.\nAlexander Fleming discovered penicillin, but **he** did it by mistake!"
+            }
+          ],
+          "extraTable": null,
+          "helpfulHints": [],
+          "watchOut": []
+        },
+        {
+          "heading": "Object pronouns",
+          "forms": [
+            {
+              "label": "form",
+              "text": "me / you / him / her / it / us / them"
+            }
+          ],
+          "uses": [
+            {
+              "use": "The object of a verb",
+              "example": "Could you give **me** that equipment?\nCould you give that equipment to **me**?"
+            }
+          ],
+          "extraTable": null,
+          "helpfulHints": [],
+          "watchOut": []
+        },
+        {
+          "heading": "Possessive determiners",
+          "forms": [
+            {
+              "label": "form",
+              "text": "my / your / his / her / its / our / their"
+            }
+          ],
+          "uses": [
+            {
+              "use": "To show who owns or has something",
+              "example": "That's **their** car."
+            }
+          ],
+          "extraTable": null,
+          "helpfulHints": [
+            {
+              "type": "note",
+              "text": "Possessive determiners are always followed by a noun.",
+              "examples": [
+                "✓ Is this **my** coffee?"
+              ]
+            }
+          ],
+          "watchOut": [
+            "*Its* and *it's* do not mean the same thing. ✓ Here's the dog's water and here's **its** food. (= the dog's food) ✓ **It's** the best camera I've ever had. (= It is ...)"
+          ]
+        },
+        {
+          "heading": "Possessive pronouns",
+          "forms": [
+            {
+              "label": "form",
+              "text": "mine / yours / his / hers / ours / theirs"
+            }
+          ],
+          "uses": [
+            {
+              "use": "To show who owns or has something",
+              "example": "That car is **ours**."
+            }
+          ],
+          "extraTable": null,
+          "helpfulHints": [
+            {
+              "type": "note",
+              "text": "Possessive pronouns are not followed by a noun.",
+              "examples": [
+                "✗ This is hers car."
+              ]
+            }
+          ],
+          "watchOut": [
+            "There is no possessive pronoun for *it*."
+          ]
+        },
+        {
+          "heading": "Reflexive pronouns",
+          "forms": [
+            {
+              "label": "form",
+              "text": "myself / yourself / himself / herself / itself / ourselves / yourselves / themselves"
+            }
+          ],
+          "uses": [
+            {
+              "use": "To describe actions where the subject and object are the same",
+              "example": "My computer turns **itself** off after half an hour."
+            },
+            {
+              "use": "To emphasise who does something",
+              "example": "Nobody helped me. I did it **myself**!"
+            }
+          ],
+          "extraTable": null,
+          "helpfulHints": [],
+          "watchOut": []
+        }
+      ],
+      "exercises": [
+        {
+          "letter": "A",
+          "instruction": "Complete using the words in the box. You have to use some words more than once.",
+          "type": "fill-blank",
+          "wordBank": ["I", "you", "he", "she", "it", "we", "they"],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "___ asked Mr Simons, my science teacher, what glass was and ___ said that ___ is a liquid!",
+              "answers": [["I"], ["he"], ["it"]]
+            },
+            {
+              "num": 2,
+              "prompt": "Hi Diana! Are ___ still coming shopping with us tomorrow?",
+              "answers": [["you"]]
+            },
+            {
+              "num": 3,
+              "prompt": "My mum studied history at university. ___ says ___ was a really interesting course.",
+              "answers": [["She"], ["it"]]
+            },
+            {
+              "num": 4,
+              "prompt": "Scientists are working hard to find cures for lots of diseases, but ___ haven't found a cure for the common cold yet.",
+              "answers": [["they"]]
+            },
+            {
+              "num": 5,
+              "prompt": "Adam, do ___ think ___ should all bring some food with us to your party?",
+              "answers": [["you"], ["we"]]
+            },
+            {
+              "num": 6,
+              "prompt": "Dad, do ___ know if ___ sell computer games in the market?",
+              "answers": [["you"], ["they"]]
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "instruction": "Replace each word or phrase in bold with a word from the box. You have to use some words more than once.",
+          "type": "fill-blank",
+          "wordBank": ["him", "her", "it", "us", "them"],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "Did you give **that book** back to Alicia? → ___",
+              "answers": [["it"]]
+            },
+            {
+              "num": 2,
+              "prompt": "I told **Bill** that you don't eat meat. → ___",
+              "answers": [["him"]]
+            },
+            {
+              "num": 3,
+              "prompt": "Why does she always give **our class** more tests than the other class? → ___",
+              "answers": [["us"]]
+            },
+            {
+              "num": 4,
+              "prompt": "They paid **Kate Winslet** a lot of money to be in this film. → ___",
+              "answers": [["her"]]
+            },
+            {
+              "num": 5,
+              "prompt": "I haven't seen **Rich and Andy** for ages. → ___",
+              "answers": [["them"]]
+            },
+            {
+              "num": 6,
+              "prompt": "Did you give an invitation to **Mr and Mrs Clark**? → ___",
+              "answers": [["them"]]
+            },
+            {
+              "num": 7,
+              "prompt": "A TV channel has invited **my family** to take part in a game show! → ___",
+              "answers": [["us"]]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "instruction": "Rewrite the sentences using the word given.",
+          "type": "rewrite",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "This is where we live.",
+              "keyword": "house",
+              "prefix": "This is",
+              "suffix": ".",
+              "answers": ["our house"]
+            },
+            {
+              "num": 2,
+              "prompt": "That wallet belongs to me!",
+              "keyword": "That",
+              "prefix": "",
+              "suffix": "wallet!",
+              "answers": ["That is my", "That's my"]
+            },
+            {
+              "num": 3,
+              "prompt": "Do those shoes belong to you?",
+              "keyword": "your",
+              "prefix": "Are",
+              "suffix": "?",
+              "answers": ["those your shoes"]
+            },
+            {
+              "num": 4,
+              "prompt": "That car doesn't belong to them.",
+              "keyword": "car",
+              "prefix": "That's",
+              "suffix": ".",
+              "answers": ["not their car"]
+            },
+            {
+              "num": 5,
+              "prompt": "This is where she sleeps.",
+              "keyword": "bed",
+              "prefix": "This",
+              "suffix": ".",
+              "answers": ["is her bed", "'s her bed"]
+            },
+            {
+              "num": 6,
+              "prompt": "That isn't what he does.",
+              "keyword": "job",
+              "prefix": "That",
+              "suffix": ".",
+              "answers": ["isn't his job", "is not his job"]
+            },
+            {
+              "num": 7,
+              "prompt": "Have you seen the dog's blanket?",
+              "keyword": "its",
+              "prefix": "Where's",
+              "suffix": "?",
+              "answers": ["its blanket"]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "instruction": "If a sentence is correct, put a tick (✓). If there is an extra word in a sentence, write the word.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "Is that my milkshake or yours milkshake? → ___",
+              "answers": [["milkshake"]]
+            },
+            {
+              "num": 2,
+              "prompt": "Look where the dog has put its bone! → ___",
+              "answers": [["✓", "correct"]]
+            },
+            {
+              "num": 3,
+              "prompt": "I haven't got a camera with me because I've lent mine to my brother. → ___",
+              "answers": [["✓", "correct"]]
+            },
+            {
+              "num": 4,
+              "prompt": "Your DVD player is just the same as theirs is. → ___",
+              "answers": [["✓", "correct"]]
+            },
+            {
+              "num": 5,
+              "prompt": "Was it your decision or hers decision? → ___",
+              "answers": [["decision"]]
+            },
+            {
+              "num": 6,
+              "prompt": "You can borrow my laptop, but why aren't you using yours laptop? → ___",
+              "answers": [["laptop"]]
+            },
+            {
+              "num": 7,
+              "prompt": "I think those are your CDs and these are ours. → ___",
+              "answers": [["✓", "correct"]]
+            },
+            {
+              "num": 8,
+              "prompt": "This is her book, these are your books and these two are mine books. → ___",
+              "answers": [["books"]]
+            },
+            {
+              "num": 9,
+              "prompt": "That video belongs to Carol and Doug – at least, I think it's theirs video. → ___",
+              "answers": [["video"]]
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "instruction": "Each of the words in bold is in the wrong sentence. Write the correct word.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "That's great, Cathy. Did you make that **herself**? → ___",
+              "answers": [["yourself"]]
+            },
+            {
+              "num": 2,
+              "prompt": "Doug hit **myself** in the eye by mistake with his toothbrush! → ___",
+              "answers": [["himself"]]
+            },
+            {
+              "num": 3,
+              "prompt": "Cats can look after **yourself**, can't they? → ___",
+              "answers": [["themselves"]]
+            },
+            {
+              "num": 4,
+              "prompt": "I hope you all enjoy **himself** on holiday! → ___",
+              "answers": [["yourselves"]]
+            },
+            {
+              "num": 5,
+              "prompt": "Dad didn't help me. I did it all **themselves**! → ___",
+              "answers": [["myself"]]
+            },
+            {
+              "num": 6,
+              "prompt": "We painted the room **yourselves**; we didn't pay anyone to do it. → ___",
+              "answers": [["ourselves"]]
+            },
+            {
+              "num": 7,
+              "prompt": "This kitchen isn't going to clean **ourselves**, you know! → ___",
+              "answers": [["itself"]]
+            },
+            {
+              "num": 8,
+              "prompt": "Wendy decided that she would buy **itself** a new dress in the sales. → ___",
+              "answers": [["herself"]]
+            }
+          ]
+        },
+        {
+          "letter": "F",
+          "instruction": "Complete using the correct pronouns or determiners.",
+          "type": "passage-fill",
+          "title": "Inventions",
+          "passage": "If you invented something important, (1) ___ would want to make money out of (2) ___, right? Most of us would want to make some money from (3) ___ invention. It seems only fair – we did the work, so the money should be (4) ___ too. Many inventors who have had (5) ___ inventions produced, have become rich and famous and we shouldn't blame (6) ___ for that.\nBut have (7) ___ heard of Tim Berners-Lee? (8) ___ invented the World Wide Web on the Internet, one of the most important inventions of the last fifty years. Millions of lives have been changed by (9) ___ introduction.\nWhen Tim Berners-Lee invented the Web, he made a promise to (10) ___ – that he wouldn't make any money out of it, and that he would give (11) ___ invention to the world. He did, and now the Web belongs to all of (12) ___.\nAsk (13) ___ what life would be like if the World Wide Web wasn't free. We should be grateful to Tim Berners-Lee, and thank (14) ___ for (15) ___ amazing gift to the world.",
+          "blanks": [
+            { "num": 1, "answers": ["you"] },
+            { "num": 2, "answers": ["it"] },
+            { "num": 3, "answers": ["our", "the"] },
+            { "num": 4, "answers": ["ours"] },
+            { "num": 5, "answers": ["their"] },
+            { "num": 6, "answers": ["them"] },
+            { "num": 7, "answers": ["you"] },
+            { "num": 8, "answers": ["He"] },
+            { "num": 9, "answers": ["its"] },
+            { "num": 10, "answers": ["himself"] },
+            { "num": 11, "answers": ["his", "the", "this"] },
+            { "num": 12, "answers": ["us"] },
+            { "num": 13, "answers": ["yourself", "yourselves"] },
+            { "num": 14, "answers": ["him"] },
+            { "num": 15, "answers": ["his", "this"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-17",
+      "number": 17,
+      "type": "grammar",
+      "title": "Relative clauses",
+      "bookPages": "69-71",
+      "pdfPages": [68, 69, 70],
+      "lessons": [
+        {
+          "heading": "Relative pronouns",
+          "forms": [
+            {
+              "label": "rule",
+              "text": "We use relative pronouns in relative clauses. We use relative clauses to give more information about something, without having to start a new sentence.\nThat man over there is called Bill Gates. He started Microsoft. → That man over there, **who's** called Bill Gates, started Microsoft."
+            }
+          ],
+          "uses": [
+            {
+              "use": "*who* for people",
+              "example": "What's the name of the man **who** created the Internet?"
+            },
+            {
+              "use": "*which* for things and animals",
+              "example": "The experiment **which** worked was the last one."
+            },
+            {
+              "use": "*where* for places",
+              "example": "This is the town **where** Albert Einstein was born."
+            },
+            {
+              "use": "*whose* to show possession",
+              "example": "That's the man **whose** sister discovered a new planet."
+            }
+          ],
+          "extraTable": null,
+          "helpfulHints": [],
+          "watchOut": [
+            "We can use *who* for animals when we give them a personality. ✓ Our dog, **who's** called Benji, is eight years old.",
+            "When there is a relative pronoun, remember not to repeat the subject/object. ✗ What's the name of the man **who he** created the World Wide Web? ✗ This is the experiment **which** I'm doing **it** at the moment."
+          ]
+        },
+        {
+          "heading": "Non-defining relative clauses",
+          "forms": [
+            {
+              "label": "rule",
+              "text": "Non-defining relative clauses give extra information. The sentence makes sense without the relative clause.\nThat man over there, who is called Bill Gates, started Microsoft. If we remove the relative clause, the sentence still makes sense: That man over there started Microsoft."
+            }
+          ],
+          "uses": [
+            {
+              "use": "To give extra information",
+              "example": "This program, **which** is totally free, protects your computer against viruses."
+            }
+          ],
+          "extraTable": null,
+          "helpfulHints": [
+            {
+              "type": "note",
+              "text": "We use commas with non-defining relative clauses.",
+              "examples": [
+                "✓ Carl, whose sister is famous, is a friend of mine."
+              ]
+            }
+          ],
+          "watchOut": []
+        },
+        {
+          "heading": "Defining relative clauses",
+          "forms": [
+            {
+              "label": "rule",
+              "text": "Defining relative clauses give very important information. If we remove a defining relative clause, the sentence doesn't make sense.\nImagine that there are lots of people in a room. Only one of them is wearing a blue shirt. The person **who** is wearing the blue shirt started Microsoft. If we remove the relative clause, we won't know which person it is. ✗ The person started Microsoft."
+            }
+          ],
+          "uses": [
+            {
+              "use": "To define who or what we are talking about",
+              "example": "This is the TV **which** works. This is the TV **which** doesn't work."
+            }
+          ],
+          "extraTable": null,
+          "helpfulHints": [
+            {
+              "type": "note",
+              "text": "We don't use commas with defining relative clauses."
+            },
+            {
+              "type": "note",
+              "text": "We can use *that* instead of *who* and *which*.",
+              "examples": [
+                "✓ Did you see the programme about the woman **who** invented Tippex?",
+                "✓ Did you see the programme about the woman **that** invented Tippex?"
+              ]
+            }
+          ],
+          "watchOut": []
+        }
+      ],
+      "exercises": [
+        {
+          "letter": "A",
+          "instruction": "Complete using the words in the box. You have to use some words more than once.",
+          "type": "fill-blank",
+          "wordBank": ["where", "which", "who", "whose"],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "There's a film on tonight ___ I really want to see.",
+              "answers": [["which"]]
+            },
+            {
+              "num": 2,
+              "prompt": "Do you know any restaurants ___ they serve vegetarian dishes?",
+              "answers": [["where"]]
+            },
+            {
+              "num": 3,
+              "prompt": "Can you remember ___ told you about the new nightclub?",
+              "answers": [["who"]]
+            },
+            {
+              "num": 4,
+              "prompt": "The film, ___ stars Tom Hanks, is based on a book by Dan Brown.",
+              "answers": [["which"]]
+            },
+            {
+              "num": 5,
+              "prompt": "I've never met anyone before ___ mother was famous!",
+              "answers": [["whose"]]
+            },
+            {
+              "num": 6,
+              "prompt": "Lorenzo, ___ is from Spain originally, has lived here for about ten years.",
+              "answers": [["who"]]
+            },
+            {
+              "num": 7,
+              "prompt": "Carla, ___ parents are from Mexico, was born in the UK.",
+              "answers": [["whose"]]
+            },
+            {
+              "num": 8,
+              "prompt": "Here's a photo of the hotel ___ we stayed.",
+              "answers": [["where"]]
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "instruction": "Circle the extra word in each sentence.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "The boy who he sits next to me in class is called Vladimir. → ___",
+              "answers": [["he"]]
+            },
+            {
+              "num": 2,
+              "prompt": "This book, which I started reading it last week, is really funny. → ___",
+              "answers": [["it"]]
+            },
+            {
+              "num": 3,
+              "prompt": "Jean, whose her mother is a nurse, wants to be a doctor. → ___",
+              "answers": [["her"]]
+            },
+            {
+              "num": 4,
+              "prompt": "My mum and dad, who they got married fifteen years ago, met over thirty years ago. → ___",
+              "answers": [["they"]]
+            },
+            {
+              "num": 5,
+              "prompt": "The jeans which I was telling you about them are over there. → ___",
+              "answers": [["them"]]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "instruction": "Rewrite as one sentence using a relative clause.",
+          "type": "rewrite",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "My grandfather was an airline pilot. He is sixty-five years old now.",
+              "answers": [
+                "My grandfather, who is sixty-five years old now, was an airline pilot."
+              ],
+              "example": true
+            },
+            {
+              "num": 2,
+              "prompt": "Friendly People is a comedy. It's my favourite programme.",
+              "answers": [
+                "Friendly People, which is my favourite programme, is a comedy.",
+                "Friendly People, which is a comedy, is my favourite programme."
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "My friend Michael often comes to play with me. He hasn't got any brothers and sisters.",
+              "answers": [
+                "My friend Michael, who hasn't got any brothers and sisters, often comes to play with me.",
+                "My friend Michael, who has not got any brothers and sisters, often comes to play with me."
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "My sister loves wearing hats. Her hair is brown.",
+              "answers": [
+                "My sister, whose hair is brown, loves wearing hats."
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "New York is an enormous city. It's where I was born.",
+              "answers": [
+                "New York, where I was born, is an enormous city."
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "This CD is scratched. I only bought it yesterday.",
+              "answers": [
+                "This CD, which I only bought yesterday, is scratched."
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "My brother George has got some great shirts! He hates me borrowing his clothes.",
+              "answers": [
+                "My brother George, who hates me borrowing his clothes, has got some great shirts!"
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "Our neighbours have never invited us to dinner. Their house is directly opposite ours.",
+              "answers": [
+                "Our neighbours, whose house is directly opposite ours, have never invited us to dinner."
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "instruction": "Look at the pictures and use the prompts to write sentences.",
+          "type": "rewrite",
+          "imageRef": "page-070",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "1A: tree / tall / have / leaves",
+              "answers": [
+                "The tree which is tall doesn't have any leaves.",
+                "The tree that is tall doesn't have any leaves."
+              ],
+              "example": true
+            },
+            {
+              "num": 2,
+              "prompt": "1B: trees / have / leaves / be / short",
+              "answers": [
+                "The trees which have leaves are short.",
+                "The trees that have leaves are short."
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "2A: bottle / big / full",
+              "answers": [
+                "The bottle which is big is full.",
+                "The bottle which is big is full",
+                "The bottle that is big is full.",
+                "The bottle that is big is full"
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "2B: bottles / small / empty",
+              "answers": [
+                "The bottles which are small are empty.",
+                "The bottles that are small are empty."
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "3A: girl / has / short hair / be called / Melissa",
+              "answers": [
+                "The girl who has short hair is called Melissa.",
+                "The girl that has short hair is called Melissa."
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "3B: girls / hair / be / long / be called / Lucy, Tina and Debbie",
+              "answers": [
+                "The girls whose hair is long are called Lucy, Tina and Debbie."
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "4A: boy / hold / black basketball / wear / school uniform",
+              "answers": [
+                "The boy who is holding the black basketball is wearing a school uniform.",
+                "The boy who is holding the black basketball is wearing his school uniform.",
+                "The boy that is holding the black basketball is wearing a school uniform.",
+                "The boy that is holding the black basketball is wearing his school uniform."
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "4B: boys / basketballs / be / white / wear / tracksuits",
+              "answers": [
+                "The boys whose basketballs are white are wearing tracksuits."
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "instruction": "Tick (✓) the sentences in exercise D where the relative pronoun can be replaced by the word that. Put a cross (✗) where that cannot replace the relative pronoun.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "1A: The tree which is tall doesn't have any leaves. ___",
+              "options": ["✓", "✗"],
+              "answer": "✓"
+            },
+            {
+              "num": 2,
+              "prompt": "1B: The trees which have leaves are short. ___",
+              "options": ["✓", "✗"],
+              "answer": "✓"
+            },
+            {
+              "num": 3,
+              "prompt": "2A: The bottle which is big is full. ___",
+              "options": ["✓", "✗"],
+              "answer": "✓"
+            },
+            {
+              "num": 4,
+              "prompt": "2B: The bottles which are small are empty. ___",
+              "options": ["✓", "✗"],
+              "answer": "✓"
+            },
+            {
+              "num": 5,
+              "prompt": "3A: The girl who has short hair is called Melissa. ___",
+              "options": ["✓", "✗"],
+              "answer": "✓"
+            },
+            {
+              "num": 6,
+              "prompt": "3B: The girls whose hair is long are called Lucy, Tina and Debbie. ___",
+              "options": ["✓", "✗"],
+              "answer": "✗"
+            },
+            {
+              "num": 7,
+              "prompt": "4A: The boy who is holding the black basketball is wearing a school uniform. ___",
+              "options": ["✓", "✗"],
+              "answer": "✓"
+            },
+            {
+              "num": 8,
+              "prompt": "4B: The boys whose basketballs are white are wearing tracksuits. ___",
+              "options": ["✓", "✗"],
+              "answer": "✗"
+            }
+          ]
+        },
+        {
+          "letter": "F",
+          "instruction": "Write one word in each gap.",
+          "type": "passage-fill",
+          "title": "Actuaries",
+          "passage": "Did you know that there are people (1) ___ are paid to predict the future? They're called 'actuaries'. I'd never heard of actuaries until my friend Greg, (2) ___ mother is an actuary, told me about them. It's a job (3) ___ sounds quite interesting.\nActuaries usually work for companies, like insurance companies, (4) ___ deal with the chances of things happening in the future. Actuaries have to decide how probable it is that something will happen. For example, it's more probable that buildings will be flooded in places (5) ___ it rains a lot.\nGreg's mum, (6) ___ has been an actuary for about five years, is involved with car insurance. She works in an office (7) ___ they decide how much car insurance people should pay. It's more probable that a car (8) ___ is new is safer and more reliable than a very old car, so people (9) ___ cars are new pay less insurance. If there are drivers (10) ___ she thinks will probably have more accidents, she makes them pay more insurance!",
+          "blanks": [
+            { "num": 1, "answers": ["who", "that"] },
+            { "num": 2, "answers": ["whose"] },
+            { "num": 3, "answers": ["which", "that"] },
+            { "num": 4, "answers": ["which", "that"] },
+            { "num": 5, "answers": ["where"] },
+            { "num": 6, "answers": ["who"] },
+            { "num": 7, "answers": ["where"] },
+            { "num": 8, "answers": ["which", "that"] },
+            { "num": 9, "answers": ["whose"] },
+            { "num": 10, "answers": ["who", "that"] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-18",
+      "number": 18,
+      "type": "vocabulary",
+      "title": "Inventions and discoveries",
+      "bookPages": "72-75",
+      "pdfPages": [71, 72, 73, 74],
+      "vocabulary": {
+        "topicVocabulary": [
+          {
+            "word": "artificial",
+            "pos": "adjective",
+            "ipa": "/ˌɑːtɪˈfɪʃl/",
+            "definition": "not natural or real, but made by people"
+          },
+          {
+            "word": "automatic",
+            "pos": "adjective",
+            "ipa": "/ˌɔːtəˈmætɪk/",
+            "definition": "an automatic machine is able to work by itself without needing direct human control"
+          },
+          {
+            "word": "complicated",
+            "pos": "adjective",
+            "ipa": "/ˈkɒmplɪkeɪtɪd/",
+            "definition": "difficult to understand or deal with because it has many parts or details"
+          },
+          {
+            "word": "decrease",
+            "pos": "verb, noun",
+            "ipa": "/dɪˈkriːs/, /ˈdiːkriːs/",
+            "definition": "to become less, or to make something become less; a reduction in the amount or level of something"
+          },
+          {
+            "word": "digital",
+            "pos": "adjective",
+            "ipa": "/ˈdɪdʒɪtl/",
+            "definition": "storing or showing information as numbers, especially using electronic technology"
+          },
+          {
+            "word": "discover",
+            "pos": "verb",
+            "ipa": "/dɪˈskʌvə(r)/",
+            "definition": "to find something that existed before, but was not known about"
+          },
+          {
+            "word": "effect",
+            "pos": "noun",
+            "ipa": "/ɪˈfekt/",
+            "definition": "a change that is produced in one person or thing by another"
+          },
+          {
+            "word": "equipment",
+            "pos": "noun",
+            "ipa": "/ɪˈkwɪpmənt/",
+            "definition": "the tools, machines, or other things that you need for a particular job or activity"
+          },
+          {
+            "word": "estimate",
+            "pos": "verb",
+            "ipa": "/ˈestɪmeɪt/",
+            "definition": "to guess or calculate an amount or value by using available information"
+          },
+          {
+            "word": "exact",
+            "pos": "adjective",
+            "ipa": "/ɪɡˈzækt/",
+            "definition": "done, made, or described with all the details completely correct"
+          },
+          {
+            "word": "experiment",
+            "pos": "verb, noun",
+            "ipa": "/ɪkˈsperɪment/, /ɪkˈsperɪmənt/",
+            "definition": "to perform scientific tests in order to find out what happens; a scientific test done to discover or prove something"
+          },
+          {
+            "word": "gadget",
+            "pos": "noun",
+            "ipa": "/ˈɡædʒɪt/",
+            "definition": "a small tool or machine that helps you do something useful"
+          },
+          {
+            "word": "hardware",
+            "pos": "noun",
+            "ipa": "/ˈhɑːdweə(r)/",
+            "definition": "computer equipment and machines, rather than the programs used on them"
+          },
+          {
+            "word": "invent",
+            "pos": "verb",
+            "ipa": "/ɪnˈvent/",
+            "definition": "to design or create something that did not exist before"
+          },
+          {
+            "word": "involve",
+            "pos": "verb",
+            "ipa": "/ɪnˈvɒlv/",
+            "definition": "to include something as a necessary part of an activity or situation"
+          },
+          {
+            "word": "laboratory",
+            "pos": "noun",
+            "ipa": "/ləˈbɒrətri/",
+            "definition": "a building or large room where people do scientific research and experiments"
+          },
+          {
+            "word": "lack",
+            "pos": "verb, noun",
+            "ipa": "/læk/",
+            "definition": "to not have something that you need, or not have enough of it; a situation in which you do not have any, or enough, of something"
+          },
+          {
+            "word": "laptop",
+            "pos": "noun",
+            "ipa": "/ˈlæptɒp/",
+            "definition": "a small computer that you can carry with you"
+          },
+          {
+            "word": "maximum",
+            "pos": "adjective",
+            "ipa": "/ˈmæksɪməm/",
+            "definition": "the largest amount, number, or level that is possible or allowed"
+          },
+          {
+            "word": "minimum",
+            "pos": "adjective",
+            "ipa": "/ˈmɪnɪməm/",
+            "definition": "the smallest amount, number, or level that is possible or allowed"
+          },
+          {
+            "word": "operate",
+            "pos": "verb",
+            "ipa": "/ˈɒpəreɪt/",
+            "definition": "to use and control a machine or piece of equipment"
+          },
+          {
+            "word": "plastic",
+            "pos": "noun, adjective",
+            "ipa": "/ˈplæstɪk/",
+            "definition": "a very common light, strong artificial substance used for making many objects; made of plastic"
+          },
+          {
+            "word": "program",
+            "pos": "verb, noun",
+            "ipa": "/ˈprəʊɡræm/",
+            "definition": "to make a computer or machine do something by giving it instructions; a series of instructions that makes a computer do something"
+          },
+          {
+            "word": "research",
+            "pos": "noun",
+            "ipa": "/rɪˈsɜːtʃ/",
+            "definition": "the detailed study of something in order to discover new facts"
+          },
+          {
+            "word": "run",
+            "pos": "verb",
+            "ipa": "/rʌn/",
+            "definition": "to be in charge of or manage a business, organisation, or department; to operate a computer program"
+          },
+          {
+            "word": "screen",
+            "pos": "noun",
+            "ipa": "/skriːn/",
+            "definition": "the flat surface on a computer, television, or phone where pictures or words are shown"
+          },
+          {
+            "word": "software",
+            "pos": "noun",
+            "ipa": "/ˈsɒftweə(r)/",
+            "definition": "the programs used by computers for doing particular jobs"
+          },
+          {
+            "word": "sudden",
+            "pos": "adjective",
+            "ipa": "/ˈsʌdn/",
+            "definition": "happening very quickly and without any warning"
+          },
+          {
+            "word": "technology",
+            "pos": "noun",
+            "ipa": "/tekˈnɒlədʒi/",
+            "definition": "advanced scientific knowledge used for practical purposes, especially in industry and everyday machines"
+          },
+          {
+            "word": "unique",
+            "pos": "adjective",
+            "ipa": "/juˈniːk/",
+            "definition": "not the same as anything or anyone else; the only one of its kind"
+          }
+        ],
+        "phrasalVerbs": [
+          { "verb": "break down", "meaning": "stop working (for a machine, etc)" },
+          { "verb": "come across", "meaning": "find sth by chance" },
+          { "verb": "find out", "meaning": "discover information, etc" },
+          { "verb": "make up", "meaning": "invent an explanation, excuse, etc" },
+          { "verb": "pull off", "meaning": "break by pulling" },
+          { "verb": "throw away", "meaning": "put sth in a rubbish bin" },
+          { "verb": "turn off", "meaning": "stop a machine working" },
+          { "verb": "turn on", "meaning": "start a machine working" }
+        ],
+        "prepositionalPhrases": [
+          { "phrase": "at last", "example": "It's so nice to have my own computer at last." },
+          { "phrase": "by chance", "example": "Alexander Fleming discovered penicillin by chance." },
+          { "phrase": "in my opinion", "example": "In my opinion, modern technology makes life easier." },
+          { "phrase": "in the end", "example": "The experiment was difficult, but in the end it worked." },
+          { "phrase": "in the future", "example": "I wonder what new gadgets will be invented in the future." },
+          { "phrase": "out of order", "example": "The lift is out of order, so we have to use the stairs." }
+        ],
+        "wordFormation": [
+          { "root": "boil", "forms": ["boiler", "boiling"] },
+          { "root": "chemist", "forms": ["chemical", "chemistry"] },
+          { "root": "conclude", "forms": ["conclusion"] },
+          { "root": "examine", "forms": ["exam(ination)", "examiner"] },
+          { "root": "fascinate", "forms": ["fascination", "fascinating"] },
+          { "root": "history", "forms": ["historic", "historian"] },
+          { "root": "identical", "forms": ["identically"] },
+          { "root": "long", "forms": ["length"] },
+          { "root": "measure", "forms": ["measurement"] },
+          { "root": "science", "forms": ["scientist"] }
+        ],
+        "wordPatterns": [
+          { "category": "adjectives", "pattern": "different from/to" },
+          { "category": "adjectives", "pattern": "full of" },
+          { "category": "verbs", "pattern": "begin sth with" },
+          { "category": "verbs", "pattern": "connect sth to/with" },
+          { "category": "verbs", "pattern": "disconnect sth from" },
+          { "category": "verbs", "pattern": "fill sth with" },
+          { "category": "verbs", "pattern": "result in" },
+          { "category": "nouns", "pattern": "a difference between" },
+          { "category": "nouns", "pattern": "an idea about" },
+          { "category": "nouns", "pattern": "a number of" },
+          { "category": "nouns", "pattern": "a reason for" },
+          { "category": "nouns", "pattern": "a type of" }
+        ]
+      },
+      "exercises": [
+        {
+          "letter": "A",
+          "section": "Topic vocabulary",
+          "instruction": "Match the pictures with the words in the box.",
+          "type": "fill-blank",
+          "imageRef": "page-072",
+          "wordBank": ["equipment", "experiment", "gadgets", "hardware", "laboratory", "laptop", "screen", "software"],
+          "items": [
+            { "num": 1, "prompt": "Picture 1: ___", "answers": [["laboratory"]] },
+            { "num": 2, "prompt": "Picture 2: ___", "answers": [["screen"]] },
+            { "num": 3, "prompt": "Picture 3: ___", "answers": [["experiment"]] },
+            { "num": 4, "prompt": "Picture 4: ___", "answers": [["equipment"]] },
+            { "num": 5, "prompt": "Picture 5: ___", "answers": [["laptop"]] },
+            { "num": 6, "prompt": "Picture 6: ___", "answers": [["gadgets"]] },
+            { "num": 7, "prompt": "Picture 7: ___", "answers": [["software"]] },
+            { "num": 8, "prompt": "Picture 8: ___", "answers": [["hardware"]] }
+          ]
+        },
+        {
+          "letter": "B",
+          "section": "Topic vocabulary",
+          "instruction": "Complete using the words in the box.",
+          "type": "fill-blank",
+          "wordBank": ["artificial", "automatic", "complicated", "digital", "exact", "maximum", "minimum", "plastic", "sudden", "unique"],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "It's not a/an ___ watch. It's got hands.",
+              "answers": [["digital"]]
+            },
+            {
+              "num": 2,
+              "prompt": "If you play this stereo on ___ volume, you'll go deaf!",
+              "answers": [["maximum"]]
+            },
+            {
+              "num": 3,
+              "prompt": "It's not a/an ___ experiment. In fact, it's really simple.",
+              "answers": [["complicated"]]
+            },
+            {
+              "num": 4,
+              "prompt": "Are leather chairs more comfortable than ___ ones?",
+              "answers": [["plastic"]]
+            },
+            {
+              "num": 5,
+              "prompt": "There aren't any windows in the lab, so all the light is ___.",
+              "answers": [["artificial"]]
+            },
+            {
+              "num": 6,
+              "prompt": "Was it a/an ___ decision, or had you thought about it for a long time?",
+              "answers": [["sudden"]]
+            },
+            {
+              "num": 7,
+              "prompt": "The lights are ___ – they come on when you enter the room, and go off when you leave.",
+              "answers": [["automatic"]]
+            },
+            {
+              "num": 8,
+              "prompt": "Each person's fingerprints are ___. No two people have the same fingerprints.",
+              "answers": [["unique"]]
+            },
+            {
+              "num": 9,
+              "prompt": "The ___ number of patients necessary to test the new drug is 50. Any less than that and the scientists won't know if it works properly or not.",
+              "answers": [["minimum"]]
+            },
+            {
+              "num": 10,
+              "prompt": "I can't remember the ___ year it was discovered, but it was around 1976.",
+              "answers": [["exact"]]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "section": "Topic vocabulary",
+          "instruction": "Circle the correct word.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "Do you know who ___ the planet Mars?",
+              "options": ["invented", "discovered"],
+              "answer": "discovered"
+            },
+            {
+              "num": 2,
+              "prompt": "The number of people dying of malaria has ___ enormously over the last 100 years.",
+              "options": ["run", "decreased"],
+              "answer": "decreased"
+            },
+            {
+              "num": 3,
+              "prompt": "You need at least three people to ___ this machine safely.",
+              "options": ["operate", "estimate"],
+              "answer": "operate"
+            },
+            {
+              "num": 4,
+              "prompt": "Modern ___ makes all our lives easier.",
+              "options": ["technology", "equipment"],
+              "answer": "technology"
+            },
+            {
+              "num": 5,
+              "prompt": "We've done a lot of ___ into why people are scared of spiders.",
+              "options": ["research", "experiment"],
+              "answer": "research"
+            },
+            {
+              "num": 6,
+              "prompt": "I'm using a computer ___ that translates from English into Greek.",
+              "options": ["research", "program"],
+              "answer": "program"
+            },
+            {
+              "num": 7,
+              "prompt": "This drug seems to have no ___ on humans at all.",
+              "options": ["effect", "lack"],
+              "answer": "effect"
+            },
+            {
+              "num": 8,
+              "prompt": "The experiment just ___ answering a few questions.",
+              "options": ["involves", "operates"],
+              "answer": "involves"
+            },
+            {
+              "num": 9,
+              "prompt": "Could you ___ how many times a week you eat cheese?",
+              "options": ["program", "estimate"],
+              "answer": "estimate"
+            },
+            {
+              "num": 10,
+              "prompt": "Do you think anyone will ever ___ a time machine?",
+              "options": ["invent", "discover"],
+              "answer": "invent"
+            },
+            {
+              "num": 11,
+              "prompt": "Professor Reinhart ___ the computer lab with her three assistants.",
+              "options": ["decreases", "runs"],
+              "answer": "runs"
+            },
+            {
+              "num": 12,
+              "prompt": "There's ___ of phones in this office. We need some more!",
+              "options": ["a lack", "an effect"],
+              "answer": "a lack"
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "section": "Phrasal verbs",
+          "instruction": "Choose the correct answer.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "I ___ across this book about the moon in the library. It's really interesting!",
+              "options": ["went", "found", "came", "looked"],
+              "answer": "came"
+            },
+            {
+              "num": 2,
+              "prompt": "Jenny pulled ___ the handle so we can't open the cupboard now.",
+              "options": ["off", "away", "in", "over"],
+              "answer": "off"
+            },
+            {
+              "num": 3,
+              "prompt": "I'd like to find ___ more about being a computer programmer.",
+              "options": ["across", "up", "off", "out"],
+              "answer": "out"
+            },
+            {
+              "num": 4,
+              "prompt": "Our car has broken ___ again.",
+              "options": ["off", "down", "out", "in"],
+              "answer": "down"
+            },
+            {
+              "num": 5,
+              "prompt": "Dean was late for physics so he ___ up a story about being attacked by a cat!",
+              "options": ["took", "wrote", "created", "made"],
+              "answer": "made"
+            },
+            {
+              "num": 6,
+              "prompt": "___ the TV off. This show is boring.",
+              "options": ["Put", "Set", "Turn", "Make"],
+              "answer": "Turn"
+            },
+            {
+              "num": 7,
+              "prompt": "I'm going to throw these old shoes ___. I never wear them anymore.",
+              "options": ["off", "away", "down", "back"],
+              "answer": "away"
+            },
+            {
+              "num": 8,
+              "prompt": "I turned ___ the tap but no water came out.",
+              "options": ["over", "up", "round", "on"],
+              "answer": "on"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "section": "Prepositional phrases",
+          "instruction": "Complete using the words in the box.",
+          "type": "fill-blank",
+          "wordBank": ["chance", "end", "future", "last", "opinion", "order"],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "These toilets have been out of ___ for a week now. When are they going to fix them?",
+              "answers": [["order"]]
+            },
+            {
+              "num": 2,
+              "prompt": "In my ___, humans will never live on other planets.",
+              "answers": [["opinion"]]
+            },
+            {
+              "num": 3,
+              "prompt": "Alexander Fleming discovered penicillin by ___. He didn't expect to find it at all.",
+              "answers": [["chance"]]
+            },
+            {
+              "num": 4,
+              "prompt": "I wonder what new technology will be invented in the ___.",
+              "answers": [["future"]]
+            },
+            {
+              "num": 5,
+              "prompt": "Helen couldn't get the experiment to work for ages, but in the ___ it was fine.",
+              "answers": [["end"]]
+            },
+            {
+              "num": 6,
+              "prompt": "It's so nice to have my own computer at ___.",
+              "answers": [["last"]]
+            }
+          ]
+        },
+        {
+          "letter": "F",
+          "section": "Word formation",
+          "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+          "type": "passage-fill",
+          "title": "Mr Thomas",
+          "passage": "Mr Thomas was a teacher at our school. He'd trained as a (1) ___ and usually taught history. He definitely wasn't a (2) ___, but for some strange reason he taught us (3) ___ for a term. His lessons were always (4) ___, but that was mainly because his experiments always went wrong! If he was supposed to use (5) ___ water for an experiment, Mr Thomas would use cold water by mistake. Once, he was measuring the (6) ___ of some pieces of sodium. I can't remember exactly why he needed this (7) ___, but I think he wanted all the pieces to react (8) ___. As he picked up the ruler, his arm knocked over a jug of water and the sodium caught fire. He almost burnt the lab down and they had to call the fire brigade. I think after that Mr Thomas came to the (9) ___ that he should stick to history! I learnt a lot from him, though. Whenever there was a question in a science (10) ___ about what happens when sodium reacts with water, I always got the answer right!",
+          "blanks": [
+            { "num": 1, "hint": "HISTORY", "answers": ["historian"] },
+            { "num": 2, "hint": "SCIENCE", "answers": ["scientist"] },
+            { "num": 3, "hint": "CHEMIST", "answers": ["chemistry"] },
+            { "num": 4, "hint": "FASCINATE", "answers": ["fascinating"] },
+            { "num": 5, "hint": "BOIL", "answers": ["boiling"] },
+            { "num": 6, "hint": "LONG", "answers": ["length"] },
+            { "num": 7, "hint": "MEASURE", "answers": ["measurement"] },
+            { "num": 8, "hint": "IDENTICAL", "answers": ["identically"] },
+            { "num": 9, "hint": "CONCLUDE", "answers": ["conclusion"] },
+            { "num": 10, "hint": "EXAMINE", "answers": ["exam", "examination"] }
+          ]
+        },
+        {
+          "letter": "G",
+          "section": "Word patterns",
+          "instruction": "Match to make sentences.",
+          "type": "match",
+          "left": [
+            { "num": 1, "text": "What's the difference" },
+            { "num": 2, "text": "This box is full" },
+            { "num": 3, "text": "This resulted" },
+            { "num": 4, "text": "Connect this cable" },
+            { "num": 5, "text": "I've had an idea" },
+            { "num": 6, "text": "Could you fill this bottle" }
+          ],
+          "right": [
+            { "key": "A", "text": "in us having to call the fire brigade." },
+            { "key": "B", "text": "to that piece of equipment over there." },
+            { "key": "C", "text": "about how to do this experiment." },
+            { "key": "D", "text": "between H2O and H2SO4?" },
+            { "key": "E", "text": "with water?" },
+            { "key": "F", "text": "of old camping equipment." }
+          ],
+          "answers": {
+            "1": "D",
+            "2": "F",
+            "3": "A",
+            "4": "B",
+            "5": "C",
+            "6": "E"
+          }
+        },
+        {
+          "letter": "H",
+          "section": "Word patterns",
+          "instruction": "Write one word in each gap.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "This program is very different ___ the one you're using at the moment.",
+              "answers": [["from", "to"]]
+            },
+            {
+              "num": 2,
+              "prompt": "Let's begin the lesson ___ a short test on the names of the different parts of an insect.",
+              "answers": [["with"]]
+            },
+            {
+              "num": 3,
+              "prompt": "Disconnect your PC ___ the power supply before you take the case off.",
+              "answers": [["from"]]
+            },
+            {
+              "num": 4,
+              "prompt": "There are a number ___ different ways of doing this experiment.",
+              "answers": [["of"]]
+            },
+            {
+              "num": 5,
+              "prompt": "How many types ___ building can you think of?",
+              "answers": [["of"]]
+            },
+            {
+              "num": 6,
+              "prompt": "What were your reasons ___ choosing to do biology at university?",
+              "answers": [["for"]]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-6",
+      "number": 6,
+      "type": "review",
+      "title": "Review 6",
+      "subtitle": "Units 16, 17 and 18",
+      "unitsCovered": [16, 17, 18],
+      "bookPages": "76-77",
+      "pdfPages": [75, 76],
+      "totalMarks": 50,
+      "exercises": [
+        {
+          "letter": "A",
+          "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+          "type": "rewrite",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "I found the photo by chance when I was tidying my room.",
+              "keyword": "across",
+              "prefix": "I",
+              "suffix": "the photo when I was tidying my room.",
+              "answers": ["came across"]
+            },
+            {
+              "num": 2,
+              "prompt": "Fridges and freezers are not the same thing.",
+              "keyword": "difference",
+              "prefix": "There",
+              "suffix": "fridges and freezers.",
+              "answers": ["is a difference between", "'s a difference between"]
+            },
+            {
+              "num": 3,
+              "prompt": "Scientists should never invent their results.",
+              "keyword": "made",
+              "prefix": "Results should never",
+              "suffix": "scientists.",
+              "answers": ["be made up by"]
+            },
+            {
+              "num": 4,
+              "prompt": "Don't put those plastic bags in the bin – use them again!",
+              "keyword": "away",
+              "prefix": "Don't",
+              "suffix": "– use them again!",
+              "answers": [
+                "throw away those plastic bags",
+                "throw those plastic bags away"
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "Our car stopped working on the motorway, so we had to call a mechanic.",
+              "keyword": "down",
+              "prefix": "We had to call a mechanic when our car",
+              "suffix": "on the motorway.",
+              "answers": ["broke down"]
+            },
+            {
+              "num": 6,
+              "prompt": "A new medicine was developed because of the work Dr Wang did.",
+              "keyword": "resulted",
+              "prefix": "Dr Wang's",
+              "suffix": "a new medicine being developed.",
+              "answers": ["work resulted in"]
+            },
+            {
+              "num": 7,
+              "prompt": "There are quite a few things that I'd like to invent!",
+              "keyword": "number",
+              "prefix": "There are",
+              "suffix": "things that I'd like to invent!",
+              "answers": ["a number of"]
+            },
+            {
+              "num": 8,
+              "prompt": "Make sure you fill the bottle with water before you start the experiment.",
+              "keyword": "full",
+              "prefix": "Make sure the bottle",
+              "suffix": "water before you start the experiment.",
+              "answers": ["is full of", "'s full of"]
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "instruction": "Write one word in each gap. (1 mark per answer)",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 9,
+              "prompt": "Turn all the lights ___ when you leave the room. We don't want to waste electricity!",
+              "answers": [["off"]]
+            },
+            {
+              "num": 10,
+              "prompt": "___ my opinion, modern technology has improved all our lives.",
+              "answers": [["In"]]
+            },
+            {
+              "num": 11,
+              "prompt": "Could you disconnect your laptop ___ the Internet when you've finished checking your e-mail?",
+              "answers": [["from"]]
+            },
+            {
+              "num": 12,
+              "prompt": "We thought the experiment would work, but ___ the end it didn't.",
+              "answers": [["in"]]
+            },
+            {
+              "num": 13,
+              "prompt": "___ last, someone has built a battery-powered skateboard!",
+              "answers": [["At"]]
+            },
+            {
+              "num": 14,
+              "prompt": "How many different types ___ building can you think of?",
+              "answers": [["of"]]
+            },
+            {
+              "num": 15,
+              "prompt": "That programme is about to start, so I'll turn ___ the TV.",
+              "answers": [["on"]]
+            },
+            {
+              "num": 16,
+              "prompt": "Ice floats in water. Can you think of a reason ___ that?",
+              "answers": [["for"]]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "instruction": "Complete by changing the form of the word in capitals. (1 mark per answer)",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 17,
+              "prompt": "The ___ of the train is exactly 100 metres.",
+              "hint": "LONG",
+              "answers": [["length"]]
+            },
+            {
+              "num": 18,
+              "prompt": "I think astronomy is absolutely ___!",
+              "hint": "FASCINATE",
+              "answers": [["fascinating"]]
+            },
+            {
+              "num": 19,
+              "prompt": "Lee and Greg are twins, but they don't dress ___.",
+              "hint": "IDENTICAL",
+              "answers": [["identically"]]
+            },
+            {
+              "num": 20,
+              "prompt": "I've come to the ___ that no one should have a car.",
+              "hint": "CONCLUDE",
+              "answers": [["conclusion"]]
+            },
+            {
+              "num": 21,
+              "prompt": "Why do all ___ have untidy hair?",
+              "hint": "SCIENCE",
+              "answers": [["scientists"]]
+            },
+            {
+              "num": 22,
+              "prompt": "Pour the ___ water over the tea bag and leave for a few minutes.",
+              "hint": "BOIL",
+              "answers": [["boiling"]]
+            },
+            {
+              "num": 23,
+              "prompt": "Make sure your ___ are accurate.",
+              "hint": "MEASURE",
+              "answers": [["measurements"]]
+            },
+            {
+              "num": 24,
+              "prompt": "My brother is studying ___ at university.",
+              "hint": "CHEMIST",
+              "answers": [["chemistry"]]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "instruction": "Choose the correct answer. (1 mark per answer)",
+          "type": "choice",
+          "items": [
+            {
+              "num": 25,
+              "prompt": "Did someone help Alison or did she do all the calculations ___?",
+              "options": ["her", "hers", "herself"],
+              "answer": "herself"
+            },
+            {
+              "num": 26,
+              "prompt": "That's not your calculator. It's ___.",
+              "options": ["me", "mine", "my"],
+              "answer": "mine"
+            },
+            {
+              "num": 27,
+              "prompt": "Einstein is the person ___ showed that time can speed up and slow down.",
+              "options": ["which", "who", "whose"],
+              "answer": "who"
+            },
+            {
+              "num": 28,
+              "prompt": "Do you know ___ idea it was? Was it Greg's or Fiona's?",
+              "options": ["who", "which", "whose"],
+              "answer": "whose"
+            },
+            {
+              "num": 29,
+              "prompt": "This is the laboratory ___ we do all the experiments.",
+              "options": ["that", "which", "where"],
+              "answer": "where"
+            },
+            {
+              "num": 30,
+              "prompt": "Novosibirsk, ___ is a big city in Siberia, is famous for its university.",
+              "options": ["who", "which", "where"],
+              "answer": "which"
+            },
+            {
+              "num": 31,
+              "prompt": "That's the girl ___ father says he's invented a time machine!",
+              "options": ["who", "whose", "that"],
+              "answer": "whose"
+            },
+            {
+              "num": 32,
+              "prompt": "Is this our DVD or is it ___?",
+              "options": ["them", "their", "theirs"],
+              "answer": "theirs"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "instruction": "Choose the correct answer. (1 mark per answer)",
+          "type": "choice",
+          "title": "Technology and the young",
+          "passage": "Modern technology is changing and improving all the time. Every month, scientists (33) ___ new gadgets and (34) ___ to help us with our daily lives, and (35) ___ ways to make existing technology faster and better. Our homes are full of hardware (such as DVD players and computers) and (36) ___ (such as computer games and MP3s).\n(37) ___ suggests, however, that it's young people who are best able to deal with this change. Whereas teenagers have no problem (38) ___ a DVD player, their mums and dads and grandparents often find using new technology (39) ___ and difficult.\nBut if you're a teenager who criticises your parents for their (40) ___ of technological awareness, don't be too hard on them! Some time (41) ___ the future, when you've got children of your own, your ability to deal with new technology will probably (42) ___ and your children will feel more comfortable with new technology than you do. You won't want them to criticise you, will you?",
+          "items": [
+            {
+              "num": 33,
+              "prompt": "Every month, scientists (33) ___ new gadgets...",
+              "options": ["estimate", "invent", "involve", "experiment"],
+              "answer": "invent"
+            },
+            {
+              "num": 34,
+              "prompt": "...new gadgets and (34) ___ to help us with our daily lives...",
+              "options": ["experiments", "effects", "laboratories", "equipment"],
+              "answer": "equipment"
+            },
+            {
+              "num": 35,
+              "prompt": "...and (35) ___ ways to make existing technology faster and better.",
+              "options": ["involve", "discover", "decrease", "connect"],
+              "answer": "discover"
+            },
+            {
+              "num": 36,
+              "prompt": "Our homes are full of hardware (such as DVD players and computers) and (36) ___ (such as computer games and MP3s).",
+              "options": ["screens", "gadgets", "software", "laptops"],
+              "answer": "software"
+            },
+            {
+              "num": 37,
+              "prompt": "(37) ___ suggests, however, that it's young people who are best able to deal with this change.",
+              "options": ["Research", "Experiment", "Program", "Technology"],
+              "answer": "Research"
+            },
+            {
+              "num": 38,
+              "prompt": "Whereas teenagers have no problem (38) ___ a DVD player...",
+              "options": ["involving", "operating", "discovering", "inventing"],
+              "answer": "operating"
+            },
+            {
+              "num": 39,
+              "prompt": "...their mums and dads and grandparents often find using new technology (39) ___ and difficult.",
+              "options": ["automatic", "unique", "sudden", "complicated"],
+              "answer": "complicated"
+            },
+            {
+              "num": 40,
+              "prompt": "But if you're a teenager who criticises your parents for their (40) ___ of technological awareness, don't be too hard on them!",
+              "options": ["research", "experiment", "effect", "lack"],
+              "answer": "lack"
+            },
+            {
+              "num": 41,
+              "prompt": "Some time (41) ___ the future, when you've got children of your own...",
+              "options": ["to", "in", "on", "at"],
+              "answer": "in"
+            },
+            {
+              "num": 42,
+              "prompt": "...your ability to deal with new technology will probably (42) ___...",
+              "options": ["decrease", "involve", "lack", "estimate"],
+              "answer": "decrease"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

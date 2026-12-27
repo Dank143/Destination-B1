@@ -1,0 +1,512 @@
+{
+  "id": "unit-23",
+  "number": 23,
+  "type": "grammar",
+  "title": "Questions, question tags, indirect questions",
+  "bookPages": "97-99",
+  "pdfPages": [96, 97, 98],
+  "lessons": [
+    {
+      "heading": "Questions",
+      "forms": [
+        {
+          "label": "form",
+          "text": "Normal main verbs – Simple tenses: Do you feel cold? • Did they go shopping?"
+        },
+        {
+          "label": "form",
+          "text": "Normal main verbs – Continuous tenses: Am I annoying you? • Were they waiting for you?"
+        },
+        {
+          "label": "form",
+          "text": "Normal main verbs – Perfect tenses: Have you seen this film? • Had it started?"
+        },
+        {
+          "label": "form",
+          "text": "Be as a main verb: Am I late? • Were you all right? • Have you been ill?"
+        },
+        {
+          "label": "form",
+          "text": "Have as a main verb: Does she have a bath every day? • Did they have lunch at one o'clock?"
+        },
+        {
+          "label": "form",
+          "text": "Modals: Should I call the police? • Could you call me later?"
+        },
+        {
+          "label": "question",
+          "text": "Question words: Who was in prison? • What's your name? • Where do they live? • Why did you do that?"
+        }
+      ],
+      "uses": [],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "To form questions in the passive, we put the auxiliary verb before the subject. If there is more than one auxiliary verb, only the first one goes before the subject. ✓ Was Mr Jenkins arrested yesterday? ✓ Has Mr Jenkins been arrested?",
+        "With the question words who and what, we use do as an auxiliary verb if the question word refers to the object of the verb. ✓ Who told you? (= Someone told you. Who?) ✓ Who did you tell? (= You told someone. Who?)"
+      ]
+    },
+    {
+      "heading": "Question tags",
+      "forms": [
+        {
+          "label": "form",
+          "text": "Normal main verbs – Simple tenses: Phil works here, doesn't he? • They didn't leave, did they?"
+        },
+        {
+          "label": "form",
+          "text": "Normal main verbs – Continuous tenses: You are coming, aren't you? • They weren't looking, were they?"
+        },
+        {
+          "label": "form",
+          "text": "Normal main verbs – Perfect tenses: They've gone, haven't they? • You hadn't seen it, had you?"
+        },
+        {
+          "label": "form",
+          "text": "Be as a main verb: He's new here, isn't he? • You weren't old enough, were you?"
+        },
+        {
+          "label": "form",
+          "text": "Have as a main verb: They have a car, haven't / don't they? • You didn't have a shower every day, did you?"
+        },
+        {
+          "label": "form",
+          "text": "Modals: Jan should be here by now, shouldn't she? • You won't make a mess, will you?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To ask someone to agree with us",
+          "example": "It's confusing, isn't it?"
+        },
+        {
+          "use": "To check whether something is true",
+          "example": "You haven't been to prison, have you?"
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "In sentences with I am, we use aren't I? In sentences with I'm not, we use am I?",
+          "groups": [
+            {
+              "label": "Examples",
+              "items": [
+                "I'm right, aren't I?",
+                "I'm not stupid, am I?"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "With Let's, we use shall in the question tag. ✓ Let's do the washing-up later, shall we?"
+      ]
+    },
+    {
+      "heading": "Indirect questions",
+      "forms": [
+        {
+          "label": "form",
+          "text": "Phrase + clause with normal word order"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To ask questions politely",
+          "example": "Can/Could you tell me where the bank is? • Can/Could you let me know what time the film starts? • Do you know if Alison lives there? • I wonder if you could tell me where the toilets are. • I wonder if you know how much this costs."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We don't use question word order in the second half of the sentence."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "The words and phrases in bold in each sentence are wrong. Write the correct word or phrase.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Does Debbie **likes** Greek food? ___",
+          "answers": [
+            ["like"]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Did Anne and Carlo **went** to Spain last year? ___",
+          "answers": [
+            ["go"]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "**Was** Dawn and Jennifer with you? ___",
+          "answers": [
+            ["Were", "were"]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "**Has Claudia** a haircut every Thursday? ___",
+          "answers": [
+            ["Does Claudia have", "does Claudia have"]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Have you **buy** the new Arctic Monkeys' CD yet? ___",
+          "answers": [
+            ["bought"]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "**Does** Tim going to be in the school play? ___",
+          "answers": [
+            ["Is", "is"]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "**It would be** the best thing to do? ___",
+          "answers": [
+            ["Would it be", "would it be"]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Were you **play** basketball when it started snowing? ___",
+          "answers": [
+            ["playing"]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "",
+      "passage": "Rachel: Hi, Ben! (1) ___ are you?\nBen: I'm fine. (2) ___ you hear about Mr Watkins, the maths teacher?\nRachel: No. (3) ___ happened to him?\nBen: He fell out of the window of his classroom!\nRachel: (4) ___ pushed him?\nBen: No one!\nRachel: So how (5) ___ it happen?\nBen: He was sitting on the windowsill and he just fell backwards!\nRachel: Oh dear! Poor Mr Watkins. (6) ___ he hurt?\nBen: No. Luckily his classroom is on the ground floor.\nRachel: That's lucky! (7) ___ you there at the time?\nBen: Yes! We were having a maths lesson.\nRachel: So (8) ___ did you all do?\nBen: We ran outside to help him. We were all laughing, though!\nRachel: (9) ___ he think it was funny, too?\nBen: Not at first, but he laughed about it afterwards.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": ["How", "how"]
+        },
+        {
+          "num": 2,
+          "answers": ["Did", "did"]
+        },
+        {
+          "num": 3,
+          "answers": ["What", "what"]
+        },
+        {
+          "num": 4,
+          "answers": ["Who", "who"]
+        },
+        {
+          "num": 5,
+          "answers": ["did", "how"]
+        },
+        {
+          "num": 6,
+          "answers": ["Was", "was"]
+        },
+        {
+          "num": 7,
+          "answers": ["Were", "were"]
+        },
+        {
+          "num": 8,
+          "answers": ["what"]
+        },
+        {
+          "num": 9,
+          "answers": ["Did", "did"]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "You live in a village,"
+        },
+        {
+          "num": 2,
+          "text": "You're not fifteen years old,"
+        },
+        {
+          "num": 3,
+          "text": "Carol has a maths test tomorrow,"
+        },
+        {
+          "num": 4,
+          "text": "They were having lunch at the time,"
+        },
+        {
+          "num": 5,
+          "text": "You've been to France,"
+        },
+        {
+          "num": 6,
+          "text": "I'm not the only one,"
+        },
+        {
+          "num": 7,
+          "text": "They all passed the test,"
+        },
+        {
+          "num": 8,
+          "text": "You haven't seen Linda anywhere,"
+        },
+        {
+          "num": 9,
+          "text": "She won't tell anyone else,"
+        },
+        {
+          "num": 10,
+          "text": "This is the right DVD,"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "weren't they?"
+        },
+        {
+          "key": "B",
+          "text": "have you?"
+        },
+        {
+          "key": "C",
+          "text": "don't you?"
+        },
+        {
+          "key": "D",
+          "text": "didn't they?"
+        },
+        {
+          "key": "E",
+          "text": "are you?"
+        },
+        {
+          "key": "F",
+          "text": "haven't you?"
+        },
+        {
+          "key": "G",
+          "text": "will she?"
+        },
+        {
+          "key": "H",
+          "text": "doesn't she?"
+        },
+        {
+          "key": "I",
+          "text": "isn't it?"
+        },
+        {
+          "key": "J",
+          "text": "am I?"
+        }
+      ],
+      "answers": {
+        "1": "C",
+        "2": "E",
+        "3": "H",
+        "4": "A",
+        "5": "F",
+        "6": "J",
+        "7": "D",
+        "8": "B",
+        "9": "G",
+        "10": "I"
+      }
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete the question tags.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Mark doesn't eat meat, ___ he?",
+          "answers": [
+            ["does"]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We should phone Grandma, ___ we?",
+          "answers": [
+            ["shouldn't", "should not"]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I didn't get you into trouble, ___ I?",
+          "answers": [
+            ["did"]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You weren't waiting for me, ___ you?",
+          "answers": [
+            ["were"]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Jill has finished her homework, ___ she?",
+          "answers": [
+            ["hasn't", "has not"]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You'll call me later, ___ you?",
+          "answers": [
+            ["won't", "will not"]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Let's go out tonight, ___ we?",
+          "answers": [
+            ["shall"]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I'm going to pass the exam, ___ I?",
+          "answers": [
+            ["aren't"]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Excuse me. Could you tell me how much ___, please?",
+          "options": [
+            "are these jeans",
+            "these jeans are"
+          ],
+          "answer": "these jeans are"
+        },
+        {
+          "num": 2,
+          "prompt": "Can you let me know what time ___?",
+          "options": [
+            "does the train arrive",
+            "the train arrives"
+          ],
+          "answer": "the train arrives"
+        },
+        {
+          "num": 3,
+          "prompt": "Do you know if ___ at seven o'clock?",
+          "options": [
+            "the show starts",
+            "does the show start"
+          ],
+          "answer": "the show starts"
+        },
+        {
+          "num": 4,
+          "prompt": "I wonder if you could tell me what ___.",
+          "options": [
+            "is the difference",
+            "the difference is"
+          ],
+          "answer": "the difference is"
+        },
+        {
+          "num": 5,
+          "prompt": "I wonder if you know who ___ ask.",
+          "options": [
+            "I should",
+            "should I"
+          ],
+          "answer": "I should"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete each second sentence so that it has a similar meaning to the first sentence.",
+      "type": "rewrite",
+      "imageRef": "page-098",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Where's the post office?",
+          "prefix": "I wonder if you could tell me",
+          "suffix": ".",
+          "answers": [
+            "where the post office is"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Why did you do that?",
+          "prefix": "Could you tell us",
+          "suffix": "?",
+          "answers": [
+            "why you did that"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "How much will the holiday cost?",
+          "prefix": "Can you let me know",
+          "suffix": "?",
+          "answers": [
+            "how much the holiday will cost"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Are there any cafés near here?",
+          "prefix": "Could you tell me if",
+          "suffix": "?",
+          "answers": [
+            "there are any cafés near here",
+            "there are any cafes near here"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Does Jim like jazz music?",
+          "prefix": "Do you know",
+          "suffix": "?",
+          "answers": [
+            "if Jim likes jazz music",
+            "whether Jim likes jazz music"
+          ]
+        }
+      ]
+    }
+  ]
+}

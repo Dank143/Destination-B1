@@ -1,0 +1,303 @@
+{
+  "id": "review-14",
+  "number": 14,
+  "type": "review",
+  "title": "Review 14",
+  "subtitle": "Units 40, 41 and 42",
+  "unitsCovered": [40, 41, 42],
+  "bookPages": "176-177",
+  "pdfPages": [175, 176],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct form of the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "complain",
+        "convince",
+        "criticise",
+        "deny",
+        "doubt",
+        "praise",
+        "refuse",
+        "warn"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It took a long time to ___ Lee that poetry isn't boring.",
+          "answers": [["convince"]]
+        },
+        {
+          "num": 2,
+          "prompt": "My dad has just ___ to increase my pocket money again. It's not fair!",
+          "answers": [["refused"]]
+        },
+        {
+          "num": 3,
+          "prompt": "Stop ___ about how much work you have and just get on with it!",
+          "answers": [["complaining"]]
+        },
+        {
+          "num": 4,
+          "prompt": "I ___ it'll be warm enough to go to the beach tomorrow.",
+          "answers": [["doubt"]]
+        },
+        {
+          "num": 5,
+          "prompt": "We all ___ you not to trust Jerry, but you didn't listen!",
+          "answers": [["warned"]]
+        },
+        {
+          "num": 6,
+          "prompt": "Paul Fletcher, do you ___ stealing €1,000 from Leicester Stores on 24th September?",
+          "answers": [["deny"]]
+        },
+        {
+          "num": 7,
+          "prompt": "You should always ___ a puppy when it does something good.",
+          "answers": [["praise"]]
+        },
+        {
+          "num": 8,
+          "prompt": "I wish Alex wouldn't ___ me all the time. It makes me feel useless.",
+          "answers": [["criticise"]]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 9,
+          "prompt": "___ my view, every problem has a solution.",
+          "answers": [["In"]]
+        },
+        {
+          "num": 10,
+          "prompt": "Your room is ___ a terrible mess! Tidy it up!",
+          "answers": [["in"]]
+        },
+        {
+          "num": 11,
+          "prompt": "My mum is ___ a lot of pressure at work at the moment.",
+          "answers": [["under"]]
+        },
+        {
+          "num": 12,
+          "prompt": "Oh no! Are you ___ trouble with the police again?",
+          "answers": [["in"]]
+        },
+        {
+          "num": 13,
+          "prompt": "We weren't ___ any real danger, I promise!",
+          "answers": [["in"]]
+        },
+        {
+          "num": 14,
+          "prompt": "I got on the wrong train ___ mistake!",
+          "answers": [["by"]]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 15,
+          "prompt": "Let's throw these old clothes away.",
+          "keyword": "rid",
+          "prefix": "Let's",
+          "suffix": "these old clothes.",
+          "answers": ["get rid of"]
+        },
+        {
+          "num": 16,
+          "prompt": "I don't think people should drive fast through the town centre.",
+          "keyword": "approve",
+          "prefix": "I don't",
+          "suffix": "fast through the town centre.",
+          "answers": ["approve of people driving", "approve of people who drive"]
+        },
+        {
+          "num": 17,
+          "prompt": "Do you think that ghosts exist?",
+          "keyword": "believe",
+          "prefix": "Do you",
+          "suffix": "ghosts?",
+          "answers": ["believe in"]
+        },
+        {
+          "num": 18,
+          "prompt": "You should solve that problem as quickly as you can.",
+          "keyword": "sort",
+          "prefix": "You should",
+          "suffix": "as quickly as you can.",
+          "answers": ["sort out that problem", "sort that problem out"]
+        },
+        {
+          "num": 19,
+          "prompt": "I'm afraid we haven't got any sandwiches left.",
+          "keyword": "run",
+          "prefix": "I'm afraid",
+          "suffix": "sandwiches.",
+          "answers": ["we've run out of", "we have run out of"]
+        },
+        {
+          "num": 20,
+          "prompt": "How should teachers handle badly-behaved students?",
+          "keyword": "deal",
+          "prefix": "How should teachers",
+          "suffix": "badly-behaved students?",
+          "answers": ["deal with"]
+        },
+        {
+          "num": 21,
+          "prompt": "If you're not careful, you'll fall!",
+          "keyword": "watch",
+          "prefix": "If you",
+          "suffix": ", you'll fall!",
+          "answers": ["don't watch out", "do not watch out"]
+        },
+        {
+          "num": 22,
+          "prompt": "I wouldn't buy that computer if I were you.",
+          "keyword": "advise",
+          "prefix": "I would",
+          "suffix": "that computer.",
+          "answers": ["advise against buying"]
+        },
+        {
+          "num": 23,
+          "prompt": "I can't understand why Jake would have said that.",
+          "keyword": "work",
+          "prefix": "I can't",
+          "suffix": "why Jake would have said that.",
+          "answers": ["work out"]
+        },
+        {
+          "num": 24,
+          "prompt": "You can always trust Souli.",
+          "keyword": "rely",
+          "prefix": "You can always",
+          "suffix": "Souli.",
+          "answers": ["rely on"]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 25,
+          "prompt": "I'll buy a ticket as soon as I ___ my pocket money.",
+          "options": ["will get", "would get", "get", "got"],
+          "answer": "get"
+        },
+        {
+          "num": 26,
+          "prompt": "The food was great, ___ it was very expensive.",
+          "options": ["although", "despite", "however", "in spite"],
+          "answer": "although"
+        },
+        {
+          "num": 27,
+          "prompt": "I'll get my dad a book for his birthday ___ I find something better.",
+          "options": ["if", "until", "although", "unless"],
+          "answer": "unless"
+        },
+        {
+          "num": 28,
+          "prompt": "I'll send you a text message ___ I'm on the bus.",
+          "options": ["before", "while", "until", "as soon"],
+          "answer": "while"
+        },
+        {
+          "num": 29,
+          "prompt": "We're going to have ___ down.",
+          "options": [
+            "knocked that wall",
+            "that wall knocking",
+            "knocking that wall",
+            "that wall knocked"
+          ],
+          "answer": "that wall knocked"
+        },
+        {
+          "num": 30,
+          "prompt": "We decided to go for a walk ___ of the rain.",
+          "options": ["although", "despite", "however", "in spite"],
+          "answer": "in spite"
+        },
+        {
+          "num": 31,
+          "prompt": "I ___ the windows cleaned about twice a year.",
+          "options": ["get", "put", "am", "do"],
+          "answer": "get"
+        },
+        {
+          "num": 32,
+          "prompt": "Most students did very well. ___, a few students did very badly.",
+          "options": ["Although", "Despite", "However", "In spite of"],
+          "answer": "However"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "Careers advice",
+      "passage": "Do you know what job or career you want to do when you leave school? Maybe you know exactly what you want to do. If so, you're (33) ___! For most teenagers, thinking about future jobs can lead to (34) ___. That's what careers (35) ___ are for. They're people who ask you questions about your (36) ___ and help you with your choices. They can make (37) ___ about jobs which might suit you, and can also make (38) ___ about where to find more information. They're not there to tell you what to do, they're just there to be (39) ___. Choosing the right career can be a problem, but you don't need to search for the (40) ___ on your own!",
+      "blanks": [
+        {
+          "num": 33,
+          "hint": "LUCK",
+          "answers": ["lucky"]
+        },
+        {
+          "num": 34,
+          "hint": "CONFUSE",
+          "answers": ["confusion"]
+        },
+        {
+          "num": 35,
+          "hint": "ADVICE",
+          "answers": ["advisers"]
+        },
+        {
+          "num": 36,
+          "hint": "PREFER",
+          "answers": ["preferences"]
+        },
+        {
+          "num": 37,
+          "hint": "SUGGEST",
+          "answers": ["suggestions"]
+        },
+        {
+          "num": 38,
+          "hint": "RECOMMEND",
+          "answers": ["recommendations"]
+        },
+        {
+          "num": 39,
+          "hint": "HELP",
+          "answers": ["helpful"]
+        },
+        {
+          "num": 40,
+          "hint": "SOLVE",
+          "answers": ["solution"]
+        }
+      ]
+    }
+  ]
+}

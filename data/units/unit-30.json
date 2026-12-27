@@ -1,0 +1,832 @@
+{
+  "id": "unit-30",
+  "number": 30,
+  "type": "vocabulary",
+  "title": "Body and lifestyle",
+  "bookPages": "124-127",
+  "pdfPages": [123, 124, 125, 126],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "affect",
+        "pos": "verb",
+        "ipa": "/əˈfekt/",
+        "definition": "to change or influence someone or something"
+      },
+      {
+        "word": "balance",
+        "pos": "verb, noun",
+        "ipa": "/ˈbæləns/",
+        "definition": "to create or keep a sensible mix of different things; a state in which different things exist in equal or healthy amounts"
+      },
+      {
+        "word": "benefit",
+        "pos": "verb, noun",
+        "ipa": "/ˈbenɪfɪt/",
+        "definition": "to get an advantage from something; an advantage or helpful effect"
+      },
+      {
+        "word": "breathe",
+        "pos": "verb",
+        "ipa": "/briːð/",
+        "definition": "to take air into your lungs and send it out again"
+      },
+      {
+        "word": "chew",
+        "pos": "verb",
+        "ipa": "/tʃuː/",
+        "definition": "to crush food with your teeth before swallowing it"
+      },
+      {
+        "word": "chop",
+        "pos": "verb",
+        "ipa": "/tʃɒp/",
+        "definition": "to cut food into pieces with a knife"
+      },
+      {
+        "word": "contain",
+        "pos": "verb",
+        "ipa": "/kənˈteɪn/",
+        "definition": "to have something inside or include something as a part"
+      },
+      {
+        "word": "cough",
+        "pos": "verb, noun",
+        "ipa": "/kɒf/",
+        "definition": "to push air out of your throat with a sudden loud noise; an illness or act of coughing"
+      },
+      {
+        "word": "cure",
+        "pos": "verb, noun",
+        "ipa": "/kjʊə(r)/",
+        "definition": "to make someone healthy again after an illness; a medicine or treatment that makes an illness go away"
+      },
+      {
+        "word": "exercise",
+        "pos": "verb, noun",
+        "ipa": "/ˈeksəsaɪz/",
+        "definition": "to do physical activity to stay healthy and strong; physical activity done to stay fit"
+      },
+      {
+        "word": "flu",
+        "pos": "noun",
+        "ipa": "/fluː/",
+        "definition": "a common infectious illness that causes fever, weakness, and body aches"
+      },
+      {
+        "word": "have an operation",
+        "pos": "verb phrase",
+        "ipa": "/hæv ən ˌɒpəˈreɪʃn/",
+        "definition": "to have a doctor cut open your body to repair or remove a damaged part"
+      },
+      {
+        "word": "healthy",
+        "pos": "adjective",
+        "ipa": "/ˈhelθi/",
+        "definition": "physically strong and not ill; good for your body"
+      },
+      {
+        "word": "ignore",
+        "pos": "verb",
+        "ipa": "/ɪɡˈnɔː(r)/",
+        "definition": "to pay no attention to someone or something"
+      },
+      {
+        "word": "infection",
+        "pos": "noun",
+        "ipa": "/ɪnˈfekʃn/",
+        "definition": "a disease or illness caused by bacteria or a virus"
+      },
+      {
+        "word": "ingredient",
+        "pos": "noun",
+        "ipa": "/ɪnˈɡriːdiənt/",
+        "definition": "one of the foods or substances used to make a particular dish"
+      },
+      {
+        "word": "injury",
+        "pos": "noun",
+        "ipa": "/ˈɪndʒəri/",
+        "definition": "physical harm or damage done to a person's body"
+      },
+      {
+        "word": "limit",
+        "pos": "verb, noun",
+        "ipa": "/ˈlɪmɪt/",
+        "definition": "to stop something from increasing past a certain point; the greatest amount or number allowed"
+      },
+      {
+        "word": "meal",
+        "pos": "noun",
+        "ipa": "/miːl/",
+        "definition": "an occasion when you eat, or the food eaten at that time"
+      },
+      {
+        "word": "pill",
+        "pos": "noun",
+        "ipa": "/pɪl/",
+        "definition": "a small solid piece of medicine that you swallow"
+      },
+      {
+        "word": "recover",
+        "pos": "verb",
+        "ipa": "/rɪˈkʌvə(r)/",
+        "definition": "to become healthy and strong again after an illness or injury"
+      },
+      {
+        "word": "salty",
+        "pos": "adjective",
+        "ipa": "/ˈsɔːlti/",
+        "definition": "containing or tasting of salt"
+      },
+      {
+        "word": "slice",
+        "pos": "verb, noun",
+        "ipa": "/slaɪs/",
+        "definition": "to cut food into thin flat pieces; a thin flat piece of food"
+      },
+      {
+        "word": "sour",
+        "pos": "adjective",
+        "ipa": "/ˈsaʊə(r)/",
+        "definition": "having a sharp, acid taste like a lemon, or no longer fresh"
+      },
+      {
+        "word": "spicy",
+        "pos": "adjective",
+        "ipa": "/ˈspaɪsi/",
+        "definition": "having a strong, hot flavour from spices"
+      },
+      {
+        "word": "stir",
+        "pos": "verb",
+        "ipa": "/stɜː(r)/",
+        "definition": "to move a liquid or mixture around with a spoon"
+      },
+      {
+        "word": "suffer",
+        "pos": "verb",
+        "ipa": "/ˈsʌfə(r)/",
+        "definition": "to experience physical or mental pain, or to have an illness"
+      },
+      {
+        "word": "taste",
+        "pos": "verb, noun",
+        "ipa": "/teɪst/",
+        "definition": "to eat or drink a small amount to see what flavour it has; the flavour of food or drink"
+      },
+      {
+        "word": "treatment",
+        "pos": "noun",
+        "ipa": "/ˈtriːtmənt/",
+        "definition": "medical care or medicine given to someone who is ill or injured"
+      },
+      {
+        "word": "vitamin",
+        "pos": "noun",
+        "ipa": "/ˈvɪtəmɪn/",
+        "definition": "a natural substance in food that your body needs to stay healthy"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "cut down (on)",
+        "meaning": "do less of sth (smoking, etc)"
+      },
+      {
+        "verb": "fall down",
+        "meaning": "trip and fall"
+      },
+      {
+        "verb": "get over",
+        "meaning": "recover from (an illness, etc)"
+      },
+      {
+        "verb": "go off",
+        "meaning": "no longer be fresh"
+      },
+      {
+        "verb": "lie down",
+        "meaning": "start lying (on a bed, etc)"
+      },
+      {
+        "verb": "put on",
+        "meaning": "gain (weight)"
+      },
+      {
+        "verb": "sit down",
+        "meaning": "(start to) sit"
+      },
+      {
+        "verb": "stand up",
+        "meaning": "(start to) stand"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "at night",
+        "example": "I don't sleep well at night."
+      },
+      {
+        "phrase": "at risk",
+        "example": "Old people are particularly at risk during a flu epidemic."
+      },
+      {
+        "phrase": "in addition (to)",
+        "example": "In addition to eating fruit, I take a vitamin pill every day."
+      },
+      {
+        "phrase": "in comparison to/with",
+        "example": "In comparison to most of my friends, I eat very healthy food."
+      },
+      {
+        "phrase": "in shape",
+        "example": "I'd better get myself in shape before the marathon."
+      },
+      {
+        "phrase": "on a diet",
+        "example": "I'm thinking of going on a diet to lose weight."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "bake",
+        "forms": ["baker", "bakery"]
+      },
+      {
+        "root": "bend",
+        "forms": ["bent"]
+      },
+      {
+        "root": "cook",
+        "forms": ["cooker", "cookery"]
+      },
+      {
+        "root": "intend",
+        "forms": ["intention", "intentional"]
+      },
+      {
+        "root": "jog",
+        "forms": ["jogging", "jogger"]
+      },
+      {
+        "root": "medicine",
+        "forms": ["medical"]
+      },
+      {
+        "root": "pain",
+        "forms": ["painful", "painless"]
+      },
+      {
+        "root": "reduce",
+        "forms": ["reduction"]
+      },
+      {
+        "root": "sense",
+        "forms": ["sensible", "sensitive"]
+      },
+      {
+        "root": "weigh",
+        "forms": ["weight"]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "addicted to"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "allergic to"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "covered in/with"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "pleased with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "combine sth with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "complain (to sb) about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "die from/of"
+      },
+      {
+        "category": "verbs",
+        "pattern": "fight against"
+      },
+      {
+        "category": "verbs",
+        "pattern": "recover from"
+      },
+      {
+        "category": "verbs",
+        "pattern": "smell of"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a cure for"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a recipe for"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "imageRef": "page-124",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Picture 1: ___",
+          "options": ["chopping his food", "chewing his food"],
+          "answer": "chewing his food"
+        },
+        {
+          "num": 2,
+          "prompt": "Picture 2: ___",
+          "options": ["chopping meat", "chewing meat"],
+          "answer": "chopping meat"
+        },
+        {
+          "num": 3,
+          "prompt": "Picture 3: ___",
+          "options": ["slicing the bread", "chopping the bread"],
+          "answer": "slicing the bread"
+        },
+        {
+          "num": 4,
+          "prompt": "Picture 4: ___",
+          "options": ["stirring the soup", "tasting the soup"],
+          "answer": "stirring the soup"
+        },
+        {
+          "num": 5,
+          "prompt": "Picture 5: ___",
+          "options": ["stirring the soup", "tasting the soup"],
+          "answer": "tasting the soup"
+        },
+        {
+          "num": 6,
+          "prompt": "Picture 6: ___",
+          "options": ["the meal", "the ingredients"],
+          "answer": "the ingredients"
+        },
+        {
+          "num": 7,
+          "prompt": "Picture 7: ___",
+          "options": ["the meal", "the ingredients"],
+          "answer": "the meal"
+        },
+        {
+          "num": 8,
+          "prompt": "Picture 8: ___",
+          "options": ["It's very sour!", "It's very spicy!"],
+          "answer": "It's very spicy!"
+        },
+        {
+          "num": 9,
+          "prompt": "Picture 9: ___",
+          "options": ["It's very sour!", "It's very salty!"],
+          "answer": "It's very sour!"
+        },
+        {
+          "num": 10,
+          "prompt": "Picture 10: ___",
+          "options": ["I like it spicy!", "I like it salty!"],
+          "answer": "I like it salty!"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": ["affect", "balance", "benefit", "contain", "ignore", "limit"],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If you ___ the doctor's advice, you won't get well.",
+          "answers": [["ignore"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Drinking a lot of coffee can ___ your mood and behaviour.",
+          "answers": [["affect"]]
+        },
+        {
+          "num": 3,
+          "prompt": "It's difficult to ___ a healthy diet with a busy lifestyle.",
+          "answers": [["balance"]]
+        },
+        {
+          "num": 4,
+          "prompt": "I'd definitely ___ from getting more exercise.",
+          "answers": [["benefit"]]
+        },
+        {
+          "num": 5,
+          "prompt": "You should ___ the amount of chocolate you eat to one bar a day. You're eating too much at the moment!",
+          "answers": [["limit"]]
+        },
+        {
+          "num": 6,
+          "prompt": "Does this cookery book ___ any recipes for vegetarians?",
+          "answers": [["contain"]]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using a word formed from the letters given.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sandy hasn't been to school for a week because she's got ___.",
+          "hint": "L U F",
+          "answers": [["flu"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Fruit contains lots of ___ C.",
+          "hint": "M A T N I V I",
+          "answers": [["vitamin"]]
+        },
+        {
+          "num": 3,
+          "prompt": "If you had to go to hospital to have an ___, would you be scared?",
+          "hint": "N O T R O P E A I",
+          "answers": [["operation"]]
+        },
+        {
+          "num": 4,
+          "prompt": "Take one of these ___ after every meal for three days.",
+          "hint": "S L I P L",
+          "answers": [["pills"]]
+        },
+        {
+          "num": 5,
+          "prompt": "Ben couldn't play football for two months because of an ___.",
+          "hint": "R U N J Y I",
+          "answers": [["injury"]]
+        },
+        {
+          "num": 6,
+          "prompt": "I got some dirt in the cut and now I've got an ___.",
+          "hint": "C O N F E T I I N",
+          "answers": [["infection"]]
+        },
+        {
+          "num": 7,
+          "prompt": "Becky always looks really ___. She must get lots of exercise.",
+          "hint": "L A Y E T H H",
+          "answers": [["healthy"]]
+        },
+        {
+          "num": 8,
+          "prompt": "What's the best ___ for a bee sting?",
+          "hint": "T E N T R A T E M",
+          "answers": [["treatment"]]
+        },
+        {
+          "num": 9,
+          "prompt": "Have doctors finally found a ___ for malaria?",
+          "hint": "U R E C",
+          "answers": [["cure"]]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary",
+      "instruction": "Each of the words in bold is in the wrong sentence. Write the correct word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It can be difficult to **exercise** at the top of a very high mountain. → ___",
+          "answers": [["breathe"]]
+        },
+        {
+          "num": 2,
+          "prompt": "I know I should **recover** more often, but it's not easy to find the time. → ___",
+          "answers": [["exercise"]]
+        },
+        {
+          "num": 3,
+          "prompt": "It will take you a few weeks to completely **suffer** from your illness. → ___",
+          "answers": [["recover"]]
+        },
+        {
+          "num": 4,
+          "prompt": "Both my grandparents **cough** from arthritis. → ___",
+          "answers": [["suffer"]]
+        },
+        {
+          "num": 5,
+          "prompt": "If you have to **breathe**, please put your hand in front of your mouth! → ___",
+          "answers": [["cough"]]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If you work in an office, you spend most of the day sitting ___.",
+          "answers": [["down"]]
+        },
+        {
+          "num": 2,
+          "prompt": "If you're a teacher, you spend a lot of your time standing ___.",
+          "answers": [["up"]]
+        },
+        {
+          "num": 3,
+          "prompt": "I fell ___ on the way home from school and hurt my knee.",
+          "answers": [["down", "over"]]
+        },
+        {
+          "num": 4,
+          "prompt": "My dad has put ___ two kilos since he gave up smoking.",
+          "answers": [["on"]]
+        },
+        {
+          "num": 5,
+          "prompt": "Do you think I should cut ___ on how much sugar I have in tea and coffee?",
+          "answers": [["down"]]
+        },
+        {
+          "num": 6,
+          "prompt": "I've got a headache so I'm going to lie ___.",
+          "answers": [["down"]]
+        },
+        {
+          "num": 7,
+          "prompt": "My mum has had flu but she's getting ___ it now.",
+          "answers": [["over"]]
+        },
+        {
+          "num": 8,
+          "prompt": "This chicken smells awful. It must have gone ___.",
+          "answers": [["off"]]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Complete each second sentence so that it has a similar meaning to the first sentence. Use no more than two words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think I've gained weight in the last few months!",
+          "prefix": "I think I've",
+          "suffix": "weight in the last few months.",
+          "answers": ["put on"]
+        },
+        {
+          "num": 2,
+          "prompt": "This milk isn't fresh any more.",
+          "prefix": "This milk",
+          "suffix": "off.",
+          "answers": ["has gone", "'s gone"]
+        },
+        {
+          "num": 3,
+          "prompt": "I hope James recovers from his illness soon.",
+          "prefix": "I hope James",
+          "suffix": "over his illness soon.",
+          "answers": ["gets"]
+        },
+        {
+          "num": 4,
+          "prompt": "You should eat less chocolate!",
+          "prefix": "You should",
+          "suffix": "on the amount of chocolate you eat!",
+          "answers": ["cut down"]
+        },
+        {
+          "num": 5,
+          "prompt": "If you're tired, have a rest on the sofa for half an hour.",
+          "prefix": "If you're tired,",
+          "suffix": "down on the sofa for half an hour.",
+          "answers": ["lie"]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Prepositional phrases",
+      "instruction": "Complete each sentence using the word given. Write between two and three words.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When there's a flu epidemic, old people are particularly ___.",
+          "hint": "risk",
+          "answers": [["at risk"]]
+        },
+        {
+          "num": 2,
+          "prompt": "I've put on a lot of weight recently so I'm thinking of going ___.",
+          "hint": "diet",
+          "answers": [["on a diet"]]
+        },
+        {
+          "num": 3,
+          "prompt": "I don't sleep well ___ and I often feel tired during the day.",
+          "hint": "night",
+          "answers": [["at night"]]
+        },
+        {
+          "num": 4,
+          "prompt": "___ most of my friends, I eat very healthy food.",
+          "hint": "comparison",
+          "answers": [["In comparison to", "In comparison with", "in comparison to", "in comparison with"]]
+        },
+        {
+          "num": 5,
+          "prompt": "I'm thinking of running a marathon, so I'd better get myself ___!",
+          "hint": "shape",
+          "answers": [["in shape"]]
+        },
+        {
+          "num": 6,
+          "prompt": "___ all the fruit I eat, I also have a vitamin pill once a day.",
+          "hint": "addition",
+          "answers": [["In addition to", "in addition to"]]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word formation",
+      "instruction": "Complete by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I've never had a serious ___ problem, thank goodness!",
+          "hint": "MEDICINE",
+          "answers": [["medical"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Toby is thinking of taking up ___.",
+          "hint": "JOG",
+          "answers": [["jogging"]]
+        },
+        {
+          "num": 3,
+          "prompt": "My mum works in a ___ so she brings home loads of lovely cakes.",
+          "hint": "BAKE",
+          "answers": [["bakery", "baker's"]]
+        },
+        {
+          "num": 4,
+          "prompt": "We used to have an electric ___ but now we've got a gas one.",
+          "hint": "COOK",
+          "answers": [["cooker"]]
+        },
+        {
+          "num": 5,
+          "prompt": "It's not very ___ to eat such a large meal just before going to bed.",
+          "hint": "SENSE",
+          "answers": [["sensible"]]
+        },
+        {
+          "num": 6,
+          "prompt": "This spoon is ___. I'll get another one.",
+          "hint": "BEND",
+          "answers": [["bent"]]
+        },
+        {
+          "num": 7,
+          "prompt": "You look thinner. Have you lost ___?",
+          "hint": "WEIGH",
+          "answers": [["weight"]]
+        },
+        {
+          "num": 8,
+          "prompt": "It's not Karen's ___ to give up eating meat completely. She just wants to eat it less often.",
+          "hint": "INTEND",
+          "answers": [["intention"]]
+        },
+        {
+          "num": 9,
+          "prompt": "Over the last ten years, there's been a ___ in the number of children being born in this country.",
+          "hint": "REDUCE",
+          "answers": [["reduction"]]
+        },
+        {
+          "num": 10,
+          "prompt": "I fell over and my knee is still a bit ___ but it's slowly getting better.",
+          "hint": "PAIN",
+          "answers": [["painful"]]
+        },
+        {
+          "num": 11,
+          "prompt": "Harry is quite ___ so be careful what you say about his new haircut.",
+          "hint": "SENSE",
+          "answers": [["sensitive"]]
+        },
+        {
+          "num": 12,
+          "prompt": "I've just bought a new ___ book. It's got some great recipes in it.",
+          "hint": "COOK",
+          "answers": [["cookery", "cook"]]
+        },
+        {
+          "num": 13,
+          "prompt": "The injection is quite ___. You won't even feel the needle going in.",
+          "hint": "PAIN",
+          "answers": [["painless"]]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "",
+      "passage": "Mr Grapley loved chocolate. In fact, he was addicted (1) ___ chocolate. He ate more than thirty bars of chocolate a day. He had chocolate for breakfast, chocolate for lunch and chocolate for dinner. But he didn't just eat bars of chocolate. He also made delicious chocolate cakes. If anyone needed a recipe (2) ___ the best chocolate cake in the world, they went to Mr Grapley.\nPeople loved visiting Mr Grapley. His whole house smelt (3) ___ chocolate and, when he had guests, Mr Grapley made the most amazing meals. He'd combine chocolate (4) ___ everything. One of his best creations was chicken with chocolate sauce. Everyone was so pleased (5) ___ this recipe that they built a statue of Mr Grapley in the town square.\nOne day, however, something terrible happened. Mr Grapley woke up and went to make himself a cup of hot chocolate. On his way to the kitchen, he passed a mirror. He was covered (6) ___ spots. He quickly went to see Dr Getwellsoon.\n'Oh dear,' said Dr Getwellsoon. 'I'm afraid I've got some bad news. You've become allergic (7) ___ chocolate. If you continue to eat chocolate, you'll have these spots.'\n'But that's not possible!' shouted Mr Grapley. 'I can't live without chocolate. There must be a cure (8) ___ this allergy.'\n'No,' said Dr Getwellsoon. 'I'm afraid there isn't. If you want to recover (9) ___ this illness, you'll have to stop eating chocolate.'\n'And if I don't stop?' asked Mr Grapley.\n'Well, you're not going to die (10) ___ an allergy to chocolate, but the spots won't go away. It's a straight choice. Spots ... or no chocolate.'\nMr Grapley spent the next three days complaining (11) ___ everyone (12) ___ what Dr Getwellsoon had said. 'He's a doctor. He's supposed to cure me. That's what doctors do!' shouted Mr Grapley to anyone who was listening. Mr Grapley was just discovering that, in the real world, things don't always happen the way we want them to. But he was determined to fight (13) ___ the truth for as long as he could.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": ["to"]
+        },
+        {
+          "num": 2,
+          "answers": ["for"]
+        },
+        {
+          "num": 3,
+          "answers": ["of"]
+        },
+        {
+          "num": 4,
+          "answers": ["with"]
+        },
+        {
+          "num": 5,
+          "answers": ["with"]
+        },
+        {
+          "num": 6,
+          "answers": ["in", "with"]
+        },
+        {
+          "num": 7,
+          "answers": ["to"]
+        },
+        {
+          "num": 8,
+          "answers": ["for"]
+        },
+        {
+          "num": 9,
+          "answers": ["from"]
+        },
+        {
+          "num": 10,
+          "answers": ["from", "of"]
+        },
+        {
+          "num": 11,
+          "answers": ["to"]
+        },
+        {
+          "num": 12,
+          "answers": ["about"]
+        },
+        {
+          "num": 13,
+          "answers": ["against"]
+        }
+      ]
+    }
+  ]
+}

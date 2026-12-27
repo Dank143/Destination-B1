@@ -1,0 +1,489 @@
+{
+  "id": "unit-32",
+  "number": 32,
+  "type": "grammar",
+  "title": "Reported questions, orders, requests",
+  "bookPages": "133-135",
+  "pdfPages": [
+    132,
+    133,
+    134
+  ],
+  "lessons": [
+    {
+      "heading": "Reported questions, orders, requests",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Questions beginning with have, do or be → use if/whether + subject + verb in reported speech (backshifted tense)."
+        },
+        {
+          "label": "rule",
+          "text": "Questions beginning with a modal (can, will, shall, may) → could, would, should, might."
+        },
+        {
+          "label": "rule",
+          "text": "Questions beginning with a question word → keep the question word and use statement word order (subject + verb)."
+        },
+        {
+          "label": "rule",
+          "text": "Orders → told + object + (not) to + infinitive."
+        },
+        {
+          "label": "rule",
+          "text": "Requests → asked + object + (not) to + infinitive."
+        }
+      ],
+      "uses": [
+        {
+          "use": "To report what someone else asked/ordered/requested",
+          "example": "Pat asked me if I had tried the jeans on in the shop."
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Direct question/order/request",
+          "Reported question/order/request"
+        ],
+        "rows": [
+          [
+            "questions beginning with have, do or be\n‘Have you been to the gallery?’ he asked her.\n‘Do you want a sweater?’ my mum asked.\n‘Are you making a skirt?’ I asked Anne.",
+            "He asked her if she had been to the gallery.\nMy mum asked if I wanted a sweater.\nI asked Anne if she was making a skirt."
+          ],
+          [
+            "questions beginning with a modal\n‘Can you paint?’ Mary asked her friend.\n‘Will you make me one?’ I asked Terry.\n‘Shall I wear a jacket?’ I asked Mum.\n‘May I borrow your coat?’ Mr Jones asked me.",
+            "Mary asked her friend if he could paint.\nI asked Terry if he would make me one.\nI asked Mum if I should wear a jacket.\nMr Jones asked me if he might borrow my coat."
+          ],
+          [
+            "questions beginning with a question word\n‘What kind of shoes are in fashion now?’ my mum asked me.\n‘Who did you see at the fashion show?’ asked Ben.\n‘Which one do you want?’ Sarah asked Liam.\n‘When will they finish the house?’ I asked.\n‘Why did you say that?’ my sister asked me.\n‘How much did your hat cost?’ Ed asked Carl.",
+            "My mum asked me what kind of shoes were in fashion at that moment.\nBen asked who I had seen at the fashion show.\nSarah asked Liam which one he wanted.\nI asked when they would finish the house.\nMy sister asked me why I had said that.\nEd asked Carl how much his hat had cost."
+          ],
+          [
+            "orders\n‘Put your clothes in the drawer,’ Mum said.\n‘Don’t wear the red one,’ Alice said.",
+            "Mum told me to put my clothes in the drawer.\nAlice told me not to wear the red one."
+          ],
+          [
+            "requests\n‘Will you make me one?’ I asked Terry.\n‘Please don’t move my pictures,’ said Olga.",
+            "I asked Terry to make me one.\nOlga asked me not to move her pictures."
+          ]
+        ]
+      },
+      "wordList": [],
+      "helpfulHints": [
+        {
+          "type": "note",
+          "intro": "We can also use whether instead of if in reported questions.",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "He asked her whether she had been to the gallery."
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "Remember not to use question word order in reported questions. ✓ I asked when they would finish the house. ✗ I asked when would they finish the house."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "‘Has your brother gone out?’ Mum asked me.\nMum asked me if my brother ___ out.",
+          "options": [
+            "has gone",
+            "had gone"
+          ],
+          "answer": "had gone"
+        },
+        {
+          "num": 2,
+          "prompt": "‘Do you know the answer?’ Miss Smith asked Ruby.\nMiss Smith asked Ruby if she ___ the answer.",
+          "options": [
+            "knew",
+            "had known"
+          ],
+          "answer": "knew"
+        },
+        {
+          "num": 3,
+          "prompt": "‘Is this your car?’ the police officer said to the man.\nThe police officer asked the man if it ___ his car.",
+          "options": [
+            "is",
+            "was"
+          ],
+          "answer": "was"
+        },
+        {
+          "num": 4,
+          "prompt": "‘Have you been to see the exhibition?’ I asked Benjamin.\nI asked Benjamin if he ___ to see the exhibition.",
+          "options": [
+            "went",
+            "had been"
+          ],
+          "answer": "had been"
+        },
+        {
+          "num": 5,
+          "prompt": "‘Does your laptop need a new battery?’ Jerry asked me.\nJerry asked me if my laptop ___ a new battery.",
+          "options": [
+            "needed",
+            "will need"
+          ],
+          "answer": "needed"
+        },
+        {
+          "num": 6,
+          "prompt": "‘Are you having a barbecue?’ I asked the Browns.\nI asked the Browns if they ___ a barbecue.",
+          "options": [
+            "were having",
+            "had been having"
+          ],
+          "answer": "were having"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "‘Will you be at the party?’ Richard asked me.\nRichard asked me if I ___ be at the party.",
+          "answers": [
+            [
+              "would"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "‘May I ask you a few questions?’ the woman asked Ted.\nThe woman asked Ted if she ___ ask him a few questions.",
+          "answers": [
+            [
+              "might"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "‘Can we go to the zoo tomorrow?’ Jane asked her father.\nJane asked her father if they ___ go to the zoo the following day.",
+          "answers": [
+            [
+              "could"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "‘Shall I study maths or English?’ Sally asked her best friend.\nSally asked her best friend whether she ___ study maths or English.",
+          "answers": [
+            [
+              "should"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "‘Can you write with your left hand?’ Val asked me.\nVal asked me whether I ___ write with my left hand.",
+          "answers": [
+            [
+              "could"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "‘Shall we play tennis or volleyball?’ Debbie asked her sister.\nDebbie asked her sister if they ___ play tennis or volleyball.",
+          "answers": [
+            [
+              "should"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "‘May I leave the table?’ Samantha asked her parents.\nSamantha asked her parents if she ___ leave the table.",
+          "answers": [
+            [
+              "might"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "‘Will our bus leave on time?’ Mum asked the driver.\nMum asked the driver whether our bus ___ leave on time.",
+          "answers": [
+            [
+              "would"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "‘When did your brother join the army?’ Rudy asked me.",
+          "prefix": "Rudy asked me",
+          "suffix": "the army.",
+          "answers": [
+            "when my brother had joined"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "‘How was your trip to Turkey?’ I asked Katherine.",
+          "prefix": "I asked Katherine how",
+          "suffix": "been.",
+          "answers": [
+            "her trip to Turkey had"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "‘How will we find your keys in the dark?’ Ashley asked Susie.",
+          "prefix": "Ashley asked Susie",
+          "suffix": "keys in the dark.",
+          "answers": [
+            "how they would find her"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "‘Why was Rob on TV?’ Denise asked me.",
+          "prefix": "Denise asked me",
+          "suffix": "on TV.",
+          "answers": [
+            "why Rob had been"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "‘Who saw you at the park?’ the police officer asked me.",
+          "prefix": "The police officer asked me",
+          "suffix": "at the park.",
+          "answers": [
+            "who had seen me"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "‘Who did you see at the park?’ the police officer asked me.",
+          "prefix": "The police officer asked me",
+          "suffix": "at the park.",
+          "answers": [
+            "who I had seen"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Look at the pictures and complete the sentences.",
+      "type": "rewrite",
+      "imageRef": "page-134",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Picture 1 (Mum to son: ‘Tidy your room!’)",
+          "prefix": "My mum told",
+          "suffix": ".",
+          "answers": [
+            "me to tidy my room"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Picture 2 (Girl to dog: ‘Stop following me.’)",
+          "prefix": "I",
+          "suffix": ".",
+          "answers": [
+            "told the dog to stop following me"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Picture 3 (Man to woman: ‘Listen carefully.’)",
+          "prefix": "The man",
+          "suffix": ".",
+          "answers": [
+            "told the woman to listen carefully"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Picture 4 (Parrot to boy wearing a ‘TOM’ T-shirt: ‘Shut up!’)",
+          "prefix": "The parrot",
+          "suffix": ".",
+          "answers": [
+            "told Tom to shut up",
+            "told the boy to shut up"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Picture 5 (Grandma in wheelchair to Jenny: ‘Push harder, Jenny!’)",
+          "prefix": "Jenny’s grandma",
+          "suffix": ".",
+          "answers": [
+            "told her to push harder"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Picture 6 (Magician to girl: ‘Pick a card.’)",
+          "prefix": "The magician",
+          "suffix": ".",
+          "answers": [
+            "told the girl to pick a card"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "‘Could you pass me the salt, please?’ I asked the man next to me.\nI asked the man next to me ___ me the salt.",
+          "options": [
+            "pass",
+            "if he passes",
+            "to pass"
+          ],
+          "answer": "to pass"
+        },
+        {
+          "num": 2,
+          "prompt": "‘Would you mind waiting a moment?’ the shop assistant asked the woman.\nThe shop assistant asked the woman ___ for a moment.",
+          "options": [
+            "to wait",
+            "waiting",
+            "she wait"
+          ],
+          "answer": "to wait"
+        },
+        {
+          "num": 3,
+          "prompt": "‘Please don’t leave your dirty football boots in the hall,’ Mum said to Doug.\nMum told Doug ___ his dirty football boots in the hall.",
+          "options": [
+            "that he doesn't leave",
+            "not to leave",
+            "don't leave"
+          ],
+          "answer": "not to leave"
+        },
+        {
+          "num": 4,
+          "prompt": "‘Could you tell us where you were at six o’clock?’ the police officers asked Barry.\nThe police officers asked Barry ___ he had been at six o’clock.",
+          "options": [
+            "telling them where",
+            "where he tells them",
+            "to tell them where"
+          ],
+          "answer": "to tell them where"
+        },
+        {
+          "num": 5,
+          "prompt": "‘Could I have your e-mail address?’ I asked Mariella.\nI asked Mariella ___ e-mail address.",
+          "options": [
+            "to give me her",
+            "give me your",
+            "give me her"
+          ],
+          "answer": "to give me her"
+        },
+        {
+          "num": 6,
+          "prompt": "‘Can I have a new Xbox for my birthday?’ I asked my mum.\nI asked my mum ___ a new Xbox.",
+          "options": [
+            "that she get me",
+            "get me",
+            "to get me"
+          ],
+          "answer": "to get me"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "If the word or phrase in bold is correct, put a tick (✓). If it is wrong, write the correct word or phrase.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I asked Toni why **had she taken** my CD without asking me. ___",
+          "answers": [
+            [
+              "she had taken"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Roger told Isabelle **don’t make** any plans for the weekend. ___",
+          "answers": [
+            [
+              "not to make"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Madison asked me how much my new jeans **had cost**. ___",
+          "answers": [
+            [
+              "✓",
+              "correct",
+              "tick"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Alexander asked his dad **giving** him some money for his school trip. ___",
+          "answers": [
+            [
+              "to give"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I told Jeremy **you don’t move** while I took his photograph. ___",
+          "answers": [
+            [
+              "not to move"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Annie told her dog **to sit**, but it didn’t. ___",
+          "answers": [
+            [
+              "✓",
+              "correct",
+              "tick"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

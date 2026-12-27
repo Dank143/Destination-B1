@@ -1,0 +1,813 @@
+{
+  "id": "unit-42",
+  "number": 42,
+  "type": "vocabulary",
+  "title": "Problems and solutions",
+  "bookPages": "172-175",
+  "pdfPages": [171, 172, 173, 174],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "accident",
+        "pos": "noun",
+        "ipa": "/ˈæksɪdənt/",
+        "definition": "something that happens unexpectedly and causes damage or injury"
+      },
+      {
+        "word": "assume",
+        "pos": "verb",
+        "ipa": "/əˈsjuːm/",
+        "definition": "to believe that something is true, even though you have no proof"
+      },
+      {
+        "word": "cause",
+        "pos": "verb, noun",
+        "ipa": "/kɔːz/",
+        "definition": "to make something happen; the reason why something happens"
+      },
+      {
+        "word": "claim",
+        "pos": "verb",
+        "ipa": "/kleɪm/",
+        "definition": "to say that something is true, even though there is no definite proof"
+      },
+      {
+        "word": "complain",
+        "pos": "verb",
+        "ipa": "/kəmˈpleɪn/",
+        "definition": "to say that you are not happy or satisfied with something"
+      },
+      {
+        "word": "convince",
+        "pos": "verb",
+        "ipa": "/kənˈvɪns/",
+        "definition": "to make someone believe that something is true"
+      },
+      {
+        "word": "criticise",
+        "pos": "verb",
+        "ipa": "/ˈkrɪtɪsaɪz/",
+        "definition": "to say what you think is wrong or bad about something or someone"
+      },
+      {
+        "word": "deny",
+        "pos": "verb",
+        "ipa": "/dɪˈnaɪ/",
+        "definition": "to say that something is not true or that you did not do something"
+      },
+      {
+        "word": "discussion",
+        "pos": "noun",
+        "ipa": "/dɪˈskʌʃən/",
+        "definition": "a conversation about something, usually to make a decision or share ideas"
+      },
+      {
+        "word": "doubt",
+        "pos": "verb, noun",
+        "ipa": "/daʊt/",
+        "definition": "to think that something is probably not true; a feeling of not being certain"
+      },
+      {
+        "word": "encourage",
+        "pos": "verb",
+        "ipa": "/ɪnˈkʌrɪdʒ/",
+        "definition": "to give someone confidence or hope to do something"
+      },
+      {
+        "word": "get rid of",
+        "pos": "verb phrase",
+        "ipa": "/ɡet ˈrɪd əv/",
+        "definition": "to throw away, give away, or sell something you no longer want"
+      },
+      {
+        "word": "gossip",
+        "pos": "verb, noun",
+        "ipa": "/ˈɡɒsɪp/",
+        "definition": "to talk about other people's private lives; informal talk about other people"
+      },
+      {
+        "word": "ideal",
+        "pos": "adjective",
+        "ipa": "/aɪˈdɪəl/",
+        "definition": "perfect; the best possible"
+      },
+      {
+        "word": "insult",
+        "pos": "verb, noun",
+        "ipa": "/ɪnˈsʌlt, ˈɪnsʌlt/",
+        "definition": "to say or do something rude to offend someone; a rude remark or action"
+      },
+      {
+        "word": "investigate",
+        "pos": "verb",
+        "ipa": "/ɪnˈvestɪɡeɪt/",
+        "definition": "to try to find out all the facts about something, especially a crime or accident"
+      },
+      {
+        "word": "negative",
+        "pos": "adjective",
+        "ipa": "/ˈneɡətɪv/",
+        "definition": "harmful, bad, or expecting bad things to happen"
+      },
+      {
+        "word": "positive",
+        "pos": "adjective",
+        "ipa": "/ˈpɒzətɪv/",
+        "definition": "good, useful, or feeling hopeful and confident"
+      },
+      {
+        "word": "praise",
+        "pos": "verb, noun",
+        "ipa": "/preɪz/",
+        "definition": "to say that you admire someone or something; words showing admiration"
+      },
+      {
+        "word": "pretend",
+        "pos": "verb",
+        "ipa": "/prɪˈtend/",
+        "definition": "to behave as if something is true when you know it is not"
+      },
+      {
+        "word": "purpose",
+        "pos": "noun",
+        "ipa": "/ˈpɜːpəs/",
+        "definition": "the reason why you do something or why something exists"
+      },
+      {
+        "word": "refuse",
+        "pos": "verb",
+        "ipa": "/rɪˈfjuːz/",
+        "definition": "to say that you will not do or accept something"
+      },
+      {
+        "word": "result",
+        "pos": "verb, noun",
+        "ipa": "/rɪˈzʌlt/",
+        "definition": "to happen because of something; something that happens because of something else"
+      },
+      {
+        "word": "rumour",
+        "pos": "noun",
+        "ipa": "/ˈruːmə(r)/",
+        "definition": "an unofficial piece of news or information that may or may not be true"
+      },
+      {
+        "word": "sensible",
+        "pos": "adjective",
+        "ipa": "/ˈsensəbl/",
+        "definition": "reasonable and practical; showing good judgement"
+      },
+      {
+        "word": "serious",
+        "pos": "adjective",
+        "ipa": "/ˈsɪəriəs/",
+        "definition": "bad or dangerous enough to make you worried; important"
+      },
+      {
+        "word": "spare",
+        "pos": "adjective",
+        "ipa": "/speə(r)/",
+        "definition": "extra; kept ready to be used if another one is broken or lost"
+      },
+      {
+        "word": "theory",
+        "pos": "noun",
+        "ipa": "/ˈθɪəri/",
+        "definition": "an idea or set of ideas that explains how or why something happens"
+      },
+      {
+        "word": "thought",
+        "pos": "noun",
+        "ipa": "/θɔːt/",
+        "definition": "an idea, opinion, or image in your mind"
+      },
+      {
+        "word": "warn",
+        "pos": "verb",
+        "ipa": "/wɔːn/",
+        "definition": "to tell someone about a possible danger or problem so they can avoid it"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "hang up",
+        "meaning": "put clothes in a wardrobe, etc"
+      },
+      {
+        "verb": "pick up",
+        "meaning": "lift something from the floor, a table, etc"
+      },
+      {
+        "verb": "put back",
+        "meaning": "return something to where it was"
+      },
+      {
+        "verb": "run out (of)",
+        "meaning": "not have any left"
+      },
+      {
+        "verb": "share out",
+        "meaning": "give a part of sth to a group of people"
+      },
+      {
+        "verb": "sort out",
+        "meaning": "solve a problem"
+      },
+      {
+        "verb": "watch out",
+        "meaning": "be careful"
+      },
+      {
+        "verb": "work out",
+        "meaning": "find the solution to a problem, etc"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "by accident/mistake",
+        "example": "I bought the wrong CD by mistake."
+      },
+      {
+        "phrase": "in a mess",
+        "example": "Your room is in a terrible mess."
+      },
+      {
+        "phrase": "in danger (of)",
+        "example": "You're in danger of making a terrible mistake."
+      },
+      {
+        "phrase": "in my view",
+        "example": "In my view, nobody has really seen a ghost."
+      },
+      {
+        "phrase": "in trouble",
+        "example": "If Mum and Dad find out, you'll be in big trouble!"
+      },
+      {
+        "phrase": "under pressure",
+        "example": "Sue is under quite a lot of pressure at work at the moment."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "advice",
+        "forms": ["advise", "adviser"]
+      },
+      {
+        "root": "confuse",
+        "forms": ["confused", "confusion"]
+      },
+      {
+        "root": "except",
+        "forms": ["exception"]
+      },
+      {
+        "root": "help",
+        "forms": ["(un)helpful", "helpless"]
+      },
+      {
+        "root": "luck",
+        "forms": ["(un)lucky", "(un)luckily"]
+      },
+      {
+        "root": "prefer",
+        "forms": ["preference", "preferable"]
+      },
+      {
+        "root": "recommend",
+        "forms": ["recommendation"]
+      },
+      {
+        "root": "refuse",
+        "forms": ["refusal"]
+      },
+      {
+        "root": "solve",
+        "forms": ["solution"]
+      },
+      {
+        "root": "suggest",
+        "forms": ["suggestion"]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "sure about/of"
+      },
+      {
+        "category": "verbs",
+        "pattern": "advise against"
+      },
+      {
+        "category": "verbs",
+        "pattern": "agree (with sb) about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "approve of"
+      },
+      {
+        "category": "verbs",
+        "pattern": "believe in"
+      },
+      {
+        "category": "verbs",
+        "pattern": "deal with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "happen to"
+      },
+      {
+        "category": "verbs",
+        "pattern": "hide sth from sb"
+      },
+      {
+        "category": "verbs",
+        "pattern": "insist on"
+      },
+      {
+        "category": "verbs",
+        "pattern": "rely on"
+      },
+      {
+        "category": "nouns",
+        "pattern": "an advantage of"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a solution to"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Match the statements with the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "complain",
+        "criticise",
+        "deny",
+        "encourage",
+        "gossip",
+        "insult",
+        "praise",
+        "refuse",
+        "warn"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I didn't take your jacket!' ___",
+          "answers": [["deny"]]
+        },
+        {
+          "num": 2,
+          "prompt": "'Well done! You did that really well.' ___",
+          "answers": [["praise"]]
+        },
+        {
+          "num": 3,
+          "prompt": "'No, I'm not going to help you clean your room.' ___",
+          "answers": [["refuse"]]
+        },
+        {
+          "num": 4,
+          "prompt": "'Be careful or you'll cut yourself.' ___",
+          "answers": [["warn"]]
+        },
+        {
+          "num": 5,
+          "prompt": "'Mum, that's not fair!' ___",
+          "answers": [["complain"]]
+        },
+        {
+          "num": 6,
+          "prompt": "'I thought his singing was awful!' ___",
+          "answers": [["criticise"]]
+        },
+        {
+          "num": 7,
+          "prompt": "'Did you hear what Becca told Lizzy about Robert?' ___",
+          "answers": [["gossip"]]
+        },
+        {
+          "num": 8,
+          "prompt": "'Go on! You can do it! I know you can!' ___",
+          "answers": [["encourage"]]
+        },
+        {
+          "num": 9,
+          "prompt": "'You stupid lazy idiot!' ___",
+          "answers": [["insult"]]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Don't ___ to be asleep. I know you're awake really!",
+          "options": ["pretend", "claim"],
+          "answer": "pretend"
+        },
+        {
+          "num": 2,
+          "prompt": "I've been trying to ___ Kathy that Jacob isn't a liar, but she doesn't believe me.",
+          "options": ["doubt", "convince"],
+          "answer": "convince"
+        },
+        {
+          "num": 3,
+          "prompt": "Police are investigating the ___ of the accident.",
+          "options": ["cause", "purpose"],
+          "answer": "cause"
+        },
+        {
+          "num": 4,
+          "prompt": "I've just had a ___. Why don't we have the party at your place?",
+          "options": ["thought", "theory"],
+          "answer": "thought"
+        },
+        {
+          "num": 5,
+          "prompt": "There's a ___ going round the school that Mrs Tibbs is leaving at the end of term. I wonder if it's true.",
+          "options": ["discussion", "rumour"],
+          "answer": "rumour"
+        },
+        {
+          "num": 6,
+          "prompt": "I'm going to ___ rid of these shoes. They're really old.",
+          "options": ["get", "become"],
+          "answer": "get"
+        },
+        {
+          "num": 7,
+          "prompt": "The ___ of the experiment wasn't what I'd expected at all.",
+          "options": ["result", "accident"],
+          "answer": "result"
+        },
+        {
+          "num": 8,
+          "prompt": "The detective ___ that the burglar had got in through an open window.",
+          "options": ["assumed", "investigated"],
+          "answer": "assumed"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using a word formed from the letters given.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think we should all go in the same car and save petrol. That's the most ___ idea.",
+          "hint": "B L E S S I N E",
+          "answers": [["sensible"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Angie has got a ___ problem with her motorbike. It's going to take at least a week to fix.",
+          "hint": "R E S S I U O",
+          "answers": [["serious"]]
+        },
+        {
+          "num": 3,
+          "prompt": "I think this is the ___ place to camp – it's dry and flat and has a stream to get water from.",
+          "hint": "L A D E I",
+          "answers": [["ideal"]]
+        },
+        {
+          "num": 4,
+          "prompt": "Don't be so ___ ! I'm sure everything will be fine.",
+          "hint": "G E N T A V I E",
+          "answers": [["negative"]]
+        },
+        {
+          "num": 5,
+          "prompt": "I had the ___ tyre on the car pumped up at the garage.",
+          "hint": "R A S P E",
+          "answers": [["spare"]]
+        },
+        {
+          "num": 6,
+          "prompt": "Your teachers all said lots of ___ things about you. Well done!",
+          "hint": "S E P T I O I V",
+          "answers": [["positive"]]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Match the pictures with the statements.",
+      "type": "match",
+      "imageRef": "page-174",
+      "left": [
+        {
+          "num": 1,
+          "text": "Picture 1 (a boy hanging a hoodie on a clothes rail)"
+        },
+        {
+          "num": 2,
+          "text": "Picture 2 (a girl reaching down to pick up a crisp packet from the pavement)"
+        },
+        {
+          "num": 3,
+          "text": "Picture 3 (a woman putting a frying pan back on a shelf)"
+        },
+        {
+          "num": 4,
+          "text": "Picture 4 (a man looking into an empty egg carton in the fridge)"
+        },
+        {
+          "num": 5,
+          "text": "Picture 5 (a woman warning a boy sitting on a bench with a 'WET PAINT' sign)"
+        },
+        {
+          "num": 6,
+          "text": "Picture 6 (three friends sitting around a pizza box)"
+        },
+        {
+          "num": 7,
+          "text": "Picture 7 (a woman thanking a man who fixed her computer)"
+        },
+        {
+          "num": 8,
+          "text": "Picture 8 (a boy looking confused at a difficult maths equation)"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "Watch out!"
+        },
+        {
+          "key": "B",
+          "text": "Let's share this out."
+        },
+        {
+          "key": "C",
+          "text": "I'll hang this up."
+        },
+        {
+          "key": "D",
+          "text": "I'd better pick this up."
+        },
+        {
+          "key": "E",
+          "text": "I can't work this out."
+        },
+        {
+          "key": "F",
+          "text": "I think we've run out."
+        },
+        {
+          "key": "G",
+          "text": "I'll just put this back."
+        },
+        {
+          "key": "H",
+          "text": "Thanks for sorting that out."
+        }
+      ],
+      "answers": {
+        "1": "C",
+        "2": "D",
+        "3": "G",
+        "4": "F",
+        "5": "A",
+        "6": "B",
+        "7": "H",
+        "8": "E"
+      }
+    },
+    {
+      "letter": "E",
+      "section": "Prepositional phrases",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If Mum and Dad find out, you'll be ___ big trouble!",
+          "answers": [["in"]]
+        },
+        {
+          "num": 2,
+          "prompt": "I bought the wrong CD ___ mistake.",
+          "answers": [["by"]]
+        },
+        {
+          "num": 3,
+          "prompt": "___ my view, nobody has really seen a ghost.",
+          "answers": [["In"]]
+        },
+        {
+          "num": 4,
+          "prompt": "Sue is ___ quite a lot of pressure at work at the moment.",
+          "answers": [["under"]]
+        },
+        {
+          "num": 5,
+          "prompt": "You're ___ danger of making a terrible mistake!",
+          "answers": [["in"]]
+        },
+        {
+          "num": 6,
+          "prompt": "Your room is ___ a terrible mess. Go and tidy it at once!",
+          "answers": [["in"]]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals to form a word that fits in the gap.",
+      "type": "passage-fill",
+      "title": "Personal shoppers",
+      "passage": "Do you get (1) ___ about what to buy when you go clothes shopping? Do you feel (2) ___ when you have to choose between two pairs of jeans? Are you fed up with rude and (3) ___ sales assistants? Has the (4) ___ of your credit card caused you embarrassment? Everyone, without (5) ___, finds shopping stressful at times.\nBut you don't need to worry any more! (6) ___, now there's a (7) ___. You can have your own personal shopper. Personal shoppers work in several different ways. If you want someone to come shopping with you, they'll do that. They'll (8) ___ you about the best bargains and make (9) ___ and (10) ___ about what to buy. However, many people who have personal shoppers find it (11) ___ not to go to the shops at all. They let their personal shopper do all the shopping for them. They trust their personal shopper to know their (12) ___ and to make the right decisions.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "CONFUSE",
+          "answers": ["confused"]
+        },
+        {
+          "num": 2,
+          "hint": "HELP",
+          "answers": ["helpless"]
+        },
+        {
+          "num": 3,
+          "hint": "HELP",
+          "answers": ["unhelpful"]
+        },
+        {
+          "num": 4,
+          "hint": "REFUSE",
+          "answers": ["refusal"]
+        },
+        {
+          "num": 5,
+          "hint": "EXCEPT",
+          "answers": ["exception"]
+        },
+        {
+          "num": 6,
+          "hint": "LUCK",
+          "answers": ["Luckily"]
+        },
+        {
+          "num": 7,
+          "hint": "SOLVE",
+          "answers": ["solution"]
+        },
+        {
+          "num": 8,
+          "hint": "ADVICE",
+          "answers": ["advise"]
+        },
+        {
+          "num": 9,
+          "hint": "SUGGEST",
+          "answers": ["suggestions"]
+        },
+        {
+          "num": 10,
+          "hint": "RECOMMEND",
+          "answers": ["recommendations"]
+        },
+        {
+          "num": 11,
+          "hint": "PREFER",
+          "answers": ["preferable"]
+        },
+        {
+          "num": 12,
+          "hint": "PREFER",
+          "answers": ["preferences"]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "Jim doesn't believe"
+        },
+        {
+          "num": 2,
+          "text": "I completely agree"
+        },
+        {
+          "num": 3,
+          "text": "I'm not sure"
+        },
+        {
+          "num": 4,
+          "text": "Dominic doesn't approve"
+        },
+        {
+          "num": 5,
+          "text": "I've got no idea what happened"
+        },
+        {
+          "num": 6,
+          "text": "You can always rely"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "about that at all."
+        },
+        {
+          "key": "B",
+          "text": "on Craig."
+        },
+        {
+          "key": "C",
+          "text": "in ghosts."
+        },
+        {
+          "key": "D",
+          "text": "to Tara."
+        },
+        {
+          "key": "E",
+          "text": "of people smoking."
+        },
+        {
+          "key": "F",
+          "text": "with you."
+        }
+      ],
+      "answers": {
+        "1": "C",
+        "2": "F",
+        "3": "A",
+        "4": "E",
+        "5": "D",
+        "6": "B"
+      }
+    },
+    {
+      "letter": "H",
+      "section": "Word patterns",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "What's the best way to deal ___ a disobedient child?",
+          "options": ["for", "with", "about"],
+          "answer": "with"
+        },
+        {
+          "num": 2,
+          "prompt": "I'd definitely advise ___ getting a snake for a pet.",
+          "options": ["against", "from", "without"],
+          "answer": "against"
+        },
+        {
+          "num": 3,
+          "prompt": "I don't know what the solution ___ this problem is.",
+          "options": ["about", "for", "to"],
+          "answer": "to"
+        },
+        {
+          "num": 4,
+          "prompt": "Our teacher insists ___ us waiting in silence outside the class before the lesson.",
+          "options": ["for", "on", "about"],
+          "answer": "on"
+        },
+        {
+          "num": 5,
+          "prompt": "The advantage ___ having brothers and sisters is that you get more birthday presents!",
+          "options": ["of", "from", "for"],
+          "answer": "of"
+        },
+        {
+          "num": 6,
+          "prompt": "You can't hide the truth ___ me!",
+          "options": ["across", "against", "from"],
+          "answer": "from"
+        }
+      ]
+    }
+  ]
+}

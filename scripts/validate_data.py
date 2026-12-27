@@ -10,7 +10,7 @@ issues = []
 for u in d["units"]:
     uid = u["id"]
     for p in u.get("pdfPages", []):
-        fp = os.path.join(ROOT, "assets", "pages", f"page-{p:02d}.jpg")
+        fp = os.path.join(ROOT, "assets", "pages", f"page-{p:03d}.jpg")
         if not os.path.exists(fp):
             issues.append(f"Missing {fp}")
     for ex in u.get("exercises", []):
@@ -18,7 +18,7 @@ for u in d["units"]:
         ref = ex.get("imageRef")
         if ref:
             num = int(re.sub(r"\D", "", str(ref)))
-            fp = os.path.join(ROOT, "assets", "pages", f"page-{num:02d}.jpg")
+            fp = os.path.join(ROOT, "assets", "pages", f"page-{num:03d}.jpg")
             if not os.path.exists(fp):
                 issues.append(f"Missing imageRef {fp}")
         t = ex.get("type")

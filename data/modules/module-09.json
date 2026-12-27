@@ -1,0 +1,2866 @@
+{
+  "units": [
+    {
+      "id": "unit-25",
+      "number": 25,
+      "type": "grammar",
+      "title": "So and such, too and enough",
+      "bookPages": "106-108",
+      "pdfPages": [
+        105,
+        106,
+        107
+      ],
+      "lessons": [
+        {
+          "heading": "so and such",
+          "forms": [
+            {
+              "label": "rule",
+              "text": "Both so ... that and such ... that are used to show the results of a situation or action."
+            },
+            {
+              "label": "form",
+              "text": "with an adjective: so + adjective + that"
+            },
+            {
+              "label": "form",
+              "text": "with a noun: so + many/much + noun + that"
+            },
+            {
+              "label": "form",
+              "text": "with a singular countable noun: such + a/an + adjective + noun + that"
+            },
+            {
+              "label": "form",
+              "text": "with a plural noun: such + adjective + plural noun + that"
+            },
+            {
+              "label": "form",
+              "text": "with a lot of + noun: such + a lot of + noun + that"
+            },
+            {
+              "label": "form",
+              "text": "with an adverb: so + adverb + that"
+            }
+          ],
+          "uses": [
+            {
+              "use": "with an adjective (so + adjective + that)",
+              "example": "Al is so good that he was made manager."
+            },
+            {
+              "use": "with a noun (so + many/much + noun + that)",
+              "example": "Al sells so many cars that he was made manager."
+            },
+            {
+              "use": "with a singular countable noun (such + a/an + adjective + noun + that)",
+              "example": "Al is such a good worker that he was made manager."
+            },
+            {
+              "use": "with a plural noun (such + adjective + plural noun + that)",
+              "example": "Al gets such good results that he was made manager."
+            },
+            {
+              "use": "with a lot of + noun (such + a lot of + noun + that)",
+              "example": "Al makes such a lot of money for the company that he was made manager."
+            },
+            {
+              "use": "with an adverb (so + adverb + that)",
+              "example": "Al works so well that he was made manager."
+            }
+          ],
+          "extraTable": null,
+          "wordList": [],
+          "helpfulHints": [],
+          "watchOut": []
+        },
+        {
+          "heading": "too and enough",
+          "forms": [
+            {
+              "label": "rule",
+              "text": "Both too and enough are used to talk about how much or how little of something there is. We use too to describe the negative effect of having more than necessary. We use enough to describe the effects of having/not having the right amount of something."
+            },
+            {
+              "label": "form",
+              "text": "with an adjective: too + adjective (+ full infinitive) / adjective + enough (+ full infinitive)"
+            },
+            {
+              "label": "form",
+              "text": "with a noun: too + many/much + noun (+ full infinitive) / enough + noun (+ full infinitive)"
+            },
+            {
+              "label": "form",
+              "text": "with an adverb: too + adverb (+ full infinitive) / adverb + enough (+ full infinitive)"
+            }
+          ],
+          "uses": [
+            {
+              "use": "with an adjective: too + adjective (+ full infinitive)",
+              "example": "It's too cold to work in the garden."
+            },
+            {
+              "use": "with an adjective: adjective + enough (+ full infinitive)",
+              "example": "Carol isn't patient enough to work as a teacher."
+            },
+            {
+              "use": "with a noun: too + many/much + noun (+ full infinitive)",
+              "example": "Jonty works too many hours to have any hobbies."
+            },
+            {
+              "use": "with a noun: enough + noun (+ full infinitive)",
+              "example": "We don't have enough money to pay our bills."
+            },
+            {
+              "use": "with an adverb: too + adverb (+ full infinitive)",
+              "example": "I got there too late to see the manager."
+            },
+            {
+              "use": "with an adverb: adverb + enough (+ full infinitive)",
+              "example": "Jack did the work quickly enough to finish half an hour early."
+            }
+          ],
+          "extraTable": null,
+          "wordList": [],
+          "helpfulHints": [],
+          "watchOut": [
+            "Too does not mean the same as very. We only use too when we are describing something negative. ✓ I've got too much work. I can't come out tonight. ✗ This job is great because you get paid too much money.",
+            "Enough always comes after the adjective. ✓ You're not old enough to work here. ✗ You're not enough old to work here.",
+            "Both too and enough can be followed by for. ✓ It's too hot for me in this office. ✓ You're not old enough for the army."
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "letter": "A",
+          "instruction": "Complete using so or such.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "The pan was ___ hot that I nearly dropped it!",
+              "answers": [
+                [
+                  "so"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "Mr Jones was ___ a kind man that I was sad when he moved to another town.",
+              "answers": [
+                [
+                  "such"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "We have ___ many pets that sometimes it's really noisy!",
+              "answers": [
+                [
+                  "so"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "Alicia is ___ good at basketball that I think she could be a professional.",
+              "answers": [
+                [
+                  "so"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "There was ___ a lot of smoke that I couldn't see.",
+              "answers": [
+                [
+                  "such"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "Tyrone ran ___ fast that no one had a chance in the race.",
+              "answers": [
+                [
+                  "so"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "Cherie is ___ popular that everyone wants to be friends with her.",
+              "answers": [
+                [
+                  "so"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "Would you like to have ___ long hair that you can sit on it?",
+              "answers": [
+                [
+                  "such"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "instruction": "If the phrase in bold is correct, put a tick (✓). If it is wrong, write the correct phrase.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "Paris Hilton is **such famous that** she gets recognised wherever she goes. ___",
+              "answers": [
+                [
+                  "so famous that",
+                  "so famous",
+                  "such a famous person that"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "There were **so many customers in the shop that** I couldn't move! ___",
+              "answers": [
+                [
+                  "✓",
+                  "correct",
+                  "tick"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "The man spoke **such quickly that** I couldn't understand a word he said. ___",
+              "answers": [
+                [
+                  "so quickly that"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "I had **so good marks that** my dad bought me a new computer! ___",
+              "answers": [
+                [
+                  "such good marks that"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "Victoria is **so old that** she can remember seeing a car for the first time. ___",
+              "answers": [
+                [
+                  "✓",
+                  "correct",
+                  "tick"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "There was **so a long queue that** we decided to go home. ___",
+              "answers": [
+                [
+                  "such a long queue that"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "I've got **so a lot of friends that** I don't have time to see them all. ___",
+              "answers": [
+                [
+                  "such a lot of friends that",
+                  "so many friends that"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "Big Brother was **such successful that** they're making another series. ___",
+              "answers": [
+                [
+                  "so successful that"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+          "type": "rewrite",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "I have a lot of money and I don't know what to do with it.",
+              "keyword": "such",
+              "prefix": "I have",
+              "suffix": "that I don't know what to do with it.",
+              "answers": [
+                "such a lot of money"
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "Adrian fell asleep during the film because he was very tired.",
+              "keyword": "so",
+              "prefix": "Adrian",
+              "suffix": "he fell asleep during the film.",
+              "answers": [
+                "was so tired that"
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "Today was so hot that I didn't want to do anything.",
+              "keyword": "such",
+              "prefix": "Today was",
+              "suffix": "that I didn't want to do anything.",
+              "answers": [
+                "such a hot day"
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "I didn't have time to open all my Christmas presents because I got so many!",
+              "keyword": "such",
+              "prefix": "I got",
+              "suffix": "Christmas presents that I didn't have time to open them all!",
+              "answers": [
+                "such a lot of"
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "They closed the funfair because it was very dangerous.",
+              "keyword": "that",
+              "prefix": "The funfair",
+              "suffix": "they closed it.",
+              "answers": [
+                "was so dangerous that"
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "The food was so spicy that I couldn't eat it.",
+              "keyword": "such",
+              "prefix": "We had",
+              "suffix": "that I couldn't eat it.",
+              "answers": [
+                "such spicy food"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "instruction": "Circle the correct word or phrase.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "This soup is ___ to eat.",
+              "options": [
+                "very salty",
+                "too salty"
+              ],
+              "answer": "too salty"
+            },
+            {
+              "num": 2,
+              "prompt": "If you run ___, you might win the race.",
+              "options": [
+                "too fast",
+                "fast enough"
+              ],
+              "answer": "fast enough"
+            },
+            {
+              "num": 3,
+              "prompt": "Don't drive ___ or you might have an accident.",
+              "options": [
+                "too fast",
+                "fast enough"
+              ],
+              "answer": "too fast"
+            },
+            {
+              "num": 4,
+              "prompt": "Have we got ___ time or do we need more?",
+              "options": [
+                "too much",
+                "enough"
+              ],
+              "answer": "enough"
+            },
+            {
+              "num": 5,
+              "prompt": "Do you think you're ___ to lift this heavy chair?",
+              "options": [
+                "too strong",
+                "strong enough"
+              ],
+              "answer": "strong enough"
+            },
+            {
+              "num": 6,
+              "prompt": "There are ___ questions here! I can't do all of them in five minutes!",
+              "options": [
+                "too many",
+                "enough"
+              ],
+              "answer": "too many"
+            },
+            {
+              "num": 7,
+              "prompt": "Are you ___? Shall I put the heating on?",
+              "options": [
+                "enough warm",
+                "warm enough"
+              ],
+              "answer": "warm enough"
+            },
+            {
+              "num": 8,
+              "prompt": "This tea is ___ hot to drink. I'll wait for it to cool down.",
+              "options": [
+                "too",
+                "enough"
+              ],
+              "answer": "too"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "instruction": "Complete using a word from box A and a word or phrase from box B. You have to use the words in box A more than once.",
+          "type": "fill-blank",
+          "wordBank": [
+            "Box A: enough, so, such, too",
+            "Box B: a long time, a lot of fun, beautiful, early, hard, hot, many things, sweets"
+          ],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "We were having ___ at the party that I didn't want to come home.",
+              "answers": [
+                [
+                  "such a lot of fun"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "I put ___ in the plastic bag and it broke.",
+              "answers": [
+                [
+                  "too many things"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "We didn't have ___ for everyone to have one.",
+              "answers": [
+                [
+                  "enough sweets"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "Nancy is ___ that I think I'm falling in love with her.",
+              "answers": [
+                [
+                  "so beautiful"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "It's raining ___ to go out. Let's stay in and watch TV.",
+              "answers": [
+                [
+                  "too hard"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "When the milk is ___, pour it into the cup and stir with a spoon.",
+              "answers": [
+                [
+                  "hot enough"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "We waited for ___ that I thought the bus was never going to come!",
+              "answers": [
+                [
+                  "such a long time"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "Stacy got to the theatre ___ that there was no one there.",
+              "answers": [
+                [
+                  "so early"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "F",
+          "instruction": "Write so, such, too or enough in each gap.",
+          "type": "passage-fill",
+          "title": "My first – and last! – day at work",
+          "passage": "I'll never forget my first day at work. It was (1) ___ a disaster that I lost my job! The boss explained what I had to do, but she did it (2) ___ quickly that I didn't understand. I wasn't brave (3) ___ to ask her to repeat it, so I pretended I knew what to do. It wasn't difficult at first – just putting numbers into a computer. Soon, though, I was (4) ___ busy that I started making more and more mistakes. I made (5) ___ a lot of mistakes that the other workers noticed. They tried to help me, but it was (6) ___ late. In the end, I just had (7) ___ much to do that I gave up. I sat there and stared at my computer for two hours! The boss came back and she was (8) ___ shocked that she fired me immediately! My first day was also my last!",
+          "blanks": [
+            {
+              "num": 1,
+              "answers": [
+                "such"
+              ]
+            },
+            {
+              "num": 2,
+              "answers": [
+                "so"
+              ]
+            },
+            {
+              "num": 3,
+              "answers": [
+                "enough"
+              ]
+            },
+            {
+              "num": 4,
+              "answers": [
+                "so"
+              ]
+            },
+            {
+              "num": 5,
+              "answers": [
+                "such"
+              ]
+            },
+            {
+              "num": 6,
+              "answers": [
+                "too"
+              ]
+            },
+            {
+              "num": 7,
+              "answers": [
+                "so"
+              ]
+            },
+            {
+              "num": 8,
+              "answers": [
+                "so"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-26",
+      "number": 26,
+      "type": "grammar",
+      "title": "Comparatives and superlatives",
+      "bookPages": "109-111",
+      "pdfPages": [
+        108,
+        109,
+        110
+      ],
+      "lessons": [
+        {
+          "heading": "Comparatives",
+          "forms": [
+            {
+              "label": "rule",
+              "text": "Adjectives (one syllable): add -er (hard -> harder)"
+            },
+            {
+              "label": "rule",
+              "text": "Adjectives (one syllable ending in -e): add -r (late -> later)"
+            },
+            {
+              "label": "rule",
+              "text": "Adjectives (one syllable ending in vowel + consonant): double last letter + -er (big -> bigger)"
+            },
+            {
+              "label": "rule",
+              "text": "Adjectives (two syllables ending in -y): -y -> -ier (pretty -> prettier)"
+            },
+            {
+              "label": "rule",
+              "text": "Adjectives (two or more syllables): more/less + adjective (interesting -> more/less interesting)"
+            },
+            {
+              "label": "rule",
+              "text": "Irregular adjectives / quantifiers: good -> better, bad -> worse, little -> less, far -> farther/further, many -> more, much -> more"
+            },
+            {
+              "label": "rule",
+              "text": "Regular adverbs: more/less + adverb (carefully -> more/less carefully)"
+            },
+            {
+              "label": "rule",
+              "text": "Irregular adverbs: well -> better, badly -> worse, early -> earlier, near -> nearer, late -> later, fast -> faster, far -> farther/further"
+            }
+          ],
+          "uses": [
+            {
+              "use": "To compare things/people/actions that are different",
+              "example": "My new job is more enjoyable than my old one. / I'd like you to get to the office earlier tomorrow."
+            }
+          ],
+          "extraTable": {
+            "headers": [
+              "Category",
+              "Example",
+              "Rule",
+              "Comparative"
+            ],
+            "rows": [
+              [
+                "adjective: one syllable",
+                "hard",
+                "+ -er",
+                "harder"
+              ],
+              [
+                "adjective: one syllable ending in -e",
+                "late",
+                "+ -r",
+                "later"
+              ],
+              [
+                "adjective: one syllable ending in vowel + consonant",
+                "big",
+                "double last letter + -er",
+                "bigger"
+              ],
+              [
+                "adjective: two syllables ending in -y",
+                "pretty",
+                "-y -> -ier",
+                "prettier"
+              ],
+              [
+                "adjective: two or more syllables",
+                "interesting",
+                "more/less + adjective",
+                "more/less interesting"
+              ],
+              [
+                "irregular adjectives / quantifiers",
+                "good, bad, little, far, many, much",
+                "irregular",
+                "better, worse, less, farther/further, more, more"
+              ],
+              [
+                "regular adverbs",
+                "carefully",
+                "more/less + adverb",
+                "more/less carefully"
+              ],
+              [
+                "irregular adverbs",
+                "well, badly, early, near, late, fast, far",
+                "irregular",
+                "better, worse, earlier, nearer, later, faster, farther/further"
+              ]
+            ]
+          },
+          "wordList": [],
+          "helpfulHints": [
+            {
+              "type": "note",
+              "intro": "The comparative form is often followed by than.",
+              "groups": [
+                {
+                  "label": "Example",
+                  "items": [
+                    "My working day is longer than it used to be."
+                  ]
+                }
+              ]
+            }
+          ],
+          "watchOut": []
+        },
+        {
+          "heading": "Superlatives",
+          "forms": [
+            {
+              "label": "rule",
+              "text": "Adjectives (one syllable): add -est (hard -> hardest)"
+            },
+            {
+              "label": "rule",
+              "text": "Adjectives (one syllable ending in -e): add -st (late -> latest)"
+            },
+            {
+              "label": "rule",
+              "text": "Adjectives (one syllable ending in vowel + consonant): double last letter + -est (big -> biggest)"
+            },
+            {
+              "label": "rule",
+              "text": "Adjectives (two syllables ending in -y): -y -> -iest (pretty -> prettiest)"
+            },
+            {
+              "label": "rule",
+              "text": "Adjectives (two or more syllables): most/least + adjective (interesting -> most/least interesting)"
+            },
+            {
+              "label": "rule",
+              "text": "Irregular adjectives / quantifiers: good -> best, bad -> worst, little -> least, far -> farthest/furthest, many -> most, much -> most"
+            },
+            {
+              "label": "rule",
+              "text": "Regular adverbs: most/least + adverb (carefully -> most/least carefully)"
+            },
+            {
+              "label": "rule",
+              "text": "Irregular adverbs: well -> best, badly -> worst, early -> earliest, near -> nearest, late -> latest, fast -> fastest, far -> farthest/furthest"
+            }
+          ],
+          "uses": [
+            {
+              "use": "To compare one member of a group of things/people/actions with the whole group",
+              "example": "Out of all the jobs in the company, John's is the hardest. / The person who does best will get a pay rise."
+            }
+          ],
+          "extraTable": {
+            "headers": [
+              "Category",
+              "Example",
+              "Rule",
+              "Superlative"
+            ],
+            "rows": [
+              [
+                "adjective: one syllable",
+                "hard",
+                "+ -est",
+                "hardest"
+              ],
+              [
+                "adjective: one syllable ending in -e",
+                "late",
+                "+ -st",
+                "latest"
+              ],
+              [
+                "adjective: one syllable ending in vowel + consonant",
+                "big",
+                "double last letter + -est",
+                "biggest"
+              ],
+              [
+                "adjective: two syllables ending in -y",
+                "pretty",
+                "-y -> -iest",
+                "prettiest"
+              ],
+              [
+                "adjective: two or more syllables",
+                "interesting",
+                "most/least + adjective",
+                "most/least interesting"
+              ],
+              [
+                "irregular adjectives / quantifiers",
+                "good, bad, little, far, many, much",
+                "irregular",
+                "best, worst, least, farthest/furthest, most, most"
+              ],
+              [
+                "regular adverbs",
+                "carefully",
+                "most/least + adverb",
+                "most/least carefully"
+              ],
+              [
+                "irregular adverbs",
+                "well, badly, early, near, late, fast, far",
+                "irregular",
+                "best, worst, earliest, nearest, latest, fastest, farthest/furthest"
+              ]
+            ]
+          },
+          "wordList": [],
+          "helpfulHints": [
+            {
+              "type": "note",
+              "intro": "We usually use the before the superlative form.",
+              "groups": [
+                {
+                  "label": "Example",
+                  "items": [
+                    "Today was the worst day since I started working there."
+                  ]
+                }
+              ]
+            }
+          ],
+          "watchOut": []
+        }
+      ],
+      "exercises": [
+        {
+          "letter": "A",
+          "instruction": "Complete using the comparative form of the words in brackets.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "Wait! Your bicycle is ___ than mine!",
+              "hint": "fast",
+              "answers": [
+                [
+                  "faster"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "Phew! It's much ___ than it was yesterday, isn't it?",
+              "hint": "hot",
+              "answers": [
+                [
+                  "hotter"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "I think you look ___ when you wear your hair up.",
+              "hint": "pretty",
+              "answers": [
+                [
+                  "prettier"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "The price of batteries has gone up. They're a lot ___ than last time.",
+              "hint": "expensive",
+              "answers": [
+                [
+                  "more expensive"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "Angus hasn't been practising the piano and he's got a lot ___.",
+              "hint": "bad",
+              "answers": [
+                [
+                  "worse"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "His new film is much ___ than his last one. I loved that one!",
+              "hint": "entertaining",
+              "answers": [
+                [
+                  "less entertaining"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "Tell us another joke – but a ___ one this time! That one took forever!",
+              "hint": "short",
+              "answers": [
+                [
+                  "shorter"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "I didn't win the lottery. Maybe I'll be ___ next time.",
+              "hint": "lucky",
+              "answers": [
+                [
+                  "luckier"
+                ]
+              ]
+            },
+            {
+              "num": 9,
+              "prompt": "The Russian athlete threw the discus ___ than all the others and won gold.",
+              "hint": "far",
+              "answers": [
+                [
+                  "farther",
+                  "further"
+                ]
+              ]
+            },
+            {
+              "num": 10,
+              "prompt": "I think these biscuits are even ___ than the last ones you made!",
+              "hint": "nice",
+              "answers": [
+                [
+                  "nicer"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "instruction": "The words in bold in each sentence are wrong. Write the correct word.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "We lost the match because we played **badly** than the other team did. ___",
+              "answers": [
+                [
+                  "worse"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "It rains a lot in England, so the countryside is a lot **green** than in Greece. ___",
+              "answers": [
+                [
+                  "greener"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "You gave Sarah a really small piece of cake – and you've given me even **little**! ___",
+              "answers": [
+                [
+                  "less"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "I must have lost weight. These jeans seem **large** than they were before. ___",
+              "answers": [
+                [
+                  "larger"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "I got to the party **early** than everyone else, so I had to wait. ___",
+              "answers": [
+                [
+                  "earlier"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "I hear her new CD is **good** than her last one. What do you think? ___",
+              "answers": [
+                [
+                  "better"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "Our cat seems to be getting **fat** every day – maybe she should go on a diet! ___",
+              "answers": [
+                [
+                  "fatter"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "I'm disappointed. I think you could have done a lot **well** on this test. ___",
+              "answers": [
+                [
+                  "better"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "instruction": "Rewrite the sentences using the correct comparative form of the words in the box.",
+          "type": "rewrite",
+          "wordBank": [
+            "bad",
+            "beautiful",
+            "confident",
+            "fat",
+            "happy",
+            "near (to)",
+            "short",
+            "young"
+          ],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "Joshua is much taller than Alex.",
+              "prefix": "Alex is",
+              "suffix": ".",
+              "answers": [
+                "much shorter than Joshua"
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "Theresa is more confident than Amy.",
+              "prefix": "Amy is a lot",
+              "suffix": ".",
+              "answers": [
+                "less confident than Theresa"
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "Your house is further from the school than mine.",
+              "prefix": "My house is",
+              "suffix": ".",
+              "answers": [
+                "nearer to the school than yours",
+                "nearer the school than yours"
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "Jude is less happy than Andy about the decision.",
+              "prefix": "Andy is",
+              "suffix": ".",
+              "answers": [
+                "happier than Jude about the decision"
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "Bill is thinner than Simon.",
+              "prefix": "Simon is",
+              "suffix": ".",
+              "answers": [
+                "fatter than Bill"
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "Terry is older than Sarah-Jane.",
+              "prefix": "Sarah-Jane is",
+              "suffix": ".",
+              "answers": [
+                "younger than Terry"
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "Patricia is better than her sister on the clarinet.",
+              "prefix": "Patricia's sister is",
+              "suffix": ".",
+              "answers": [
+                "worse than Patricia on the clarinet",
+                "worse than her on the clarinet"
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "The houses here are uglier than in my grandparents' village.",
+              "prefix": "The houses in my grandparents' village",
+              "suffix": ".",
+              "answers": [
+                "are more beautiful than the houses here"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "instruction": "Complete using the correct form of the words in the box.",
+          "type": "fill-blank",
+          "wordBank": [
+            "bad",
+            "big",
+            "far",
+            "funny",
+            "hard",
+            "kind",
+            "scary",
+            "tasty"
+          ],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "This really is the ___ song I've ever heard! It's terrible!",
+              "answers": [
+                [
+                  "worst"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "Ivy is the ___ woman I know. She'll do anything for anybody.",
+              "answers": [
+                [
+                  "kindest"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "Listen! I promise you, this is the ___ joke ever! Well, a man goes into a shop ...",
+              "answers": [
+                [
+                  "funniest"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "Mmm! This is the ___ soup you've made so far.",
+              "answers": [
+                [
+                  "tastiest"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "What's the ___ thing about English grammar for you?",
+              "answers": [
+                [
+                  "hardest"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "Ben appeared and he was carrying the ___ present I'd ever seen. It was huge!",
+              "answers": [
+                [
+                  "biggest"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "We had a competition to see who could swim the ___.",
+              "answers": [
+                [
+                  "farthest",
+                  "furthest"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "Sandra told us the ___ ghost story she could, and it was really frightening!",
+              "answers": [
+                [
+                  "scariest"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "instruction": "Complete using the correct form of the words in brackets.",
+          "type": "passage-fill",
+          "title": "",
+          "passage": "I think this is the (1) ___ job I've ever had. My last job was much (2) ___ than this one. I had a lot (3) ___ work there and my boss was really nice. My boss here is the (4) ___ in the whole firm, and the working day is (5) ___ than in my last job, too. The (6) ___ thing about it is that the office is (7) ___ to my house than the old one. At least now I get home (8) ___ than I used to.",
+          "blanks": [
+            {
+              "num": 1,
+              "hint": "bad",
+              "answers": [
+                "worst"
+              ]
+            },
+            {
+              "num": 2,
+              "hint": "good",
+              "answers": [
+                "better"
+              ]
+            },
+            {
+              "num": 3,
+              "hint": "little",
+              "answers": [
+                "less"
+              ]
+            },
+            {
+              "num": 4,
+              "hint": "strict",
+              "answers": [
+                "strictest"
+              ]
+            },
+            {
+              "num": 5,
+              "hint": "long",
+              "answers": [
+                "longer"
+              ]
+            },
+            {
+              "num": 6,
+              "hint": "good",
+              "answers": [
+                "best"
+              ]
+            },
+            {
+              "num": 7,
+              "hint": "close",
+              "answers": [
+                "closer"
+              ]
+            },
+            {
+              "num": 8,
+              "hint": "early",
+              "answers": [
+                "earlier"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "F",
+          "instruction": "Complete using the correct form of the words in the box.",
+          "type": "fill-blank",
+          "wordBank": [
+            "clean",
+            "dirty",
+            "fast",
+            "old",
+            "slowly",
+            "young"
+          ],
+          "imageRef": "page-110",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "'I walk ___ than him.'",
+              "answers": [
+                [
+                  "more slowly"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "'I walk the ___ of all.'",
+              "answers": [
+                [
+                  "most slowly"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "'I'm the ___ pigeon.'",
+              "answers": [
+                [
+                  "dirtiest"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "'I'm ___ than they are.'",
+              "answers": [
+                [
+                  "dirtier"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "'I'm the ___ pigeon.'",
+              "answers": [
+                [
+                  "cleanest"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "'I ran ___ of all.'",
+              "answers": [
+                [
+                  "fastest"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "'I ran ___ than everyone except him.'",
+              "answers": [
+                [
+                  "faster"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "'They both ran ___ than me.'",
+              "answers": [
+                [
+                  "faster"
+                ]
+              ]
+            },
+            {
+              "num": 9,
+              "prompt": "'I'm the ___ in the family.'",
+              "answers": [
+                [
+                  "oldest"
+                ]
+              ]
+            },
+            {
+              "num": 10,
+              "prompt": "'And I'm the ___.'",
+              "answers": [
+                [
+                  "youngest"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-27",
+      "number": 27,
+      "type": "vocabulary",
+      "title": "Working and earning",
+      "bookPages": "112-115",
+      "pdfPages": [
+        111,
+        112,
+        113,
+        114
+      ],
+      "vocabulary": {
+        "topicVocabulary": [
+          {
+            "word": "ambition",
+            "pos": "noun",
+            "ipa": "/æmˈbɪʃn/",
+            "definition": "something that you very much want to achieve"
+          },
+          {
+            "word": "application",
+            "pos": "noun",
+            "ipa": "/ˌæplɪˈkeɪʃn/",
+            "definition": "a formal written request for a job, a place at university, etc."
+          },
+          {
+            "word": "bank account",
+            "pos": "noun phrase",
+            "ipa": "/ˈbæŋk əˌkaʊnt/",
+            "definition": "an arrangement with a bank to keep your money there"
+          },
+          {
+            "word": "boss",
+            "pos": "noun",
+            "ipa": "/bɒs/",
+            "definition": "the person who is in charge of you at work"
+          },
+          {
+            "word": "career",
+            "pos": "noun",
+            "ipa": "/kəˈrɪə(r)/",
+            "definition": "a job or profession that you do for a long period of your life"
+          },
+          {
+            "word": "colleague",
+            "pos": "noun",
+            "ipa": "/ˈkɒliːɡ/",
+            "definition": "someone who works in the same organisation or department as you"
+          },
+          {
+            "word": "company",
+            "pos": "noun",
+            "ipa": "/ˈkʌmpəni/",
+            "definition": "an organisation that sells goods or services in order to make money"
+          },
+          {
+            "word": "contract",
+            "pos": "noun",
+            "ipa": "/ˈkɒntrækt/",
+            "definition": "a written legal agreement between two people or organisations"
+          },
+          {
+            "word": "department",
+            "pos": "noun",
+            "ipa": "/dɪˈpɑːtmənt/",
+            "definition": "a section of a large organisation, business, or university"
+          },
+          {
+            "word": "deserve",
+            "pos": "verb",
+            "ipa": "/dɪˈzɜːv/",
+            "definition": "to have earned something because of the way you have behaved or worked"
+          },
+          {
+            "word": "earn",
+            "pos": "verb",
+            "ipa": "/ɜːn/",
+            "definition": "to receive money for work that you do"
+          },
+          {
+            "word": "fame",
+            "pos": "noun",
+            "ipa": "/feɪm/",
+            "definition": "the state of being known or recognised by many people"
+          },
+          {
+            "word": "goal",
+            "pos": "noun",
+            "ipa": "/ɡəʊl/",
+            "definition": "something that you hope to achieve in the future"
+          },
+          {
+            "word": "impress",
+            "pos": "verb",
+            "ipa": "/ɪmˈpres/",
+            "definition": "to make someone admire or respect you"
+          },
+          {
+            "word": "income",
+            "pos": "noun",
+            "ipa": "/ˈɪŋkʌm/",
+            "definition": "money that you earn by working or from investments"
+          },
+          {
+            "word": "industry",
+            "pos": "noun",
+            "ipa": "/ˈɪndəstri/",
+            "definition": "all the businesses involved in producing a particular type of goods or services"
+          },
+          {
+            "word": "interview",
+            "pos": "verb, noun",
+            "ipa": "/ˈɪntəvjuː/",
+            "definition": "a formal meeting in which someone asks you questions to see if you are suitable for a job; to ask someone questions in an interview"
+          },
+          {
+            "word": "leader",
+            "pos": "noun",
+            "ipa": "/ˈliːdə(r)/",
+            "definition": "someone who is in charge of a group, organisation, or country"
+          },
+          {
+            "word": "manager",
+            "pos": "noun",
+            "ipa": "/ˈmænɪdʒə(r)/",
+            "definition": "someone whose job is to organise and control a business or part of it"
+          },
+          {
+            "word": "pension",
+            "pos": "noun",
+            "ipa": "/ˈpenʃn/",
+            "definition": "an amount of money paid regularly to someone who has stopped working because of their age"
+          },
+          {
+            "word": "poverty",
+            "pos": "noun",
+            "ipa": "/ˈpɒvəti/",
+            "definition": "a situation in which someone does not have enough money to pay for basic needs"
+          },
+          {
+            "word": "pressure",
+            "pos": "noun",
+            "ipa": "/ˈpreʃə(r)/",
+            "definition": "worries or difficulties caused by having too much to deal with"
+          },
+          {
+            "word": "previous",
+            "pos": "adjective",
+            "ipa": "/ˈpriːviəs/",
+            "definition": "happening or existing before the one mentioned"
+          },
+          {
+            "word": "profession",
+            "pos": "noun",
+            "ipa": "/prəˈfeʃn/",
+            "definition": "a job that needs special education and training"
+          },
+          {
+            "word": "retire",
+            "pos": "verb",
+            "ipa": "/rɪˈtaɪə(r)/",
+            "definition": "to stop working permanently, especially because you have reached a particular age"
+          },
+          {
+            "word": "salary",
+            "pos": "noun",
+            "ipa": "/ˈsæləri/",
+            "definition": "a fixed amount of money that you earn each month or year from your job"
+          },
+          {
+            "word": "staff",
+            "pos": "noun",
+            "ipa": "/stɑːf/",
+            "definition": "the people who work for a particular company or organisation"
+          },
+          {
+            "word": "strike",
+            "pos": "noun",
+            "ipa": "/straɪk/",
+            "definition": "a period of time during which people refuse to work as a protest"
+          },
+          {
+            "word": "tax",
+            "pos": "verb, noun",
+            "ipa": "/tæks/",
+            "definition": "money that you must pay to the government; to make someone pay tax"
+          },
+          {
+            "word": "wealthy",
+            "pos": "adjective",
+            "ipa": "/ˈwelθi/",
+            "definition": "having a large amount of money, land, or valuable possessions"
+          }
+        ],
+        "phrasalVerbs": [
+          {
+            "verb": "call off",
+            "meaning": "cancel"
+          },
+          {
+            "verb": "give back",
+            "meaning": "return sth you have taken/borrowed"
+          },
+          {
+            "verb": "go on",
+            "meaning": "happen"
+          },
+          {
+            "verb": "put off",
+            "meaning": "delay to a later time"
+          },
+          {
+            "verb": "set up",
+            "meaning": "start (a business, organisation, etc)"
+          },
+          {
+            "verb": "stay up",
+            "meaning": "go to bed late"
+          },
+          {
+            "verb": "take away",
+            "meaning": "remove"
+          },
+          {
+            "verb": "take over",
+            "meaning": "take control of (a business, etc)"
+          }
+        ],
+        "prepositionalPhrases": [
+          {
+            "phrase": "at the moment",
+            "example": "I'm afraid we're not looking for new workers at the moment."
+          },
+          {
+            "phrase": "in charge (of)",
+            "example": "I was quite nervous the first time I was in charge of the whole department."
+          },
+          {
+            "phrase": "on business",
+            "example": "In his new job, Paul is away travelling on business a lot of the time."
+          },
+          {
+            "phrase": "on strike",
+            "example": "They said on the news that bus drivers are on strike."
+          },
+          {
+            "phrase": "on time",
+            "example": "My boss said that if I wasn't on time for work more often I would lose my job."
+          },
+          {
+            "phrase": "on/off duty",
+            "example": "Anne works as a security guard and she's on duty for about eight hours every night."
+          }
+        ],
+        "wordFormation": [
+          {
+            "root": "assist",
+            "forms": [
+              "assistant",
+              "assistance"
+            ]
+          },
+          {
+            "root": "beg",
+            "forms": [
+              "beggar"
+            ]
+          },
+          {
+            "root": "boss",
+            "forms": [
+              "bossy"
+            ]
+          },
+          {
+            "root": "employ",
+            "forms": [
+              "(un)employment",
+              "employer",
+              "employee",
+              "unemployed"
+            ]
+          },
+          {
+            "root": "fame",
+            "forms": [
+              "famous"
+            ]
+          },
+          {
+            "root": "occupy",
+            "forms": [
+              "occupation"
+            ]
+          },
+          {
+            "root": "office",
+            "forms": [
+              "officer",
+              "(un)official"
+            ]
+          },
+          {
+            "root": "retire",
+            "forms": [
+              "retired",
+              "retirement"
+            ]
+          },
+          {
+            "root": "safe",
+            "forms": [
+              "save",
+              "unsafe",
+              "safety"
+            ]
+          },
+          {
+            "root": "succeed",
+            "forms": [
+              "success",
+              "(un)successful"
+            ]
+          }
+        ],
+        "wordPatterns": [
+          {
+            "category": "adjectives",
+            "pattern": "careful with"
+          },
+          {
+            "category": "adjectives",
+            "pattern": "difficult for"
+          },
+          {
+            "category": "adjectives",
+            "pattern": "fed up with"
+          },
+          {
+            "category": "adjectives",
+            "pattern": "ready for"
+          },
+          {
+            "category": "adjectives",
+            "pattern": "responsible for"
+          },
+          {
+            "category": "verbs",
+            "pattern": "apply for"
+          },
+          {
+            "category": "verbs",
+            "pattern": "depend on"
+          },
+          {
+            "category": "verbs",
+            "pattern": "inform sb about"
+          },
+          {
+            "category": "verbs",
+            "pattern": "refer to"
+          },
+          {
+            "category": "verbs",
+            "pattern": "work as"
+          },
+          {
+            "category": "verbs",
+            "pattern": "work for"
+          },
+          {
+            "category": "nouns",
+            "pattern": "a kind of"
+          }
+        ]
+      },
+      "exercises": [
+        {
+          "letter": "A",
+          "section": "Topic vocabulary",
+          "instruction": "Choose the correct answer.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "Bob joined the ___ about six years ago.",
+              "options": [
+                "ambition",
+                "fame",
+                "pension",
+                "company"
+              ],
+              "answer": "company"
+            },
+            {
+              "num": 2,
+              "prompt": "We lost £10 million last year because of the workers' ___ over money.",
+              "options": [
+                "strike",
+                "department",
+                "colleague",
+                "tax"
+              ],
+              "answer": "strike"
+            },
+            {
+              "num": 3,
+              "prompt": "I'm sure it's good to be well known, but ___ isn't everything.",
+              "options": [
+                "boss",
+                "interview",
+                "fame",
+                "poverty"
+              ],
+              "answer": "fame"
+            },
+            {
+              "num": 4,
+              "prompt": "Don't sign the ___ until you've read every word of it!",
+              "options": [
+                "industry",
+                "contract",
+                "staff",
+                "profession"
+              ],
+              "answer": "contract"
+            },
+            {
+              "num": 5,
+              "prompt": "My grandfather stopped working two years ago and now he gets a ___.",
+              "options": [
+                "pressure",
+                "leader",
+                "pension",
+                "department"
+              ],
+              "answer": "pension"
+            },
+            {
+              "num": 6,
+              "prompt": "Charles worked in the same job for almost the whole of his ___.",
+              "options": [
+                "colleague",
+                "manager",
+                "industry",
+                "career"
+              ],
+              "answer": "career"
+            },
+            {
+              "num": 7,
+              "prompt": "You should be able to save a little money with a/an ___ of €30,000 per year.",
+              "options": [
+                "application",
+                "income",
+                "leader",
+                "goal"
+              ],
+              "answer": "income"
+            },
+            {
+              "num": 8,
+              "prompt": "Can I introduce you to Isaac, a ___ of mine from work?",
+              "options": [
+                "profession",
+                "department",
+                "colleague",
+                "salary"
+              ],
+              "answer": "colleague"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "section": "Topic vocabulary",
+          "instruction": "Complete using a word formed from the letters given.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "I had a lot more responsibility in my ___ job.",
+              "hint": "I O R V U E P S",
+              "answers": [
+                [
+                  "previous"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "Why not open one of our new Supersaver bank ___?",
+              "hint": "C S N O A U C T",
+              "answers": [
+                [
+                  "accounts"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "It's always been my ___ to work in advertising.",
+              "hint": "B T M O I I A N",
+              "answers": [
+                [
+                  "ambition"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "Frank left university and got a job in the computer ___.",
+              "hint": "D Y T U R S I N",
+              "answers": [
+                [
+                  "industry"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "The family lived in ___ after Mr Bucket lost his job.",
+              "hint": "T O Y V E P R",
+              "answers": [
+                [
+                  "poverty"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "His parents left him a lot of money and now Neil is extremely ___.",
+              "hint": "A E H Y L T W",
+              "answers": [
+                [
+                  "wealthy"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "You usually need a degree and some training to join the teaching ___.",
+              "hint": "O R I O F S P N S E",
+              "answers": [
+                [
+                  "profession"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "All members of ___ here get three weeks holiday a year.",
+              "hint": "A T F S F",
+              "answers": [
+                [
+                  "staff"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "section": "Topic vocabulary",
+          "instruction": "Complete using the correct form of the verbs in the box.",
+          "type": "fill-blank",
+          "wordBank": [
+            "deserve",
+            "earn",
+            "impress",
+            "interview",
+            "retire",
+            "tax"
+          ],
+          "items": [
+            {
+              "num": 1,
+              "prompt": "Isabelle really ___ her manager and soon she was given a better job.",
+              "answers": [
+                [
+                  "impressed"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "My dad said that he wants to ___ when he's sixty.",
+              "answers": [
+                [
+                  "retire"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "We ___ everyone who applies for a job before making our decision.",
+              "answers": [
+                [
+                  "interview"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "The government ___ everyone who works and then spends the money on roads, hospitals and things like that.",
+              "answers": [
+                [
+                  "taxes"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "Wendy works hard for the company and I think she ___ a more challenging job.",
+              "answers": [
+                [
+                  "deserves"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "I read recently that women still ___ less than men for the same job and I don't think it's fair.",
+              "answers": [
+                [
+                  "earn"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "section": "Phrasal verbs",
+          "instruction": "Write one word in each gap.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "A Japanese company has ___ over the place where I work and I might lose my job.",
+              "answers": [
+                [
+                  "taken"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "The boss came into the office when we were laughing and wanted to know what was ___ on.",
+              "answers": [
+                [
+                  "going"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "Do you think we could ___ the meeting off until next Thursday?",
+              "answers": [
+                [
+                  "put"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "The computer in my office broke down so they ___ it away to fix it.",
+              "answers": [
+                [
+                  "took"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "Many of the staff were ill with flu that week, so the director decided to ___ off the meeting.",
+              "answers": [
+                [
+                  "call"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "I'm tired because I had to ___ up last night to finish some work.",
+              "answers": [
+                [
+                  "stay"
+                ]
+              ]
+            },
+            {
+              "num": 7,
+              "prompt": "My car belonged to the company, so when I lost my job I had to ___ it back.",
+              "answers": [
+                [
+                  "give"
+                ]
+              ]
+            },
+            {
+              "num": 8,
+              "prompt": "Janice is thinking of ___ up her own restaurant.",
+              "answers": [
+                [
+                  "setting"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "section": "Prepositional phrases",
+          "instruction": "Match to make sentences.",
+          "type": "match",
+          "left": [
+            {
+              "num": 1,
+              "text": "I'm afraid we're not looking for new workers at"
+            },
+            {
+              "num": 2,
+              "text": "They said on the news that bus drivers are on"
+            },
+            {
+              "num": 3,
+              "text": "In his new job, Paul is away travelling on"
+            },
+            {
+              "num": 4,
+              "text": "I was quite nervous the first time I was in"
+            },
+            {
+              "num": 5,
+              "text": "Anne works as a security guard and she's on"
+            },
+            {
+              "num": 6,
+              "text": "My boss said that if I wasn't on"
+            }
+          ],
+          "right": [
+            {
+              "key": "A",
+              "text": "business a lot of the time so he's never at home for long."
+            },
+            {
+              "key": "B",
+              "text": "strike, so you might need to take a taxi to work."
+            },
+            {
+              "key": "C",
+              "text": "duty for about eight hours every night."
+            },
+            {
+              "key": "D",
+              "text": "charge of the whole department."
+            },
+            {
+              "key": "E",
+              "text": "the moment, but you could try again next month."
+            },
+            {
+              "key": "F",
+              "text": "time for work more often I would lose my job."
+            }
+          ],
+          "answers": {
+            "1": "E",
+            "2": "B",
+            "3": "A",
+            "4": "D",
+            "5": "C",
+            "6": "F"
+          }
+        },
+        {
+          "letter": "F",
+          "section": "Word formation",
+          "instruction": "Complete by changing the form of the word in capitals.",
+          "type": "fill-blank",
+          "imageRef": "page-113",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "He's a ___.",
+              "hint": "BEG",
+              "answers": [
+                [
+                  "beggar"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "He's an ___.",
+              "hint": "ASSIST",
+              "answers": [
+                [
+                  "assistant"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "It's ___.",
+              "hint": "SAFE",
+              "answers": [
+                [
+                  "unsafe"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "They're ___.",
+              "hint": "EMPLOY",
+              "answers": [
+                [
+                  "employees"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "He's ___.",
+              "hint": "RETIRE",
+              "answers": [
+                [
+                  "retired"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "She's a police ___.",
+              "hint": "OFFICE",
+              "answers": [
+                [
+                  "officer"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "G",
+          "section": "Word formation",
+          "instruction": "Each of the words in bold is wrong. Write the correct word.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "The manager told me I was too **boss** and that I should discuss things with my colleagues rather than telling them what to do all the time. ___",
+              "answers": [
+                [
+                  "bossy"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "Being a firefighter is a very stressful **occupy**. ___",
+              "answers": [
+                [
+                  "occupation"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "It takes a lot of hard work to be **succeed** in this business. ___",
+              "answers": [
+                [
+                  "successful"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "I wouldn't like to become so **fame** that I couldn't go out in public! ___",
+              "answers": [
+                [
+                  "famous"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "Kate is 60 next week and she's leaving, so remember to wish her 'Happy **Retire**'. ___",
+              "answers": [
+                [
+                  "Retirement",
+                  "retirement"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "It took Ralph a long time to find a new job – he was **employ** for nearly two years. ___",
+              "answers": [
+                [
+                  "unemployed"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "H",
+          "section": "Word patterns",
+          "instruction": "Circle the correct word.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "I don't know why but I've always wanted to work ___ a farmer.",
+              "options": [
+                "as",
+                "of"
+              ],
+              "answer": "as"
+            },
+            {
+              "num": 2,
+              "prompt": "They want a computer programmer at the office down the road and Fiona has applied ___ the job.",
+              "options": [
+                "about",
+                "for"
+              ],
+              "answer": "for"
+            },
+            {
+              "num": 3,
+              "prompt": "I'll look after the office while you're away – you can depend ___ me.",
+              "options": [
+                "on",
+                "with"
+              ],
+              "answer": "on"
+            },
+            {
+              "num": 4,
+              "prompt": "My mum is a neurologist, which is a kind ___ doctor.",
+              "options": [
+                "from",
+                "of"
+              ],
+              "answer": "of"
+            },
+            {
+              "num": 5,
+              "prompt": "I think it's time for a change. I'm fed up ___ working here.",
+              "options": [
+                "on",
+                "with"
+              ],
+              "answer": "with"
+            },
+            {
+              "num": 6,
+              "prompt": "Tessa is responsible ___ answering the phone and taking messages.",
+              "options": [
+                "for",
+                "with"
+              ],
+              "answer": "for"
+            }
+          ]
+        },
+        {
+          "letter": "I",
+          "section": "Word patterns",
+          "instruction": "Write one word in each gap.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "I wanted to become a vet, but the course was too difficult ___ me.",
+              "answers": [
+                [
+                  "for"
+                ]
+              ]
+            },
+            {
+              "num": 2,
+              "prompt": "Roberto got up late and only had ten minutes to get ready ___ work.",
+              "answers": [
+                [
+                  "for"
+                ]
+              ]
+            },
+            {
+              "num": 3,
+              "prompt": "When they informed me ___ the hours I had to work, I couldn't believe it.",
+              "answers": [
+                [
+                  "about"
+                ]
+              ]
+            },
+            {
+              "num": 4,
+              "prompt": "Please be careful ___ my laptop. I need it for work.",
+              "answers": [
+                [
+                  "with"
+                ]
+              ]
+            },
+            {
+              "num": 5,
+              "prompt": "Is it a good idea in the interview to refer ___ your previous job?",
+              "answers": [
+                [
+                  "to"
+                ]
+              ]
+            },
+            {
+              "num": 6,
+              "prompt": "I like working ___ a large company because there are lots of opportunities.",
+              "answers": [
+                [
+                  "for"
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "review-9",
+      "number": 9,
+      "type": "review",
+      "title": "Review 9",
+      "subtitle": "Units 25, 26 and 27",
+      "unitsCovered": [
+        25,
+        26,
+        27
+      ],
+      "bookPages": "116-117",
+      "pdfPages": [
+        115,
+        116
+      ],
+      "totalMarks": 50,
+      "exercises": [
+        {
+          "letter": "A",
+          "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+          "type": "passage-fill",
+          "title": "My grandfather's career",
+          "passage": "My grandad had a long career. He started work as an (1) ___ and worked his way to the top. He was very (2) ___ and he (3) ___ the company from disaster many times. When he was in charge he was never (4) ___ . He understood people and all the (5) ___ admired him. He was an engineer, which is quite a difficult (6) ___ , and for 40 years he worked on many projects. Finally, he reached 65, which was the (7) ___ age of retirement in his company. He was very well known to other engineers – you might even say he was (8) ___ ! He was always very busy when he was working, but now he's (9) ___ , he's got a lot more time to spend with his grandchildren!",
+          "blanks": [
+            {
+              "num": 1,
+              "hint": "ASSIST",
+              "answers": [
+                "assistant"
+              ]
+            },
+            {
+              "num": 2,
+              "hint": "SUCCESS",
+              "answers": [
+                "successful"
+              ]
+            },
+            {
+              "num": 3,
+              "hint": "SAFE",
+              "answers": [
+                "saved"
+              ]
+            },
+            {
+              "num": 4,
+              "hint": "BOSS",
+              "answers": [
+                "bossy"
+              ]
+            },
+            {
+              "num": 5,
+              "hint": "EMPLOY",
+              "answers": [
+                "employees"
+              ]
+            },
+            {
+              "num": 6,
+              "hint": "OCCUPY",
+              "answers": [
+                "occupation"
+              ]
+            },
+            {
+              "num": 7,
+              "hint": "OFFICE",
+              "answers": [
+                "official"
+              ]
+            },
+            {
+              "num": 8,
+              "hint": "FAME",
+              "answers": [
+                "famous"
+              ]
+            },
+            {
+              "num": 9,
+              "hint": "RETIRE",
+              "answers": [
+                "retired"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "instruction": "Match to make sentences.",
+          "type": "match",
+          "left": [
+            {
+              "num": 10,
+              "text": "Mr Robinson is responsible"
+            },
+            {
+              "num": 11,
+              "text": "We need to inform everyone"
+            },
+            {
+              "num": 12,
+              "text": "Trisha seems to be fed up"
+            },
+            {
+              "num": 13,
+              "text": "Your salary depends"
+            },
+            {
+              "num": 14,
+              "text": "I would love to work"
+            },
+            {
+              "num": 15,
+              "text": "During the meeting, the manager referred"
+            },
+            {
+              "num": 16,
+              "text": "I'm a swimming instructor, which is a kind"
+            },
+            {
+              "num": 17,
+              "text": "It's important when you apply"
+            }
+          ],
+          "right": [
+            {
+              "key": "A",
+              "text": "on how long you've been working here."
+            },
+            {
+              "key": "B",
+              "text": "about the new time of the meeting."
+            },
+            {
+              "key": "C",
+              "text": "to last year as 'a disaster'."
+            },
+            {
+              "key": "D",
+              "text": "of teacher, I suppose."
+            },
+            {
+              "key": "E",
+              "text": "for a job to make a good impression."
+            },
+            {
+              "key": "F",
+              "text": "for interviewing people applying for jobs."
+            },
+            {
+              "key": "G",
+              "text": "as a waiter for a few weeks."
+            },
+            {
+              "key": "H",
+              "text": "with her job and is thinking of finding a new one."
+            }
+          ],
+          "answers": {
+            "10": "F",
+            "11": "B",
+            "12": "H",
+            "13": "A",
+            "14": "G",
+            "15": "C",
+            "16": "D",
+            "17": "E"
+          }
+        },
+        {
+          "letter": "C",
+          "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+          "type": "rewrite",
+          "items": [
+            {
+              "num": 18,
+              "prompt": "It's so hot today that I can't work!",
+              "keyword": "too",
+              "prefix": "It's",
+              "suffix": "me to work today!",
+              "answers": [
+                "too hot for"
+              ]
+            },
+            {
+              "num": 19,
+              "prompt": "I can't go to bed late because I've got to work in the morning.",
+              "keyword": "up",
+              "prefix": "I can't",
+              "suffix": "late because I've got to work in the morning.",
+              "answers": [
+                "stay up"
+              ]
+            },
+            {
+              "num": 20,
+              "prompt": "You're too young to join the army.",
+              "keyword": "old",
+              "prefix": "You're",
+              "suffix": "to join the army.",
+              "answers": [
+                "not old enough"
+              ]
+            },
+            {
+              "num": 21,
+              "prompt": "Why did the boss cancel the meeting?",
+              "keyword": "off",
+              "prefix": "Why did the boss",
+              "suffix": "the meeting?",
+              "answers": [
+                "call off"
+              ]
+            },
+            {
+              "num": 22,
+              "prompt": "Let's start our own business!",
+              "keyword": "set",
+              "prefix": "Let's",
+              "suffix": "our own business!",
+              "answers": [
+                "set up"
+              ]
+            },
+            {
+              "num": 23,
+              "prompt": "I have so much work at the moment that I have to work on Sundays.",
+              "keyword": "such",
+              "prefix": "I have",
+              "suffix": "work at the moment that I have to work on Sundays.",
+              "answers": [
+                "such a lot of"
+              ]
+            },
+            {
+              "num": 24,
+              "prompt": "The manager wanted to know what was happening in the other office.",
+              "keyword": "on",
+              "prefix": "The manager wanted to know what was",
+              "suffix": "in the other office.",
+              "answers": [
+                "going on"
+              ]
+            },
+            {
+              "num": 25,
+              "prompt": "I didn't call early enough to speak to the manager.",
+              "keyword": "too",
+              "prefix": "I",
+              "suffix": "to speak to the manager.",
+              "answers": [
+                "called too late"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "instruction": "Choose the correct answer.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 26,
+              "prompt": "This job is much ___ than the last one!",
+              "options": [
+                "hard",
+                "hardest",
+                "harder",
+                "more hard"
+              ],
+              "answer": "harder"
+            },
+            {
+              "num": 27,
+              "prompt": "Charlotte earns ___ much money that she can't spend it all!",
+              "options": [
+                "such",
+                "enough",
+                "too",
+                "so"
+              ],
+              "answer": "so"
+            },
+            {
+              "num": 28,
+              "prompt": "We have to work much longer each day ___ in my old job.",
+              "options": [
+                "from",
+                "that",
+                "with",
+                "than"
+              ],
+              "answer": "than"
+            },
+            {
+              "num": 29,
+              "prompt": "I called as soon as I saw the job advert, but it was ___ late.",
+              "options": [
+                "enough",
+                "such",
+                "too",
+                "so"
+              ],
+              "answer": "too"
+            },
+            {
+              "num": 30,
+              "prompt": "What's the ___ job you've ever had?",
+              "options": [
+                "most good",
+                "best",
+                "better",
+                "good"
+              ],
+              "answer": "best"
+            },
+            {
+              "num": 31,
+              "prompt": "The office is ___ a long way that I have to catch two buses.",
+              "options": [
+                "too",
+                "such",
+                "enough",
+                "so"
+              ],
+              "answer": "such"
+            },
+            {
+              "num": 32,
+              "prompt": "Ray works as an artist and doesn't earn ___ to pay his bills each month.",
+              "options": [
+                "too",
+                "enough",
+                "so",
+                "such"
+              ],
+              "answer": "enough"
+            },
+            {
+              "num": 33,
+              "prompt": "Our company is moving into a ___ building next week.",
+              "options": [
+                "larger",
+                "largest",
+                "more large",
+                "most large"
+              ],
+              "answer": "larger"
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "instruction": "Choose the correct answer.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 34,
+              "prompt": "Anita works really hard and ___ to be paid more.",
+              "options": [
+                "worth",
+                "values",
+                "deserves",
+                "requires"
+              ],
+              "answer": "deserves"
+            },
+            {
+              "num": 35,
+              "prompt": "It takes me about half an hour to get ready ___ work each morning.",
+              "options": [
+                "for",
+                "on",
+                "about",
+                "with"
+              ],
+              "answer": "for"
+            },
+            {
+              "num": 36,
+              "prompt": "I'm going to stay at university and try to ___ off getting a job for a few years!",
+              "options": [
+                "stay",
+                "put",
+                "turn",
+                "set"
+              ],
+              "answer": "put"
+            },
+            {
+              "num": 37,
+              "prompt": "May I introduce you to my ___ ?",
+              "options": [
+                "worker",
+                "staff",
+                "relation",
+                "colleague"
+              ],
+              "answer": "colleague"
+            },
+            {
+              "num": 38,
+              "prompt": "My main ___ is to become a lawyer.",
+              "options": [
+                "purpose",
+                "emotion",
+                "ambition",
+                "want"
+              ],
+              "answer": "ambition"
+            },
+            {
+              "num": 39,
+              "prompt": "During the job ___ they asked me lots of really difficult questions.",
+              "options": [
+                "chat",
+                "talk",
+                "conversation",
+                "interview"
+              ],
+              "answer": "interview"
+            },
+            {
+              "num": 40,
+              "prompt": "World Industries is planning to ___ over our business.",
+              "options": [
+                "get",
+                "take",
+                "move",
+                "set"
+              ],
+              "answer": "take"
+            },
+            {
+              "num": 41,
+              "prompt": "Our teachers are ___ strike, so we don't have to go to school today!",
+              "options": [
+                "for",
+                "in",
+                "out",
+                "on"
+              ],
+              "answer": "on"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

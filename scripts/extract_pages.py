@@ -1,44 +1,38 @@
 import os
-import re
-import io
+import glob
+import fitz  # PyMuPDF
 from PIL import Image
+import io
 
-PDF_PATH = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "destination-b1.pdf")
-OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "pages")
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PDF_PATH = os.path.join(ROOT, "Destination B1 Grammar and Vocabulary with Answer key.pdf")
+OUT_DIR = os.path.join(ROOT, "assets", "pages")
 
 
-def extract_jpegs(pdf_path: str, out_dir: str) -> int:
+def render_all_pages(pdf_path: str, out_dir: str, max_width: int = 960, quality: int = 75):
     os.makedirs(out_dir, exist_ok=True)
-    with open(pdf_path, "rb") as f:
-        data = f.read()
+    # Remove old page-*.jpg files first so we replace all resources cleanly
+    for old in glob.glob(os.path.join(out_dir, "page-*.jpg")):
+        os.remove(old)
 
-    # Locate PDF stream objects containing JPEG data (FF D8 FF ... FF D9)
-    # Using stream/endstream boundaries ensures complete valid JPEGs
-    pattern = re.compile(rb"stream\r?\n(\xff\xd8\xff.*?\xff\xd9)\r?\n?endstream", re.DOTALL)
-    matches = pattern.findall(data)
+    doc = fitz.open(pdf_path)
+    total = len(doc)
+    total_bytes = 0
 
-    saved = 0
-    for idx, raw_jpg in enumerate(matches, start=1):
-        try:
-            img = Image.open(io.BytesIO(raw_jpg))
-            img.verify()
-            # Re-open and save as reasonably sized web-optimized JPEG
-            img = Image.open(io.BytesIO(raw_jpg))
-            # Resize if very huge (>1200px wide) to keep web app fast while crisp
-            max_w = 1100
-            if img.width > max_w:
-                ratio = max_w / img.width
-                img = img.resize((max_w, int(img.height * ratio)), Image.LANCZOS)
-            out_path = os.path.join(out_dir, f"page-{idx:02d}.jpg")
-            img.save(out_path, "JPEG", quality=82, optimize=True)
-            saved += 1
-        except Exception as e:
-            print(f"Skipping stream {idx}: {e}")
+    for idx in range(total):
+        page = doc[idx]
+        # Render at ~1.5x zoom then resize to max_width for crisp text
+        zoom = max_width / page.rect.width
+        mat = fitz.Matrix(zoom, zoom)
+        pix = page.get_pixmap(matrix=mat, alpha=False)
+        img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
+        out_path = os.path.join(out_dir, f"page-{idx + 1:03d}.jpg")
+        img.save(out_path, "JPEG", quality=quality, optimize=True)
+        total_bytes += os.path.getsize(out_path)
 
-    print(f"Extracted {saved} page images to {out_dir}")
-    return saved
+    doc.close()
+    print(f"Rendered {total} pages to {out_dir} ({total_bytes / (1024 * 1024):.1f} MB total)")
 
 
 if __name__ == "__main__":
-    extract_jpegs(PDF_PATH, OUT_DIR)
-
+    render_all_pages(PDF_PATH, OUT_DIR)

@@ -1,0 +1,773 @@
+{
+  "id": "unit-21",
+  "number": 21,
+  "type": "vocabulary",
+  "title": "Sending and receiving",
+  "bookPages": "84-87",
+  "pdfPages": [83, 84, 85, 86],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "accent",
+        "pos": "noun",
+        "ipa": "/ˈæksent/",
+        "definition": "a way of pronouncing words that shows what country or area someone comes from"
+      },
+      {
+        "word": "announcement",
+        "pos": "noun",
+        "ipa": "/əˈnaʊnsmənt/",
+        "definition": "a public statement that gives information about something"
+      },
+      {
+        "word": "broadcast",
+        "pos": "verb, noun",
+        "ipa": "/ˈbrɔːdkɑːst/",
+        "definition": "to send out a programme on television or radio; a TV or radio programme"
+      },
+      {
+        "word": "channel",
+        "pos": "noun",
+        "ipa": "/ˈtʃænəl/",
+        "definition": "a television station"
+      },
+      {
+        "word": "clear",
+        "pos": "adjective",
+        "ipa": "/klɪə(r)/",
+        "definition": "easy to hear, see, or understand"
+      },
+      {
+        "word": "click",
+        "pos": "verb",
+        "ipa": "/klɪk/",
+        "definition": "to press a button on a computer mouse"
+      },
+      {
+        "word": "contact",
+        "pos": "verb, noun",
+        "ipa": "/ˈkɒntækt/",
+        "definition": "to communicate with someone by phone, letter, or e-mail; communication with someone"
+      },
+      {
+        "word": "file",
+        "pos": "noun",
+        "ipa": "/faɪl/",
+        "definition": "a set of information stored on a computer under a particular name"
+      },
+      {
+        "word": "formal",
+        "pos": "adjective",
+        "ipa": "/ˈfɔːməl/",
+        "definition": "official and serious in style or language"
+      },
+      {
+        "word": "image",
+        "pos": "noun",
+        "ipa": "/ˈɪmɪdʒ/",
+        "definition": "a picture, especially on a screen or photograph"
+      },
+      {
+        "word": "informal",
+        "pos": "adjective",
+        "ipa": "/ɪnˈfɔːməl/",
+        "definition": "relaxed, friendly, and not official in style or language"
+      },
+      {
+        "word": "Internet",
+        "pos": "noun",
+        "ipa": "/ˈɪntənet/",
+        "definition": "the global computer network that connects millions of computers"
+      },
+      {
+        "word": "interrupt",
+        "pos": "verb",
+        "ipa": "/ˌɪntəˈrʌpt/",
+        "definition": "to stop someone from speaking by saying or doing something"
+      },
+      {
+        "word": "link",
+        "pos": "verb, noun",
+        "ipa": "/lɪŋk/",
+        "definition": "to connect two or more things; a connection between two websites or documents"
+      },
+      {
+        "word": "media",
+        "pos": "noun",
+        "ipa": "/ˈmiːdiə/",
+        "definition": "television, radio, newspapers, and the Internet as ways of giving information"
+      },
+      {
+        "word": "mobile phone",
+        "pos": "noun phrase",
+        "ipa": "/ˌməʊbaɪl ˈfəʊn/",
+        "definition": "a telephone that you can carry with you and use anywhere"
+      },
+      {
+        "word": "online",
+        "pos": "adjective, adverb",
+        "ipa": "/ˌɒnˈlaɪn/",
+        "definition": "connected to or using the Internet"
+      },
+      {
+        "word": "pause",
+        "pos": "verb, noun",
+        "ipa": "/pɔːz/",
+        "definition": "to stop speaking or doing something for a short time; a short stop"
+      },
+      {
+        "word": "persuade",
+        "pos": "verb",
+        "ipa": "/pəˈsweɪd/",
+        "definition": "to make someone agree to do or believe something by giving reasons"
+      },
+      {
+        "word": "pronounce",
+        "pos": "verb",
+        "ipa": "/prəˈnaʊns/",
+        "definition": "to make the sound of a word or letter in a particular way"
+      },
+      {
+        "word": "publish",
+        "pos": "verb",
+        "ipa": "/ˈpʌblɪʃ/",
+        "definition": "to produce a book, magazine, or newspaper and make it available to the public"
+      },
+      {
+        "word": "report",
+        "pos": "verb, noun",
+        "ipa": "/rɪˈpɔːt/",
+        "definition": "to give spoken or written information about an event; a spoken or written description of an event"
+      },
+      {
+        "word": "request",
+        "pos": "verb, noun",
+        "ipa": "/rɪˈkwest/",
+        "definition": "to ask for something politely or formally; a polite or formal act of asking for something"
+      },
+      {
+        "word": "ring",
+        "pos": "verb",
+        "ipa": "/rɪŋ/",
+        "definition": "to telephone someone; to make a bell-like sound"
+      },
+      {
+        "word": "signal",
+        "pos": "noun",
+        "ipa": "/ˈsɪɡnəl/",
+        "definition": "radio or electrical waves that carry sound or pictures to a phone, TV, or radio"
+      },
+      {
+        "word": "swear",
+        "pos": "verb",
+        "ipa": "/sweə(r)/",
+        "definition": "to use rude or offensive language"
+      },
+      {
+        "word": "type",
+        "pos": "verb",
+        "ipa": "/taɪp/",
+        "definition": "to write using a keyboard"
+      },
+      {
+        "word": "viewer",
+        "pos": "noun",
+        "ipa": "/ˈvjuːə(r)/",
+        "definition": "a person who watches a television programme"
+      },
+      {
+        "word": "website",
+        "pos": "noun",
+        "ipa": "/ˈwebsaɪt/",
+        "definition": "a set of pages on the Internet about a particular subject or organisation"
+      },
+      {
+        "word": "whisper",
+        "pos": "verb, noun",
+        "ipa": "/ˈwɪspə(r)/",
+        "definition": "to speak very quietly so that only people near you can hear; a very quiet voice"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "call back",
+        "meaning": "ring again on the phone"
+      },
+      {
+        "verb": "come out",
+        "meaning": "be published"
+      },
+      {
+        "verb": "cut off",
+        "meaning": "disconnect (phone, electricity, etc)"
+      },
+      {
+        "verb": "fill in",
+        "meaning": "add information in the spaces on a form, etc"
+      },
+      {
+        "verb": "hang up",
+        "meaning": "put the receiver down to end a phone call"
+      },
+      {
+        "verb": "log off",
+        "meaning": "disconnect from the Internet/a website"
+      },
+      {
+        "verb": "log on(to)",
+        "meaning": "connect to the Internet/a website"
+      },
+      {
+        "verb": "print out",
+        "meaning": "make a paper copy of sth on a computer"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "by e-mail/phone/letter",
+        "example": "Whether we keep in touch by phone or e-mail, we're never far away."
+      },
+      {
+        "phrase": "on the Internet",
+        "example": "We read about problems on the other side of the world on the Internet."
+      },
+      {
+        "phrase": "on the news",
+        "example": "We see live pictures on the news 24 hours a day."
+      },
+      {
+        "phrase": "on the phone",
+        "example": "I was talking to Matt on the phone when we were cut off."
+      },
+      {
+        "phrase": "on the radio",
+        "example": "News programmes on the radio keep us up to date."
+      },
+      {
+        "phrase": "on TV",
+        "example": "This programme hasn't been shown on TV since 1967."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "certain",
+        "forms": ["certainly", "certainty"]
+      },
+      {
+        "root": "communicate",
+        "forms": ["communication"]
+      },
+      {
+        "root": "connect",
+        "forms": ["connection", "disconnect"]
+      },
+      {
+        "root": "deliver",
+        "forms": ["delivery"]
+      },
+      {
+        "root": "express",
+        "forms": ["expression", "expressive"]
+      },
+      {
+        "root": "inform",
+        "forms": ["informative", "information"]
+      },
+      {
+        "root": "predict",
+        "forms": ["prediction", "(un)predictable"]
+      },
+      {
+        "root": "secret",
+        "forms": ["secretly", "secrecy"]
+      },
+      {
+        "root": "speak",
+        "forms": ["spoke", "spoken", "speaker", "speech"]
+      },
+      {
+        "root": "translate",
+        "forms": ["translation", "translator"]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "verbs",
+        "pattern": "comment on"
+      },
+      {
+        "category": "verbs",
+        "pattern": "communicate with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "glance at"
+      },
+      {
+        "category": "verbs",
+        "pattern": "receive sth from"
+      },
+      {
+        "category": "verbs",
+        "pattern": "reply to"
+      },
+      {
+        "category": "verbs",
+        "pattern": "send sth to sb"
+      },
+      {
+        "category": "verbs",
+        "pattern": "talk (to sb) about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "tell sb about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "translate (from sth) into"
+      },
+      {
+        "category": "verbs",
+        "pattern": "write (to sb) about"
+      },
+      {
+        "category": "nouns",
+        "pattern": "information about"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a letter (from sb) about"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using a word formed from the letters given.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You can tell Martin is from Denmark by his ___.",
+          "hint": "N C E C T A",
+          "answers": [["accent"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Did the ___ say that our plane was delayed or cancelled?",
+          "hint": "E U N T N E C M A N O N",
+          "answers": [["announcement"]]
+        },
+        {
+          "num": 3,
+          "prompt": "We've got relatives in Canada, but we don't have much ___ with them.",
+          "hint": "T T A C N C O",
+          "answers": [["contact"]]
+        },
+        {
+          "num": 4,
+          "prompt": "You need to save what you've written as a ___ and then send it to me by e-mail.",
+          "hint": "E I L F",
+          "answers": [["file"]]
+        },
+        {
+          "num": 5,
+          "prompt": "The first ___ that was sent by radio from New York to London was a picture of the American president.",
+          "hint": "A I E G M",
+          "answers": [["image"]]
+        },
+        {
+          "num": 6,
+          "prompt": "The ___ started in the 1980s and now it connects millions of computers around the world.",
+          "hint": "T N R T N E I E",
+          "answers": [["Internet", "internet"]]
+        },
+        {
+          "num": 7,
+          "prompt": "You need to ___ the computers together and then you can send things directly from one to the other.",
+          "hint": "N I K L",
+          "answers": [["link"]]
+        },
+        {
+          "num": 8,
+          "prompt": "You shouldn't believe everything you read or hear in the ___.",
+          "hint": "D E A I M",
+          "answers": [["media"]]
+        },
+        {
+          "num": 9,
+          "prompt": "According to the ___ on the TV news, the Prime Minister is coming to our town soon.",
+          "hint": "T O E P R R",
+          "answers": [["report"]]
+        },
+        {
+          "num": 10,
+          "prompt": "You can't listen to the radio when you're on the underground because the ___ isn't strong enough.",
+          "hint": "A N G S I L",
+          "answers": [["signal"]]
+        },
+        {
+          "num": 11,
+          "prompt": "If you're a regular ___ of our programme, then you'll know that we often interview ordinary people.",
+          "hint": "I E V R E W",
+          "answers": [["viewer"]]
+        },
+        {
+          "num": 12,
+          "prompt": "I got the information from a ___. Hang on and I'll give you the address.",
+          "hint": "I B E S W T E",
+          "answers": [["website"]]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the correct form of the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": ["broadcast", "click", "interrupt", "pause", "publish", "ring", "swear", "type"],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You have to ___ on the picture by pressing the left button on your mouse.",
+          "answers": [["click"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Writing and sending e-mails is a lot faster if you learn how to ___ properly.",
+          "answers": [["type"]]
+        },
+        {
+          "num": 3,
+          "prompt": "I couldn't believe it when Greg ___ in front of the head teacher!",
+          "answers": [["swore"]]
+        },
+        {
+          "num": 4,
+          "prompt": "The man on the telephone ___ for a moment and then said, 'Tell no one!'",
+          "answers": [["paused"]]
+        },
+        {
+          "num": 5,
+          "prompt": "This programme was first ___ in 1967 and hasn't been shown on TV since then.",
+          "answers": [["broadcast"]]
+        },
+        {
+          "num": 6,
+          "prompt": "Please don't ___ me. Let me finish what I wanted to say.",
+          "answers": [["interrupt"]]
+        },
+        {
+          "num": 7,
+          "prompt": "Our school might ___ a weekly magazine to keep parents and students informed about what's happening.",
+          "answers": [["publish"]]
+        },
+        {
+          "num": 8,
+          "prompt": "You should ___ Michael and let him know about the plan for this evening.",
+          "answers": [["ring"]]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "What John said on the phone wasn't very ___ so I asked him to repeat it.",
+          "options": ["clear", "online"],
+          "answer": "clear"
+        },
+        {
+          "num": 2,
+          "prompt": "Sandy waited until the teacher was looking the other way. 'Meet me after school,' he ___ quietly in my ear.",
+          "options": ["whispered", "requested"],
+          "answer": "whispered"
+        },
+        {
+          "num": 3,
+          "prompt": "How do you ___ your name?",
+          "options": ["persuade", "pronounce"],
+          "answer": "pronounce"
+        },
+        {
+          "num": 4,
+          "prompt": "You should use ___ language when you're writing to someone you don't know personally.",
+          "options": ["formal", "informal"],
+          "answer": "formal"
+        },
+        {
+          "num": 5,
+          "prompt": "Why do you keep on switching ___? I'm trying to watch this film!",
+          "options": ["channels", "mobile phones"],
+          "answer": "channels"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using the correct form of the phrasal verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": ["call back", "come out", "cut off", "fill in", "hang up", "log off", "log on(to)", "print out"],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I've got an e-mail from Mick! Wait a second and I'll ___ it ___ so you don't have to read it on the screen.",
+          "answers": [["print"], ["out"]]
+        },
+        {
+          "num": 2,
+          "prompt": "I was talking to Matt on the phone when the train went into a tunnel and we were ___.",
+          "answers": [["cut off"]]
+        },
+        {
+          "num": 3,
+          "prompt": "You just have to ___ this form and we'll send the money for you.",
+          "answers": [["fill in"]]
+        },
+        {
+          "num": 4,
+          "prompt": "My favourite magazine, Teen Scene, ___ every Friday.",
+          "answers": [["comes out"]]
+        },
+        {
+          "num": 5,
+          "prompt": "Len was talking on the phone, but when I entered the room he ___.",
+          "answers": [["hung up"]]
+        },
+        {
+          "num": 6,
+          "prompt": "I can't ___ because I can't remember my password.",
+          "answers": [["log on"]]
+        },
+        {
+          "num": 7,
+          "prompt": "I'm afraid Mr Brown isn't here. Could you ___ in an hour?",
+          "answers": [["call back"]]
+        },
+        {
+          "num": 8,
+          "prompt": "Tom surfed the Internet for hours and ___ at three in the morning!",
+          "answers": [["logged off"]]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Prepositional phrases",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "News travels fast",
+      "passage": "These days, there's no excuse for not knowing what's happening in the world. (1) ___ TV and on (2) ___ radio, news programmes keep us up to date with all the important events. We read about problems on the other side of the world (3) ___ the Internet as soon as they happen, and we see live pictures (4) ___ the news 24 hours a day. Even personal news travels fast today. Whether we keep in touch (5) ___ phone or e-mail, we're never more than a few seconds away from friends and family. The days when the only means of communication was (6) ___ letter are gone forever. So, the next time you're (7) ___ the phone, just remember how things have changed.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": ["On", "on"]
+        },
+        {
+          "num": 2,
+          "answers": ["the"]
+        },
+        {
+          "num": 3,
+          "answers": ["on"]
+        },
+        {
+          "num": 4,
+          "answers": ["on"]
+        },
+        {
+          "num": 5,
+          "answers": ["by"]
+        },
+        {
+          "num": 6,
+          "answers": ["by"]
+        },
+        {
+          "num": 7,
+          "answers": ["on"]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word formation",
+      "instruction": "Complete by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My ___ is that one day all phone calls will be free.",
+          "hint": "PREDICT",
+          "answers": [["prediction"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Politicians often have a ___ with them when they go to other countries.",
+          "hint": "TRANSLATE",
+          "answers": [["translator"]]
+        },
+        {
+          "num": 3,
+          "prompt": "I would hate to give a ___ in front of hundreds of people!",
+          "hint": "SPEAK",
+          "answers": [["speech"]]
+        },
+        {
+          "num": 4,
+          "prompt": "Who knows what means of ___ will be invented in the future?",
+          "hint": "COMMUNICATE",
+          "answers": [["communication"]]
+        },
+        {
+          "num": 5,
+          "prompt": "There's something wrong with my ___ to the Internet, so I can't send and receive e-mails.",
+          "hint": "CONNECT",
+          "answers": [["connection"]]
+        },
+        {
+          "num": 6,
+          "prompt": "The mobile phone has ___ made life a lot easier.",
+          "hint": "CERTAIN",
+          "answers": [["certainly"]]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "The Secret Message",
+      "passage": "I was walking down the street when a woman appeared in front of me. 'Please! You must help me!' she cried. I could tell from her (1) ___ that she was frightened. She (2) ___ English with a Russian accent. She put a piece of paper into my hand. 'This contains important (3) ___. I can't say any more, but there will be a (4) ___ tonight.' She started to leave. 'Contact the person in the message. But do it (5) ___! No one must know!' I looked at the message but didn't understand. When I looked up, she was gone. That was how my adventures began ...",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "EXPRESS",
+          "answers": ["expression"]
+        },
+        {
+          "num": 2,
+          "hint": "SPEAK",
+          "answers": ["spoke"]
+        },
+        {
+          "num": 3,
+          "hint": "INFORM",
+          "answers": ["information"]
+        },
+        {
+          "num": 4,
+          "hint": "DELIVER",
+          "answers": ["delivery"]
+        },
+        {
+          "num": 5,
+          "hint": "SECRET",
+          "answers": ["secretly"]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I didn't read the newspaper properly. I just glanced ___ it, really.",
+          "answers": [["at"]]
+        },
+        {
+          "num": 2,
+          "prompt": "I've got an e-mail in Spanish. Could you translate it ___ English for me?",
+          "answers": [["into"]]
+        },
+        {
+          "num": 3,
+          "prompt": "My grandma says people don't talk ___ each other like they used to.",
+          "answers": [["to"]]
+        },
+        {
+          "num": 4,
+          "prompt": "You should receive a letter ___ our company in the next few days.",
+          "answers": [["from"]]
+        },
+        {
+          "num": 5,
+          "prompt": "Press this button to reply ___ the e-mail.",
+          "answers": [["to"]]
+        },
+        {
+          "num": 6,
+          "prompt": "I got a letter from Alex ___ her new job. It sounds interesting.",
+          "answers": [["about"]]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Word patterns",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Did Olivia say anything about your website?",
+          "keyword": "comment",
+          "prefix": "Did Olivia",
+          "suffix": "your website?",
+          "answers": ["comment on"]
+        },
+        {
+          "num": 2,
+          "prompt": "Carl described his new mobile phone to me.",
+          "keyword": "told",
+          "prefix": "Carl",
+          "suffix": "his new mobile phone.",
+          "answers": ["told me about"]
+        },
+        {
+          "num": 3,
+          "prompt": "This website describes the history of communication.",
+          "keyword": "information",
+          "prefix": "This website has",
+          "suffix": "the history of communication.",
+          "answers": ["information about"]
+        },
+        {
+          "num": 4,
+          "prompt": "Remind me to send Nigel a letter about our plans.",
+          "keyword": "write",
+          "prefix": "Remind me to",
+          "suffix": "our plans.",
+          "answers": ["write to Nigel about"]
+        },
+        {
+          "num": 5,
+          "prompt": "Some chimpanzees use sign language to talk to people.",
+          "keyword": "communicate",
+          "prefix": "Some chimpanzees",
+          "suffix": "people through sign language.",
+          "answers": ["communicate with"]
+        },
+        {
+          "num": 6,
+          "prompt": "Could you tell Gail about the party by e-mail?",
+          "keyword": "send",
+          "prefix": "Could you",
+          "suffix": "Gail about the party?",
+          "answers": ["send an e-mail to", "send an email to"]
+        }
+      ]
+    }
+  ]
+}

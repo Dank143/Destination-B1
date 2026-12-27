@@ -1,0 +1,95 @@
+{
+  "id": "review-7",
+  "number": 7,
+  "type": "review",
+  "title": "Review 7 (Practice)",
+  "subtitle": "Units 19, 20 and 21",
+  "unitsCovered": [19, 20, 21],
+  "bookPages": "88-89",
+  "pdfPages": [87, 88],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Word formation",
+      "instruction": "Complete by changing the form of the word in capitals. (Original practice set for Units 19–21; use Book Scan for the printed page.)",
+      "type": "fill-blank",
+      "items": [
+        { "num": 1, "prompt": "The museum guide gave us a very helpful ___ about the old painting.", "hint": "INFORM", "answers": [["information"]] },
+        { "num": 2, "prompt": "Clear ___ is essential when you work in a busy international team.", "hint": "COMMUNICATE", "answers": [["communication"]] },
+        { "num": 3, "prompt": "Because of the storm, the train schedule was completely ___.", "hint": "PREDICT", "answers": [["unpredictable"]] },
+        { "num": 4, "prompt": "We had a great internet ___ at the mountain hotel.", "hint": "CONNECT", "answers": [["connection"]] },
+        { "num": 5, "prompt": "The ___ of our new parcel took three working days.", "hint": "DELIVER", "answers": [["delivery"]] },
+        { "num": 6, "prompt": "She smiled and looked at the letter with an ___ of surprise.", "hint": "EXPRESS", "answers": [["expression"]] },
+        { "num": 7, "prompt": "I am ___ going to reply to his email before Friday.", "hint": "CERTAIN", "answers": [["certainly"]] },
+        { "num": 8, "prompt": "The keynote ___ spoke loudly enough for the whole hall to hear.", "hint": "SPEAK", "answers": [["speaker"]] },
+        { "num": 9, "prompt": "It is difficult to make an exact ___ of a local joke.", "hint": "TRANSLATE", "answers": [["translation"]] },
+        { "num": 10, "prompt": "They met ___ to plan the surprise birthday party.", "hint": "SECRET", "answers": [["secretly"]] }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap to complete the phrasal verb. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        { "num": 11, "prompt": "Please remember to log ___ your computer before you leave the library.", "answers": [["off"]] },
+        { "num": 12, "prompt": "My favourite magazine comes ___ every Thursday morning.", "answers": [["out"]] },
+        { "num": 13, "prompt": "I'm busy right now — can I call you ___ in ten minutes?", "answers": [["back"]] },
+        { "num": 14, "prompt": "Could you print ___ two copies of the map for our trip?", "answers": [["out"]] },
+        { "num": 15, "prompt": "You need to fill ___ this registration form before joining the course.", "answers": [["in"]] },
+        { "num": 16, "prompt": "He suddenly hung ___ before I could finish asking my question.", "answers": [["up"]] },
+        { "num": 17, "prompt": "Our phone line was cut ___ during the heavy thunderstorm.", "answers": [["off"]] },
+        { "num": 18, "prompt": "Use your student password to log ___ the school portal.", "answers": [["onto", "on to"]] }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Modals & patterns",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        { "num": 19, "prompt": "It isn't necessary for you to bring a dictionary to class.", "keyword": "have", "prefix": "You", "suffix": "bring a dictionary to class.", "answers": ["don't have to", "do not have to"] },
+        { "num": 20, "prompt": "Perhaps Sam is waiting outside the station.", "keyword": "might", "prefix": "Sam", "suffix": "outside the station.", "answers": ["might be waiting", "might be"] },
+        { "num": 21, "prompt": "Maria is able to speak three languages fluently.", "keyword": "can", "prefix": "Maria", "suffix": "three languages fluently.", "answers": ["can speak"] },
+        { "num": 22, "prompt": "It wasn't necessary for us to reserve seats in advance.", "keyword": "need", "prefix": "We", "suffix": "to reserve seats in advance.", "answers": ["didn't need", "did not need"] },
+        { "num": 23, "prompt": "People shouldn't talk loudly in the reading room.", "keyword": "ought", "prefix": "People", "suffix": "talk loudly in the reading room.", "answers": ["ought not to", "oughtn't to"] },
+        { "num": 24, "prompt": "I'm almost sure that Maya's phone is switched off.", "keyword": "must", "prefix": "Maya's phone", "suffix": "switched off.", "answers": ["must be"] },
+        { "num": 25, "prompt": "Anna described her new apartment to me.", "keyword": "told", "prefix": "Anna", "suffix": "her new apartment.", "answers": ["told me about"] },
+        { "num": 26, "prompt": "A postcard from my cousin arrived yesterday.", "keyword": "received", "prefix": "I", "suffix": "my cousin yesterday.", "answers": ["received a postcard from"] }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Modals",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        { "num": 27, "prompt": "I ___ swim well when I was only six years old.", "options": ["can", "could", "might", "must"], "answer": "could" },
+        { "num": 28, "prompt": "___ I borrow your charger for a few minutes?", "options": ["May", "Must", "Ought", "Need"], "answer": "May" },
+        { "num": 29, "prompt": "You ___ wear a helmet when riding a motorbike — it's the law.", "options": ["might", "could", "must", "may"], "answer": "must" },
+        { "num": 30, "prompt": "That ___ be Liam at the door; he's on holiday in Spain.", "options": ["mustn't", "can't", "shouldn't", "doesn't have to"], "answer": "can't" },
+        { "num": 31, "prompt": "We posted the invitation on Monday, so it ___ arrive tomorrow.", "options": ["should", "need", "ought", "can't"], "answer": "should" },
+        { "num": 32, "prompt": "Did you ___ to pay extra for express shipping?", "options": ["must", "should", "ought", "have"], "answer": "have" },
+        { "num": 33, "prompt": "My doctor says I ___ to drink more water every day.", "options": ["should", "must", "ought", "can"], "answer": "ought" },
+        { "num": 34, "prompt": "You ___ touch that wire — it might be dangerous!", "options": ["don't have to", "mustn't", "couldn't", "needn't"], "answer": "mustn't" }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Vocabulary & word patterns",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        { "num": 35, "prompt": "Don't forget to save the ___ in a new folder.", "options": ["channel", "file", "accent", "image"], "answer": "file" },
+        { "num": 36, "prompt": "I looked up the news story ___ the Internet.", "options": ["in", "at", "on", "to"], "answer": "on" },
+        { "num": 37, "prompt": "Could you please ___ on that blue button to continue?", "options": ["click", "interrupt", "broadcast", "whisper"], "answer": "click" },
+        { "num": 38, "prompt": "He only glanced ___ the message before putting his phone away.", "options": ["on", "to", "with", "at"], "answer": "at" },
+        { "num": 39, "prompt": "I'm writing to you ___ next month's workshop.", "options": ["for", "about", "of", "on"], "answer": "about" },
+        { "num": 40, "prompt": "Please don't ___ me while I'm explaining the rules.", "options": ["interrupt", "deliver", "translate", "reply"], "answer": "interrupt" },
+        { "num": 41, "prompt": "We tried to ___ him to join the debate club, and he agreed.", "options": ["make", "allow", "persuade", "say"], "answer": "persuade" },
+        { "num": 42, "prompt": "Email is usually more ___ than a text message to a friend.", "options": ["formal", "secret", "clear", "crowded"], "answer": "formal" }
+      ]
+    }
+  ]
+}

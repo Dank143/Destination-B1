@@ -1,0 +1,605 @@
+{
+  "id": "unit-40",
+  "number": 40,
+  "type": "grammar",
+  "title": "Connectives",
+  "bookPages": "166-168",
+  "pdfPages": [
+    165,
+    166,
+    167
+  ],
+  "lessons": [
+    {
+      "heading": "Time words and phrases",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "With some time words and phrases, we use the present simple to talk about the future. We don't use will or be going to."
+        }
+      ],
+      "uses": [
+        {
+          "use": "after",
+          "example": "I'll call you after we solve the problem."
+        },
+        {
+          "use": "as soon as",
+          "example": "I'll call you as soon as we solve the problem."
+        },
+        {
+          "use": "before",
+          "example": "It'll be a few days before we find the solution."
+        },
+        {
+          "use": "until / till",
+          "example": "I won't call you until we find the solution."
+        },
+        {
+          "use": "when",
+          "example": "It'll be great when we find the solution."
+        },
+        {
+          "use": "while",
+          "example": "I'll be in the office while I deal with this problem."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We can also put these time words and phrases at the beginning of the sentence. ✓ As soon as we solve the problem, I'll call you."
+      ]
+    },
+    {
+      "heading": "Although",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "We use the word although to express contrast."
+        },
+        {
+          "label": "form",
+          "text": "Although + subject + verb, subject + verb"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Expressing contrast",
+          "example": "Although my homework was difficult, I finished it before bed."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We can also put although in the middle of the sentence. ✓ I finished my homework before bed, although it was difficult."
+      ]
+    },
+    {
+      "heading": "In spite of / Despite",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "We use in spite of and despite to express contrast. They mean the same thing."
+        },
+        {
+          "label": "form",
+          "text": "In spite of / despite + -ing form, subject + verb"
+        },
+        {
+          "label": "form",
+          "text": "In spite of / despite + noun, subject + verb"
+        }
+      ],
+      "uses": [
+        {
+          "use": "With -ing form",
+          "example": "In spite of revising for hours, I didn't do well in the test."
+        },
+        {
+          "use": "With noun",
+          "example": "Despite my revision, I didn't do well in the test."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We can also put in spite of and despite in the middle of the sentence. ✓ I didn't do well in the test, despite revising for hours."
+      ]
+    },
+    {
+      "heading": "However",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "We use however to express contrast."
+        },
+        {
+          "label": "form",
+          "text": "Subject + verb. However, subject + verb."
+        }
+      ],
+      "uses": [
+        {
+          "use": "Expressing contrast",
+          "example": "We believed that we would find a solution. However, we were wrong."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We can also put however at the end of the second sentence. ✓ We believed that we would find a solution. We were wrong, however."
+      ]
+    },
+    {
+      "heading": "Unless",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "The word unless means if ... not or except if."
+        }
+      ],
+      "uses": [
+        {
+          "use": "Meaning if ... not / except if",
+          "example": "Unless you hurry up, we'll be late. ( = If you don't hurry up, we'll be late.) For more information about conditional sentences, see Units 28 and 29."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "The phrases in bold are wrong. Write the correct phrases.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We'll have something to eat when we **will get** home. → ___",
+          "hint": "will get",
+          "answers": [
+            [
+              "get"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I won't book the tickets until you **will tell** me to. → ___",
+          "hint": "will tell",
+          "answers": [
+            [
+              "tell"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'll come home as soon as the concert **will finish**. → ___",
+          "hint": "will finish",
+          "answers": [
+            [
+              "finishes"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "After you **are going to do** this test, we'll play a game. → ___",
+          "hint": "are going to do",
+          "answers": [
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "He'll send you a text message before he **is going to leave**. → ___",
+          "hint": "is going to leave",
+          "answers": [
+            [
+              "leaves"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Will you go to St. Petersburg while you **will be** in Russia? → ___",
+          "hint": "will be",
+          "answers": [
+            [
+              "are"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the correct form of the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "be",
+        "come",
+        "finish",
+        "have",
+        "leave",
+        "return",
+        "take"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Call me as soon as you ___ any news.",
+          "answers": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "She'll have to do a lot of revision before she ___ the exam.",
+          "answers": [
+            [
+              "takes"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Are they going to visit you while they ___ in the UK?",
+          "answers": [
+            [
+              "are"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Do you want to go to university after you ___ school?",
+          "answers": [
+            [
+              "leave"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Claire won't have a break until she ___ all her homework.",
+          "answers": [
+            [
+              "finishes"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The lesson can't start till the teacher ___ .",
+          "answers": [
+            [
+              "comes",
+              "returns"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ the water was cold, we still went swimming.",
+          "options": [
+            "Although",
+            "Despite"
+          ],
+          "answer": "Although"
+        },
+        {
+          "num": 2,
+          "prompt": "___ my mum's got a mobile, she never uses it.",
+          "options": [
+            "Although",
+            "Despite"
+          ],
+          "answer": "Although"
+        },
+        {
+          "num": 3,
+          "prompt": "___ looking for hours, I couldn't find a nice pair of jeans.",
+          "options": [
+            "Although",
+            "Despite"
+          ],
+          "answer": "Despite"
+        },
+        {
+          "num": 4,
+          "prompt": "___ taking a map, we still got lost.",
+          "options": [
+            "Although",
+            "Despite"
+          ],
+          "answer": "Despite"
+        },
+        {
+          "num": 5,
+          "prompt": "I don't like sweets, ___ I do like chocolate.",
+          "options": [
+            "although",
+            "despite"
+          ],
+          "answer": "although"
+        },
+        {
+          "num": 6,
+          "prompt": "We enjoyed the picnic ___ the bad weather.",
+          "options": [
+            "although",
+            "despite"
+          ],
+          "answer": "despite"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ it was expensive, the CD wasn't very good quality.",
+          "options": [
+            "Although",
+            "In spite of",
+            "However"
+          ],
+          "answer": "Although"
+        },
+        {
+          "num": 2,
+          "prompt": "___ being expensive, the CD wasn't very good quality.",
+          "options": [
+            "Although",
+            "In spite of",
+            "However"
+          ],
+          "answer": "In spite of"
+        },
+        {
+          "num": 3,
+          "prompt": "___ the cost, the CD wasn't very good quality.",
+          "options": [
+            "Although",
+            "In spite of",
+            "However"
+          ],
+          "answer": "In spite of"
+        },
+        {
+          "num": 4,
+          "prompt": "The CD was expensive. ___ , it wasn't very good quality.",
+          "options": [
+            "Although",
+            "In spite of",
+            "However"
+          ],
+          "answer": "However"
+        },
+        {
+          "num": 5,
+          "prompt": "The CD was expensive. It wasn't very good quality, ___ .",
+          "options": [
+            "although",
+            "despite",
+            "however"
+          ],
+          "answer": "however"
+        },
+        {
+          "num": 6,
+          "prompt": "The CD wasn't very good quality, ___ being expensive.",
+          "options": [
+            "although",
+            "despite",
+            "however"
+          ],
+          "answer": "despite"
+        },
+        {
+          "num": 7,
+          "prompt": "The CD wasn't very good quality, ___ it was expensive.",
+          "options": [
+            "although",
+            "in spite of",
+            "however"
+          ],
+          "answer": "although"
+        },
+        {
+          "num": 8,
+          "prompt": "The CD wasn't very good quality, ___ the cost.",
+          "options": [
+            "although",
+            "despite",
+            "however"
+          ],
+          "answer": "despite"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete each second sentence so that it has a similar meaning to the first sentence.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If the traffic isn't bad, she'll be here at six o'clock.",
+          "prefix": "Unless the traffic",
+          "suffix": "bad, she'll be here at six o'clock.",
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "If it doesn't rain, we'll go to the beach.",
+          "prefix": "Unless it",
+          "suffix": ", we'll go to the beach.",
+          "answers": [
+            "rains"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If I'm not tired, I'll come to the party.",
+          "prefix": "Unless",
+          "suffix": "tired, I'll come to the party.",
+          "answers": [
+            "I'm",
+            "I am"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "If Mrs Potts doesn't come, we won't have a test.",
+          "prefix": "Unless Mrs Potts",
+          "suffix": ", we won't have a test.",
+          "answers": [
+            "comes"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "If Sarah comes, we'll watch the video.",
+          "prefix": "We'll watch the video unless Sarah",
+          "suffix": ".",
+          "answers": [
+            "doesn't come",
+            "does not come"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "If Mum gives me some pocket money, I'll buy a new pair of jeans.",
+          "prefix": "I won't buy a new pair of jeans unless Mum",
+          "suffix": "some pocket money.",
+          "answers": [
+            "gives me"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "title": "One door leads to freedom, but which one? One guard tells the truth, but which one? I can ask one question, but what?",
+      "passage": "Here's a problem for you. Imagine you're in a prison cell with two doors. There's a guard at each door. You can ask one of the guards one question, and then you can go through one door. (1) ___ you choose the right door, you can go free. (2) ___ , if you choose the wrong door, you have to stay in prison forever!\nAnd it gets worse! (3) ___ one of the guards always tells the truth, the other one always lies. And you don't know which one tells the truth.\nIt's an impossible situation - isn't it? No, it's not. But (4) ___ you're extremely careful, you might choose the wrong door. And you shouldn't choose a door (5) ___ you're absolutely sure it's the door to freedom. And you'll only know it's the right door (6) ___ you ask the right question. So - if you ever find yourself in that situation, here's what you do.\nSay to one of the guards, 'If I asked the other guard which door leads to freedom, what would he say?' (7) ___ of not knowing if the guard always tells the truth or always lies, you'll always get an answer that will help you. (8) ___ you get the answer, go through the other door. You'll be free!",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "(1) ___ you choose the right door, you can go free.",
+          "options": [
+            "Unless",
+            "If",
+            "Before",
+            "As soon"
+          ],
+          "answer": "If"
+        },
+        {
+          "num": 2,
+          "prompt": "(2) ___ , if you choose the wrong door, you have to stay in prison forever!",
+          "options": [
+            "In spite of",
+            "Despite",
+            "Although",
+            "However"
+          ],
+          "answer": "However"
+        },
+        {
+          "num": 3,
+          "prompt": "(3) ___ one of the guards always tells the truth, the other one always lies.",
+          "options": [
+            "However",
+            "Although",
+            "Despite",
+            "In spite of"
+          ],
+          "answer": "Although"
+        },
+        {
+          "num": 4,
+          "prompt": "But (4) ___ you're extremely careful, you might choose the wrong door.",
+          "options": [
+            "unless",
+            "when",
+            "if",
+            "as soon as"
+          ],
+          "answer": "unless"
+        },
+        {
+          "num": 5,
+          "prompt": "And you shouldn't choose a door (5) ___ you're absolutely sure it's the door to freedom.",
+          "options": [
+            "until",
+            "if",
+            "when",
+            "while"
+          ],
+          "answer": "until"
+        },
+        {
+          "num": 6,
+          "prompt": "And you'll only know it's the right door (6) ___ you ask the right question.",
+          "options": [
+            "unless",
+            "as soon as",
+            "before",
+            "when"
+          ],
+          "answer": "when"
+        },
+        {
+          "num": 7,
+          "prompt": "(7) ___ of not knowing if the guard always tells the truth or always lies, you'll always get an answer that will help you.",
+          "options": [
+            "Although",
+            "However",
+            "In spite",
+            "Despite"
+          ],
+          "answer": "In spite"
+        },
+        {
+          "num": 8,
+          "prompt": "(8) ___ you get the answer, go through the other door.",
+          "options": [
+            "Before",
+            "Although",
+            "As soon as",
+            "Unless"
+          ],
+          "answer": "As soon as"
+        }
+      ]
+    }
+  ]
+}

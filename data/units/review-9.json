@@ -1,0 +1,331 @@
+{
+  "id": "review-9",
+  "number": 9,
+  "type": "review",
+  "title": "Review 9",
+  "subtitle": "Units 25, 26 and 27",
+  "unitsCovered": [25, 26, 27],
+  "bookPages": "116-117",
+  "pdfPages": [115, 116],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "My grandfather's career",
+      "passage": "My grandad had a long career. He started work as an (1) ___ and worked his way to the top. He was very (2) ___ and he (3) ___ the company from disaster many times. When he was in charge he was never (4) ___ . He understood people and all the (5) ___ admired him. He was an engineer, which is quite a difficult (6) ___ , and for 40 years he worked on many projects. Finally, he reached 65, which was the (7) ___ age of retirement in his company. He was very well known to other engineers – you might even say he was (8) ___ ! He was always very busy when he was working, but now he's (9) ___ , he's got a lot more time to spend with his grandchildren!",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "ASSIST",
+          "answers": ["assistant"]
+        },
+        {
+          "num": 2,
+          "hint": "SUCCESS",
+          "answers": ["successful"]
+        },
+        {
+          "num": 3,
+          "hint": "SAFE",
+          "answers": ["saved"]
+        },
+        {
+          "num": 4,
+          "hint": "BOSS",
+          "answers": ["bossy"]
+        },
+        {
+          "num": 5,
+          "hint": "EMPLOY",
+          "answers": ["employees"]
+        },
+        {
+          "num": 6,
+          "hint": "OCCUPY",
+          "answers": ["occupation"]
+        },
+        {
+          "num": 7,
+          "hint": "OFFICE",
+          "answers": ["official"]
+        },
+        {
+          "num": 8,
+          "hint": "FAME",
+          "answers": ["famous"]
+        },
+        {
+          "num": 9,
+          "hint": "RETIRE",
+          "answers": ["retired"]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 10,
+          "text": "Mr Robinson is responsible"
+        },
+        {
+          "num": 11,
+          "text": "We need to inform everyone"
+        },
+        {
+          "num": 12,
+          "text": "Trisha seems to be fed up"
+        },
+        {
+          "num": 13,
+          "text": "Your salary depends"
+        },
+        {
+          "num": 14,
+          "text": "I would love to work"
+        },
+        {
+          "num": 15,
+          "text": "During the meeting, the manager referred"
+        },
+        {
+          "num": 16,
+          "text": "I'm a swimming instructor, which is a kind"
+        },
+        {
+          "num": 17,
+          "text": "It's important when you apply"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "on how long you've been working here."
+        },
+        {
+          "key": "B",
+          "text": "about the new time of the meeting."
+        },
+        {
+          "key": "C",
+          "text": "to last year as 'a disaster'."
+        },
+        {
+          "key": "D",
+          "text": "of teacher, I suppose."
+        },
+        {
+          "key": "E",
+          "text": "for a job to make a good impression."
+        },
+        {
+          "key": "F",
+          "text": "for interviewing people applying for jobs."
+        },
+        {
+          "key": "G",
+          "text": "as a waiter for a few weeks."
+        },
+        {
+          "key": "H",
+          "text": "with her job and is thinking of finding a new one."
+        }
+      ],
+      "answers": {
+        "10": "F",
+        "11": "B",
+        "12": "H",
+        "13": "A",
+        "14": "G",
+        "15": "C",
+        "16": "D",
+        "17": "E"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 18,
+          "prompt": "It's so hot today that I can't work!",
+          "keyword": "too",
+          "prefix": "It's",
+          "suffix": "me to work today!",
+          "answers": ["too hot for"]
+        },
+        {
+          "num": 19,
+          "prompt": "I can't go to bed late because I've got to work in the morning.",
+          "keyword": "up",
+          "prefix": "I can't",
+          "suffix": "late because I've got to work in the morning.",
+          "answers": ["stay up"]
+        },
+        {
+          "num": 20,
+          "prompt": "You're too young to join the army.",
+          "keyword": "old",
+          "prefix": "You're",
+          "suffix": "to join the army.",
+          "answers": ["not old enough"]
+        },
+        {
+          "num": 21,
+          "prompt": "Why did the boss cancel the meeting?",
+          "keyword": "off",
+          "prefix": "Why did the boss",
+          "suffix": "the meeting?",
+          "answers": ["call off"]
+        },
+        {
+          "num": 22,
+          "prompt": "Let's start our own business!",
+          "keyword": "set",
+          "prefix": "Let's",
+          "suffix": "our own business!",
+          "answers": ["set up"]
+        },
+        {
+          "num": 23,
+          "prompt": "I have so much work at the moment that I have to work on Sundays.",
+          "keyword": "such",
+          "prefix": "I have",
+          "suffix": "work at the moment that I have to work on Sundays.",
+          "answers": ["such a lot of"]
+        },
+        {
+          "num": 24,
+          "prompt": "The manager wanted to know what was happening in the other office.",
+          "keyword": "on",
+          "prefix": "The manager wanted to know what was",
+          "suffix": "in the other office.",
+          "answers": ["going on"]
+        },
+        {
+          "num": 25,
+          "prompt": "I didn't call early enough to speak to the manager.",
+          "keyword": "too",
+          "prefix": "I",
+          "suffix": "to speak to the manager.",
+          "answers": ["called too late"]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 26,
+          "prompt": "This job is much ___ than the last one!",
+          "options": ["hard", "hardest", "harder", "more hard"],
+          "answer": "harder"
+        },
+        {
+          "num": 27,
+          "prompt": "Charlotte earns ___ much money that she can't spend it all!",
+          "options": ["such", "enough", "too", "so"],
+          "answer": "so"
+        },
+        {
+          "num": 28,
+          "prompt": "We have to work much longer each day ___ in my old job.",
+          "options": ["from", "that", "with", "than"],
+          "answer": "than"
+        },
+        {
+          "num": 29,
+          "prompt": "I called as soon as I saw the job advert, but it was ___ late.",
+          "options": ["enough", "such", "too", "so"],
+          "answer": "too"
+        },
+        {
+          "num": 30,
+          "prompt": "What's the ___ job you've ever had?",
+          "options": ["most good", "best", "better", "good"],
+          "answer": "best"
+        },
+        {
+          "num": 31,
+          "prompt": "The office is ___ a long way that I have to catch two buses.",
+          "options": ["too", "such", "enough", "so"],
+          "answer": "such"
+        },
+        {
+          "num": 32,
+          "prompt": "Ray works as an artist and doesn't earn ___ to pay his bills each month.",
+          "options": ["too", "enough", "so", "such"],
+          "answer": "enough"
+        },
+        {
+          "num": 33,
+          "prompt": "Our company is moving into a ___ building next week.",
+          "options": ["larger", "largest", "more large", "most large"],
+          "answer": "larger"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 34,
+          "prompt": "Anita works really hard and ___ to be paid more.",
+          "options": ["worth", "values", "deserves", "requires"],
+          "answer": "deserves"
+        },
+        {
+          "num": 35,
+          "prompt": "It takes me about half an hour to get ready ___ work each morning.",
+          "options": ["for", "on", "about", "with"],
+          "answer": "for"
+        },
+        {
+          "num": 36,
+          "prompt": "I'm going to stay at university and try to ___ off getting a job for a few years!",
+          "options": ["stay", "put", "turn", "set"],
+          "answer": "put"
+        },
+        {
+          "num": 37,
+          "prompt": "May I introduce you to my ___ ?",
+          "options": ["worker", "staff", "relation", "colleague"],
+          "answer": "colleague"
+        },
+        {
+          "num": 38,
+          "prompt": "My main ___ is to become a lawyer.",
+          "options": ["purpose", "emotion", "ambition", "want"],
+          "answer": "ambition"
+        },
+        {
+          "num": 39,
+          "prompt": "During the job ___ they asked me lots of really difficult questions.",
+          "options": ["chat", "talk", "conversation", "interview"],
+          "answer": "interview"
+        },
+        {
+          "num": 40,
+          "prompt": "World Industries is planning to ___ over our business.",
+          "options": ["get", "take", "move", "set"],
+          "answer": "take"
+        },
+        {
+          "num": 41,
+          "prompt": "Our teachers are ___ strike, so we don't have to go to school today!",
+          "options": ["for", "in", "out", "on"],
+          "answer": "on"
+        }
+      ]
+    }
+  ]
+}

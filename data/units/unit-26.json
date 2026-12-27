@@ -1,0 +1,486 @@
+{
+  "id": "unit-26",
+  "number": 26,
+  "type": "grammar",
+  "title": "Comparatives and superlatives",
+  "bookPages": "109-111",
+  "pdfPages": [108, 109, 110],
+  "lessons": [
+    {
+      "heading": "Comparatives",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Adjectives (one syllable): add -er (hard -> harder)"
+        },
+        {
+          "label": "rule",
+          "text": "Adjectives (one syllable ending in -e): add -r (late -> later)"
+        },
+        {
+          "label": "rule",
+          "text": "Adjectives (one syllable ending in vowel + consonant): double last letter + -er (big -> bigger)"
+        },
+        {
+          "label": "rule",
+          "text": "Adjectives (two syllables ending in -y): -y -> -ier (pretty -> prettier)"
+        },
+        {
+          "label": "rule",
+          "text": "Adjectives (two or more syllables): more/less + adjective (interesting -> more/less interesting)"
+        },
+        {
+          "label": "rule",
+          "text": "Irregular adjectives / quantifiers: good -> better, bad -> worse, little -> less, far -> farther/further, many -> more, much -> more"
+        },
+        {
+          "label": "rule",
+          "text": "Regular adverbs: more/less + adverb (carefully -> more/less carefully)"
+        },
+        {
+          "label": "rule",
+          "text": "Irregular adverbs: well -> better, badly -> worse, early -> earlier, near -> nearer, late -> later, fast -> faster, far -> farther/further"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To compare things/people/actions that are different",
+          "example": "My new job is more enjoyable than my old one. / I'd like you to get to the office earlier tomorrow."
+        }
+      ],
+      "extraTable": {
+        "headers": ["Category", "Example", "Rule", "Comparative"],
+        "rows": [
+          ["adjective: one syllable", "hard", "+ -er", "harder"],
+          ["adjective: one syllable ending in -e", "late", "+ -r", "later"],
+          ["adjective: one syllable ending in vowel + consonant", "big", "double last letter + -er", "bigger"],
+          ["adjective: two syllables ending in -y", "pretty", "-y -> -ier", "prettier"],
+          ["adjective: two or more syllables", "interesting", "more/less + adjective", "more/less interesting"],
+          ["irregular adjectives / quantifiers", "good, bad, little, far, many, much", "irregular", "better, worse, less, farther/further, more, more"],
+          ["regular adverbs", "carefully", "more/less + adverb", "more/less carefully"],
+          ["irregular adverbs", "well, badly, early, near, late, fast, far", "irregular", "better, worse, earlier, nearer, later, faster, farther/further"]
+        ]
+      },
+      "wordList": [],
+      "helpfulHints": [
+        {
+          "type": "note",
+          "intro": "The comparative form is often followed by than.",
+          "groups": [
+            {
+              "label": "Example",
+              "items": ["My working day is longer than it used to be."]
+            }
+          ]
+        }
+      ],
+      "watchOut": []
+    },
+    {
+      "heading": "Superlatives",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Adjectives (one syllable): add -est (hard -> hardest)"
+        },
+        {
+          "label": "rule",
+          "text": "Adjectives (one syllable ending in -e): add -st (late -> latest)"
+        },
+        {
+          "label": "rule",
+          "text": "Adjectives (one syllable ending in vowel + consonant): double last letter + -est (big -> biggest)"
+        },
+        {
+          "label": "rule",
+          "text": "Adjectives (two syllables ending in -y): -y -> -iest (pretty -> prettiest)"
+        },
+        {
+          "label": "rule",
+          "text": "Adjectives (two or more syllables): most/least + adjective (interesting -> most/least interesting)"
+        },
+        {
+          "label": "rule",
+          "text": "Irregular adjectives / quantifiers: good -> best, bad -> worst, little -> least, far -> farthest/furthest, many -> most, much -> most"
+        },
+        {
+          "label": "rule",
+          "text": "Regular adverbs: most/least + adverb (carefully -> most/least carefully)"
+        },
+        {
+          "label": "rule",
+          "text": "Irregular adverbs: well -> best, badly -> worst, early -> earliest, near -> nearest, late -> latest, fast -> fastest, far -> farthest/furthest"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To compare one member of a group of things/people/actions with the whole group",
+          "example": "Out of all the jobs in the company, John's is the hardest. / The person who does best will get a pay rise."
+        }
+      ],
+      "extraTable": {
+        "headers": ["Category", "Example", "Rule", "Superlative"],
+        "rows": [
+          ["adjective: one syllable", "hard", "+ -est", "hardest"],
+          ["adjective: one syllable ending in -e", "late", "+ -st", "latest"],
+          ["adjective: one syllable ending in vowel + consonant", "big", "double last letter + -est", "biggest"],
+          ["adjective: two syllables ending in -y", "pretty", "-y -> -iest", "prettiest"],
+          ["adjective: two or more syllables", "interesting", "most/least + adjective", "most/least interesting"],
+          ["irregular adjectives / quantifiers", "good, bad, little, far, many, much", "irregular", "best, worst, least, farthest/furthest, most, most"],
+          ["regular adverbs", "carefully", "most/least + adverb", "most/least carefully"],
+          ["irregular adverbs", "well, badly, early, near, late, fast, far", "irregular", "best, worst, earliest, nearest, latest, fastest, farthest/furthest"]
+        ]
+      },
+      "wordList": [],
+      "helpfulHints": [
+        {
+          "type": "note",
+          "intro": "We usually use the before the superlative form.",
+          "groups": [
+            {
+              "label": "Example",
+              "items": ["Today was the worst day since I started working there."]
+            }
+          ]
+        }
+      ],
+      "watchOut": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the comparative form of the words in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Wait! Your bicycle is ___ than mine!",
+          "hint": "fast",
+          "answers": [["faster"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Phew! It's much ___ than it was yesterday, isn't it?",
+          "hint": "hot",
+          "answers": [["hotter"]]
+        },
+        {
+          "num": 3,
+          "prompt": "I think you look ___ when you wear your hair up.",
+          "hint": "pretty",
+          "answers": [["prettier"]]
+        },
+        {
+          "num": 4,
+          "prompt": "The price of batteries has gone up. They're a lot ___ than last time.",
+          "hint": "expensive",
+          "answers": [["more expensive"]]
+        },
+        {
+          "num": 5,
+          "prompt": "Angus hasn't been practising the piano and he's got a lot ___.",
+          "hint": "bad",
+          "answers": [["worse"]]
+        },
+        {
+          "num": 6,
+          "prompt": "His new film is much ___ than his last one. I loved that one!",
+          "hint": "entertaining",
+          "answers": [["less entertaining"]]
+        },
+        {
+          "num": 7,
+          "prompt": "Tell us another joke – but a ___ one this time! That one took forever!",
+          "hint": "short",
+          "answers": [["shorter"]]
+        },
+        {
+          "num": 8,
+          "prompt": "I didn't win the lottery. Maybe I'll be ___ next time.",
+          "hint": "lucky",
+          "answers": [["luckier"]]
+        },
+        {
+          "num": 9,
+          "prompt": "The Russian athlete threw the discus ___ than all the others and won gold.",
+          "hint": "far",
+          "answers": [["farther", "further"]]
+        },
+        {
+          "num": 10,
+          "prompt": "I think these biscuits are even ___ than the last ones you made!",
+          "hint": "nice",
+          "answers": [["nicer"]]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "The words in bold in each sentence are wrong. Write the correct word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We lost the match because we played **badly** than the other team did. ___",
+          "answers": [["worse"]]
+        },
+        {
+          "num": 2,
+          "prompt": "It rains a lot in England, so the countryside is a lot **green** than in Greece. ___",
+          "answers": [["greener"]]
+        },
+        {
+          "num": 3,
+          "prompt": "You gave Sarah a really small piece of cake – and you've given me even **little**! ___",
+          "answers": [["less"]]
+        },
+        {
+          "num": 4,
+          "prompt": "I must have lost weight. These jeans seem **large** than they were before. ___",
+          "answers": [["larger"]]
+        },
+        {
+          "num": 5,
+          "prompt": "I got to the party **early** than everyone else, so I had to wait. ___",
+          "answers": [["earlier"]]
+        },
+        {
+          "num": 6,
+          "prompt": "I hear her new CD is **good** than her last one. What do you think? ___",
+          "answers": [["better"]]
+        },
+        {
+          "num": 7,
+          "prompt": "Our cat seems to be getting **fat** every day – maybe she should go on a diet! ___",
+          "answers": [["fatter"]]
+        },
+        {
+          "num": 8,
+          "prompt": "I'm disappointed. I think you could have done a lot **well** on this test. ___",
+          "answers": [["better"]]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Rewrite the sentences using the correct comparative form of the words in the box.",
+      "type": "rewrite",
+      "wordBank": ["bad", "beautiful", "confident", "fat", "happy", "near (to)", "short", "young"],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Joshua is much taller than Alex.",
+          "prefix": "Alex is",
+          "suffix": ".",
+          "answers": ["much shorter than Joshua"]
+        },
+        {
+          "num": 2,
+          "prompt": "Theresa is more confident than Amy.",
+          "prefix": "Amy is a lot",
+          "suffix": ".",
+          "answers": ["less confident than Theresa"]
+        },
+        {
+          "num": 3,
+          "prompt": "Your house is further from the school than mine.",
+          "prefix": "My house is",
+          "suffix": ".",
+          "answers": ["nearer to the school than yours", "nearer the school than yours"]
+        },
+        {
+          "num": 4,
+          "prompt": "Jude is less happy than Andy about the decision.",
+          "prefix": "Andy is",
+          "suffix": ".",
+          "answers": ["happier than Jude about the decision"]
+        },
+        {
+          "num": 5,
+          "prompt": "Bill is thinner than Simon.",
+          "prefix": "Simon is",
+          "suffix": ".",
+          "answers": ["fatter than Bill"]
+        },
+        {
+          "num": 6,
+          "prompt": "Terry is older than Sarah-Jane.",
+          "prefix": "Sarah-Jane is",
+          "suffix": ".",
+          "answers": ["younger than Terry"]
+        },
+        {
+          "num": 7,
+          "prompt": "Patricia is better than her sister on the clarinet.",
+          "prefix": "Patricia's sister is",
+          "suffix": ".",
+          "answers": ["worse than Patricia on the clarinet", "worse than her on the clarinet"]
+        },
+        {
+          "num": 8,
+          "prompt": "The houses here are uglier than in my grandparents' village.",
+          "prefix": "The houses in my grandparents' village",
+          "suffix": ".",
+          "answers": ["are more beautiful than the houses here"]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": ["bad", "big", "far", "funny", "hard", "kind", "scary", "tasty"],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "This really is the ___ song I've ever heard! It's terrible!",
+          "answers": [["worst"]]
+        },
+        {
+          "num": 2,
+          "prompt": "Ivy is the ___ woman I know. She'll do anything for anybody.",
+          "answers": [["kindest"]]
+        },
+        {
+          "num": 3,
+          "prompt": "Listen! I promise you, this is the ___ joke ever! Well, a man goes into a shop ...",
+          "answers": [["funniest"]]
+        },
+        {
+          "num": 4,
+          "prompt": "Mmm! This is the ___ soup you've made so far.",
+          "answers": [["tastiest"]]
+        },
+        {
+          "num": 5,
+          "prompt": "What's the ___ thing about English grammar for you?",
+          "answers": [["hardest"]]
+        },
+        {
+          "num": 6,
+          "prompt": "Ben appeared and he was carrying the ___ present I'd ever seen. It was huge!",
+          "answers": [["biggest"]]
+        },
+        {
+          "num": 7,
+          "prompt": "We had a competition to see who could swim the ___.",
+          "answers": [["farthest", "furthest"]]
+        },
+        {
+          "num": 8,
+          "prompt": "Sandra told us the ___ ghost story she could, and it was really frightening!",
+          "answers": [["scariest"]]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete using the correct form of the words in brackets.",
+      "type": "passage-fill",
+      "title": "",
+      "passage": "I think this is the (1) ___ job I've ever had. My last job was much (2) ___ than this one. I had a lot (3) ___ work there and my boss was really nice. My boss here is the (4) ___ in the whole firm, and the working day is (5) ___ than in my last job, too. The (6) ___ thing about it is that the office is (7) ___ to my house than the old one. At least now I get home (8) ___ than I used to.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "bad",
+          "answers": ["worst"]
+        },
+        {
+          "num": 2,
+          "hint": "good",
+          "answers": ["better"]
+        },
+        {
+          "num": 3,
+          "hint": "little",
+          "answers": ["less"]
+        },
+        {
+          "num": 4,
+          "hint": "strict",
+          "answers": ["strictest"]
+        },
+        {
+          "num": 5,
+          "hint": "long",
+          "answers": ["longer"]
+        },
+        {
+          "num": 6,
+          "hint": "good",
+          "answers": ["best"]
+        },
+        {
+          "num": 7,
+          "hint": "close",
+          "answers": ["closer"]
+        },
+        {
+          "num": 8,
+          "hint": "early",
+          "answers": ["earlier"]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": ["clean", "dirty", "fast", "old", "slowly", "young"],
+      "imageRef": "page-110",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I walk ___ than him.'",
+          "answers": [["more slowly"]]
+        },
+        {
+          "num": 2,
+          "prompt": "'I walk the ___ of all.'",
+          "answers": [["most slowly"]]
+        },
+        {
+          "num": 3,
+          "prompt": "'I'm the ___ pigeon.'",
+          "answers": [["dirtiest"]]
+        },
+        {
+          "num": 4,
+          "prompt": "'I'm ___ than they are.'",
+          "answers": [["dirtier"]]
+        },
+        {
+          "num": 5,
+          "prompt": "'I'm the ___ pigeon.'",
+          "answers": [["cleanest"]]
+        },
+        {
+          "num": 6,
+          "prompt": "'I ran ___ of all.'",
+          "answers": [["fastest"]]
+        },
+        {
+          "num": 7,
+          "prompt": "'I ran ___ than everyone except him.'",
+          "answers": [["faster"]]
+        },
+        {
+          "num": 8,
+          "prompt": "'They both ran ___ than me.'",
+          "answers": [["faster"]]
+        },
+        {
+          "num": 9,
+          "prompt": "'I'm the ___ in the family.'",
+          "answers": [["oldest"]]
+        },
+        {
+          "num": 10,
+          "prompt": "'And I'm the ___.'",
+          "answers": [["youngest"]]
+        }
+      ]
+    }
+  ]
+}
