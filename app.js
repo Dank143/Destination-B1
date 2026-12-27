@@ -138,6 +138,7 @@
     modalPage: 1,
     activeInputEl: null,
     hintsShown: {}, // key: `${exKey}::${fieldId}` -> true
+    lessonFocus: { unitId: null, index: 0, showAll: false },
     flashcard: {
       unitId: null,
       category: "all",
@@ -1065,22 +1066,31 @@
       return;
     }
 
-    const cardsHtml = lessons
-        .map((lesson) => {
-          const formsHtml =
-            lesson.forms && lesson.forms.length
-              ? `<div class="forms-grid">
-                  ${lesson.forms
-                    .map(
-                      (f) => `
+    if (appState.lessonFocus.unitId !== unit.id) {
+      appState.lessonFocus = { unitId: unit.id, index: 0, showAll: false };
+    }
+    const lf = appState.lessonFocus;
+    if (lf.index >= lessons.length) lf.index = 0;
+
+    const renderSingleLessonCard = (lesson) => {
+      const formsHtml =
+        lesson.forms && lesson.forms.length
+          ? `<div class="forms-grid">
+              ${lesson.forms
+                .map((f) => {
+                  const lines = String(f.text || "")
+                    .split(/\s*\|\s*/)
+                    .map((seg) => `<div class="form-line">${formatInlineMarkdown(seg)}</div>`)
+                    .join("");
+                  return `
                     <div class="form-box">
                       <div class="form-label">${escapeHtml(f.label)}</div>
-                      <div class="form-text">${formatInlineMarkdown(f.text)}</div>
-                    </div>`
-                    )
-                    .join("")}
-                </div>`
-              : "";
+                      <div class="form-text">${lines}</div>
+                    </div>`;
+                })
+                .join("")}
+            </div>`
+          : "";
 
           const usesHtml =
             lesson.uses && lesson.uses.length
@@ -1205,31 +1215,106 @@
                 </div>`
               : "";
 
-          return `
-            <section class="lesson-card">
-              <div class="lesson-card-header">
-                <h2>${escapeHtml(lesson.heading)}</h2>
-              </div>
-              <div class="lesson-card-body">
-                ${formsHtml}
-                ${usesHtml}
-                ${extraTableHtml}
-                ${wordListHtml}
-                ${hintsHtml}
-                ${watchOutHtml}
-              </div>
-            </section>`;
-        })
-        .join("");
+      return `
+        <section class="lesson-card">
+          <div class="lesson-card-header">
+            <h2>${escapeHtml(lesson.heading)}</h2>
+          </div>
+          <div class="lesson-card-body">
+            ${formsHtml}
+            ${usesHtml}
+            ${extraTableHtml}
+            ${wordListHtml}
+            ${hintsHtml}
+            ${watchOutHtml}
+          </div>
+        </section>`;
+    };
 
-    container.innerHTML =
-      `<div class="lessons-grid ${lessons.length === 1 ? "single-lesson" : ""}">${cardsHtml}</div>` +
-      (inSplit
-        ? ""
-        : `<div style="display:flex; justify-content:flex-end; gap:10px; margin-top:16px;">
+    if (inSplit) {
+      container.innerHTML = `<div class="lessons-grid">${lessons.map(renderSingleLessonCard).join("")}</div>`;
+    } else {
+      const hasMultiple = lessons.length > 1;
+      const showSingle = hasMultiple && !lf.showAll;
+      const stepperHtml = hasMultiple
+        ? `<div class="lesson-stepper-bar">
+            <div class="lesson-step-pills">
+              ${lessons
+                .map(
+                  (l, idx) =>
+                    `<button type="button" class="lesson-step-pill ${!lf.showAll && lf.index === idx ? "active" : ""}" data-lesson-idx="${idx}">
+                      <span class="step-num">${idx + 1}</span>
+                      <span>${escapeHtml(l.heading)}</span>
+                    </button>`
+                )
+                .join("")}
+            </div>
+            <button type="button" class="btn-ghost-sm" id="btnToggleShowAllLessons">${lf.showAll ? "Focus 1 at a time" : "Show all"}</button>
+          </div>`
+        : "";
+
+      const visibleLessons = showSingle ? [lessons[lf.index]] : lessons;
+      const nextLesson = showSingle && lf.index < lessons.length - 1 ? lessons[lf.index + 1] : null;
+      const prevLesson = showSingle && lf.index > 0 ? lessons[lf.index - 1] : null;
+
+      const footerNavHtml = showSingle
+        ? `<div class="lesson-footer-nav">
+            <div>
+              ${prevLesson ? `<button class="btn btn-secondary" id="btnPrevLesson">&larr; ${escapeHtml(prevLesson.heading)}</button>` : `<button class="btn btn-secondary" id="btnSplitStudy">Split View: Guide + Exercises</button>`}
+            </div>
+            <span class="lesson-step-counter">Topic ${lf.index + 1} of ${lessons.length}</span>
+            <div>
+              ${
+                nextLesson
+                  ? `<button class="btn btn-primary" id="btnNextLesson">Next: ${escapeHtml(nextLesson.heading)} &rarr;</button>`
+                  : `<button class="btn btn-primary" id="btnGoToExercises">Practice Unit ${unit.number} Exercises &rarr;</button>`
+              }
+            </div>
+          </div>`
+        : `<div class="lesson-footer-nav" style="justify-content:flex-end; gap:10px;">
             <button class="btn btn-secondary" id="btnSplitStudy">Split View: Guide + Exercises</button>
             <button class="btn btn-primary" id="btnGoToExercises">Practice Unit ${unit.number} Exercises &rarr;</button>
-          </div>`);
+          </div>`;
+
+      container.innerHTML = `
+        <div class="lesson-focus-wrap">
+          ${stepperHtml}
+          <div class="lessons-grid">${visibleLessons.map(renderSingleLessonCard).join("")}</div>
+          ${footerNavHtml}
+        </div>`;
+
+      container.querySelectorAll("[data-lesson-idx]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          lf.index = parseInt(btn.dataset.lessonIdx, 10);
+          lf.showAll = false;
+          renderGrammarLesson(container, unit, false);
+        });
+      });
+
+      const toggleAllBtn = document.getElementById("btnToggleShowAllLessons");
+      if (toggleAllBtn) {
+        toggleAllBtn.addEventListener("click", () => {
+          lf.showAll = !lf.showAll;
+          renderGrammarLesson(container, unit, false);
+        });
+      }
+      const prevBtn = document.getElementById("btnPrevLesson");
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => {
+          lf.index = Math.max(0, lf.index - 1);
+          renderGrammarLesson(container, unit, false);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+      const nextBtn = document.getElementById("btnNextLesson");
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => {
+          lf.index = Math.min(lessons.length - 1, lf.index + 1);
+          renderGrammarLesson(container, unit, false);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+    }
 
     container.querySelectorAll(".open-verbs-link").forEach((a) => {
       a.addEventListener("click", (e) => {
