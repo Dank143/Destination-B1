@@ -967,7 +967,7 @@
     }
     tabs.push({ id: "pages", label: `Original PDF Pages (${(unit.pdfPages || []).length})` });
 
-    const label = u.isProgressTest
+    const label = unit.isProgressTest
       ? `Progress Test ${unit.number} · ${unit.subtitle || ""}`
       : unit.type === "review"
         ? `Review ${unit.number} · ${unit.subtitle || ""}`
