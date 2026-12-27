@@ -1,5 +1,5 @@
 # Source PDF & personal progress (keep private/local)
-destination-b1.pdf
+*.pdf
 progress.json
 session-memory.json
 
@@ -9,3 +9,4 @@ __pycache__/
 *.tmp
 .DS_Store
 Thumbs.db
+

@@ -350,20 +350,91 @@
   }
 
   function normalizeAnswer(str) {
-    return String(str || "")
+    let s = String(str || "")
       .trim()
       .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "") // Café -> cafe
       .replace(/[\u2018\u2019\u2032]/g, "'")
       .replace(/[\u201C\u201D]/g, '"')
-      .replace(/\s+/g, " ")
+      .replace(/[,;:]+/g, " ") // ignore optional commas like "Every day, Helen..."
       .replace(/[.!?]+$/g, "")
+      .replace(/\s+/g, " ")
+      .trim();
+
+    // Normalize common UK/US spelling variants so neither is penalized
+    const ukUsMap = {
+      organize: "organise",
+      organized: "organised",
+      organizing: "organising",
+      apologize: "apologise",
+      apologized: "apologised",
+      recognize: "recognise",
+      recognized: "recognised",
+      memorize: "memorise",
+      favor: "favour",
+      harbor: "harbour",
+      neighborhood: "neighbourhood",
+      canceled: "cancelled",
+      traveler: "traveller",
+      travelers: "travellers",
+      practice: "practise",
+      practiced: "practised",
+      practicing: "practising",
+    };
+    s = s
+      .split(" ")
+      .map((tok) => ukUsMap[tok] || tok)
+      .join(" ");
+
+    return s;
+  }
+
+  function expandContractions(normStr) {
+    return normStr
+      .replace(/\bcan't\b/g, "cannot")
+      .replace(/\bwon't\b/g, "will not")
+      .replace(/\bshan't\b/g, "shall not")
+      .replace(/\bi'm\b/g, "i am")
+      .replace(/\b(you|we|they)'re\b/g, "$1 are")
+      .replace(/\b(i|you|we|they)'ve\b/g, "$1 have")
+      .replace(/\b(i|you|he|she|it|we|they)'ll\b/g, "$1 will")
+      .replace(/\b(i|you|he|she|it|we|they)'d\b/g, "$1 had")
+      .replace(/\b(he|she|it|there|that|what|who)'s\b/g, "$1 is")
+      .replace(/\b(is|are|was|were|do|does|did|have|has|had|would|should|could|must)n't\b/g, "$1 not")
+      .replace(/\s+/g, " ")
       .trim();
   }
 
-  function checkMatches(userVal, acceptedList) {
+  function checkMatches(userVal, acceptedList, itemMeta) {
     const normUser = normalizeAnswer(userVal);
     if (!normUser) return false;
-    return (acceptedList || []).some((ans) => normalizeAnswer(ans) === normUser);
+    const expUser = expandContractions(normUser);
+
+    const candidates = [...(acceptedList || [])];
+    // If a rewrite item has prefix/suffix, also accept typing the complete sentence
+    if (itemMeta && (itemMeta.prefix || itemMeta.suffix)) {
+      const pre = itemMeta.prefix || "";
+      const suf = itemMeta.suffix || "";
+      (acceptedList || []).forEach((ans) => {
+        candidates.push(`${pre} ${ans} ${suf}`.trim());
+        candidates.push(`${pre} ${ans}`.trim());
+        candidates.push(`${ans} ${suf}`.trim());
+      });
+    }
+
+    return candidates.some((ans) => {
+      const normAns = normalizeAnswer(ans);
+      if (normAns === normUser) return true;
+      const expAns = expandContractions(normAns);
+      if (expAns === expUser) return true;
+      // Handle "'s" ambiguity (is vs has) e.g. "he's been" vs "he has been"
+      if (expAns.replace(/\bis (been|already|just|dropped|opened|written|taken)\b/g, "has $1") ===
+          expUser.replace(/\bis (been|already|just|dropped|opened|written|taken)\b/g, "has $1")) {
+        return true;
+      }
+      return false;
+    });
   }
 
   function pageImagePath(pageNum) {
@@ -1864,7 +1935,7 @@
           }
           const fieldId = `${item.num}`;
           const val = (saved.values && saved.values[fieldId]) || "";
-          const isCorrect = saved.checked && (ex.openEnded ? val.trim().length > 0 : checkMatches(val, item.answers || []));
+          const isCorrect = saved.checked && (ex.openEnded ? val.trim().length > 0 : checkMatches(val, item.answers || [], item));
           const rowCls = saved.checked ? (isCorrect ? "is-correct" : "is-wrong") : "";
           const inputCls = saved.checked ? (isCorrect ? "correct" : "wrong") : "";
           const kwHtml = item.keyword ? `<span class="keyword-badge">${escapeHtml(item.keyword)}</span>` : "";
@@ -2236,7 +2307,7 @@
       (ex.items || []).forEach((item) => {
         if (item.example) return;
         const val = values[`${item.num}`] || "";
-        const ok = ex.openEnded ? val.trim().length > 0 : checkMatches(val, item.answers || []);
+        const ok = ex.openEnded ? val.trim().length > 0 : checkMatches(val, item.answers || [], item);
         const mid = `${unitId}::${ex.letter}::${item.num}`;
         if (ok) {
           score++;

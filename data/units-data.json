@@ -295,6 +295,7 @@
               "num": 1,
               "prompt": "**Are top musicians studying** for many years?",
               "answers": [
+                "Do top musicians study",
                 "Do top musicians study for many years?"
               ]
             },
@@ -302,6 +303,9 @@
               "num": 2,
               "prompt": "What's going on? I hope you **don't touch** my things!",
               "answers": [
+                "aren't touching",
+                "are not touching",
+                "'re not touching",
                 "What's going on? I hope you aren't touching my things!",
                 "What's going on? I hope you're not touching my things!",
                 "What's going on? I hope you are not touching my things!"
@@ -311,6 +315,7 @@
               "num": 3,
               "prompt": "It's a small business, so each person **is doing** lots of different jobs.",
               "answers": [
+                "does",
                 "It's a small business, so each person does lots of different jobs."
               ]
             },
@@ -318,6 +323,7 @@
               "num": 4,
               "prompt": "**Does Christine listen** to the radio, or is that the TV I can hear?",
               "answers": [
+                "Is Christine listening",
                 "Is Christine listening to the radio, or is that the TV I can hear?"
               ]
             },
@@ -325,6 +331,7 @@
               "num": 5,
               "prompt": "I **am usually buying** a special ticket each week for the bus because it's cheaper.",
               "answers": [
+                "usually buy",
                 "I usually buy a special ticket each week for the bus because it's cheaper."
               ]
             },
@@ -332,6 +339,7 @@
               "num": 6,
               "prompt": "Our washing machine **is starting** when you press this button.",
               "answers": [
+                "starts",
                 "Our washing machine starts when you press this button."
               ]
             },
@@ -339,6 +347,8 @@
               "num": 7,
               "prompt": "How's the match going? **Does our team win**?",
               "answers": [
+                "Is our team winning?",
+                "Is our team winning",
                 "How's the match going? Is our team winning?"
               ]
             },
@@ -346,6 +356,7 @@
               "num": 8,
               "prompt": "Many people **are enjoying** spending time on the beach on holiday.",
               "answers": [
+                "enjoy",
                 "Many people enjoy spending time on the beach on holiday."
               ]
             }
@@ -875,7 +886,9 @@
               "answers": [
                 [
                   "I went there two years ago",
-                  "I visited Paris two years ago"
+                  "I visited Paris two years ago",
+                  "I was there two years ago",
+                  "I was in Paris two years ago"
                 ]
               ]
             },
@@ -3040,14 +3053,17 @@
               "prompt": "teacher / already / write / on the board",
               "answers": [
                 "The teacher has already written on the board.",
-                "The teacher's already written on the board."
+                "The teacher's already written on the board.",
+                "He has already written on the board.",
+                "She has already written on the board."
               ]
             },
             {
               "num": 3,
               "prompt": "Joe and Tim / just / come / into the classroom",
               "answers": [
-                "Joe and Tim have just come into the classroom."
+                "Joe and Tim have just come into the classroom.",
+                "They have just come into the classroom."
               ]
             },
             {
@@ -3055,7 +3071,8 @@
               "prompt": "Tony / not / finished / getting / books ready",
               "answers": [
                 "Tony hasn't finished getting his books ready.",
-                "Tony has not finished getting his books ready."
+                "Tony has not finished getting his books ready.",
+                "He hasn't finished getting his books ready."
               ]
             },
             {
@@ -3063,7 +3080,8 @@
               "prompt": "Christine / already / open / book",
               "answers": [
                 "Christine has already opened her book.",
-                "Christine's already opened her book."
+                "Christine's already opened her book.",
+                "She has already opened her book."
               ]
             },
             {
@@ -3071,7 +3089,8 @@
               "prompt": "Dave / drop / pen / on the floor",
               "answers": [
                 "Dave has dropped his pen on the floor.",
-                "Dave's dropped his pen on the floor."
+                "Dave's dropped his pen on the floor.",
+                "He has dropped his pen on the floor."
               ]
             },
             {
@@ -3079,7 +3098,8 @@
               "prompt": "he / not / pick it up / yet",
               "answers": [
                 "He hasn't picked it up yet.",
-                "He has not picked it up yet."
+                "He has not picked it up yet.",
+                "Dave hasn't picked it up yet."
               ]
             }
           ]
@@ -4850,7 +4870,8 @@
               "prefix": "Our teacher wasn't feeling well but she",
               "suffix": "the lesson.",
               "answers": [
-                "continued with"
+                "continued with",
+                "continued"
               ]
             },
             {
@@ -4861,7 +4882,8 @@
               "suffix": "designing clothes at all!",
               "answers": [
                 "don't know anything about",
-                "do not know anything about"
+                "do not know anything about",
+                "know nothing about"
               ]
             },
             {
@@ -4871,7 +4893,10 @@
               "prefix": "I've been",
               "suffix": "his homework because he couldn't do it on his own.",
               "answers": [
-                "helping Dan with"
+                "helping Dan with",
+                "helping Dan to do",
+                "helping him with",
+                "helping him to do"
               ]
             },
             {
@@ -5506,6 +5531,7 @@
               "prompt": "meet Alison – Friends Cafe",
               "prefix": "On Monday, she",
               "answers": [
+                "is meeting Alison at Friends Café.",
                 "is meeting Alison at Friends Cafe.",
                 "'s meeting Alison at Friends Cafe.",
                 "is meeting Alison at Friends Cafe",
@@ -7452,6 +7478,8 @@
               "prompt": "My parents ___ to the little Spanish town where they first met.",
               "answers": [
                 [
+                  "are going back",
+                  "'re going back",
                   "went back"
                 ]
               ]
@@ -9054,7 +9082,8 @@
               "prefix": "When I got there, the ironing",
               "suffix": "Carly, so I didn't have to do it!",
               "answers": [
-                "was being done by"
+                "was being done by",
+                "was being done"
               ]
             },
             {
@@ -9156,7 +9185,8 @@
               "prefix": "It",
               "suffix": ".",
               "answers": [
-                "might be cleaned later today"
+                "might be cleaned later today",
+                "might next be cleaned later today"
               ]
             },
             {
@@ -10144,7 +10174,8 @@
               "answers": [
                 [
                   "ality",
-                  "personality"
+                  "personality",
+                  "-ality"
                 ]
               ]
             },
@@ -10154,7 +10185,8 @@
               "answers": [
                 [
                   "less",
-                  "careless"
+                  "careless",
+                  "-less"
                 ]
               ]
             },
@@ -10164,7 +10196,8 @@
               "answers": [
                 [
                   "y",
-                  "honesty"
+                  "honesty",
+                  "-y"
                 ]
               ]
             },
@@ -10174,7 +10207,8 @@
               "answers": [
                 [
                   "ation",
-                  "admiration"
+                  "admiration",
+                  "-ation"
                 ]
               ]
             },
@@ -10184,7 +10218,8 @@
               "answers": [
                 [
                   "ility",
-                  "ability"
+                  "ability",
+                  "-ility"
                 ]
               ]
             },
@@ -10194,7 +10229,8 @@
               "answers": [
                 [
                   "tion",
-                  "introduction"
+                  "introduction",
+                  "-tion"
                 ]
               ]
             },
@@ -10204,7 +10240,11 @@
               "answers": [
                 [
                   "ives",
-                  "relatives"
+                  "relatives",
+                  "-ives",
+                  "ions",
+                  "-ions",
+                  "relations"
                 ]
               ]
             }
