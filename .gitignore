@@ -1,7 +1,8 @@
-# Source PDF & personal progress (keep private/local)
+# Source PDF, personal progress & local reports (keep private/local)
 *.pdf
 progress.json
 session-memory.json
+full_book_audit_report.md
 
 # Python / OS artifacts
 __pycache__/
