@@ -722,6 +722,7 @@
     { num: 5, title: "Module 5 — Nouns, Articles & Buying", sub: "Units 13–15 + Review 5", ids: ["unit-13", "unit-14", "unit-15", "review-5"] },
     { num: 6, title: "Module 6 — Pronouns, Clauses & Inventions", sub: "Units 16–18 + Review 6", ids: ["unit-16", "unit-17", "unit-18", "review-6"] },
     { num: 7, title: "Module 7 — Modals 1–2 & Sending", sub: "Units 19–21 + Review 7", ids: ["unit-19", "unit-20", "unit-21", "review-7"] },
+    { num: "PT1", title: "Progress Test 1 — Mid-Book Assessment", sub: "Units 1–21 · 100 Marks", ids: ["progress-test-1"] },
     { num: 8, title: "Module 8 — Modal Perfect, Questions & Daily Life", sub: "Units 22–24 + Review 8", ids: ["unit-22", "unit-23", "unit-24", "review-8"] },
     { num: 9, title: "Module 9 — So/Such, Comparatives & Working", sub: "Units 25–27 + Review 9", ids: ["unit-25", "unit-26", "unit-27", "review-9"] },
     { num: 10, title: "Module 10 — Conditionals & Body/Lifestyle", sub: "Units 28–30 + Review 10", ids: ["unit-28", "unit-29", "unit-30", "review-10"] },
@@ -729,13 +730,14 @@
     { num: 12, title: "Module 12 — Objects, Wish & Nature", sub: "Units 34–36 + Review 12", ids: ["unit-34", "unit-35", "unit-36", "review-12"] },
     { num: 13, title: "Module 13 — -ing/Infinitive, Both/Neither & Emotions", sub: "Units 37–39 + Review 13", ids: ["unit-37", "unit-38", "unit-39", "review-13"] },
     { num: 14, title: "Module 14 — Connectives, Causative & Problems", sub: "Units 40–42 + Review 14", ids: ["unit-40", "unit-41", "unit-42", "review-14"] },
+    { num: "PT2", title: "Progress Test 2 — Final Assessment", sub: "Units 22–42 · 100 Marks", ids: ["progress-test-2"] },
   ];
 
   /* ---- Sidebar ---- */
   function renderSidebar() {
     const nav = document.getElementById("sidebarNav");
     const groups = BOOK_MODULES.map((m) => ({
-      label: `Module ${m.num} · ${m.sub.split(" + ")[0]}`,
+      label: typeof m.num === "number" ? `Module ${m.num} · ${m.sub.split(" + ")[0]}` : m.title.split(" — ")[0],
       ids: m.ids,
     }));
 
@@ -749,7 +751,7 @@
       items.forEach((u) => {
         const stats = getUnitStats(u);
         const isActive = appState.currentView === "unit" && appState.currentUnitId === u.id;
-        const badgeText = u.type === "review" ? `R${u.number}` : `U${u.number}`;
+        const badgeText = u.isProgressTest ? `PT${u.number}` : u.type === "review" ? `R${u.number}` : `U${u.number}`;
         const doneAll = stats.totalExercises > 0 && stats.completedExercises === stats.totalExercises;
         html += `
           <button class="sidebar-item ${isActive ? "active" : ""}" data-unit-id="${u.id}">
@@ -880,7 +882,7 @@
             ${units.map((u) => {
               const st = getUnitStats(u);
               const pct = st.totalExercises ? Math.round((st.completedExercises / st.totalExercises) * 100) : 0;
-              const label = u.type === "review" ? `Review ${u.number}` : `Unit ${u.number} · ${u.type}`;
+              const label = u.isProgressTest ? `Progress Test ${u.number}` : u.type === "review" ? `Review ${u.number}` : `Unit ${u.number} · ${u.type}`;
               return `
                 <article class="unit-card" data-open-unit="${u.id}">
                   <div class="unit-card-top">
@@ -965,7 +967,11 @@
     }
     tabs.push({ id: "pages", label: `Original PDF Pages (${(unit.pdfPages || []).length})` });
 
-    const label = unit.type === "review" ? `Review ${unit.number} · ${unit.subtitle || ""}` : `Unit ${unit.number} · ${unit.type}`;
+    const label = u.isProgressTest
+      ? `Progress Test ${unit.number} · ${unit.subtitle || ""}`
+      : unit.type === "review"
+        ? `Review ${unit.number} · ${unit.subtitle || ""}`
+        : `Unit ${unit.number} · ${unit.type}`;
     const idx = appState.units.findIndex((u) => u.id === unit.id);
     const prevUnit = idx > 0 ? appState.units[idx - 1] : null;
     const nextUnit = idx < appState.units.length - 1 ? appState.units[idx + 1] : null;

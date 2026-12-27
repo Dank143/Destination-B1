@@ -18937,6 +18937,942 @@
       ]
     },
     {
+      "id": "progress-test-1",
+      "number": 1,
+      "type": "review",
+      "isProgressTest": true,
+      "title": "Progress Test 1",
+      "subtitle": "Units 1–21",
+      "unitsCovered": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "bookPages": "90-93",
+      "pdfPages": [
+        89,
+        90,
+        91,
+        92
+      ],
+      "totalMarks": 100,
+      "exercises": [
+        {
+          "letter": "A",
+          "instruction": "Choose the correct answer. (1 mark per answer)",
+          "type": "choice",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "When you get to your ___, you have to show your ticket to leave the station.",
+              "options": [
+                "destination",
+                "harbour",
+                "souvenir",
+                "passport"
+              ],
+              "answer": "destination"
+            },
+            {
+              "num": 2,
+              "prompt": "Brazil ___ coffee all over the world.",
+              "options": [
+                "invests",
+                "demands",
+                "exports",
+                "affords"
+              ],
+              "answer": "exports"
+            },
+            {
+              "num": 3,
+              "prompt": "How do you ___ 'csar'?",
+              "options": [
+                "interrupt",
+                "swear",
+                "guess",
+                "pronounce"
+              ],
+              "answer": "pronounce"
+            },
+            {
+              "num": 4,
+              "prompt": "Dogs make very ___ pets. They'll always stay by your side.",
+              "options": [
+                "mental",
+                "private",
+                "loyal",
+                "digital"
+              ],
+              "answer": "loyal"
+            },
+            {
+              "num": 5,
+              "prompt": "Let's go for a swim as soon as we ___ the hotel!",
+              "options": [
+                "arrive",
+                "get",
+                "reach",
+                "meet"
+              ],
+              "answer": "reach"
+            },
+            {
+              "num": 6,
+              "prompt": "You have to ___ or you won't understand the explanation.",
+              "options": [
+                "concentrate",
+                "contact",
+                "consider",
+                "involve"
+              ],
+              "answer": "concentrate"
+            },
+            {
+              "num": 7,
+              "prompt": "There's a train coming. Don't stand at the edge of the ___.",
+              "options": [
+                "property",
+                "link",
+                "platform",
+                "resort"
+              ],
+              "answer": "platform"
+            },
+            {
+              "num": 8,
+              "prompt": "I ___ a lot of money on my credit cards and I don't know if I can pay it back.",
+              "options": [
+                "own",
+                "obtain",
+                "cost",
+                "owe"
+              ],
+              "answer": "owe"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "instruction": "Write one word in each gap. (1 mark per answer)",
+          "type": "passage-fill",
+          "title": "Lucky accidents",
+          "passage": "Sometimes, scientists know what they (9) ___ looking for and they find it. At other times, things (10) ___ discovered by accident. Two famous examples of this are gravity and penicillin.\n\nIsaac Newton, (11) ___ first used maths to describe gravity, was sitting (12) ___ his garden when he saw (13) ___ apple fall – some say it fell on his head! This made him think about why, and he realised he (14) ___ explain it using maths.\n\nAlexander Fleming discovered penicillin, (15) ___ was the first antibiotic. It completely changed medicine. He was working (16) ___ his laboratory when he saw that something (17) ___ started growing on one of his experiments. He analysed it and realised that it (18) ___ be very useful in fighting disease. Sometimes luck can be a big help!",
+          "blanks": [
+            {
+              "num": 9,
+              "answers": [
+                "are"
+              ]
+            },
+            {
+              "num": 10,
+              "answers": [
+                "are"
+              ]
+            },
+            {
+              "num": 11,
+              "answers": [
+                "who"
+              ]
+            },
+            {
+              "num": 12,
+              "answers": [
+                "in"
+              ]
+            },
+            {
+              "num": 13,
+              "answers": [
+                "an"
+              ]
+            },
+            {
+              "num": 14,
+              "answers": [
+                "could"
+              ]
+            },
+            {
+              "num": 15,
+              "answers": [
+                "which"
+              ]
+            },
+            {
+              "num": 16,
+              "answers": [
+                "in"
+              ]
+            },
+            {
+              "num": 17,
+              "answers": [
+                "had"
+              ]
+            },
+            {
+              "num": 18,
+              "answers": [
+                "would",
+                "could"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+          "type": "rewrite",
+          "items": [
+            {
+              "num": 19,
+              "prompt": "My computer doesn't work, so I can't e-mail you.",
+              "keyword": "wrong",
+              "prefix": "There's",
+              "suffix": "my computer, so I can't e-mail you.",
+              "answers": [
+                "something wrong with"
+              ]
+            },
+            {
+              "num": 20,
+              "prompt": "When we started our journey towards the mountains, the sun was shining.",
+              "keyword": "off",
+              "prefix": "When we",
+              "suffix": "towards the mountains, the sun was shining.",
+              "answers": [
+                "set off"
+              ]
+            },
+            {
+              "num": 21,
+              "prompt": "Did you mention the plans for this weekend to Matt?",
+              "keyword": "talk",
+              "prefix": "Did you",
+              "suffix": "the plans for this weekend?",
+              "answers": [
+                "talk to Matt about"
+              ]
+            },
+            {
+              "num": 22,
+              "prompt": "I think we should build a new theatre in town.",
+              "keyword": "favour",
+              "prefix": "I'm",
+              "suffix": "building a new theatre in town.",
+              "answers": [
+                "in favour of",
+                "in favor of"
+              ]
+            },
+            {
+              "num": 23,
+              "prompt": "You lost Jill's camera and I think you should say sorry.",
+              "keyword": "apologise",
+              "prefix": "I think you should",
+              "suffix": "losing her camera.",
+              "answers": [
+                "apologise to Jill for",
+                "apologize to Jill for"
+              ]
+            },
+            {
+              "num": 24,
+              "prompt": "Have you ever participated in a swimming race?",
+              "keyword": "part",
+              "prefix": "Have you ever",
+              "suffix": "in a swimming race?",
+              "answers": [
+                "taken part"
+              ]
+            },
+            {
+              "num": 25,
+              "prompt": "Remove any mistakes you make using a rubber.",
+              "keyword": "rub",
+              "prefix": "If you make any mistakes,",
+              "suffix": "with a rubber.",
+              "answers": [
+                "rub them out"
+              ]
+            },
+            {
+              "num": 26,
+              "prompt": "Please play your electric guitar more quietly!",
+              "keyword": "down",
+              "prefix": "Please",
+              "suffix": "your electric guitar!",
+              "answers": [
+                "turn down"
+              ]
+            },
+            {
+              "num": 27,
+              "prompt": "How long has Alice been Tony's girlfriend?",
+              "keyword": "out",
+              "prefix": "How long has Alice been",
+              "suffix": "Tony?",
+              "answers": [
+                "going out with"
+              ]
+            },
+            {
+              "num": 28,
+              "prompt": "When was the last time you heard from Nigel?",
+              "keyword": "contact",
+              "prefix": "When was the last time you were",
+              "suffix": "Nigel?",
+              "answers": [
+                "in contact with"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+          "type": "passage-fill",
+          "title": "Top tips for writers",
+          "passage": "None of us find writing easy. When you can't see the person who you're talking to, (29) ___ is much more difficult. You have to be (30) ___ to communicate your message clearly, but how do you do that? The first thing you must think about is who you're writing to. Then you can make a (31) ___ about how formal it should be. A letter to a friend is more like (32) ___ English, so your (33) ___ should be in your writing, while a letter to a hotel manager is formal. You also need to think about what kind of thing you're writing. The language in a story, for example, should be (34) ___, but the language in a report or an article should be much more (35) ___. When you're writing a formal essay giving your opinion, make sure the (36) ___ gives a general idea of the subject. Later, in the (37) ___, you should summarise your opinion. Each time you write, you have to make (38) ___ about what you're going to do. If you do that right, then there's nothing to stop you becoming a good writer!",
+          "blanks": [
+            {
+              "num": 29,
+              "hint": "COMMUNICATE",
+              "answers": [
+                "communication",
+                "communicate"
+              ]
+            },
+            {
+              "num": 30,
+              "hint": "CARE",
+              "answers": [
+                "careful"
+              ]
+            },
+            {
+              "num": 31,
+              "hint": "DECIDE",
+              "answers": [
+                "decision"
+              ]
+            },
+            {
+              "num": 32,
+              "hint": "SPEAK",
+              "answers": [
+                "spoken"
+              ]
+            },
+            {
+              "num": 33,
+              "hint": "PERSON",
+              "answers": [
+                "personality"
+              ]
+            },
+            {
+              "num": 34,
+              "hint": "EXPRESS",
+              "answers": [
+                "expressive"
+              ]
+            },
+            {
+              "num": 35,
+              "hint": "INFORM",
+              "answers": [
+                "informative"
+              ]
+            },
+            {
+              "num": 36,
+              "hint": "INTRODUCE",
+              "answers": [
+                "introduction"
+              ]
+            },
+            {
+              "num": 37,
+              "hint": "CONCLUDE",
+              "answers": [
+                "conclusion"
+              ]
+            },
+            {
+              "num": 38,
+              "hint": "CHOOSE",
+              "answers": [
+                "choices"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "instruction": "Write one word in each gap. (1 mark per answer)",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 39,
+              "prompt": "Why don't you borrow a pencil ___ someone else?",
+              "answers": [
+                [
+                  "from"
+                ]
+              ]
+            },
+            {
+              "num": 40,
+              "prompt": "I don't think I can cope ___ studying and having a job at the same time.",
+              "answers": [
+                [
+                  "with"
+                ]
+              ]
+            },
+            {
+              "num": 41,
+              "prompt": "I finally succeeded ___ jumping over the box on my skateboard.",
+              "answers": [
+                [
+                  "in"
+                ]
+              ]
+            },
+            {
+              "num": 42,
+              "prompt": "My uncle asked me to help him translate a menu ___ English.",
+              "answers": [
+                [
+                  "into"
+                ]
+              ]
+            },
+            {
+              "num": 43,
+              "prompt": "Ed glanced ___ the message on his mobile phone and then carried on talking.",
+              "answers": [
+                [
+                  "at"
+                ]
+              ]
+            },
+            {
+              "num": 44,
+              "prompt": "Did you know that our head teacher is married ___ an actress? I had no idea.",
+              "answers": [
+                [
+                  "to"
+                ]
+              ]
+            },
+            {
+              "num": 45,
+              "prompt": "This area is famous ___ its cheese and its bread.",
+              "answers": [
+                [
+                  "for"
+                ]
+              ]
+            },
+            {
+              "num": 46,
+              "prompt": "I don't know very much ___ cooking, but I can make an omelette!",
+              "answers": [
+                [
+                  "about"
+                ]
+              ]
+            },
+            {
+              "num": 47,
+              "prompt": "I've always been interested ___ insects and spiders. I don't know why!",
+              "answers": [
+                [
+                  "in"
+                ]
+              ]
+            },
+            {
+              "num": 48,
+              "prompt": "Jessie seemed to be getting a bit bored ___ the game, so I suggested watching TV.",
+              "answers": [
+                [
+                  "with"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "F",
+          "instruction": "Match to make sentences. (1 mark per answer)",
+          "type": "match",
+          "left": [
+            {
+              "num": 49,
+              "text": "I think I'm going to take"
+            },
+            {
+              "num": 50,
+              "text": "As our plane took"
+            },
+            {
+              "num": 51,
+              "text": "Mr and Mrs Davies have split"
+            },
+            {
+              "num": 52,
+              "text": "I hope we manage to find"
+            },
+            {
+              "num": 53,
+              "text": "I often had to look"
+            },
+            {
+              "num": 54,
+              "text": "You should turn"
+            },
+            {
+              "num": 55,
+              "text": "I've fallen"
+            },
+            {
+              "num": 56,
+              "text": "My grandmother brought"
+            }
+          ],
+          "right": [
+            {
+              "key": "A",
+              "text": "off, I held my dad's hand tightly."
+            },
+            {
+              "key": "B",
+              "text": "after my younger sister when she was small."
+            },
+            {
+              "key": "C",
+              "text": "out where the concert is going to happen."
+            },
+            {
+              "key": "D",
+              "text": "off the TV and find something else to do."
+            },
+            {
+              "key": "E",
+              "text": "up me and my brother because my parents worked."
+            },
+            {
+              "key": "F",
+              "text": "up a musical instrument, maybe the violin."
+            },
+            {
+              "key": "G",
+              "text": "out with Kelly because she hurt my feelings."
+            },
+            {
+              "key": "H",
+              "text": "up after more than twenty years together."
+            }
+          ],
+          "answers": {
+            "49": "F",
+            "50": "A",
+            "51": "H",
+            "52": "C",
+            "53": "B",
+            "54": "D",
+            "55": "G",
+            "56": "E"
+          }
+        },
+        {
+          "letter": "G",
+          "instruction": "One word in each sentence is in the wrong form. Write the correct form. (1 mark per answer)",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 57,
+              "prompt": "It's true! Don't call me a lie. ___",
+              "answers": [
+                [
+                  "liar"
+                ]
+              ]
+            },
+            {
+              "num": 58,
+              "prompt": "I need a new chair for my bedroom – this one is so comfort! ___",
+              "answers": [
+                [
+                  "uncomfortable"
+                ]
+              ]
+            },
+            {
+              "num": 59,
+              "prompt": "After not speaking to her for a week, I finally forgive Gemma for not inviting me. ___",
+              "answers": [
+                [
+                  "forgave"
+                ]
+              ]
+            },
+            {
+              "num": 60,
+              "prompt": "It's important to get a good educate if you want a good job. ___",
+              "answers": [
+                [
+                  "education"
+                ]
+              ]
+            },
+            {
+              "num": 61,
+              "prompt": "The book is €10 and you have to pay €2 for deliver. ___",
+              "answers": [
+                [
+                  "delivery"
+                ]
+              ]
+            },
+            {
+              "num": 62,
+              "prompt": "Losing your keys while playing football was really care! ___",
+              "answers": [
+                [
+                  "careless"
+                ]
+              ]
+            },
+            {
+              "num": 63,
+              "prompt": "I would love to be a music, but I don't play any instruments. ___",
+              "answers": [
+                [
+                  "musician"
+                ]
+              ]
+            },
+            {
+              "num": 64,
+              "prompt": "Mum can speak four languages and she works as a translate. ___",
+              "answers": [
+                [
+                  "translator"
+                ]
+              ]
+            },
+            {
+              "num": 65,
+              "prompt": "I spent my child on a farm, so I know a lot about animals. ___",
+              "answers": [
+                [
+                  "childhood"
+                ]
+              ]
+            },
+            {
+              "num": 66,
+              "prompt": "Do we have to memory all these words? ___",
+              "answers": [
+                [
+                  "memorise",
+                  "memorize"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "H",
+          "instruction": "Complete using the words in the box. (1 mark per answer)",
+          "type": "fill-blank",
+          "wordBank": [
+            "chance",
+            "common",
+            "foot",
+            "fun",
+            "heart",
+            "instance",
+            "purpose",
+            "schedule"
+          ],
+          "items": [
+            {
+              "num": 67,
+              "prompt": "Did you break the window on ___ or was it an accident?",
+              "answers": [
+                [
+                  "purpose"
+                ]
+              ]
+            },
+            {
+              "num": 68,
+              "prompt": "The weather was really bad, but our boat still left on ___.",
+              "answers": [
+                [
+                  "schedule"
+                ]
+              ]
+            },
+            {
+              "num": 69,
+              "prompt": "Our car broke down, so we had to go the rest of the way on ___.",
+              "answers": [
+                [
+                  "foot"
+                ]
+              ]
+            },
+            {
+              "num": 70,
+              "prompt": "I loved the poem so much that I learnt it by ___.",
+              "answers": [
+                [
+                  "heart"
+                ]
+              ]
+            },
+            {
+              "num": 71,
+              "prompt": "I knew I had a lot in ___ with Yiota the first time I met her.",
+              "answers": [
+                [
+                  "common"
+                ]
+              ]
+            },
+            {
+              "num": 72,
+              "prompt": "We use lasers in all kinds of things these days – DVD players, for ___.",
+              "answers": [
+                [
+                  "instance"
+                ]
+              ]
+            },
+            {
+              "num": 73,
+              "prompt": "I sing for ___ – I don't want to do it as a job.",
+              "answers": [
+                [
+                  "fun"
+                ]
+              ]
+            },
+            {
+              "num": 74,
+              "prompt": "I hadn't planned to meet Wendy in London. It happened completely by ___.",
+              "answers": [
+                [
+                  "chance"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "I",
+          "instruction": "Write one word in each gap. (1 mark per answer)",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 75,
+              "prompt": "Why won't this dog just go ___ and leave me alone?",
+              "answers": [
+                [
+                  "away"
+                ]
+              ]
+            },
+            {
+              "num": 76,
+              "prompt": "When does the new Movie Magazine come ___?",
+              "answers": [
+                [
+                  "out"
+                ]
+              ]
+            },
+            {
+              "num": 77,
+              "prompt": "If you're not sure how to spell a word, look it ___ in a dictionary.",
+              "answers": [
+                [
+                  "up"
+                ]
+              ]
+            },
+            {
+              "num": 78,
+              "prompt": "I was trying to open the door when I pulled the handle ___. Oops!",
+              "answers": [
+                [
+                  "off"
+                ]
+              ]
+            },
+            {
+              "num": 79,
+              "prompt": "Could you please read ___ what you've written so that everyone can hear?",
+              "answers": [
+                [
+                  "out"
+                ]
+              ]
+            },
+            {
+              "num": 80,
+              "prompt": "I was looking for something when I came ___ a very old picture of my dad.",
+              "answers": [
+                [
+                  "across"
+                ]
+              ]
+            },
+            {
+              "num": 81,
+              "prompt": "What do you want to be when you grow ___?",
+              "answers": [
+                [
+                  "up"
+                ]
+              ]
+            },
+            {
+              "num": 82,
+              "prompt": "Did you really see an alien, or are you making it ___?",
+              "answers": [
+                [
+                  "up"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "J",
+          "instruction": "Choose the correct answer. (1 mark per answer)",
+          "type": "choice",
+          "items": [
+            {
+              "num": 83,
+              "prompt": "'What ___ when you saw the man?' the police officer asked.",
+              "options": [
+                "have you done",
+                "were you doing",
+                "are you doing",
+                "do you do"
+              ],
+              "answer": "were you doing"
+            },
+            {
+              "num": 84,
+              "prompt": "Thomas Edison, ___ was American, invented many things, including the light bulb.",
+              "options": [
+                "which",
+                "who",
+                "that",
+                "what"
+              ],
+              "answer": "who"
+            },
+            {
+              "num": 85,
+              "prompt": "I hope we're staying ___ a good hotel this time!",
+              "options": [
+                "at",
+                "to",
+                "with",
+                "on"
+              ],
+              "answer": "at"
+            },
+            {
+              "num": 86,
+              "prompt": "I know London quite well because I ___ there.",
+              "options": [
+                "used live",
+                "used to living",
+                "was used to live",
+                "used to live"
+              ],
+              "answer": "used to live"
+            },
+            {
+              "num": 87,
+              "prompt": "My bike ___! Call the police!",
+              "options": [
+                "was being stolen",
+                "has been stolen",
+                "stole",
+                "was stealing"
+              ],
+              "answer": "has been stolen"
+            },
+            {
+              "num": 88,
+              "prompt": "I'm tired because I ___ since eight this morning.",
+              "options": [
+                "have been working",
+                "work",
+                "am working",
+                "had worked"
+              ],
+              "answer": "have been working"
+            },
+            {
+              "num": 89,
+              "prompt": "Do you think I could have ___ water, please?",
+              "options": [
+                "a few",
+                "much",
+                "few",
+                "a little"
+              ],
+              "answer": "a little"
+            },
+            {
+              "num": 90,
+              "prompt": "Is that Paul? He must ___ from Australia.",
+              "options": [
+                "return",
+                "had returned",
+                "have returned",
+                "returning"
+              ],
+              "answer": "have returned"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "unit-22",
       "number": 22,
       "type": "grammar",
@@ -37232,6 +38168,941 @@
               "answers": [
                 "solution"
               ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "progress-test-2",
+      "number": 2,
+      "type": "review",
+      "isProgressTest": true,
+      "title": "Progress Test 2",
+      "subtitle": "Units 22–42",
+      "unitsCovered": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "bookPages": "178-181",
+      "pdfPages": [
+        177,
+        178,
+        179,
+        180
+      ],
+      "totalMarks": 100,
+      "exercises": [
+        {
+          "letter": "A",
+          "instruction": "Choose the correct answer.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 1,
+              "prompt": "I'm not old enough to ___ in this election.",
+              "options": [
+                "commit",
+                "protest",
+                "vote",
+                "admit"
+              ],
+              "answer": "vote"
+            },
+            {
+              "num": 2,
+              "prompt": "Is it really your ___ to be a professional footballer?",
+              "options": [
+                "application",
+                "profession",
+                "ambition",
+                "contract"
+              ],
+              "answer": "ambition"
+            },
+            {
+              "num": 3,
+              "prompt": "What we eat ___ how much energy we have during the day.",
+              "options": [
+                "balances",
+                "contains",
+                "benefits",
+                "affects"
+              ],
+              "answer": "affects"
+            },
+            {
+              "num": 4,
+              "prompt": "These jeans are too ___. I think I need a bigger pair.",
+              "options": [
+                "tight",
+                "loose",
+                "rough",
+                "smooth"
+              ],
+              "answer": "tight"
+            },
+            {
+              "num": 5,
+              "prompt": "Britain's ___ is fairly mild – it's never very hot or very cold.",
+              "options": [
+                "forecast",
+                "climate",
+                "environment",
+                "heatwave"
+              ],
+              "answer": "climate"
+            },
+            {
+              "num": 6,
+              "prompt": "I fell over in front of everyone at lunch. It was so ___!",
+              "options": [
+                "embarrassing",
+                "naughty",
+                "romantic",
+                "depressed"
+              ],
+              "answer": "embarrassing"
+            },
+            {
+              "num": 7,
+              "prompt": "I asked Jim to help me with the project, but he ___.",
+              "options": [
+                "doubted",
+                "denied",
+                "refused",
+                "warned"
+              ],
+              "answer": "refused"
+            },
+            {
+              "num": 8,
+              "prompt": "Jeanne, ___ us that joke about the guy who knocks on the door.",
+              "options": [
+                "say",
+                "speak",
+                "make",
+                "tell"
+              ],
+              "answer": "tell"
+            }
+          ]
+        },
+        {
+          "letter": "B",
+          "instruction": "Write one word in each gap.",
+          "type": "passage-fill",
+          "title": "A prisoner's view",
+          "passage": "Although I hate (9) ___ in prison, I know it's my own fault. If I hadn't committed several burglaries, I wouldn't (10) ___ been sent here to prison. I really (11) ___ I hadn't done the things I did. But you can't change the past, (12) ___ you? So I'm here.\nMy cell is tiny – it's not much bigger (13) ___ a cupboard! It's (14) ___ small that I can touch the door and the window at the same time! I share it with one other prisoner, called Dave. Both (15) ___ us get on well, which is good.\nMy family live a long way from here, so none of them can visit me very often, but they write (16) ___ me every week. I always look forward to their letters.\nThere's a chance I'll be allowed out later this year. If I get out, I (17) ___ never commit another crime. That's for sure! It'll be (18) ___ a great feeling to be free again!",
+          "blanks": [
+            {
+              "num": 9,
+              "answers": [
+                "being"
+              ]
+            },
+            {
+              "num": 10,
+              "answers": [
+                "have"
+              ]
+            },
+            {
+              "num": 11,
+              "answers": [
+                "wish"
+              ]
+            },
+            {
+              "num": 12,
+              "answers": [
+                "can"
+              ]
+            },
+            {
+              "num": 13,
+              "answers": [
+                "than"
+              ]
+            },
+            {
+              "num": 14,
+              "answers": [
+                "so"
+              ]
+            },
+            {
+              "num": 15,
+              "answers": [
+                "of"
+              ]
+            },
+            {
+              "num": 16,
+              "answers": [
+                "to"
+              ]
+            },
+            {
+              "num": 17,
+              "answers": [
+                "will"
+              ]
+            },
+            {
+              "num": 18,
+              "answers": [
+                "such"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "C",
+          "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+          "type": "rewrite",
+          "items": [
+            {
+              "num": 19,
+              "prompt": "Henry was three when he first performed in public.",
+              "keyword": "age",
+              "prefix": "Henry first performed in public",
+              "suffix": "three.",
+              "answers": [
+                "at the age of"
+              ]
+            },
+            {
+              "num": 20,
+              "prompt": "Why don't you start a youth club?",
+              "keyword": "set",
+              "prefix": "You should",
+              "suffix": "a youth club.",
+              "answers": [
+                "set up"
+              ]
+            },
+            {
+              "num": 21,
+              "prompt": "How long did it take you to recover from your illness?",
+              "keyword": "over",
+              "prefix": "How long did it take you to",
+              "suffix": "your illness?",
+              "answers": [
+                "get over"
+              ]
+            },
+            {
+              "num": 22,
+              "prompt": "Are you helping to organise the celebrations?",
+              "keyword": "involved",
+              "prefix": "Are you",
+              "suffix": "the celebrations?",
+              "answers": [
+                "involved in organising",
+                "involved in organizing"
+              ]
+            },
+            {
+              "num": 23,
+              "prompt": "We don't have enough time.",
+              "keyword": "short",
+              "prefix": "We",
+              "suffix": "time.",
+              "answers": [
+                "are short of",
+                "'re short of"
+              ]
+            },
+            {
+              "num": 24,
+              "prompt": "She carried on playing despite her injury.",
+              "keyword": "spite",
+              "prefix": "She carried on playing",
+              "suffix": "her injury.",
+              "answers": [
+                "in spite of"
+              ]
+            },
+            {
+              "num": 25,
+              "prompt": "They haven't got any bread at the supermarket.",
+              "keyword": "run",
+              "prefix": "They",
+              "suffix": "bread at the supermarket.",
+              "answers": [
+                "have run out of",
+                "'ve run out of"
+              ]
+            },
+            {
+              "num": 26,
+              "prompt": "It's illegal to take a gun onto a plane in most countries.",
+              "keyword": "against",
+              "prefix": "Taking a gun onto a plane",
+              "suffix": "in most countries.",
+              "answers": [
+                "is against the law"
+              ]
+            },
+            {
+              "num": 27,
+              "prompt": "We had to cancel the meeting because Paul was ill.",
+              "keyword": "called",
+              "prefix": "The meeting had to",
+              "suffix": "because Paul was ill.",
+              "answers": [
+                "be called off"
+              ]
+            },
+            {
+              "num": 28,
+              "prompt": "Spiders don't frighten me!",
+              "keyword": "afraid",
+              "prefix": "I",
+              "suffix": "spiders!",
+              "answers": [
+                "am not afraid of",
+                "'m not afraid of"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "D",
+          "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+          "type": "passage-fill",
+          "title": "A new painter",
+          "passage": "Were you (29) ___ enough to be invited to the opening of the Winchester Art Gallery last Thursday evening? I was, and therefore had the pleasure of seeing the new (30) ___ of Daniella Warner's paintings. Daniella Warner is not (31) ___ – yet – but she's clearly an (32) ___ who has a very bright future.\nAll Daniella Warner's paintings – without (33) ___ – are (34) ___. She very often paints areas of outstanding (35) ___ beauty, such as lakes and forests, but she makes them (36) ___, lively places. Her paintings often focus on the subjects of (37) ___ and peace. It's certainly not easy to be a (38) ___ artist these days, but if anyone deserves it, Daniella Warner does. Daniella Warner's paintings will be on show at the Winchester Art Gallery until Saturday 25th March.",
+          "blanks": [
+            {
+              "num": 29,
+              "hint": "LUCK",
+              "answers": [
+                "lucky"
+              ]
+            },
+            {
+              "num": 30,
+              "hint": "EXHIBIT",
+              "answers": [
+                "exhibition"
+              ]
+            },
+            {
+              "num": 31,
+              "hint": "FAME",
+              "answers": [
+                "famous"
+              ]
+            },
+            {
+              "num": 32,
+              "hint": "ART",
+              "answers": [
+                "artist"
+              ]
+            },
+            {
+              "num": 33,
+              "hint": "EXCEPT",
+              "answers": [
+                "exception"
+              ]
+            },
+            {
+              "num": 34,
+              "hint": "IMAGINE",
+              "answers": [
+                "imaginative"
+              ]
+            },
+            {
+              "num": 35,
+              "hint": "NATURE",
+              "answers": [
+                "natural"
+              ]
+            },
+            {
+              "num": 36,
+              "hint": "EXCITE",
+              "answers": [
+                "exciting"
+              ]
+            },
+            {
+              "num": 37,
+              "hint": "FREE",
+              "answers": [
+                "freedom"
+              ]
+            },
+            {
+              "num": 38,
+              "hint": "SUCCESS",
+              "answers": [
+                "successful"
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "E",
+          "instruction": "Write one word in each gap.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 39,
+              "prompt": "You shouldn't criticise people ___ the way they look.",
+              "answers": [
+                [
+                  "for"
+                ]
+              ]
+            },
+            {
+              "num": 40,
+              "prompt": "I'm really fed up ___ studying all the time!",
+              "answers": [
+                [
+                  "with"
+                ]
+              ]
+            },
+            {
+              "num": 41,
+              "prompt": "My brother is allergic ___ milk.",
+              "answers": [
+                [
+                  "to"
+                ]
+              ]
+            },
+            {
+              "num": 42,
+              "prompt": "Would you describe her ___ a shy person?",
+              "answers": [
+                [
+                  "as"
+                ]
+              ]
+            },
+            {
+              "num": 43,
+              "prompt": "Nothing is going to prevent me ___ coming to the concert!",
+              "answers": [
+                [
+                  "from"
+                ]
+              ]
+            },
+            {
+              "num": 44,
+              "prompt": "Congratulations ___ passing your driving test!",
+              "answers": [
+                [
+                  "on"
+                ]
+              ]
+            },
+            {
+              "num": 45,
+              "prompt": "I don't approve ___ young children wearing earrings.",
+              "answers": [
+                [
+                  "of"
+                ]
+              ]
+            },
+            {
+              "num": 46,
+              "prompt": "Have you ever been accused ___ doing something you didn't do?",
+              "answers": [
+                [
+                  "of"
+                ]
+              ]
+            },
+            {
+              "num": 47,
+              "prompt": "I think I might apply ___ that job at the local shop.",
+              "answers": [
+                [
+                  "for"
+                ]
+              ]
+            },
+            {
+              "num": 48,
+              "prompt": "This song reminds me ___ our holiday last summer.",
+              "answers": [
+                [
+                  "of"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "F",
+          "instruction": "Match to make sentences.",
+          "type": "match",
+          "left": [
+            {
+              "num": 49,
+              "text": "What's going"
+            },
+            {
+              "num": 50,
+              "text": "What time did you get"
+            },
+            {
+              "num": 51,
+              "text": "When are you going to give me"
+            },
+            {
+              "num": 52,
+              "text": "Has this milk gone"
+            },
+            {
+              "num": 53,
+              "text": "Why don't you take"
+            },
+            {
+              "num": 54,
+              "text": "Has the fire gone"
+            },
+            {
+              "num": 55,
+              "text": "How did the burglars break"
+            },
+            {
+              "num": 56,
+              "text": "Mum, can I stay"
+            }
+          ],
+          "right": [
+            {
+              "key": "A",
+              "text": "up this morning?"
+            },
+            {
+              "key": "B",
+              "text": "off your jacket?"
+            },
+            {
+              "key": "C",
+              "text": "out or is it still burning?"
+            },
+            {
+              "key": "D",
+              "text": "on here?"
+            },
+            {
+              "key": "E",
+              "text": "into the building?"
+            },
+            {
+              "key": "F",
+              "text": "back my book?"
+            },
+            {
+              "key": "G",
+              "text": "up until the film finishes?"
+            },
+            {
+              "key": "H",
+              "text": "off or is it okay?"
+            }
+          ],
+          "answers": {
+            "49": "D",
+            "50": "A",
+            "51": "F",
+            "52": "H",
+            "53": "B",
+            "54": "C",
+            "55": "E",
+            "56": "G"
+          }
+        },
+        {
+          "letter": "G",
+          "instruction": "One word in each sentence is in the wrong form. Write the correct form.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 57,
+              "prompt": "I think we're all in agree about this. ___",
+              "answers": [
+                [
+                  "agreement"
+                ]
+              ]
+            },
+            {
+              "num": 58,
+              "prompt": "Carl is so boss – he's always telling us what to do. ___",
+              "answers": [
+                [
+                  "bossy"
+                ]
+              ]
+            },
+            {
+              "num": 59,
+              "prompt": "My dad is a very good cooker. ___",
+              "answers": [
+                [
+                  "cook"
+                ]
+              ]
+            },
+            {
+              "num": 60,
+              "prompt": "Mozart is my favourite compose. ___",
+              "answers": [
+                [
+                  "composer"
+                ]
+              ]
+            },
+            {
+              "num": 61,
+              "prompt": "Motorbikes cause a lot of noise pollute. ___",
+              "answers": [
+                [
+                  "pollution"
+                ]
+              ]
+            },
+            {
+              "num": 62,
+              "prompt": "Thank you for being so sympathy. ___",
+              "answers": [
+                [
+                  "sympathetic"
+                ]
+              ]
+            },
+            {
+              "num": 63,
+              "prompt": "He's one of the funniest comedies I've ever seen. ___",
+              "answers": [
+                [
+                  "comedians"
+                ]
+              ]
+            },
+            {
+              "num": 64,
+              "prompt": "Could I make a suggest? ___",
+              "answers": [
+                [
+                  "suggestion"
+                ]
+              ]
+            },
+            {
+              "num": 65,
+              "prompt": "That shop assist wasn't very helpful, was he? ___",
+              "answers": [
+                [
+                  "assistant"
+                ]
+              ]
+            },
+            {
+              "num": 66,
+              "prompt": "That's a very sense idea. ___",
+              "answers": [
+                [
+                  "sensible"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "H",
+          "instruction": "Complete using the words in the box.",
+          "type": "fill-blank",
+          "wordBank": [
+            "diet",
+            "distance",
+            "fashion",
+            "least",
+            "mistake",
+            "strike",
+            "tears",
+            "touch"
+          ],
+          "items": [
+            {
+              "num": 67,
+              "prompt": "Do you think I need to go on a ___?",
+              "answers": [
+                [
+                  "diet"
+                ]
+              ]
+            },
+            {
+              "num": 68,
+              "prompt": "John was in ___ earlier. Do you know why he was crying?",
+              "answers": [
+                [
+                  "tears"
+                ]
+              ]
+            },
+            {
+              "num": 69,
+              "prompt": "Wearing clothes that are in ___ isn't very important to me.",
+              "answers": [
+                [
+                  "fashion"
+                ]
+              ]
+            },
+            {
+              "num": 70,
+              "prompt": "We could just see Doug a long way ahead in the ___.",
+              "answers": [
+                [
+                  "distance"
+                ]
+              ]
+            },
+            {
+              "num": 71,
+              "prompt": "I failed the history test, but at ___ I passed the geography test.",
+              "answers": [
+                [
+                  "least"
+                ]
+              ]
+            },
+            {
+              "num": 72,
+              "prompt": "I did the wrong exercise by ___.",
+              "answers": [
+                [
+                  "mistake"
+                ]
+              ]
+            },
+            {
+              "num": 73,
+              "prompt": "Are you still in ___ with your friends from your old school?",
+              "answers": [
+                [
+                  "touch"
+                ]
+              ]
+            },
+            {
+              "num": 74,
+              "prompt": "The bus drivers are on ___ today, so there are no buses.",
+              "answers": [
+                [
+                  "strike"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "I",
+          "instruction": "Write one word in each gap.",
+          "type": "fill-blank",
+          "items": [
+            {
+              "num": 75,
+              "prompt": "I wonder who's going to move ___ next door.",
+              "answers": [
+                [
+                  "in"
+                ]
+              ]
+            },
+            {
+              "num": 76,
+              "prompt": "We'll have to put the match ___ until next Saturday.",
+              "answers": [
+                [
+                  "off"
+                ]
+              ]
+            },
+            {
+              "num": 77,
+              "prompt": "I'm going to cut ___ on the amount of coffee I drink.",
+              "answers": [
+                [
+                  "down"
+                ]
+              ]
+            },
+            {
+              "num": 78,
+              "prompt": "We filled the car ___ with petrol before leaving.",
+              "answers": [
+                [
+                  "up"
+                ]
+              ]
+            },
+            {
+              "num": 79,
+              "prompt": "Excuse me, can I try these shoes ___, please?",
+              "answers": [
+                [
+                  "on"
+                ]
+              ]
+            },
+            {
+              "num": 80,
+              "prompt": "I'm going to put that poster ___ on my bedroom wall.",
+              "answers": [
+                [
+                  "up"
+                ]
+              ]
+            },
+            {
+              "num": 81,
+              "prompt": "Hang ___! I'm not quite ready yet.",
+              "answers": [
+                [
+                  "on"
+                ]
+              ]
+            },
+            {
+              "num": 82,
+              "prompt": "Watch ___! There's a car coming!",
+              "answers": [
+                [
+                  "out"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "letter": "J",
+          "instruction": "Choose the correct answer.",
+          "type": "choice",
+          "items": [
+            {
+              "num": 83,
+              "prompt": "I'm going to have a part in the play, ___ I?",
+              "options": [
+                "am not",
+                "don't",
+                "haven't",
+                "aren't"
+              ],
+              "answer": "aren't"
+            },
+            {
+              "num": 84,
+              "prompt": "Sophie ___ have been ill today because she didn't come to school.",
+              "options": [
+                "can't",
+                "should",
+                "must",
+                "would"
+              ],
+              "answer": "must"
+            },
+            {
+              "num": 85,
+              "prompt": "I'm ___ to go on holiday on my own! I'm nineteen!",
+              "options": [
+                "so old",
+                "such an old",
+                "too old",
+                "old enough"
+              ],
+              "answer": "old enough"
+            },
+            {
+              "num": 86,
+              "prompt": "My MP3 player is better ___ yours!",
+              "options": [
+                "from",
+                "to",
+                "than",
+                "that"
+              ],
+              "answer": "than"
+            },
+            {
+              "num": 87,
+              "prompt": "If you ___ helped me, I would never have finished on time.",
+              "options": [
+                "hadn't",
+                "haven't",
+                "don't",
+                "wouldn't"
+              ],
+              "answer": "hadn't"
+            },
+            {
+              "num": 88,
+              "prompt": "Carol asked me if you ___ the film.",
+              "options": [
+                "already see",
+                "had already seen",
+                "already saw",
+                "has already seen"
+              ],
+              "answer": "had already seen"
+            },
+            {
+              "num": 89,
+              "prompt": "I wish you ___ be quiet for five minutes!",
+              "options": [
+                "must",
+                "would",
+                "can",
+                "should"
+              ],
+              "answer": "would"
+            },
+            {
+              "num": 90,
+              "prompt": "We were made ___ up all the mess we'd made.",
+              "options": [
+                "clear",
+                "to clear",
+                "clearing",
+                "cleared"
+              ],
+              "answer": "to clear"
             }
           ]
         }

@@ -113,11 +113,15 @@ def main():
             if isinstance(u, dict) and u.get("id") and u.get("exercises"):
                 by_id[u["id"]] = u
 
-    # Canonical book order (Modules 1-14)
+    # Canonical book order (Modules 1-14 + Progress Tests 1 & 2)
     canonical_order = []
     for m in range(1, 15):
         start_u = (m - 1) * 3 + 1
         canonical_order.extend([f"unit-{start_u}", f"unit-{start_u+1}", f"unit-{start_u+2}", f"review-{m}"])
+        if m == 7:
+            canonical_order.append("progress-test-1")
+        elif m == 14:
+            canonical_order.append("progress-test-2")
 
     all_units = []
     missing = []
