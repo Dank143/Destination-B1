@@ -1462,14 +1462,17 @@
         </div>`;
     } else if (card && fc.mode === "type") {
       const fb = fc.typeFeedback;
+      const isSolved = fb && fb.kind === "ok";
+      const inputVal = isSolved ? card.front : (fb && fb.typed) || "";
+      const inputCls = isSolved ? "rewrite-input correct" : fb && fb.kind === "err" ? "rewrite-input wrong" : "rewrite-input";
       cardStageHtml = `
         <div class="fc-type-box">
           <span class="flashcard-cat">${escapeHtml(card.category)} · ${escapeHtml(card.unitTitle)}</span>
           <div class="flashcard-meaning" style="text-align:center;">${escapeHtml(card.back)}</div>
           ${card.sub ? `<div class="vocab-pos">Hint: ${escapeHtml(card.sub)} · ${escapeHtml(makeHintPattern(card.front.replace(/\([^)]*\)/g, "").trim()))}</div>` : ""}
           <div style="display:flex; gap:8px; width:100%; max-width:420px;">
-            <input type="text" id="fcTypeInput" class="rewrite-input" style="margin-top:0;" placeholder="Type the English word or phrase..." autocomplete="off" />
-            <button type="button" class="btn btn-primary btn-sm" style="height:38px;" id="fcTypeCheck">Check</button>
+            <input type="text" id="fcTypeInput" class="${inputCls}" style="margin-top:0;" value="${escapeHtml(inputVal)}" ${isSolved ? "readonly" : ""} placeholder="Type the English word or phrase..." autocomplete="off" />
+            <button type="button" class="btn ${isSolved ? "btn-accent" : "btn-primary"} btn-sm" style="height:38px; white-space:nowrap;" id="fcTypeCheck">${isSolved ? "Next &rarr;" : "Check"}</button>
           </div>
           <div class="fc-type-feedback ${fb ? fb.kind : ""}" id="fcTypeFeedback">${fb ? escapeHtml(fb.text) : ""}</div>
         </div>`;
@@ -1568,23 +1571,38 @@
 
       const typeInput = document.getElementById("fcTypeInput");
       if (typeInput) {
+        const isSolved = fc.typeFeedback && fc.typeFeedback.kind === "ok";
         typeInput.focus();
+        if (!isSolved && typeInput.value) typeInput.select();
+        const goNextCard = () => {
+          fc.index = (fc.index + 1) % fc.cards.length;
+          fc.flipped = false;
+          fc.typeFeedback = null;
+          renderFlashcardWidget(container, sourceUnits);
+        };
         const checkTyped = () => {
+          if (isSolved) {
+            goNextCard();
+            return;
+          }
           const expectedClean = card.front.replace(/\([^)]*\)/g, "").trim();
           const ok = checkMatches(typeInput.value, [card.front, expectedClean]);
           if (ok) {
-            fc.typeFeedback = { kind: "ok", text: `Correct! "${card.front}" ✓` };
+            fc.typeFeedback = { kind: "ok", text: `Correct! "${card.front}" ✓ · Press Enter for next card` };
             speakText(card.front);
             appState.progress.masteredCards[card.id] = true;
             saveProgress();
           } else {
-            fc.typeFeedback = { kind: "err", text: `Not quite — Answer: "${card.front}"` };
+            fc.typeFeedback = { kind: "err", typed: typeInput.value, text: `Not quite — Answer: "${card.front}"` };
           }
           renderFlashcardWidget(container, sourceUnits);
         };
         document.getElementById("fcTypeCheck").addEventListener("click", checkTyped);
         typeInput.addEventListener("keydown", (e) => {
-          if (e.key === "Enter") checkTyped();
+          if (e.key === "Enter") {
+            e.preventDefault();
+            checkTyped();
+          }
         });
       }
 
