@@ -1,7 +1,8 @@
 /* ==========================================================================
-   Destination B1 — Firebase Auth (Google) + Cloud Firestore Progress Sync
+   Destination B1 — Firebase Auth (Google) + Real-Time Firestore Sync
    Offline-first: localStorage remains the primary fast store; signing in
-   merges local + cloud progress and auto-syncs changes to /users/{uid}.
+   merges local + cloud progress and subscribes via onSnapshot for live
+   concurrent sync across phone, tablet, and desktop.
    ========================================================================== */
 import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
 import {
@@ -17,6 +18,7 @@ import {
   doc,
   getDoc,
   setDoc,
+  onSnapshot,
   serverTimestamp,
 } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
 
@@ -37,7 +39,10 @@ const provider = new GoogleAuthProvider();
 provider.setCustomParameters({ prompt: "select_account" });
 
 let currentUser = null;
+let unsubSnap = null;
 let pushTimer = null;
+let isApplyingRemote = false;
+let clientId = Math.random().toString(36).slice(2, 10);
 let onStatus = () => {};
 let onPull = () => {};
 let getLocal = () => ({ exercises: {}, masteredCards: {}, mistakes: {} });
@@ -76,31 +81,66 @@ function mergeProgress(local, remote) {
   return { exercises, masteredCards, mistakes };
 }
 
-async function syncOnSignIn(user) {
+function stopListener() {
+  if (unsubSnap) {
+    unsubSnap();
+    unsubSnap = null;
+  }
+}
+
+async function startSyncForUser(user) {
+  stopListener();
   onStatus("syncing", user, "Syncing…");
+  const ref = doc(db, "users", user.uid);
+
+  // 1. Initial pull + smart merge so local progress is never lost
   try {
-    const ref = doc(db, "users", user.uid);
     const snap = await getDoc(ref);
     const local = getLocal();
     const remote = snap.exists() ? snap.data().progress : null;
     const merged = remote ? mergeProgress(local, remote) : local;
 
-    onPull(merged);
-    await setDoc(ref, { progress: merged, updatedAt: serverTimestamp() }, { merge: true });
-    onStatus("synced", user, "Synced to cloud");
+    isApplyingRemote = true;
+    try { onPull(merged); } finally { isApplyingRemote = false; }
+
+    await setDoc(ref, { progress: merged, updatedAt: serverTimestamp(), lastClient: clientId }, { merge: true });
+    onStatus("synced", user, "Synced live");
   } catch (err) {
-    console.warn("[DB1 Cloud] Sync error:", err);
+    console.warn("[DB1 Cloud] Initial sync error:", err);
     onStatus("error", user, err && err.code === "permission-denied" ? "Firestore rules blocked access" : "Sync failed — saved locally");
+    return;
   }
+
+  // 2. Real-time listener for live concurrent updates from other devices/tabs
+  unsubSnap = onSnapshot(
+    ref,
+    (snap) => {
+      if (!snap.exists() || snap.metadata.hasPendingWrites) return;
+      const data = snap.data();
+      if (!data || !data.progress || data.lastClient === clientId) return;
+
+      isApplyingRemote = true;
+      try {
+        onPull(data.progress);
+      } finally {
+        isApplyingRemote = false;
+      }
+      onStatus("synced", user, "Synced live");
+    },
+    (err) => {
+      console.warn("[DB1 Cloud] Live listener error:", err);
+      onStatus("error", user, "Live sync paused");
+    }
+  );
 }
 
 async function doPush(progress) {
-  if (!currentUser) return;
+  if (!currentUser || isApplyingRemote) return;
   onStatus("syncing", currentUser, "Saving…");
   try {
     const ref = doc(db, "users", currentUser.uid);
-    await setDoc(ref, { progress, updatedAt: serverTimestamp() }, { merge: true });
-    onStatus("synced", currentUser, "Synced to cloud");
+    await setDoc(ref, { progress, updatedAt: serverTimestamp(), lastClient: clientId }, { merge: true });
+    onStatus("synced", currentUser, "Synced live");
   } catch (err) {
     console.warn("[DB1 Cloud] Push error:", err);
     onStatus("error", currentUser, "Sync failed — saved locally");
@@ -109,8 +149,11 @@ async function doPush(progress) {
 
 onAuthStateChanged(auth, (user) => {
   currentUser = user || null;
-  if (currentUser) syncOnSignIn(currentUser);
-  else onStatus("signed-out", null, "");
+  if (currentUser) startSyncForUser(currentUser);
+  else {
+    stopListener();
+    onStatus("signed-out", null, "");
+  }
 });
 
 window.DB1_CLOUD = {
@@ -119,7 +162,7 @@ window.DB1_CLOUD = {
     if (opts.onStatus) onStatus = opts.onStatus;
     if (opts.onPull) onPull = opts.onPull;
     if (opts.getLocal) getLocal = opts.getLocal;
-    if (currentUser) onStatus("synced", currentUser, "Synced to cloud");
+    if (currentUser) onStatus("synced", currentUser, "Synced live");
     else onStatus("signed-out", null, "");
   },
   getUser: () => currentUser,
@@ -140,13 +183,13 @@ window.DB1_CLOUD = {
   },
   async signOut() {
     clearTimeout(pushTimer);
+    stopListener();
     await fbSignOut(auth);
   },
   pushProgress(progress) {
-    if (!currentUser) return;
+    if (!currentUser || isApplyingRemote) return;
     clearTimeout(pushTimer);
-    pushTimer = setTimeout(() => doPush(progress), 900);
+    pushTimer = setTimeout(() => doPush(progress), 700);
   },
 };
 window.dispatchEvent(new CustomEvent("db1-cloud-ready"));
-

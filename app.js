@@ -2346,6 +2346,7 @@
         onPull: (merged) => {
           state.progress = normProgress(merged);
           try { localStorage.setItem(KEYS.progress, JSON.stringify(state.progress)); } catch (_) {}
+          renderSidebar();
           updateGlobalProgress();
           render();
         },
