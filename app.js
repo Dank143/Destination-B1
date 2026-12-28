@@ -228,6 +228,8 @@
     const legacyTouch = localStorage.getItem("destination_b1_touch_mode");
     const d = {
       theme: legacyTheme || "system",
+      lightScheme: "L4",
+      darkScheme: "D7",
       font: legacyFont && FONT_STACKS[legacyFont] ? legacyFont : "source-serif",
       size: "md",
       touch: legacyTouch === "1",
@@ -419,27 +421,85 @@
     speechSynthesis.speak(u);
   }
 
+  const COLOR_SCHEMES = {
+    L1: { bg: "#f6f7fb", surface: "#ffffff", surface2: "#eef0f7", surface3: "#e4e8f3", border: "#dde1ee", borderStrong: "#c5cce0", text: "#141824", text2: "#4b556b", text3: "#7c879f", accent: "#3b4cca", accentHover: "#2a38a3", accentInk: "#ffffff", accentSoft: "#e9ecfb", accentLine: "rgba(59,76,202,.28)", grammar: "#3b4cca", vocab: "#0d9488", review: "#7c3aed", ok: "#15803d", bad: "#dc2626", sbTrack: "#eef1f7", sbThumb: "#c5cde0" },
+    L2: { bg: "#f7f3eb", surface: "#fffdf8", surface2: "#efe8da", surface3: "#e5dccb", border: "#e2d8c5", borderStrong: "#ccbfa8", text: "#26211c", text2: "#5c5349", text3: "#82776b", accent: "#9a4a2e", accentHover: "#7d3a22", accentInk: "#ffffff", accentSoft: "#f6e5de", accentLine: "rgba(154,74,46,.28)", grammar: "#9a4a2e", vocab: "#2f6f5e", review: "#6b4f8c", ok: "#2a7b4c", bad: "#b83227", sbTrack: "#f0eadd", sbThumb: "#cdc0aa" },
+    L3: { bg: "#f4f7f5", surface: "#ffffff", surface2: "#e7efea", surface3: "#dbe6df", border: "#d4dfd8", borderStrong: "#b9cabf", text: "#16211b", text2: "#475a50", text3: "#6e8277", accent: "#1f6f5b", accentHover: "#175747", accentInk: "#ffffff", accentSoft: "#e0f1ec", accentLine: "rgba(31,111,91,.28)", grammar: "#1f6f5b", vocab: "#2563eb", review: "#7c3aed", ok: "#15803d", bad: "#c2410c", sbTrack: "#e8efe9", sbThumb: "#b8cbbd" },
+    L4: { bg: "#f3f5f8", surface: "#ffffff", surface2: "#e6ebf1", surface3: "#dbe2eb", border: "#d5dde7", borderStrong: "#bcc7d6", text: "#1b2430", text2: "#4c5b6e", text3: "#708094", accent: "#2c5f8a", accentHover: "#214a6d", accentInk: "#ffffff", accentSoft: "#e2edf6", accentLine: "rgba(44,95,138,.28)", grammar: "#2c5f8a", vocab: "#0e7490", review: "#5b5ea6", ok: "#1e7a52", bad: "#c0392b", sbTrack: "#ebf0f5", sbThumb: "#bcc6d4" },
+    L5: { bg: "#f5f6f9", surface: "#fefefe", surface2: "#e9ecf2", surface3: "#dee3ec", border: "#d7dce6", borderStrong: "#bfc7d6", text: "#121b2e", text2: "#45526c", text3: "#6e7b94", accent: "#1e3a8a", accentHover: "#172e6e", accentInk: "#ffffff", accentSoft: "#e4e9f7", accentLine: "rgba(30,58,138,.28)", grammar: "#1e3a8a", vocab: "#0f766e", review: "#9f1239", ok: "#166534", bad: "#b91c1c", sbTrack: "#edf0f5", sbThumb: "#bcc4d4" },
+    L6: { bg: "#f7f5fb", surface: "#ffffff", surface2: "#eee9f6", surface3: "#e4dcf1", border: "#ded6ec", borderStrong: "#c7bcde", text: "#1d1829", text2: "#554c68", text3: "#7d7392", accent: "#6d28d9", accentHover: "#561fb0", accentInk: "#ffffff", accentSoft: "#efe7fd", accentLine: "rgba(109,40,217,.28)", grammar: "#6d28d9", vocab: "#0d9488", review: "#c026d3", ok: "#15803d", bad: "#dc2626", sbTrack: "#efeaf7", sbThumb: "#c7bce0" },
+    L7: { bg: "#f5f6ee", surface: "#fcfdf9", surface2: "#e9ecdd", surface3: "#dfe3d0", border: "#d7dcc7", borderStrong: "#bfc6aa", text: "#202418", text2: "#515945", text3: "#757e68", accent: "#4d7c0f", accentHover: "#3b610b", accentInk: "#ffffff", accentSoft: "#e8f0d8", accentLine: "rgba(77,124,15,.28)", grammar: "#4d7c0f", vocab: "#0f766e", review: "#a16207", ok: "#15803d", bad: "#b91c1c", sbTrack: "#ebeee0", sbThumb: "#c0c8ab" },
+    L8: { bg: "#f8f4f0", surface: "#ffffff", surface2: "#efe7df", surface3: "#e6dbd0", border: "#e3d6ca", borderStrong: "#cebcac", text: "#241d19", text2: "#61534a", text3: "#88796f", accent: "#c2410c", accentHover: "#9a3409", accentInk: "#ffffff", accentSoft: "#fce8de", accentLine: "rgba(194,65,12,.28)", grammar: "#c2410c", vocab: "#0f766e", review: "#7e22ce", ok: "#15803d", bad: "#be123c", sbTrack: "#f1e9e1", sbThumb: "#d0bfae" },
+    L9: { bg: "#f2f8fa", surface: "#ffffff", surface2: "#e2eff4", surface3: "#d5e7ee", border: "#cde2ea", borderStrong: "#b0ced9", text: "#10232b", text2: "#3f5f6c", text3: "#688591", accent: "#0369a1", accentHover: "#02527e", accentInk: "#ffffff", accentSoft: "#ddf0f9", accentLine: "rgba(3,105,161,.28)", grammar: "#0369a1", vocab: "#0d9488", review: "#4f46e5", ok: "#047857", bad: "#dc2626", sbTrack: "#e5f0f5", sbThumb: "#b3ceda" },
+    L10: { bg: "#faf5f6", surface: "#ffffff", surface2: "#f3e8eb", surface3: "#ebdce0", border: "#e6d4d9", borderStrong: "#d2b8c0", text: "#26181c", text2: "#614950", text3: "#8b7279", accent: "#be123c", accentHover: "#970e30", accentInk: "#ffffff", accentSoft: "#fde4ea", accentLine: "rgba(190,18,60,.28)", grammar: "#be123c", vocab: "#0f766e", review: "#7c3aed", ok: "#15803d", bad: "#dc2626", sbTrack: "#f4eaed", sbThumb: "#d4bac2" },
+    D1: { bg: "#0f131f", surface: "#161b2a", surface2: "#1e2538", surface3: "#262f46", border: "#283149", borderStrong: "#384463", text: "#e8ecf6", text2: "#9aa6c2", text3: "#6e7a99", accent: "#7485ff", accentHover: "#8c9bff", accentInk: "#0f131f", accentSoft: "rgba(116,133,255,.16)", accentLine: "rgba(116,133,255,.36)", grammar: "#7485ff", vocab: "#2dd4bf", review: "#a78bfa", ok: "#4ade80", bad: "#f87171", sbTrack: "#121726", sbThumb: "#2b3552" },
+    D2: { bg: "#171412", surface: "#211d1a", surface2: "#2c2622", surface3: "#362f2a", border: "#3c342e", borderStrong: "#50453d", text: "#f2ebe3", text2: "#b5a698", text3: "#85776a", accent: "#e09f67", accentHover: "#e9b383", accentInk: "#171412", accentSoft: "rgba(224,159,103,.16)", accentLine: "rgba(224,159,103,.36)", grammar: "#e09f67", vocab: "#6fc2a5", review: "#c09ce8", ok: "#6ee7a0", bad: "#f27a72", sbTrack: "#1b1714", sbThumb: "#423932" },
+    D3: { bg: "#1a1b26", surface: "#24283b", surface2: "#2f354d", surface3: "#39405c", border: "#3b4261", borderStrong: "#4e577e", text: "#d5dcf5", text2: "#8f9bbf", text3: "#697395", accent: "#7aa2f7", accentHover: "#95b5f9", accentInk: "#1a1b26", accentSoft: "rgba(122,162,247,.16)", accentLine: "rgba(122,162,247,.36)", grammar: "#7aa2f7", vocab: "#73daca", review: "#bb9af7", ok: "#9ece6a", bad: "#f7768e", sbTrack: "#1e202e", sbThumb: "#3c4363" },
+    D4: { bg: "#20252e", surface: "#29303c", surface2: "#333c4b", surface3: "#3d4859", border: "#3f4a5c", borderStrong: "#526075", text: "#e5e9f0", text2: "#a0aec0", text3: "#768499", accent: "#88c0d0", accentHover: "#9fcdd9", accentInk: "#1d222a", accentSoft: "rgba(136,192,208,.16)", accentLine: "rgba(136,192,208,.36)", grammar: "#88c0d0", vocab: "#8fbcbb", review: "#b48ead", ok: "#a3be8c", bad: "#bf616a", sbTrack: "#232933", sbThumb: "#445063" },
+    D5: { bg: "#0f1714", surface: "#16221d", surface2: "#1f3029", surface3: "#273c33", border: "#2c4239", borderStrong: "#3b584c", text: "#e3efe9", text2: "#92aea2", text3: "#668276", accent: "#34d399", accentHover: "#56dda9", accentInk: "#0f1714", accentSoft: "rgba(52,211,153,.15)", accentLine: "rgba(52,211,153,.35)", grammar: "#34d399", vocab: "#38bdf8", review: "#c084fc", ok: "#4ade80", bad: "#fb7185", sbTrack: "#121c18", sbThumb: "#2d453b" },
+    D6: { bg: "#1e1e2e", surface: "#252538", surface2: "#313244", surface3: "#3b3c52", border: "#45475a", borderStrong: "#585b70", text: "#cdd6f4", text2: "#9da5c4", text3: "#757c9c", accent: "#cba6f7", accentHover: "#d8bbf9", accentInk: "#1e1e2e", accentSoft: "rgba(203,166,247,.16)", accentLine: "rgba(203,166,247,.36)", grammar: "#cba6f7", vocab: "#94e2d5", review: "#f5c2e7", ok: "#a6e3a1", bad: "#f38ba8", sbTrack: "#212132", sbThumb: "#484a5e" },
+    D7: { bg: "#0a0a0c", surface: "#141418", surface2: "#1f1f26", surface3: "#282832", border: "#2d2d37", borderStrong: "#3d3d4a", text: "#f1f1f5", text2: "#9898a8", text3: "#6c6c7c", accent: "#60a5fa", accentHover: "#82b9fc", accentInk: "#0a0a0c", accentSoft: "rgba(96,165,250,.16)", accentLine: "rgba(96,165,250,.36)", grammar: "#60a5fa", vocab: "#2dd4bf", review: "#a78bfa", ok: "#4ade80", bad: "#f87171", sbTrack: "#0e0e12", sbThumb: "#2b2b36" },
+    D8: { bg: "#0d171d", surface: "#13222b", surface2: "#1b303c", surface3: "#233d4b", border: "#274150", borderStrong: "#36586b", text: "#e2f0f5", text2: "#8baab7", text3: "#607d89", accent: "#22d3ee", accentHover: "#4cddf2", accentInk: "#0d171d", accentSoft: "rgba(34,211,238,.15)", accentLine: "rgba(34,211,238,.35)", grammar: "#22d3ee", vocab: "#4ade80", review: "#a78bfa", ok: "#34d399", bad: "#fb7185", sbTrack: "#101c23", sbThumb: "#284454" },
+    D9: { bg: "#1c1814", surface: "#26201a", surface2: "#322a22", surface3: "#3e342a", border: "#443a2f", borderStrong: "#5a4d3f", text: "#efe6d8", text2: "#b2a28c", text3: "#857662", accent: "#eab308", accentHover: "#f2c433", accentInk: "#1c1814", accentSoft: "rgba(234,179,8,.16)", accentLine: "rgba(234,179,8,.36)", grammar: "#eab308", vocab: "#5eead4", review: "#d8b4fe", ok: "#86efac", bad: "#fca5a5", sbTrack: "#201b16", sbThumb: "#483d31" },
+    D10: { bg: "#18121b", surface: "#221a27", surface2: "#2e2335", surface3: "#392c42", border: "#41324a", borderStrong: "#564362", text: "#f2e9f6", text2: "#af9cb8", text3: "#826f8b", accent: "#f472b6", accentHover: "#f78fc5", accentInk: "#18121b", accentSoft: "rgba(244,114,182,.16)", accentLine: "rgba(244,114,182,.36)", grammar: "#f472b6", vocab: "#2dd4bf", review: "#c084fc", ok: "#4ade80", bad: "#fb7185", sbTrack: "#1c1520", sbThumb: "#463650" },
+  };
+
+  function applyColorScheme(theme) {
+    const p = state.prefs;
+    const id = theme === "dark" ? (p.darkScheme || "D7") : (p.lightScheme || "L4");
+    const s = COLOR_SCHEMES[id] || COLOR_SCHEMES[theme === "dark" ? "D7" : "L4"];
+    const root = document.documentElement.style;
+    root.setProperty("--bg", s.bg);
+    root.setProperty("--surface", s.surface);
+    root.setProperty("--surface-2", s.surface2);
+    root.setProperty("--surface-3", s.surface3);
+    root.setProperty("--border", s.border);
+    root.setProperty("--border-strong", s.borderStrong);
+    root.setProperty("--text", s.text);
+    root.setProperty("--text-2", s.text2);
+    root.setProperty("--text-3", s.text3);
+    root.setProperty("--accent", s.accent);
+    root.setProperty("--accent-hover", s.accentHover);
+    root.setProperty("--accent-ink", s.accentInk);
+    root.setProperty("--accent-soft", s.accentSoft);
+    root.setProperty("--accent-line", s.accentLine);
+    root.setProperty("--grammar", s.grammar);
+    root.setProperty("--vocab", s.vocab);
+    root.setProperty("--review", s.review);
+    root.setProperty("--ok", s.ok);
+    root.setProperty("--bad", s.bad);
+    root.setProperty("--scrollbar-track", s.sbTrack);
+    root.setProperty("--scrollbar-thumb", s.sbThumb);
+    root.setProperty("--scrollbar-thumb-hover", s.borderStrong);
+    $('meta[name="theme-color"]').setAttribute("content", theme === "dark" ? s.bg : s.accent);
+  }
+
   const darkMQ = window.matchMedia("(prefers-color-scheme: dark)");
   function applyAppearance() {
     const p = state.prefs;
     const theme = p.theme === "system" ? (darkMQ.matches ? "dark" : "light") : p.theme;
     document.documentElement.dataset.theme = theme;
     document.documentElement.dataset.size = p.size;
+    applyColorScheme(theme);
     const fontStack = FONT_STACKS[p.font] || FONT_STACKS.inter;
     document.documentElement.style.setProperty("--font-ui", fontStack);
     document.documentElement.style.setProperty("--font-read", fontStack);
-    $('meta[name="theme-color"]').setAttribute("content", theme === "dark" ? "#0f131f" : "#3b4cca");
     document.body.classList.toggle("touch", !!p.touch);
     document.body.classList.toggle("show-shortcuts", !!p.shortcuts);
     document.body.classList.toggle("sb-collapsed", !!p.collapsed);
     $$("#themeSeg [data-theme-opt]").forEach((b) => b.classList.toggle("active", b.dataset.themeOpt === p.theme));
     $$("#sizeSeg [data-size-opt]").forEach((b) => b.classList.toggle("active", b.dataset.sizeOpt === p.size));
     $("#fontSel").value = p.font;
+    const ls = $("#lightSchemeSel");
+    if (ls) ls.value = p.lightScheme || "L4";
+    const ds = $("#darkSchemeSel");
+    if (ds) ds.value = p.darkScheme || "D7";
     $("#touchSwitch").checked = !!p.touch;
     const sc = $("#shortcutsSwitch");
     if (sc) sc.checked = !!p.shortcuts;
     const scanSw = $("#scanSwitch");
     if (scanSw) scanSw.checked = !!p.showScan;
+    syncSegThumbs($("#settings"));
   }
 
   /* ---------------------------------------------------------------------- */
@@ -1278,7 +1338,7 @@
           out += `<input type="text" class="blank ${inCls(saved, matches(v, ans[i - 1] || []))}" data-field="${f}" value="${esc(v)}" placeholder="…" autocomplete="off" spellcheck="false" />${showTick && parts.length === 2 ? tickBtn(f, v) : ""}${parts[i]}`;
         }
         const ok = ans.length > 0 && ans.every((b, i) => matches((saved.values || {})[`${item.num}_${i}`] || "", b));
-        return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body">${out}${hint}${!saved.checked && clues.length ? `<span class="clue">${esc(clues.join(" / "))}</span>` : ""}${saved.checked && !ok ? `<span class="reveal">→ ${esc(ans.map((b) => b[0]).join(" / "))}</span>` : ""}</div></div>`;
+        return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body">${out}${hint}${!saved.revealed && clues.length ? `<span class="clue">${esc(clues.join(" / "))}</span>` : ""}${saved.revealed && !ok ? `<span class="reveal">→ ${esc(ans.map((b) => b[0]).join(" / "))}</span>` : ""}</div></div>`;
       }).join("")}</div>`;
     },
     choice(ex, saved) {
@@ -1295,8 +1355,8 @@
           let c = "opt";
           if (chosen === o) c += " selected";
           if (saved.checked) {
-            if (normalize(o) === normalize(item.answer)) c += " ok";
-            else if (chosen === o) c += " bad";
+            if (chosen === o) c += normalize(o) === normalize(item.answer) ? " ok" : " bad";
+            else if (saved.revealed && normalize(o) === normalize(item.answer)) c += " ok";
           }
           return `<button type="button" class="${c}" data-choice="${f}" data-val="${esc(o)}">${esc(o)}</button>`;
         }).join("");
@@ -1315,13 +1375,13 @@
         const f = `${item.num}`;
         const v = (saved.values && saved.values[f]) || "";
         const ok = ex.openEnded ? v.trim().length > 0 : matches(v, item.answers || [], item);
-        const clue = !saved.checked && state.hints[`${key}::${f}`] && item.answers && item.answers[0]
+        const clue = !saved.revealed && state.hints[`${key}::${f}`] && item.answers && item.answers[0]
           ? `<span class="clue" style="display:block;margin:4px 0 0">Hint: ${esc(hintPattern(item.answers[0]))}</span>` : "";
         const tBtn = showTick ? tickBtn(f, v) : "";
         const input = item.prefix || item.suffix
           ? `<div>${esc(item.prefix || "")}<input type="text" class="blank ${inCls(saved, ok)}" style="min-width:200px" data-field="${f}" value="${esc(v)}" placeholder="your answer" autocomplete="off" />${tBtn}${esc(item.suffix || "")}</div>`
           : `<div class="field-row"><input type="text" class="field ${inCls(saved, ok)}" data-field="${f}" value="${esc(v)}" placeholder="Write your answer…" autocomplete="off" />${tBtn}</div>`;
-        const rev = saved.checked && (!ok || ex.openEnded) ? `<span class="reveal block">${ex.openEnded ? "Sample answer: " : "Answer: "}${esc((item.answers || [])[0] || "")}</span>` : "";
+        const rev = saved.revealed && (!ok || ex.openEnded) ? `<span class="reveal block">${ex.openEnded ? "Sample answer: " : "Answer: "}${esc((item.answers || [])[0] || "")}</span>` : "";
         return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body"><div>${md(item.prompt)}${kw}</div>${input}${clue}${rev}</div></div>`;
       }).join("")}</div>`;
     },
@@ -1332,8 +1392,8 @@
         const v = (saved.values && saved.values[n]) || "";
         const ok = b && matches(v, b.answers || []);
         const hint = b && b.hint ? `<span class="tag-hint">${esc(b.hint)}</span>` : "";
-        const clue = !saved.checked && state.hints[`${key}::${n}`] && b && b.answers && b.answers[0] ? `<span class="clue">${esc(hintPattern(b.answers[0]))}</span>` : "";
-        const rev = saved.checked && !ok && b ? `<span class="reveal">(${esc((b.answers || [])[0] || "")})</span>` : "";
+        const clue = !saved.revealed && state.hints[`${key}::${n}`] && b && b.answers && b.answers[0] ? `<span class="clue">${esc(hintPattern(b.answers[0]))}</span>` : "";
+        const rev = saved.revealed && !ok && b ? `<span class="reveal">(${esc((b.answers || [])[0] || "")})</span>` : "";
         return `<strong>(${n})</strong><input type="text" class="blank ${inCls(saved, ok)}" data-field="${n}" value="${esc(v)}" autocomplete="off" />${hint}${clue}${rev}`;
       });
       return `<div class="passage">${ex.title ? `<h4>${esc(ex.title)}</h4>` : ""}<div>${html}</div></div>`;
@@ -1347,7 +1407,7 @@
         const ok = v === exp;
         return `<div class="match-row ${rowCls(saved, ok)}"><span><strong>${item.num}.</strong> ${esc(item.text)}</span><span style="display:flex;align-items:center;gap:6px">
           <select class="select" data-match="${f}"><option value="">—</option>${right.map((r) => `<option value="${esc(r.key)}" ${v === r.key ? "selected" : ""}>${esc(r.key)}</option>`).join("")}</select>
-          ${saved.checked && !ok ? `<span class="reveal">${esc(exp)}</span>` : ""}</span></div>`;
+          ${saved.revealed && !ok ? `<span class="reveal">${esc(exp)}</span>` : ""}</span></div>`;
       }).join("");
       return `<div class="match"><div>${left}</div><div class="match-right">${right.map((r) => `<div><span class="match-key">${esc(r.key)}</span>${esc(r.text)}</div>`).join("")}</div></div>`;
     },
@@ -1359,8 +1419,8 @@
         const f = `${item.num}`;
         const v = (saved.values && saved.values[f]) || "";
         const ok = matches(v, item.answers || []);
-        const clue = !saved.checked && state.hints[`${key}::${f}`] && item.answers && item.answers[0] ? `<span class="clue">${esc(hintPattern(item.answers[0]))}</span>` : "";
-        const rev = saved.checked && !ok ? `<span class="reveal">→ ${esc((item.answers || [])[0] || "")}</span>` : "";
+        const clue = !saved.revealed && state.hints[`${key}::${f}`] && item.answers && item.answers[0] ? `<span class="clue">${esc(hintPattern(item.answers[0]))}</span>` : "";
+        const rev = saved.revealed && !ok ? `<span class="reveal">→ ${esc((item.answers || [])[0] || "")}</span>` : "";
         return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body"><span class="wrong-word">${esc(item.wrong)}</span>→<input type="text" class="blank ${inCls(saved, ok)}" data-field="${f}" value="${esc(v)}" placeholder="correct form" autocomplete="off" />${showTick ? tickBtn(f, v) : ""}${clue}${rev}</div></div>`;
       }).join("")}</div>`;
     },
@@ -1420,6 +1480,7 @@
       const s = ensure(card.dataset.key);
       s.values[inp.dataset.field] = inp.value;
       s.checked = false;
+      s.revealed = false;
       inp.classList.remove("ok", "bad");
       save();
       updateBank(card);
@@ -1476,6 +1537,7 @@
         const s = ensure(key);
         s.values[opt.dataset.choice] = opt.dataset.val;
         s.checked = false;
+        s.revealed = false;
         save();
         $$(`[data-choice="${opt.dataset.choice}"]`, card).forEach((b) => {
           b.classList.remove("selected", "ok", "bad");
@@ -1493,6 +1555,9 @@
       if (a === "reset") {
         delete state.progress.exercises[key];
         Object.keys(state.hints).forEach((h) => h.startsWith(`${key}::`) && delete state.hints[h]);
+        Object.keys(state.progress.mistakes || {}).forEach((mk) => {
+          if (mk.startsWith(`${key}::`)) delete state.progress.mistakes[mk];
+        });
         save();
         rerenderCard(card);
         afterProgress();
@@ -1502,7 +1567,7 @@
         const target = inputs.find((i) => !i.value.trim() && !state.hints[`${key}::${i.dataset.field}`]) || inputs.find((i) => !state.hints[`${key}::${i.dataset.field}`]);
         if (target) {
           state.hints[`${key}::${target.dataset.field}`] = true;
-          s.checked = false;
+          s.revealed = false;
           const fresh = rerenderCard(card);
           const f = fresh.querySelector(`input[data-field="${CSS.escape(target.dataset.field)}"]`);
           if (f) f.focus();
@@ -1511,6 +1576,7 @@
       } else if (a === "reveal") {
         fillAnswers(ex, s);
         s.checked = true;
+        s.revealed = true;
         s.score = exItemCount(ex);
         save();
         rerenderCard(card);
@@ -1520,6 +1586,7 @@
         const score = grade(ex, s.values || {}, u);
         const total = exItemCount(ex);
         s.checked = true;
+        s.revealed = false;
         s.score = score;
         save();
         rerenderCard(card);
@@ -2267,6 +2334,7 @@
     applyAppearance();
     updateLinkButton();
     $("#settings").hidden = false;
+    syncSegThumbs($("#settings"));
   }
   function toggleTheme() {
     const cur = document.documentElement.dataset.theme;
@@ -2433,6 +2501,10 @@
     $$("[data-theme-opt]").forEach((b) => b.addEventListener("click", () => ((state.prefs.theme = b.dataset.themeOpt), savePrefs(), applyAppearance())));
     $$("[data-size-opt]").forEach((b) => b.addEventListener("click", () => ((state.prefs.size = b.dataset.sizeOpt), savePrefs(), applyAppearance())));
     $("#fontSel").addEventListener("change", (e) => ((state.prefs.font = e.target.value), savePrefs(), applyAppearance()));
+    const lsEl = $("#lightSchemeSel");
+    if (lsEl) lsEl.addEventListener("change", (e) => ((state.prefs.lightScheme = e.target.value), savePrefs(), applyAppearance()));
+    const dsEl = $("#darkSchemeSel");
+    if (dsEl) dsEl.addEventListener("change", (e) => ((state.prefs.darkScheme = e.target.value), savePrefs(), applyAppearance()));
     $("#touchSwitch").addEventListener("change", (e) => {
       state.prefs.touch = e.target.checked;
       if (state.prefs.touch) state.split = "none";

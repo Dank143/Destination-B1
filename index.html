@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#3b4cca" />
+  <meta name="theme-color" content="#2c5f8a" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="Destination B1" />
   <link rel="manifest" href="manifest.webmanifest" />
@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400..700&family=DM+Sans:wght@400..700&family=EB+Garamond:wght@400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Literata:opsz,wght@7..72,400..700&family=Lora:wght@400..700&family=Merriweather:wght@300;400;700&family=Nunito:wght@400..700&family=Plus+Jakarta+Sans:wght@400..700&family=Roboto+Slab:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=7" />
 </head>
 <body>
   <div class="app">
@@ -103,6 +103,36 @@
             </div>
           </div>
           <div class="set-row">
+            <label for="lightSchemeSel">Light palette</label>
+            <select id="lightSchemeSel" class="select">
+              <option value="L1">L1 · Current Indigo</option>
+              <option value="L2">L2 · Warm Paper</option>
+              <option value="L3">L3 · Sage Studio</option>
+              <option value="L4" selected>L4 · Nordic Slate</option>
+              <option value="L5">L5 · Oxford Navy</option>
+              <option value="L6">L6 · Soft Lavender</option>
+              <option value="L7">L7 · Matcha Cream</option>
+              <option value="L8">L8 · Terracotta Sand</option>
+              <option value="L9">L9 · Ocean Breeze</option>
+              <option value="L10">L10 · Rose Quartz</option>
+            </select>
+          </div>
+          <div class="set-row">
+            <label for="darkSchemeSel">Dark palette</label>
+            <select id="darkSchemeSel" class="select">
+              <option value="D1">D1 · Slate Navy</option>
+              <option value="D2">D2 · Warm Charcoal</option>
+              <option value="D3">D3 · Tokyo Night</option>
+              <option value="D4">D4 · Nord Frost</option>
+              <option value="D5">D5 · Forest Night</option>
+              <option value="D6">D6 · Catppuccin Mocha</option>
+              <option value="D7" selected>D7 · True OLED Graphite</option>
+              <option value="D8">D8 · Abyss Teal</option>
+              <option value="D9">D9 · Sepia Dusk</option>
+              <option value="D10">D10 · Velvet Plum</option>
+            </select>
+          </div>
+          <div class="set-row">
             <label for="fontSel">Reading font</label>
             <select id="fontSel" class="select">
               <option value="crimson-pro">Crimson Pro</option>
@@ -142,7 +172,7 @@
         </section>
         <section class="set-group">
           <h3>Account &amp; Sync</h3>
-          <p class="set-note">Sign in with Google to sync your progress across phone, tablet, and desktop.</p>
+          <p class="set-note">Your progress is saved automatically in this browser. For future use, sign in with Google to sync your progress across phone, tablet, and desktop.</p>
           <div id="cloudOut">
             <button class="btn btn-secondary btn-google" id="btnGoogleSignIn" type="button">
               <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
@@ -160,7 +190,7 @@
             <button class="btn btn-ghost btn-sm" id="btnGoogleSignOut" type="button">Sign out</button>
           </div>
         </section>
-        <section class="set-group">
+        <section class="set-group" id="progressSettingsGroup" hidden>
           <h3>Progress</h3>
           <p class="set-note">Saved automatically in this browser. Link a <code>progress.json</code> file to auto-save to disk.</p>
           <div class="set-actions">
@@ -219,7 +249,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="data/units-data.js?v=4"></script>
-  <script src="app.js?v=5"></script>
+  <script src="app.js?v=8"></script>
   <script type="module" src="firebase-sync.js?v=2"></script>
 </body>
 </html>
