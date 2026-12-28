@@ -274,6 +274,7 @@
       clearTimeout(fileTimer);
       fileTimer = setTimeout(writeLinkedFile, 250);
     }
+    if (window.DB1_CLOUD) window.DB1_CLOUD.pushProgress(state.progress);
     updateGlobalProgress();
   }
   async function writeLinkedFile() {
@@ -2307,6 +2308,58 @@
   function init() {
     // Static icons in markup
     $$("[data-icon]").forEach((el) => (el.outerHTML = ic(el.dataset.icon)));
+
+    // Wire Firebase Google Sign-In & Cloud Sync (graceful no-op if offline)
+    const updateCloudUI = (status, user, msg) => {
+      const out = $("#cloudOut");
+      const inn = $("#cloudIn");
+      const outSt = $("#cloudOutStatus");
+      const st = $("#cloudStatus");
+      if (!out || !inn) return;
+      if (user) {
+        out.hidden = true;
+        inn.hidden = false;
+        const av = $("#cloudAvatar");
+        if (av) av.src = user.photoURL || "";
+        const nm = $("#cloudName");
+        if (nm) nm.textContent = user.displayName || "Google account";
+        const em = $("#cloudEmail");
+        if (em) em.textContent = user.email || "";
+        if (st) {
+          st.className = `cloud-status ${status === "syncing" ? "syncing" : status === "error" ? "error" : ""}`;
+          st.textContent = msg || "Synced to cloud";
+        }
+      } else {
+        out.hidden = false;
+        inn.hidden = true;
+        if (outSt) {
+          outSt.className = `cloud-status ${status === "signing-in" ? "syncing" : status === "error" ? "error" : ""}`;
+          outSt.textContent = msg || "";
+        }
+      }
+    };
+    const bindCloud = () => {
+      if (!window.DB1_CLOUD) return;
+      window.DB1_CLOUD.configure({
+        onStatus: updateCloudUI,
+        getLocal: () => state.progress,
+        onPull: (merged) => {
+          state.progress = normProgress(merged);
+          try { localStorage.setItem(KEYS.progress, JSON.stringify(state.progress)); } catch (_) {}
+          updateGlobalProgress();
+          render();
+        },
+      });
+    };
+    const gIn = $("#btnGoogleSignIn");
+    if (gIn) gIn.addEventListener("click", () => {
+      if (window.DB1_CLOUD) window.DB1_CLOUD.signIn();
+      else toast("Cloud sync is unavailable offline.");
+    });
+    const gOut = $("#btnGoogleSignOut");
+    if (gOut) gOut.addEventListener("click", () => window.DB1_CLOUD && window.DB1_CLOUD.signOut());
+    if (window.DB1_CLOUD) bindCloud();
+    else window.addEventListener("db1-cloud-ready", bindCloud, { once: true });
 
     applyAppearance();
     darkMQ.addEventListener && darkMQ.addEventListener("change", () => state.prefs.theme === "system" && applyAppearance());
