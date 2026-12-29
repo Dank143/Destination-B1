@@ -1,0 +1,453 @@
+{
+  "id": "review-5",
+  "number": 5,
+  "type": "review",
+  "title": "Review 5",
+  "subtitle": "Units 13, 14 and 15",
+  "unitsCovered": [
+    13,
+    14,
+    15
+  ],
+  "bookPages": "64-65",
+  "pdfPages": [
+    63,
+    64
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "eBay",
+      "passage": "One of (1) ___ websites that has been very successful in recent years is eBay. On eBay, people take things that belong (2) ___ them and offer them for sale. Other people offer (3) ___ amount of money, and (4) ___ person who offers the most money wins the item. They then pay (5) ___ the item (6) ___ cheque or credit card. It's (7) ___ simple idea, but it's become a very popular way of buying and selling. Even if you only have a (8) ___ of money, you can often find something you want on eBay. Most of the items are (9) ___ good condition, and eBay has a (10) ___ of happy users.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "an"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "bit"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "lot"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "I've made my ___. I'm going to buy the blue one.",
+          "hint": "DECIDE",
+          "answers": [
+            [
+              "decision"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "This dress is wonderful – but it's a little too ___ for me.",
+          "hint": "EXPENSE",
+          "answers": [
+            [
+              "expensive"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I've broken my new CD player and now it's ___!",
+          "hint": "USE",
+          "answers": [
+            [
+              "useless"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "In the past, rich people often had ___ to do everything for them.",
+          "hint": "SERVE",
+          "answers": [
+            [
+              "servants"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "We offer top quality products at ___ prices!",
+          "hint": "AFFORD",
+          "answers": [
+            [
+              "affordable"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "The advert was ___, so I complained to the manager.",
+          "hint": "TRUE",
+          "answers": [
+            [
+              "untrue"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Please be careful with that painting – it's extremely ___.",
+          "hint": "VALUE",
+          "answers": [
+            [
+              "valuable"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "When you ___ our prices with other shops, we're the cheapest!",
+          "hint": "COMPARE",
+          "answers": [
+            [
+              "compare"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Could you lend some money to me until the weekend?",
+          "keyword": "from",
+          "prefix": "Could I",
+          "suffix": "you until the weekend?",
+          "answers": [
+            "borrow some money from"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I can't decide which shoes I like most, the blue ones or the green ones.",
+          "keyword": "choose",
+          "prefix": "I can't",
+          "suffix": "the blue shoes and the green shoes.",
+          "answers": [
+            "choose between"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Why don't you return the sweater to the shop you got it from?",
+          "keyword": "back",
+          "prefix": "Why don't you",
+          "suffix": "to the shop you got it from?",
+          "answers": [
+            "take the sweater back"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "It can be very worrying when you owe money to the bank.",
+          "keyword": "debt",
+          "prefix": "It can be very worrying when you",
+          "suffix": "to the bank.",
+          "answers": [
+            "are in debt"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "We need to go quickly or the shops will be closed.",
+          "keyword": "up",
+          "prefix": "We need to",
+          "suffix": "or the shops will be closed.",
+          "answers": [
+            "hurry up"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I paid for the CD using notes and coins and then left the shop.",
+          "keyword": "cash",
+          "prefix": "I paid for the CD",
+          "suffix": "and then left the shop.",
+          "answers": [
+            "in cash"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I don't agree with your opinion of the new shopping centre.",
+          "keyword": "wrong",
+          "prefix": "I think you",
+          "suffix": "the new shopping centre.",
+          "answers": [
+            "are wrong about"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Do they rent cars here?",
+          "keyword": "rent",
+          "prefix": "Do they have",
+          "suffix": "here?",
+          "answers": [
+            "cars for rent"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I heard there's ___ new sports shop in town. Let's see what they have.",
+          "options": [
+            "a",
+            "the",
+            "an",
+            "one"
+          ],
+          "answer": "a"
+        },
+        {
+          "num": 28,
+          "prompt": "I don't have ___ money, so I'll have to wait to get a new coat.",
+          "options": [
+            "a piece of",
+            "a few",
+            "much",
+            "many"
+          ],
+          "answer": "much"
+        },
+        {
+          "num": 29,
+          "prompt": "It's going to be very expensive to send a person to ___.",
+          "options": [
+            "a Mars",
+            "one Mars",
+            "the Mars",
+            "Mars"
+          ],
+          "answer": "Mars"
+        },
+        {
+          "num": 30,
+          "prompt": "I don't know much about computers, so I asked the assistant for ___ advice.",
+          "options": [
+            "a lot",
+            "many",
+            "a few",
+            "a little"
+          ],
+          "answer": "a little"
+        },
+        {
+          "num": 31,
+          "prompt": "In my experience, ___ are very friendly.",
+          "options": [
+            "Chinese",
+            "a Chinese",
+            "the Chinese",
+            "this Chinese"
+          ],
+          "answer": "the Chinese"
+        },
+        {
+          "num": 32,
+          "prompt": "Dad has to go to ___ early tomorrow to meet an important customer.",
+          "options": [
+            "work",
+            "the work",
+            "a work",
+            "that work"
+          ],
+          "answer": "work"
+        },
+        {
+          "num": 33,
+          "prompt": "Which is more important – money or ___?",
+          "options": [
+            "environment",
+            "the environment",
+            "an environment",
+            "one environment"
+          ],
+          "answer": "the environment"
+        },
+        {
+          "num": 34,
+          "prompt": "Apparently, it's the largest computer store in ___.",
+          "options": [
+            "an Europe",
+            "a Europe",
+            "the Europe",
+            "Europe"
+          ],
+          "answer": "Europe"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Let me just add ___ what I'm buying to see if I've got enough money.",
+          "options": [
+            "on",
+            "up",
+            "over",
+            "in"
+          ],
+          "answer": "up"
+        },
+        {
+          "num": 36,
+          "prompt": "Bob ___ a lot of money in his brother's business and made a profit.",
+          "options": [
+            "spent",
+            "invested",
+            "saved",
+            "owed"
+          ],
+          "answer": "invested"
+        },
+        {
+          "num": 37,
+          "prompt": "I'm saving all my pocket money ___ to buy a new PlayStation.",
+          "options": [
+            "out",
+            "down",
+            "up",
+            "away"
+          ],
+          "answer": "up"
+        },
+        {
+          "num": 38,
+          "prompt": "The old man took the book ___ from the shelf and looked at the price.",
+          "options": [
+            "up",
+            "down",
+            "out",
+            "back"
+          ],
+          "answer": "down"
+        },
+        {
+          "num": 39,
+          "prompt": "I couldn't sell my old magazines, so I gave them ___.",
+          "options": [
+            "over",
+            "off",
+            "up",
+            "away"
+          ],
+          "answer": "away"
+        },
+        {
+          "num": 40,
+          "prompt": "I gave the waiter a €50 note and waited for my ___.",
+          "options": [
+            "change",
+            "supply",
+            "cash",
+            "cost"
+          ],
+          "answer": "change"
+        },
+        {
+          "num": 41,
+          "prompt": "Home Lovers have got lots of ___ in their sale this year.",
+          "options": [
+            "debts",
+            "fortunes",
+            "bargains",
+            "fees"
+          ],
+          "answer": "bargains"
+        },
+        {
+          "num": 42,
+          "prompt": "I usually spend any money I have ___ sweets and video games.",
+          "options": [
+            "for",
+            "to",
+            "at",
+            "on"
+          ],
+          "answer": "on"
+        }
+      ]
+    }
+  ]
+}

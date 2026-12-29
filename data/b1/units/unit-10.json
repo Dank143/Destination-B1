@@ -1,0 +1,535 @@
+{
+  "id": "unit-10",
+  "number": 10,
+  "type": "grammar",
+  "title": "The passive 1",
+  "bookPages": "42-44",
+  "pdfPages": [
+    41,
+    42,
+    43
+  ],
+  "lessons": [
+    {
+      "heading": "The passive (present simple, past simple, will)",
+      "forms": [
+        {
+          "label": "form",
+          "text": "be in the right form + past participle"
+        },
+        {
+          "label": "statement",
+          "text": "Everyone is invited!"
+        },
+        {
+          "label": "negative",
+          "text": "Some people aren't (are not) invited."
+        },
+        {
+          "label": "question",
+          "text": "Is everyone invited?"
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Tense",
+          "Active",
+          "Passive"
+        ],
+        "rows": [
+          [
+            "present simple",
+            "They always invite Grandma.",
+            "Grandma is always invited."
+          ],
+          [
+            "past simple",
+            "They invited Uncle Adrian.",
+            "Uncle Adrian was invited."
+          ],
+          [
+            "will",
+            "They will / won't invite the neighbours.",
+            "The neighbours will / won't be invited."
+          ]
+        ]
+      },
+      "uses": [
+        {
+          "use": "When we don't know who does something",
+          "example": "My sister's bike was stolen yesterday."
+        },
+        {
+          "use": "When we don't want or need to say who does something",
+          "example": "Was Simon invited?"
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "steps",
+          "intro": "How to build a passive sentence (think of the active sentence first):",
+          "items": [
+            "Active: *Someone **stole** my sister's bike yesterday.*",
+            "Move the object to the front: **My sister's bike** ...",
+            "Add **be** in the same tense (*stole* = past simple → **was**): *My sister's bike **was** ...*",
+            "Add the past participle (*steal* → **stolen**): *My sister's bike was **stolen** ...*",
+            "Finish the sentence: **My sister's bike was stolen yesterday.**"
+          ]
+        }
+      ],
+      "watchOut": [
+        "When the verb in a passive sentence is a phrasal verb, don't forget to include the particle. They picked up the broken glass. → The broken glass was picked up.",
+        "Some verbs have irregular past participle forms. See page 182."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "The words and phrases in bold in each sentence are wrong. Write the correct word or phrase.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Every year, several prizes are **giving** to the best students.",
+          "answers": [
+            "given"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "When the pizza was **delivering**, it was cold.",
+          "answers": [
+            "delivered"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You will be **telling** when you can come in.",
+          "answers": [
+            "told"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "That song **doesn't** played on the radio very often, is it?",
+          "answers": [
+            "isn't",
+            "is not"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "**Your money was stealing** out of your bag?",
+          "answers": [
+            "Was your money stolen"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We **haven't** allowed to use a dictionary in the exam yesterday.",
+          "answers": [
+            "weren't",
+            "were not"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "That film won't **have** shown in our local cinema for a long time.",
+          "answers": [
+            "be"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "**I will be** picked up from the station on Saturday?",
+          "answers": [
+            "Will I be"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the correct passive form of the verbs in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When people ___ (arrest), they ___ (take) to the police station.",
+          "answers": [
+            [
+              "are arrested"
+            ],
+            [
+              "are taken"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Milk ___ (usually / keep) in the fridge.",
+          "answers": [
+            [
+              "is usually kept"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ (we / tell) what's in next week's test?",
+          "answers": [
+            [
+              "Will we be told"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "How did people communicate over long distances before the phone ___ (invent)?",
+          "answers": [
+            [
+              "was invented"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ (you / allow) to come to the party next Saturday?",
+          "answers": [
+            [
+              "Will you be allowed"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You ___ (give) your exam results next Monday.",
+          "answers": [
+            [
+              "will be given",
+              "'ll be given"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ (Aidan's bike / find) yesterday?",
+          "answers": [
+            [
+              "Was Aidan's bike found"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Look at the pictures and complete the sentences. Use the correct passive form of the verbs in the box. Add any other words you need.",
+      "type": "fill-blank",
+      "wordBank": [
+        "call",
+        "catch",
+        "find",
+        "investigate",
+        "rob",
+        "send"
+      ],
+      "imageRef": "page-042",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "At ten o'clock yesterday morning, the local bank in the high street ___ .",
+          "answers": [
+            [
+              "was robbed"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "At one minute past ten, the police ___ .",
+          "answers": [
+            [
+              "were called"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "A few minutes later, the police arrived at the bank. The crime scene ___ .",
+          "answers": [
+            [
+              "was investigated"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "At twenty past ten, the robbers' fingerprints ___ .",
+          "answers": [
+            [
+              "were found"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "At half past eleven, the robbers ___ .",
+          "answers": [
+            [
+              "were caught"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Next week, they ___ .",
+          "answers": [
+            [
+              "will be sent to prison",
+              "'ll be sent to prison"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Answer the questions using your own ideas.",
+      "type": "rewrite",
+      "openEnded": true,
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Where are cars usually fixed?",
+          "prefix": "They",
+          "suffix": ".",
+          "answers": [
+            "are usually fixed at a garage",
+            "are usually fixed in a garage"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Where will the next Olympic Games be held?",
+          "prefix": "They",
+          "suffix": ".",
+          "answers": [
+            "will be held in Los Angeles",
+            "will be held in Brisbane"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Who are Oscars usually awarded to?",
+          "prefix": "They",
+          "suffix": ".",
+          "answers": [
+            "are usually awarded to actors and film directors",
+            "are usually awarded to film stars"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "What are you not allowed to do at school?",
+          "prefix": "I",
+          "suffix": ".",
+          "answers": [
+            "am not allowed to use my phone in class",
+            "am not allowed to eat in class"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "What were you given for your birthday last year?",
+          "prefix": "I",
+          "suffix": ".",
+          "answers": [
+            "was given a new watch",
+            "was given some books and clothes"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "What will you be given for your next birthday?",
+          "prefix": "I'll probably",
+          "suffix": ".",
+          "answers": [
+            "be given some money",
+            "be given a new phone"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Will they send the letters first class?",
+          "keyword": "sent",
+          "prefix": "Will",
+          "suffix": "first class?",
+          "answers": [
+            "the letters be sent"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm not sure if they eat pizza in China.",
+          "keyword": "is",
+          "prefix": "I'm not sure if",
+          "suffix": "in China.",
+          "answers": [
+            "pizza is eaten"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Someone told me that they don't make cars in the UK anymore.",
+          "keyword": "made",
+          "prefix": "Someone told me that",
+          "suffix": "in the UK anymore.",
+          "answers": [
+            "cars aren't made",
+            "cars are not made"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Do they usually feed the animals three times a day?",
+          "keyword": "fed",
+          "prefix": "Are",
+          "suffix": "three times a day?",
+          "answers": [
+            "the animals usually fed"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Mr Jones is ill, so he won't give us a geography test today!",
+          "keyword": "be",
+          "prefix": "Mr Jones is ill, so",
+          "suffix": "a geography test today!",
+          "answers": [
+            "we won't be given",
+            "we will not be given"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Did they take her to hospital in an ambulance?",
+          "keyword": "she",
+          "prefix": "Was",
+          "suffix": "to hospital in an ambulance?",
+          "answers": [
+            "she taken"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "The National Trust",
+      "passage": "There are lots of beautiful, large houses in Britain. Many of them (1) ___ built hundreds of years ago. In the past, they (2) ___ owned by very rich families. Today, many of them (3) ___ owned by an organisation called The National Trust, which (4) ___ created to look after them. The houses (5) ___ kept in perfect condition, and visitors (6) ___ allowed to look round them. It's interesting to learn how different life was in an old house. Milk was (7) ___ kept in the fridge, because they didn't have fridges! Washing machines (8) ___ only invented very recently, so washing (9) ___ done by hand. In some cases, the house (10) ___ still lived in today. When this happens, visitors (11) ___ only shown part of the house. The private rooms (12) ___ kept closed to the public. These houses often have beautiful gardens, too. The gardens (13) ___ looked after by professional gardeners.\nYou usually have to pay to look round National Trust houses. Members of the National Trust (14) ___ given a discount. This year, millions of people (15) ___ be given the chance to see what life in an old country house was like.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "were"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "were"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "not",
+            "never"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "were"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "will"
+          ]
+        }
+      ]
+    }
+  ]
+}

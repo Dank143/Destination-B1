@@ -1,0 +1,457 @@
+{
+  "id": "revision-test-2",
+  "number": 2,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 2",
+  "subtitle": "Units 7–12",
+  "unitsCovered": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "bookPages": "219-220",
+  "pdfPages": [
+    218,
+    219
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "passage": "Hi Lindsay!\n\nHow are you? Thanks for your e-mail. I was sorry to hear that you've split (1) ___ with Derek. I hope he wasn't too upset!\nI know you're going to be jealous (2) ___ me, but I'm going (3) ___ holiday with a group of friends (4) ___ the summer! We're going (5) ___ go camping for two weeks. The summer holidays start (6) ___ 15th July and we'll arrive (7) ___ the camping site the next day. I can't wait! It's not too far (8) ___ my house – just a short train ride – but it's right by the sea, so we can go swimming every day. I'm really proud (9) ___ my parents for saying I'm old enough to go away without them!\nAnyway, I've got to go now. See you (10) ___ a couple of weeks!\n\nLove,\nCharlotte",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "in"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "How long is the ___ from Vilnius to Munich?",
+          "hint": "FLY",
+          "answers": [
+            [
+              "flight"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I have a very good ___ with both my parents.",
+          "hint": "RELATION",
+          "answers": [
+            [
+              "relationship"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Tommy! Don't walk ___ like that. You'll fall over!",
+          "hint": "BACK",
+          "answers": [
+            [
+              "backwards"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "There's a ___ – you can go by train or bus.",
+          "hint": "CHOOSE",
+          "answers": [
+            [
+              "choice"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Of course I've ___ you!",
+          "hint": "FORGIVE",
+          "answers": [
+            [
+              "forgiven"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Which ___ should we go in – left or right?",
+          "hint": "DIRECT",
+          "answers": [
+            [
+              "direction"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Be ___! Those boxes are full of glasses.",
+          "hint": "CARE",
+          "answers": [
+            [
+              "careful"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "My best friend has got a great ___.",
+          "hint": "PERSON",
+          "answers": [
+            [
+              "personality"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "'I'm sorry I broke your glasses, Paul,' said Stacy.",
+          "keyword": "apologised",
+          "prefix": "Stacy",
+          "suffix": "breaking his glasses.",
+          "answers": [
+            "apologised to Paul for",
+            "apologised for"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "When I'm an adult, I want to be a pop star!",
+          "keyword": "up",
+          "prefix": "When I",
+          "suffix": ", I want to be a pop star!",
+          "answers": [
+            "grow up"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Let's leave at seven o'clock tomorrow morning.",
+          "keyword": "set",
+          "prefix": "Let's",
+          "suffix": "at seven o'clock tomorrow morning.",
+          "answers": [
+            "set off"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "You've really disappointed me, Rachel.",
+          "keyword": "down",
+          "prefix": "You've really",
+          "suffix": ", Rachel.",
+          "answers": [
+            "let me down"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "They gave me a map of the town centre.",
+          "keyword": "provided",
+          "prefix": "They",
+          "suffix": "a map of the town centre.",
+          "answers": [
+            "provided me with"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Hurry up or we'll miss the plane!",
+          "keyword": "late",
+          "prefix": "Hurry up or we'll",
+          "suffix": "the plane!",
+          "answers": [
+            "be late for"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Did you really go into town by yourself, Sam?",
+          "keyword": "own",
+          "prefix": "Did you really go into town",
+          "suffix": ", Sam?",
+          "answers": [
+            "on your own"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I don't really like travelling.",
+          "keyword": "fond",
+          "prefix": "I'm not very",
+          "suffix": "travelling.",
+          "answers": [
+            "fond of"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Thankfully, the train arrived on ___.",
+          "options": [
+            "platform",
+            "board",
+            "coach",
+            "schedule"
+          ],
+          "answer": "schedule"
+        },
+        {
+          "num": 28,
+          "prompt": "Dogs are very ___ pets.",
+          "options": [
+            "loyal",
+            "single",
+            "foreign",
+            "generous"
+          ],
+          "answer": "loyal"
+        },
+        {
+          "num": 29,
+          "prompt": "Have you ___ the tickets yet?",
+          "options": [
+            "broken",
+            "booked",
+            "caught",
+            "rented"
+          ],
+          "answer": "booked"
+        },
+        {
+          "num": 30,
+          "prompt": "I must remember to ___ my suitcase tonight.",
+          "options": [
+            "pack",
+            "take off",
+            "cancel",
+            "crash"
+          ],
+          "answer": "pack"
+        },
+        {
+          "num": 31,
+          "prompt": "I'm really ___ for all your help.",
+          "options": [
+            "loving",
+            "confident",
+            "patient",
+            "grateful"
+          ],
+          "answer": "grateful"
+        },
+        {
+          "num": 32,
+          "prompt": "He'll carry our ___ up to the hotel room.",
+          "options": [
+            "passport",
+            "traffic",
+            "luggage",
+            "destination"
+          ],
+          "answer": "luggage"
+        },
+        {
+          "num": 33,
+          "prompt": "Andy and I have ___ out again, so we're not talking to each other.",
+          "options": [
+            "fallen",
+            "hit",
+            "dropped",
+            "picked"
+          ],
+          "answer": "fallen"
+        },
+        {
+          "num": 34,
+          "prompt": "Don't get ___ the car yet – I'm still parking.",
+          "options": [
+            "out",
+            "off",
+            "out of",
+            "out from"
+          ],
+          "answer": "out of"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Have you ever been stung ___ a bee?",
+          "options": [
+            "with",
+            "from",
+            "by",
+            "at"
+          ],
+          "answer": "by"
+        },
+        {
+          "num": 36,
+          "prompt": "When I'm older, ___ a famous writer!",
+          "options": [
+            "I'm being",
+            "I be",
+            "I'm going to be",
+            "I will to be"
+          ],
+          "answer": "I'm going to be"
+        },
+        {
+          "num": 37,
+          "prompt": "The passengers weren't ___ that the ferry was delayed.",
+          "options": [
+            "telling",
+            "to tell",
+            "told",
+            "tell"
+          ],
+          "answer": "told"
+        },
+        {
+          "num": 38,
+          "prompt": "Your passport ___ returned to you tomorrow morning.",
+          "options": [
+            "has been",
+            "will be",
+            "is",
+            "is being"
+          ],
+          "answer": "will be"
+        },
+        {
+          "num": 39,
+          "prompt": "Look at the photo ___ page 24!",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 40,
+          "prompt": "I'll see you ___ half past eight.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "to"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 41,
+          "prompt": "How ___ for?",
+          "options": [
+            "the room was paid",
+            "was paid the room",
+            "was the room paid",
+            "the room paid"
+          ],
+          "answer": "was the room paid"
+        },
+        {
+          "num": 42,
+          "prompt": "___ all those bags with you tomorrow?",
+          "options": [
+            "You take",
+            "Are you taking",
+            "Do you take",
+            "You are taking"
+          ],
+          "answer": "Are you taking"
+        }
+      ]
+    }
+  ]
+}

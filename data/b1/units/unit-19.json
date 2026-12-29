@@ -1,0 +1,555 @@
+{
+  "id": "unit-19",
+  "number": 19,
+  "type": "grammar",
+  "title": "Modals 1: ability, permission, advice",
+  "bookPages": "78-80",
+  "pdfPages": [
+    77,
+    78,
+    79
+  ],
+  "lessons": [
+    {
+      "heading": "Introduction to modals",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "can / may / will / shall / must / could / might / would / should"
+        },
+        {
+          "label": "negative",
+          "text": "can't / cannot; may not; won't / will not; shan't / shall not; mustn't / must not; couldn't / could not; mightn't / might not; wouldn't / would not; shouldn't / should not"
+        },
+        {
+          "label": "rule",
+          "text": "All modal verbs: have only one form (I/you/he/she/it/we/they may write an e-mail.); are followed by the bare infinitive (You should call Stella.); do not have an infinitive."
+        },
+        {
+          "label": "rule",
+          "text": "Semi-modals (phrases used like modals): ought to (ought not to), have to (don't have to), need to (don't need to / needn't). Like modals, ought to doesn't change. Have to and need to change for person and tense like normal verbs and have infinitives."
+        }
+      ],
+      "uses": [],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We form questions with modal verbs like this: ✓ Can you understand what he's saying?",
+        "We use modals with the passive voice like this: ✓ The address should be written clearly on the front of the envelope."
+      ]
+    },
+    {
+      "heading": "Ability",
+      "forms": [],
+      "uses": [
+        {
+          "use": "Ability now or generally (can)",
+          "example": "Can you use a fax machine?"
+        },
+        {
+          "use": "Ability in the past (could)",
+          "example": "Tom could read when he was two years old."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We use be able to to form other tenses. ✓ It's useful to be able to order things by e-mail. (infinitive) ✓ Soon, I'll be able to speak Italian quite well. (future) ✓ Have you been able to speak English for a long time? (present perfect)"
+      ]
+    },
+    {
+      "heading": "Permission",
+      "forms": [],
+      "uses": [
+        {
+          "use": "Asking for permission (can / could / may)",
+          "example": "Can / Could / May I use the phone?"
+        },
+        {
+          "use": "Giving permission (can / may)",
+          "example": "You can / may send the fax when you like."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "May is more polite than could and could is more polite than can."
+      ]
+    },
+    {
+      "heading": "Advice",
+      "forms": [],
+      "uses": [
+        {
+          "use": "Asking for and giving advice (should / ought to)",
+          "example": "Liam ought to / should watch less TV."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Underline the mistake in each sentence and write the correct words.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My older brother can to ride a motorbike, but I can't. ___",
+          "answers": [
+            [
+              "ride",
+              "can ride"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "He'll has his dinner early today because he's going out. ___",
+          "answers": [
+            [
+              "have",
+              "He'll have",
+              "he'll have"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Do you can come to my party? ___",
+          "answers": [
+            [
+              "Can you",
+              "can you"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You should to see a doctor about your foot. ___",
+          "answers": [
+            [
+              "should see",
+              "see"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I couldn't bought any bread because the baker's was closed. ___",
+          "answers": [
+            [
+              "couldn't buy",
+              "could not buy",
+              "buy"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You needn't to do the washing-up. I've already done it. ___",
+          "answers": [
+            [
+              "needn't do",
+              "need not do",
+              "do"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The school ought listen to pupils' opinions. ___",
+          "answers": [
+            [
+              "ought to listen",
+              "to listen"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "People shouldn't to drop their rubbish in the street. ___",
+          "answers": [
+            [
+              "shouldn't drop",
+              "should not drop",
+              "drop"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Look at the pictures and complete the sentences using can, could or the correct form of be able to. You may have to use some negative forms.",
+      "type": "passage-fill",
+      "imageRef": "page-078",
+      "title": "",
+      "passage": "Amy really loves playing chess and she (1) ___ play very well. When she was a baby she (2) ___ play chess. She thinks that when she's older, she'll (3) ___ win the national championships!\n\nAmy has (4) ___ ride a bicycle since she was three. She wants to learn to drive when she grows up, though. When she's eighteen, she hopes she'll (5) ___ do her driving test. She (6) ___ drive a car now though. It's against the law!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "can"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "couldn't",
+            "could not"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "be able to"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "been able to"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "be able to"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "can't",
+            "cannot",
+            "can not"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write what they say using the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Tony wants to borrow his friend's pencil.",
+          "keyword": "could",
+          "prefix": "'",
+          "suffix": "?'",
+          "example": true,
+          "answers": [
+            "Could I borrow your pencil"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Alex wants to allow her friend to use her dictionary.",
+          "keyword": "can",
+          "prefix": "'",
+          "suffix": "'",
+          "answers": [
+            "You can use my dictionary",
+            "You can use my dictionary."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Julie wants permission from her teacher to leave the classroom.",
+          "keyword": "may",
+          "prefix": "'",
+          "suffix": "?'",
+          "answers": [
+            "May I leave the classroom"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Lou wants to wear his brother's new trainers.",
+          "keyword": "can",
+          "prefix": "'",
+          "suffix": "?'",
+          "answers": [
+            "Can I wear your new trainers"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Terry wants to ask her boss for permission to take the day off work.",
+          "keyword": "could",
+          "prefix": "'",
+          "suffix": "?'",
+          "answers": [
+            "Could I take the day off work"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Diane wants to use her dad's car this weekend.",
+          "keyword": "can",
+          "prefix": "'",
+          "suffix": "?'",
+          "answers": [
+            "Can I use your car this weekend"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "A teacher wants to give her students five extra minutes to finish the test.",
+          "keyword": "may",
+          "prefix": "'",
+          "suffix": "'",
+          "answers": [
+            "You may have five extra minutes to finish the test.",
+            "You may have five extra minutes to finish the test"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Rewrite the sentences using should or ought to and the words in brackets. You may have to use some negative forms.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I need to earn more money.' (a, get, job, new, you)",
+          "prefix": "'",
+          "suffix": ".'",
+          "example": true,
+          "answers": [
+            "You should get a new job",
+            "You ought to get a new job",
+            "You should/ought to get a new job"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'Brenda is angry about what I said.' (are, say, sorry, you, you)",
+          "prefix": "'",
+          "suffix": ".'",
+          "answers": [
+            "You should say you're sorry",
+            "You ought to say you're sorry",
+            "You should say you are sorry",
+            "You ought to say you are sorry",
+            "You should/ought to say you're sorry"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'Tom doesn't understand his homework.' (about, ask, it, he, his, teacher)",
+          "prefix": "'",
+          "suffix": ".'",
+          "answers": [
+            "He should ask his teacher about it",
+            "He ought to ask his teacher about it",
+            "He should ask his teacher about it.",
+            "He ought to ask his teacher about it.",
+            "He should/ought to ask his teacher about it."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'I'd like to learn to play the piano.' (having, lessons, start, you)",
+          "prefix": "'",
+          "suffix": ".'",
+          "answers": [
+            "You should start having lessons",
+            "You ought to start having lessons",
+            "You should/ought to start having lessons"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'Tina is often tired at work.' (at, late, night, she, TV, watch)",
+          "prefix": "'",
+          "suffix": ".'",
+          "answers": [
+            "She shouldn't watch TV late at night",
+            "She should not watch TV late at night",
+            "She oughtn't to watch TV late at night",
+            "She ought not to watch TV late at night",
+            "She shouldn't watch TV late at night.",
+            "She oughtn't to watch TV late at night.",
+            "She shouldn't/oughtn't to watch TV late at night."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'I don't seem to have much energy at the moment.' (exercise, get, some, you)",
+          "prefix": "'",
+          "suffix": ".'",
+          "answers": [
+            "You should get some exercise",
+            "You ought to get some exercise",
+            "You should/ought to get some exercise"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "imageRef": "page-079",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I've been having swimming lessons and now I ___ swim really well.",
+          "options": [
+            "can",
+            "could"
+          ],
+          "answer": "can"
+        },
+        {
+          "num": 2,
+          "prompt": "Please ___ I use your mobile phone? Mine doesn't have any power.",
+          "options": [
+            "could",
+            "should"
+          ],
+          "answer": "could"
+        },
+        {
+          "num": 3,
+          "prompt": "Sam ___ to get a job instead of complaining about having no money.",
+          "options": [
+            "could",
+            "ought"
+          ],
+          "answer": "ought"
+        },
+        {
+          "num": 4,
+          "prompt": "Okay, yes – you ___ leave five minutes early today.",
+          "options": [
+            "can",
+            "should"
+          ],
+          "answer": "can"
+        },
+        {
+          "num": 5,
+          "prompt": "Do you think I ___ tell Michael the truth about what happened?",
+          "options": [
+            "must",
+            "should"
+          ],
+          "answer": "should"
+        },
+        {
+          "num": 6,
+          "prompt": "I ___ read until I was five years old.",
+          "options": [
+            "can't",
+            "couldn't"
+          ],
+          "answer": "couldn't"
+        },
+        {
+          "num": 7,
+          "prompt": "I'm sorry, but you ___ leave your car there.",
+          "options": [
+            "can't",
+            "couldn't"
+          ],
+          "answer": "can't"
+        },
+        {
+          "num": 8,
+          "prompt": "If you want to pass the exam, you ___ do some revision.",
+          "options": [
+            "can",
+            "ought to"
+          ],
+          "answer": "ought to"
+        },
+        {
+          "num": 9,
+          "prompt": "I know John lived in Tokyo, but I don't think he ___ speak Japanese.",
+          "options": [
+            "can",
+            "may"
+          ],
+          "answer": "can"
+        },
+        {
+          "num": 10,
+          "prompt": "Tracy ___ sing really well now that she's had a few lessons.",
+          "options": [
+            "can",
+            "could"
+          ],
+          "answer": "can"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "There's a lot of washing-up; I think we should"
+        },
+        {
+          "num": 2,
+          "text": "It's getting quite late and we ought"
+        },
+        {
+          "num": 3,
+          "text": "I don't have much money, but you can"
+        },
+        {
+          "num": 4,
+          "text": "It's amazing that Andrew could"
+        },
+        {
+          "num": 5,
+          "text": "Passengers travelling in first class may"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "wait for their flight in the VIP area."
+        },
+        {
+          "key": "B",
+          "text": "borrow some if you need it."
+        },
+        {
+          "key": "C",
+          "text": "to think about getting a taxi."
+        },
+        {
+          "key": "D",
+          "text": "offer to do it."
+        },
+        {
+          "key": "E",
+          "text": "walk when he was just six months old."
+        }
+      ],
+      "answers": {
+        "1": "D",
+        "2": "C",
+        "3": "B",
+        "4": "E",
+        "5": "A"
+      }
+    }
+  ]
+}

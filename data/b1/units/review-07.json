@@ -1,0 +1,459 @@
+{
+  "id": "review-7",
+  "number": 7,
+  "type": "review",
+  "title": "Review 7",
+  "subtitle": "Units 19, 20 and 21",
+  "unitsCovered": [
+    19,
+    20,
+    21
+  ],
+  "bookPages": "88-89",
+  "pdfPages": [
+    87,
+    88
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "From one language to another",
+      "passage": "Finding an accurate (1) ___ from one language to another is not always easy and the job of an interpreter can be (2) ___. Many (3) ___ in one language don't work in another language and trying to give a good idea of what a (4) ___ wants to say can be difficult. The most important thing is that no (5) ___ should be lost. The interpreter has to have complete (6) ___ that they understand the message and their (7) ___ language has to be very good. Interpreters can provide a real (8) ___ for people who speak different languages. They are (9) ___ an important part of international (10) ___.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "TRANSLATE",
+          "answers": [
+            "translation"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "PREDICT",
+          "answers": [
+            "unpredictable"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "EXPRESS",
+          "answers": [
+            "expressions"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "SPEAK",
+          "answers": [
+            "speaker"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "INFORM",
+          "answers": [
+            "information"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "CERTAIN",
+          "answers": [
+            "certainty"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "SPEAK",
+          "answers": [
+            "spoken"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "CONNECT",
+          "answers": [
+            "connection"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "CERTAIN",
+          "answers": [
+            "certainly"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "COMMUNICATE",
+          "answers": [
+            "communication"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "When does Stephen King's new book come ___?",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "We didn't pay the bill, so they cut our phone ___.",
+          "answers": [
+            [
+              "off"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Could you ask Mr Jones to call me ___ later today?",
+          "answers": [
+            [
+              "back"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "The woman on the phone started shouting at me, so I hung ___.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I'd like to print this e-mail ___. Is that possible?",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I logged ___ my favourite website and started reading the latest news.",
+          "answers": [
+            [
+              "onto",
+              "on to"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "You have to fill ___ a form to enter the competition.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I finished reading the web page, logged ___ and then went to watch TV.",
+          "answers": [
+            [
+              "off"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Katy sent me a text message.",
+          "keyword": "received",
+          "prefix": "I",
+          "suffix": "Katy.",
+          "answers": [
+            "received a text message from"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "It's not necessary to pay to use the office phone.",
+          "keyword": "have",
+          "prefix": "You",
+          "suffix": "pay to use the office phone.",
+          "answers": [
+            "don't have to",
+            "do not have to"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Mike is able to read and write Japanese.",
+          "keyword": "can",
+          "prefix": "Mike",
+          "suffix": "Japanese.",
+          "answers": [
+            "can read and write"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "It wasn't necessary for me to buy a stamp for my letter.",
+          "keyword": "need",
+          "prefix": "I",
+          "suffix": "to buy a stamp for my letter.",
+          "answers": [
+            "didn't need",
+            "did not need"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "It's possible that the e-mail is from Alex.",
+          "keyword": "might",
+          "prefix": "The e-mail",
+          "suffix": "from Alex.",
+          "answers": [
+            "might be"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Jill described her holiday to me.",
+          "keyword": "told",
+          "prefix": "Jill",
+          "suffix": "her holiday.",
+          "answers": [
+            "told me about"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Companies shouldn't ring people at home to sell them things.",
+          "keyword": "ought",
+          "prefix": "Companies",
+          "suffix": "ring people at home to sell them things.",
+          "answers": [
+            "ought not to",
+            "oughtn't to"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I'm almost certain this phone is broken because I can't hear anything.",
+          "keyword": "must",
+          "prefix": "This phone",
+          "suffix": "because I can't hear anything.",
+          "answers": [
+            "must be broken"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I couldn't ___ the programme so I turned the TV up.",
+          "options": [
+            "hear",
+            "heard",
+            "hearing",
+            "to hear"
+          ],
+          "answer": "hear"
+        },
+        {
+          "num": 28,
+          "prompt": "My brother ___ write when he was just three years old.",
+          "options": [
+            "can",
+            "could",
+            "might",
+            "should"
+          ],
+          "answer": "could"
+        },
+        {
+          "num": 29,
+          "prompt": "___ I use your computer to check my e-mail?",
+          "options": [
+            "Will",
+            "Ought",
+            "May",
+            "Would"
+          ],
+          "answer": "May"
+        },
+        {
+          "num": 30,
+          "prompt": "My teacher thinks I ___ to pay more attention in class.",
+          "options": [
+            "might",
+            "may",
+            "ought",
+            "would"
+          ],
+          "answer": "ought"
+        },
+        {
+          "num": 31,
+          "prompt": "All compositions ___ be handed in to me by Friday at the latest.",
+          "options": [
+            "must",
+            "need",
+            "have",
+            "ought"
+          ],
+          "answer": "must"
+        },
+        {
+          "num": 32,
+          "prompt": "That ___ be my mobile – mine is silver and that one is black.",
+          "options": [
+            "mustn't",
+            "shouldn't",
+            "wouldn't",
+            "can't"
+          ],
+          "answer": "can't"
+        },
+        {
+          "num": 33,
+          "prompt": "I sent the letter yesterday, so it ___ get there tomorrow.",
+          "options": [
+            "can",
+            "need",
+            "should",
+            "ought"
+          ],
+          "answer": "should"
+        },
+        {
+          "num": 34,
+          "prompt": "Did you ___ to pay to send the package back?",
+          "options": [
+            "must",
+            "should",
+            "ought",
+            "have"
+          ],
+          "answer": "have"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Did you write to Irina ___ her visit this summer?",
+          "options": [
+            "for",
+            "of",
+            "on",
+            "about"
+          ],
+          "answer": "about"
+        },
+        {
+          "num": 36,
+          "prompt": "You have to ___ on the word 'Next' to see the next web page.",
+          "options": [
+            "press",
+            "click",
+            "push",
+            "hit"
+          ],
+          "answer": "click"
+        },
+        {
+          "num": 37,
+          "prompt": "I read about the accident ___ the Internet.",
+          "options": [
+            "on",
+            "in",
+            "to",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 38,
+          "prompt": "Please don't ___ me when I'm speaking.",
+          "options": [
+            "break",
+            "prevent",
+            "pause",
+            "interrupt"
+          ],
+          "answer": "interrupt"
+        },
+        {
+          "num": 39,
+          "prompt": "When you have written your letter, save the ___ in 'My Documents'.",
+          "options": [
+            "paper",
+            "notebook",
+            "file",
+            "line"
+          ],
+          "answer": "file"
+        },
+        {
+          "num": 40,
+          "prompt": "I finally managed to ___ Simon to lend me his laptop.",
+          "options": [
+            "persuade",
+            "make",
+            "say",
+            "allow"
+          ],
+          "answer": "persuade"
+        },
+        {
+          "num": 41,
+          "prompt": "Even when he's very angry, my dad never ___ or uses bad language.",
+          "options": [
+            "swears",
+            "tells",
+            "whispers",
+            "broadcasts"
+          ],
+          "answer": "swears"
+        },
+        {
+          "num": 42,
+          "prompt": "I didn't read the message carefully. I just glanced ___ it.",
+          "options": [
+            "with",
+            "to",
+            "on",
+            "at"
+          ],
+          "answer": "at"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "id": "revision-test-4",
+  "number": 4,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 4",
+  "subtitle": "Units 19–24",
+  "unitsCovered": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "bookPages": "223-224",
+  "pdfPages": [
+    222,
+    223
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Written communication",
+      "passage": "Not long ago, written communication was slow. In the past, you (1) ___ communicate (2) ___ someone (3) ___ letter. They would receive the letter (4) ___ you several days or weeks after you sent it, though. Sometimes, that must have (5) ___ very annoying! For example, you couldn't send a letter inviting someone (6) ___ your party unless you sent it at least a week before.\nToday, though, with e-mail and text messages, we can send a written message (7) ___ someone instantly – and we don't (8) ___ to go to the post office or pay for a stamp! It's now easier than ever to stay in touch (9) ___ friends and relations wherever they are in the world. Now, you (10) ___ decide to have a party in the morning, and your friends will be there in the evening. That's great, isn't it?",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "could",
+            "had to"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "have",
+            "need"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "can"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "It's ___! I've won the lottery!",
+          "hint": "BELIEVE",
+          "answers": [
+            [
+              "unbelievable"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I can tell from your ___ that you're not happy.",
+          "hint": "EXPRESS",
+          "answers": [
+            [
+              "expression"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "We offer free ___ on all purchases over €100.",
+          "hint": "DELIVER",
+          "answers": [
+            [
+              "delivery"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "It's ___ colder today than it was yesterday.",
+          "hint": "CERTAIN",
+          "answers": [
+            [
+              "certainly"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I've got to give a ___ at my brother's wedding.",
+          "hint": "SPEAK",
+          "answers": [
+            [
+              "speech"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Would you like to ___ in a big city?",
+          "hint": "LIFE",
+          "answers": [
+            [
+              "live"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "There's a lot of ___ about that on the Internet.",
+          "hint": "INFORM",
+          "answers": [
+            [
+              "information"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "What ___ is Borhar? Is he Spanish?",
+          "hint": "NATION",
+          "answers": [
+            [
+              "nationality"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "The magazine is published every Friday.",
+          "keyword": "out",
+          "prefix": "The magazine",
+          "suffix": "every Friday.",
+          "answers": [
+            "comes out"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Could you complete this application form, please?",
+          "keyword": "in",
+          "prefix": "Could you",
+          "suffix": "this application form, please?",
+          "answers": [
+            "fill in"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "I am writing with regard to your advertisement for a part-time shop assistant.",
+          "keyword": "response",
+          "prefix": "I am writing",
+          "suffix": "your advertisement for a part-time shop assistant.",
+          "answers": [
+            "in response to"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I don't want to say anything about that.",
+          "keyword": "comment",
+          "prefix": "I don't want to",
+          "suffix": "that.",
+          "answers": [
+            "comment on"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "You'll be caught!",
+          "keyword": "away",
+          "prefix": "You won't",
+          "suffix": "it!",
+          "answers": [
+            "get away with"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I didn't do anything wrong!",
+          "keyword": "guilty",
+          "prefix": "I'm",
+          "suffix": "anything!",
+          "answers": [
+            "not guilty of"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I was talking to Jo on the phone when we were disconnected.",
+          "keyword": "off",
+          "prefix": "Jo and I",
+          "suffix": "when we were talking on the phone.",
+          "answers": [
+            "were cut off"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "You can have half of this pizza.",
+          "keyword": "share",
+          "prefix": "I'll",
+          "suffix": "you.",
+          "answers": [
+            "share this pizza with"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Jacques speaks with a French ___.",
+          "options": [
+            "announcement",
+            "accent",
+            "channel",
+            "broadcast"
+          ],
+          "answer": "accent"
+        },
+        {
+          "num": 28,
+          "prompt": "How do you ___ the word 'brought' in English?",
+          "options": [
+            "whisper",
+            "announce",
+            "swear",
+            "pronounce"
+          ],
+          "answer": "pronounce"
+        },
+        {
+          "num": 29,
+          "prompt": "Local residents are ___ about the park being closed.",
+          "options": [
+            "protesting",
+            "committing",
+            "arresting",
+            "linking"
+          ],
+          "answer": "protesting"
+        },
+        {
+          "num": 30,
+          "prompt": "Don't blame Carl ___ being late. It wasn't his fault.",
+          "options": [
+            "on",
+            "in",
+            "for",
+            "with"
+          ],
+          "answer": "for"
+        },
+        {
+          "num": 31,
+          "prompt": "We're collecting money for a local ___. Could you spare a couple of euros?",
+          "options": [
+            "tradition",
+            "culture",
+            "situation",
+            "charity"
+          ],
+          "answer": "charity"
+        },
+        {
+          "num": 32,
+          "prompt": "The bank in the high street was ___ again yesterday.",
+          "options": [
+            "stolen",
+            "broken",
+            "robbed",
+            "taken"
+          ],
+          "answer": "robbed"
+        },
+        {
+          "num": 33,
+          "prompt": "I only glanced ___ his face, so I can't really remember what he looks like.",
+          "options": [
+            "to",
+            "at",
+            "on",
+            "by"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 34,
+          "prompt": "If something is illegal, it's against the ___.",
+          "options": [
+            "law",
+            "society",
+            "government",
+            "rule"
+          ],
+          "answer": "law"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Will lives quite near here, ___ he?",
+          "options": [
+            "don't",
+            "lives not",
+            "doesn't",
+            "isn't"
+          ],
+          "answer": "doesn't"
+        },
+        {
+          "num": 36,
+          "prompt": "Do you think she should ___ for this job?",
+          "options": [
+            "to apply",
+            "applies",
+            "applying",
+            "apply"
+          ],
+          "answer": "apply"
+        },
+        {
+          "num": 37,
+          "prompt": "You ___ help me, but you can if you want to.",
+          "options": [
+            "don't have to",
+            "didn't need to",
+            "mustn't",
+            "haven't to"
+          ],
+          "answer": "don't have to"
+        },
+        {
+          "num": 38,
+          "prompt": "Excuse me, I wonder if you could tell me if ___",
+          "options": [
+            "is there a bank near here?",
+            "there is a bank near here.",
+            "is there a bank near here.",
+            "there is a bank near here?"
+          ],
+          "answer": "there is a bank near here."
+        },
+        {
+          "num": 39,
+          "prompt": "You shouldn't have ___ to James about what I told you. It was a secret!",
+          "options": [
+            "speak",
+            "spoke",
+            "to speak",
+            "spoken"
+          ],
+          "answer": "spoken"
+        },
+        {
+          "num": 40,
+          "prompt": "That ___ the end of the lesson already! We've only just started, haven't we?",
+          "options": [
+            "mustn't be",
+            "can't be",
+            "mustn't have been",
+            "didn't have to be"
+          ],
+          "answer": "can't be"
+        },
+        {
+          "num": 41,
+          "prompt": "We ___ go to the cinema tonight, but it depends on what they're showing.",
+          "options": [
+            "will",
+            "might",
+            "should",
+            "can"
+          ],
+          "answer": "might"
+        },
+        {
+          "num": 42,
+          "prompt": "I ___ apologise when I broke my mum's favourite vase.",
+          "options": [
+            "had to",
+            "ought to",
+            "must",
+            "could"
+          ],
+          "answer": "had to"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+  "id": "unit-16",
+  "number": 16,
+  "type": "grammar",
+  "title": "Pronouns and possessive determiners",
+  "bookPages": "66-68",
+  "pdfPages": [
+    65,
+    66,
+    67
+  ],
+  "lessons": [
+    {
+      "heading": "Subject pronouns",
+      "forms": [
+        {
+          "label": "form",
+          "text": "I / you / he / she / it / we / they"
+        }
+      ],
+      "uses": [
+        {
+          "use": "The subject of a verb",
+          "example": "**They** built the first aeroplane.\nAlexander Fleming discovered penicillin, but **he** did it by mistake!"
+        }
+      ],
+      "extraTable": null,
+      "helpfulHints": [],
+      "watchOut": []
+    },
+    {
+      "heading": "Object pronouns",
+      "forms": [
+        {
+          "label": "form",
+          "text": "me / you / him / her / it / us / them"
+        }
+      ],
+      "uses": [
+        {
+          "use": "The object of a verb",
+          "example": "Could you give **me** that equipment?\nCould you give that equipment to **me**?"
+        }
+      ],
+      "extraTable": null,
+      "helpfulHints": [],
+      "watchOut": []
+    },
+    {
+      "heading": "Possessive determiners",
+      "forms": [
+        {
+          "label": "form",
+          "text": "my / your / his / her / its / our / their"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To show who owns or has something",
+          "example": "That's **their** car."
+        }
+      ],
+      "extraTable": null,
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "Possessive determiners are always followed by a noun.",
+          "examples": [
+            "✓ Is this **my** coffee?"
+          ]
+        }
+      ],
+      "watchOut": [
+        "*Its* and *it's* do not mean the same thing. ✓ Here's the dog's water and here's **its** food. (= the dog's food) ✓ **It's** the best camera I've ever had. (= It is ...)"
+      ]
+    },
+    {
+      "heading": "Possessive pronouns",
+      "forms": [
+        {
+          "label": "form",
+          "text": "mine / yours / his / hers / ours / theirs"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To show who owns or has something",
+          "example": "That car is **ours**."
+        }
+      ],
+      "extraTable": null,
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "Possessive pronouns are not followed by a noun.",
+          "examples": [
+            "✗ This is hers car."
+          ]
+        }
+      ],
+      "watchOut": [
+        "There is no possessive pronoun for *it*."
+      ]
+    },
+    {
+      "heading": "Reflexive pronouns",
+      "forms": [
+        {
+          "label": "form",
+          "text": "myself / yourself / himself / herself / itself / ourselves / yourselves / themselves"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To describe actions where the subject and object are the same",
+          "example": "My computer turns **itself** off after half an hour."
+        },
+        {
+          "use": "To emphasise who does something",
+          "example": "Nobody helped me. I did it **myself**!"
+        }
+      ],
+      "extraTable": null,
+      "helpfulHints": [],
+      "watchOut": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the words in the box. You have to use some words more than once.",
+      "type": "fill-blank",
+      "wordBank": [
+        "I",
+        "you",
+        "he",
+        "she",
+        "it",
+        "we",
+        "they"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ asked Mr Simons, my science teacher, what glass was and ___ said that ___ is a liquid!",
+          "answers": [
+            [
+              "I"
+            ],
+            [
+              "he"
+            ],
+            [
+              "it"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Hi Diana! Are ___ still coming shopping with us tomorrow?",
+          "answers": [
+            [
+              "you"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My mum studied history at university. ___ says ___ was a really interesting course.",
+          "answers": [
+            [
+              "She"
+            ],
+            [
+              "it"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Scientists are working hard to find cures for lots of diseases, but ___ haven't found a cure for the common cold yet.",
+          "answers": [
+            [
+              "they"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Adam, do ___ think ___ should all bring some food with us to your party?",
+          "answers": [
+            [
+              "you"
+            ],
+            [
+              "we"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Dad, do ___ know if ___ sell computer games in the market?",
+          "answers": [
+            [
+              "you"
+            ],
+            [
+              "they"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Replace each word or phrase in bold with a word from the box. You have to use some words more than once.",
+      "type": "fill-blank",
+      "wordBank": [
+        "him",
+        "her",
+        "it",
+        "us",
+        "them"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Did you give **that book** back to Alicia? → ___",
+          "answers": [
+            [
+              "it"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I told **Bill** that you don't eat meat. → ___",
+          "answers": [
+            [
+              "him"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Why does she always give **our class** more tests than the other class? → ___",
+          "answers": [
+            [
+              "us"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They paid **Kate Winslet** a lot of money to be in this film. → ___",
+          "answers": [
+            [
+              "her"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I haven't seen **Rich and Andy** for ages. → ___",
+          "answers": [
+            [
+              "them"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Did you give an invitation to **Mr and Mrs Clark**? → ___",
+          "answers": [
+            [
+              "them"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "A TV channel has invited **my family** to take part in a game show! → ___",
+          "answers": [
+            [
+              "us"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Rewrite the sentences using the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "This is where we live.",
+          "keyword": "house",
+          "prefix": "This is",
+          "suffix": ".",
+          "answers": [
+            "our house"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "That wallet belongs to me!",
+          "keyword": "That",
+          "prefix": "",
+          "suffix": "wallet!",
+          "answers": [
+            "That is my",
+            "That's my"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Do those shoes belong to you?",
+          "keyword": "your",
+          "prefix": "Are",
+          "suffix": "?",
+          "answers": [
+            "those your shoes"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "That car doesn't belong to them.",
+          "keyword": "car",
+          "prefix": "That's",
+          "suffix": ".",
+          "answers": [
+            "not their car"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "This is where she sleeps.",
+          "keyword": "bed",
+          "prefix": "This",
+          "suffix": ".",
+          "answers": [
+            "is her bed",
+            "'s her bed"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "That isn't what he does.",
+          "keyword": "job",
+          "prefix": "That",
+          "suffix": ".",
+          "answers": [
+            "isn't his job",
+            "is not his job"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Have you seen the dog's blanket?",
+          "keyword": "its",
+          "prefix": "Where's",
+          "suffix": "?",
+          "answers": [
+            "its blanket"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "If a sentence is correct, put a tick (✓). If there is an extra word in a sentence, write the word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Is that my milkshake or yours milkshake? → ___",
+          "answers": [
+            [
+              "milkshake"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Look where the dog has put its bone! → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I haven't got a camera with me because I've lent mine to my brother. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Your DVD player is just the same as theirs is. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Was it your decision or hers decision? → ___",
+          "answers": [
+            [
+              "decision"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You can borrow my laptop, but why aren't you using yours laptop? → ___",
+          "answers": [
+            [
+              "laptop"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I think those are your CDs and these are ours. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "This is her book, these are your books and these two are mine books. → ___",
+          "answers": [
+            [
+              "books"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "That video belongs to Carol and Doug – at least, I think it's theirs video. → ___",
+          "answers": [
+            [
+              "video"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Each of the words in bold is in the wrong sentence. Write the correct word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "That's great, Cathy. Did you make that **herself**? → ___",
+          "answers": [
+            [
+              "yourself"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Doug hit **myself** in the eye by mistake with his toothbrush! → ___",
+          "answers": [
+            [
+              "himself"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Cats can look after **yourself**, can't they? → ___",
+          "answers": [
+            [
+              "themselves"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I hope you all enjoy **himself** on holiday! → ___",
+          "answers": [
+            [
+              "yourselves"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Dad didn't help me. I did it all **themselves**! → ___",
+          "answers": [
+            [
+              "myself"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We painted the room **yourselves**; we didn't pay anyone to do it. → ___",
+          "answers": [
+            [
+              "ourselves"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "This kitchen isn't going to clean **ourselves**, you know! → ___",
+          "answers": [
+            [
+              "itself"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Wendy decided that she would buy **itself** a new dress in the sales. → ___",
+          "answers": [
+            [
+              "herself"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using the correct pronouns or determiners.",
+      "type": "passage-fill",
+      "title": "Inventions",
+      "passage": "If you invented something important, (1) ___ would want to make money out of (2) ___, right? Most of us would want to make some money from (3) ___ invention. It seems only fair – we did the work, so the money should be (4) ___ too. Many inventors who have had (5) ___ inventions produced, have become rich and famous and we shouldn't blame (6) ___ for that.\nBut have (7) ___ heard of Tim Berners-Lee? (8) ___ invented the World Wide Web on the Internet, one of the most important inventions of the last fifty years. Millions of lives have been changed by (9) ___ introduction.\nWhen Tim Berners-Lee invented the Web, he made a promise to (10) ___ – that he wouldn't make any money out of it, and that he would give (11) ___ invention to the world. He did, and now the Web belongs to all of (12) ___.\nAsk (13) ___ what life would be like if the World Wide Web wasn't free. We should be grateful to Tim Berners-Lee, and thank (14) ___ for (15) ___ amazing gift to the world.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "you"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "it"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "our",
+            "the"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "ours"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "their"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "them"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "you"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "He"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "its"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "himself"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "his",
+            "the",
+            "this"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "us"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "yourself",
+            "yourselves"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "him"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "his",
+            "this"
+          ]
+        }
+      ]
+    }
+  ]
+}

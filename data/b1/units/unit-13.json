@@ -1,0 +1,624 @@
+{
+  "id": "unit-13",
+  "number": 13,
+  "type": "grammar",
+  "title": "Countable and uncountable nouns",
+  "bookPages": "54-56",
+  "pdfPages": [
+    53,
+    54,
+    55
+  ],
+  "lessons": [
+    {
+      "heading": "Countable nouns",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Countable nouns have a singular and a plural form and take a singular or plural verb."
+        }
+      ],
+      "uses": [],
+      "extraTable": {
+        "headers": [
+          "Countable nouns",
+          "Example"
+        ],
+        "rows": [
+          [
+            "shop / shops",
+            "There are over 100 shops in the new shopping centre."
+          ],
+          [
+            "baby / babies",
+            "They've got some great toys for babies in there."
+          ],
+          [
+            "dish / dishes",
+            "We need to get some new dishes for this evening."
+          ]
+        ]
+      },
+      "wordList": [],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "We use these words with countable nouns:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "a, an",
+                "many",
+                "a few",
+                "one, two, etc"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "A few countable nouns have irregular plurals. They include: one child, two children; one foot, two feet; one man, two men; one person, two people; one tooth, two teeth; one woman, two women."
+      ]
+    },
+    {
+      "heading": "Uncountable nouns",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "We cannot count some nouns (uncountable nouns). They do not have a plural form and take a singular verb, even if they end in -s."
+        }
+      ],
+      "uses": [],
+      "extraTable": {
+        "headers": [
+          "Some uncountable nouns",
+          "Example"
+        ],
+        "rows": [
+          [
+            "advice, bread, fruit, furniture, hair, homework, information, money, news, paper, rice, work",
+            "My money is in my wallet. / Your hair is really long! / The news was a complete shock."
+          ]
+        ]
+      },
+      "wordList": [
+        "advice",
+        "bread",
+        "fruit",
+        "furniture",
+        "hair",
+        "homework",
+        "information",
+        "money",
+        "news",
+        "paper",
+        "rice",
+        "work"
+      ],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "We use these words with uncountable nouns:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "a little",
+                "much",
+                "a bit of",
+                "a piece of"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chips",
+          "intro": "We use these words with both countable and uncountable nouns:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "a lot of",
+                "some",
+                "lots of",
+                "the"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "We can use any in questions and negative statements with both uncountable nouns and plural countable nouns:",
+          "examples": [
+            "Have we got any homework today?",
+            "There aren't any eggs left."
+          ]
+        }
+      ],
+      "watchOut": [
+        "There are a few uncountable nouns that are plural and are followed by a plural verb. Be careful with the following words: clothes (Your clean clothes are on the bed.) and jeans (Your new jeans look great!).",
+        "Some nouns are uncountable with one meaning and countable with another meaning: Get me some paper when you go to the shops. (= a packet of paper to write on) / Get me a paper when you go to the shops. (= a newspaper)."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the plural form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "child",
+        "foot",
+        "man",
+        "person",
+        "puppy",
+        "tooth",
+        "watch",
+        "woman"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Did you know that Jason's dog has had three beautiful ___?",
+          "answers": [
+            [
+              "puppies"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The Spice Girls was an all-girl band, so there weren't any ___.",
+          "answers": [
+            [
+              "men"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It's a bit strange that Victor wears two ___ – one on each arm.",
+          "answers": [
+            [
+              "watches"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "If ___ do the same jobs as their husbands, they should be paid the same.",
+          "answers": [
+            [
+              "women"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The dentist says I have to have two ___ taken out!",
+          "answers": [
+            [
+              "teeth"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "How many ___ were there at the show?",
+          "answers": [
+            [
+              "people"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We've walked miles! My ___ are hurting!",
+          "answers": [
+            [
+              "feet"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Mrs Jenkins has just had a baby, so she's got three ___ now.",
+          "answers": [
+            [
+              "children"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Your money ___ on the table in the dining room.",
+          "options": [
+            "is",
+            "are"
+          ],
+          "answer": "is"
+        },
+        {
+          "num": 2,
+          "prompt": "The advice you gave me ___ really useful. Thanks!",
+          "options": [
+            "was",
+            "were"
+          ],
+          "answer": "was"
+        },
+        {
+          "num": 3,
+          "prompt": "The cakes in that shop ___ absolutely delicious.",
+          "options": [
+            "looks",
+            "look"
+          ],
+          "answer": "look"
+        },
+        {
+          "num": 4,
+          "prompt": "There ___ been a lot of bad news recently.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": "has"
+        },
+        {
+          "num": 5,
+          "prompt": "Your homework ___ late. Please do it sooner next time.",
+          "options": [
+            "was",
+            "were"
+          ],
+          "answer": "was"
+        },
+        {
+          "num": 6,
+          "prompt": "___ the information about the museum include the opening times?",
+          "options": [
+            "Does",
+            "Do"
+          ],
+          "answer": "Does"
+        },
+        {
+          "num": 7,
+          "prompt": "We need new furniture in the dining room. ___ very old and scratched.",
+          "options": [
+            "It's",
+            "They're"
+          ],
+          "answer": "It's"
+        },
+        {
+          "num": 8,
+          "prompt": "The fish in this tank all ___ to be ill.",
+          "options": [
+            "seems",
+            "seem"
+          ],
+          "answer": "seem"
+        },
+        {
+          "num": 9,
+          "prompt": "I love your hair. ___ really soft.",
+          "options": [
+            "It's",
+            "They're"
+          ],
+          "answer": "It's"
+        },
+        {
+          "num": 10,
+          "prompt": "Oh, no! The rice ___ gone all over the floor!",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": "has"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the phrases in the box. You have to use some phrases more than once. Where there is more than one answer, write all the answers.",
+      "type": "fill-blank",
+      "wordBank": [
+        "a few",
+        "a little",
+        "a piece of",
+        "some"
+      ],
+      "imageRef": "page-054",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ sugar",
+          "answers": [
+            [
+              "some"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "___ bread",
+          "answers": [
+            [
+              "a little",
+              "a piece of",
+              "some",
+              "a little/a piece of/some",
+              "a little, a piece of, some"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ bottles",
+          "answers": [
+            [
+              "a few",
+              "some",
+              "a few/some",
+              "a few, some"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___ water",
+          "answers": [
+            [
+              "a little",
+              "some",
+              "a little/some",
+              "a little, some"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ fruit",
+          "answers": [
+            [
+              "a little",
+              "a piece of",
+              "some",
+              "a little/a piece of/some",
+              "a little, a piece of, some"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ toys",
+          "answers": [
+            [
+              "a few",
+              "some",
+              "a few/some",
+              "a few, some"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ butter",
+          "answers": [
+            [
+              "a little",
+              "some",
+              "a little/some",
+              "a little, some"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ music",
+          "answers": [
+            [
+              "a little",
+              "a piece of",
+              "some",
+              "a little/a piece of/some",
+              "a little, a piece of, some"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write no more than three words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We don't know anything about the problem.",
+          "keyword": "information",
+          "prefix": "We don't",
+          "suffix": "about the problem.",
+          "answers": [
+            "have any information"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Is it okay if I have some cheese?",
+          "keyword": "bit",
+          "prefix": "Is it okay if I have",
+          "suffix": "cheese?",
+          "answers": [
+            "a bit of"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "There's only a little coffee left in the jar.",
+          "keyword": "much",
+          "prefix": "There",
+          "suffix": "coffee left in the jar.",
+          "answers": [
+            "isn't much",
+            "is not much"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I try not to drink too much Coca-Cola in a week.",
+          "keyword": "cans",
+          "prefix": "I try not to drink too",
+          "suffix": "of Coca-Cola in a week.",
+          "answers": [
+            "many cans"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Would you like some more chocolate?",
+          "keyword": "piece",
+          "prefix": "Would you like",
+          "suffix": "chocolate?",
+          "answers": [
+            "another piece of"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I don't want a lot of cream on my strawberries.",
+          "keyword": "cream",
+          "prefix": "I only want",
+          "suffix": "on my strawberries.",
+          "answers": [
+            "a little cream"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Be careful with that vase because it's made of ___!",
+          "options": [
+            "glass",
+            "a glass"
+          ],
+          "answer": "glass"
+        },
+        {
+          "num": 2,
+          "prompt": "I started coughing because I had ___ at the back of my throat.",
+          "options": [
+            "hair",
+            "a hair"
+          ],
+          "answer": "a hair"
+        },
+        {
+          "num": 3,
+          "prompt": "Don't put your hot cup on my new table! It's ___ and I don't want you to burn it.",
+          "options": [
+            "wood",
+            "a wood"
+          ],
+          "answer": "wood"
+        },
+        {
+          "num": 4,
+          "prompt": "We should all recycle ___ so that it can be used again.",
+          "options": [
+            "paper",
+            "a paper"
+          ],
+          "answer": "paper"
+        },
+        {
+          "num": 5,
+          "prompt": "My dad gets ___ every day on his way to work.",
+          "options": [
+            "paper",
+            "a paper"
+          ],
+          "answer": "a paper"
+        },
+        {
+          "num": 6,
+          "prompt": "Of course you can have some milk. Get ___ out of the cupboard.",
+          "options": [
+            "glass",
+            "a glass"
+          ],
+          "answer": "a glass"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Open-air markets",
+      "passage": "Even if you only have a (1) ___ money, you can still have a great time at your local open-air market. The clothes (2) ___ cheap, and the fruit (3) ___ cheap, too! Often, the food in your local supermarket (4) ___ travelled a long way, but at the market you know that you're buying food which has been produced locally. The vegetables (5) ___ fresh, even if you go late in the day when there are only a (6) ___ left. Support your local market and help local farmers. Contact your Town Hall to find out if there are (7) ___ open-air markets in your area.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "little"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "has"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "few"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "any",
+            "some"
+          ]
+        }
+      ]
+    }
+  ]
+}

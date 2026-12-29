@@ -1,0 +1,625 @@
+{
+  "id": "unit-37",
+  "number": 37,
+  "type": "grammar",
+  "title": "-ing and infinitive",
+  "bookPages": "154-156",
+  "pdfPages": [
+    153,
+    154,
+    155
+  ],
+  "lessons": [
+    {
+      "heading": "-ing",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Some verbs are sometimes followed by -ing. Example: He enjoys making other people laugh."
+        }
+      ],
+      "uses": [],
+      "extraTable": null,
+      "wordList": [
+        "admit",
+        "avoid",
+        "deny",
+        "discuss",
+        "dislike",
+        "enjoy",
+        "feel like",
+        "finish",
+        "give up",
+        "mention",
+        "mind",
+        "practise",
+        "suggest",
+        "take up"
+      ],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "After a preposition, we usually use -ing.",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "✓ I'm afraid of flying."
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "Some phrases end in the preposition to. These are also followed by -ing, not an infinitive. ✓ I look forward to hearing from you. ✗ I look forward to hear from you.",
+        "We can also use the -ing form as the subject of a sentence. ✓ Cooking is great fun!"
+      ]
+    },
+    {
+      "heading": "Infinitive",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Some verbs are sometimes followed by the full infinitive. Example: I decided to apologise to Emma."
+        },
+        {
+          "label": "rule",
+          "text": "Some verbs are usually followed by an object + bare infinitive (without to). These include: let, make."
+        }
+      ],
+      "uses": [],
+      "extraTable": null,
+      "wordList": [
+        "advise",
+        "afford",
+        "agree",
+        "choose",
+        "decide",
+        "expect",
+        "help",
+        "hope",
+        "invite",
+        "learn",
+        "manage",
+        "offer",
+        "plan",
+        "pretend",
+        "promise",
+        "refuse",
+        "seem",
+        "teach",
+        "tell",
+        "want",
+        "would like"
+      ],
+      "helpfulHints": [],
+      "watchOut": [
+        "Make in the passive is followed by the full infinitive. ✓ Michael was made to apologise by his mother.",
+        "Some verbs are followed by the full infinitive alone and some can be followed by an object + full infinitive. ✓ He wants me to tell him a joke."
+      ]
+    },
+    {
+      "heading": "-ing or infinitive",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Some verbs can be followed by either -ing or the full infinitive. Example: I started liking / to like James after he helped me with my problem."
+        },
+        {
+          "label": "rule",
+          "text": "With some verbs, the meaning is the same or nearly the same. These include: begin, continue, hate, like, love, prefer, start."
+        },
+        {
+          "label": "rule",
+          "text": "With some verbs, the meaning changes. These verbs include: remember, forget, stop, try."
+        }
+      ],
+      "uses": [
+        {
+          "use": "remember + -ing: have a memory in your mind",
+          "example": "Do you remember seeing that comedy?"
+        },
+        {
+          "use": "remember + full infinitive: do something you are/were planning to",
+          "example": "Did you remember to say sorry to James?"
+        },
+        {
+          "use": "forget + -ing: not be able to remember a past event",
+          "example": "I'd forgotten hearing that joke."
+        },
+        {
+          "use": "forget + full infinitive: not do something you are/were planning to do",
+          "example": "Oh, no! I forgot to invite Shelly!"
+        },
+        {
+          "use": "stop + -ing: stop an action",
+          "example": "Stop crying – it's not that bad."
+        },
+        {
+          "use": "stop + full infinitive: interrupt an action to do something else",
+          "example": "I was on my way to see Maria and I stopped to get her some flowers."
+        },
+        {
+          "use": "try + -ing: do something to try and solve a problem",
+          "example": "Have you tried talking to her?"
+        },
+        {
+          "use": "try + full infinitive: make an effort to do something",
+          "example": "I'm trying to say I'm sorry, but you won't listen!"
+        }
+      ],
+      "extraTable": null,
+      "wordList": [
+        "begin",
+        "continue",
+        "hate",
+        "like",
+        "love",
+        "prefer",
+        "start"
+      ],
+      "helpfulHints": [],
+      "watchOut": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My dad finally gave up ___ at the age of forty-nine.",
+          "options": [
+            "smoking",
+            "to smoke"
+          ],
+          "answer": "smoking"
+        },
+        {
+          "num": 2,
+          "prompt": "I really enjoyed ___ to those MP3s you sent me. Thanks.",
+          "options": [
+            "listening",
+            "to listen"
+          ],
+          "answer": "listening"
+        },
+        {
+          "num": 3,
+          "prompt": "Can you afford ___ so many presents?",
+          "options": [
+            "buying",
+            "to buy"
+          ],
+          "answer": "to buy"
+        },
+        {
+          "num": 4,
+          "prompt": "You should practise ___ every day or you'll never learn.",
+          "options": [
+            "juggling",
+            "to juggle"
+          ],
+          "answer": "juggling"
+        },
+        {
+          "num": 5,
+          "prompt": "How did you learn ___ Japanese so well?",
+          "options": [
+            "speaking",
+            "to speak"
+          ],
+          "answer": "to speak"
+        },
+        {
+          "num": 6,
+          "prompt": "I thought we discussed ___ to India and now you want to go to China!",
+          "options": [
+            "going",
+            "to go"
+          ],
+          "answer": "going"
+        },
+        {
+          "num": 7,
+          "prompt": "We finally managed ___ my passport and then left for the airport.",
+          "options": [
+            "finding",
+            "to find"
+          ],
+          "answer": "to find"
+        },
+        {
+          "num": 8,
+          "prompt": "I look forward to ___ you when I come next week!",
+          "options": [
+            "seeing",
+            "see"
+          ],
+          "answer": "seeing"
+        },
+        {
+          "num": 9,
+          "prompt": "It was very kind of Jack to offer ___ this weekend.",
+          "options": [
+            "to baby-sit",
+            "baby-sitting"
+          ],
+          "answer": "to baby-sit"
+        },
+        {
+          "num": 10,
+          "prompt": "No! I refuse ___ a moment longer!",
+          "options": [
+            "waiting",
+            "to wait"
+          ],
+          "answer": "to wait"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "If the verb in bold in each sentence is correct, put a tick (✓). If it is wrong, write the correct form of the verb (-ing, full or bare infinitive).",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I hope to start **driving** as soon as I'm seventeen. ___",
+          "answers": [
+            [
+              "✓",
+              "correct",
+              "driving"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Stop pretending **being** asleep. I saw you open your eyes! ___",
+          "answers": [
+            [
+              "to be"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My mum suggested **to go** bowling, but I didn't think that was a good idea. ___",
+          "answers": [
+            [
+              "going"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Quentin will do anything to avoid **to walk** to school. He's so lazy! ___",
+          "answers": [
+            [
+              "walking"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'd really like **visiting** New York one day. ___",
+          "answers": [
+            [
+              "to visit"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Do you like watching TV or do you prefer **play** computer games? ___",
+          "answers": [
+            [
+              "playing",
+              "to play",
+              "playing/to play"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The weather seems **being** better. What about a picnic this weekend? ___",
+          "answers": [
+            [
+              "to be"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I expect **to be** home at nine o'clock, so have dinner without me. ___",
+          "answers": [
+            [
+              "✓",
+              "correct",
+              "to be"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Our head teacher makes us all **to wear** jackets – even in summer! ___",
+          "answers": [
+            [
+              "wear"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Don't let the dog **sitting** on the sofa! ___",
+          "answers": [
+            [
+              "sit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "He tried to deny ___ the money, but no one believed him.",
+          "options": [
+            "take",
+            "to take",
+            "taking"
+          ],
+          "answer": "taking"
+        },
+        {
+          "num": 2,
+          "prompt": "I hope ___ a pilot when I grow up.",
+          "options": [
+            "become",
+            "to become",
+            "becoming"
+          ],
+          "answer": "to become"
+        },
+        {
+          "num": 3,
+          "prompt": "Mr Foster has decided ___, so we're going to have a party.",
+          "options": [
+            "retire",
+            "to retire",
+            "retiring"
+          ],
+          "answer": "to retire"
+        },
+        {
+          "num": 4,
+          "prompt": "Do you remember ___ to Germany when you were two years old?",
+          "options": [
+            "go",
+            "to go",
+            "going"
+          ],
+          "answer": "going"
+        },
+        {
+          "num": 5,
+          "prompt": "You can make the dog ___ to you by shouting 'come'.",
+          "options": [
+            "come",
+            "to come",
+            "coming"
+          ],
+          "answer": "come"
+        },
+        {
+          "num": 6,
+          "prompt": "There's no answer at the office. Let's try ___ Roger's mobile.",
+          "options": [
+            "call",
+            "to call",
+            "calling"
+          ],
+          "answer": "calling"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "They finally succeeded in escaping from the room.",
+          "keyword": "managed",
+          "prefix": "They finally",
+          "suffix": "from the room.",
+          "answers": [
+            "managed to escape"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I bought a new notebook on the way to school.",
+          "keyword": "stopped",
+          "prefix": "On the way to school, I",
+          "suffix": "a new notebook.",
+          "answers": [
+            "stopped to buy"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We're staying in Milan for a night before flying home.",
+          "keyword": "planning",
+          "prefix": "We",
+          "suffix": "in Milan for a night before flying home.",
+          "answers": [
+            "are planning to stay",
+            "'re planning to stay"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I don't want to cook tonight – let's have a takeaway.",
+          "keyword": "feel",
+          "prefix": "I don't",
+          "suffix": "tonight – let's have a takeaway.",
+          "answers": [
+            "feel like cooking"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'm going to get annoyed if you don't stop making that noise!",
+          "keyword": "continue",
+          "prefix": "If you",
+          "suffix": "that noise, I'm going to get annoyed!",
+          "answers": [
+            "continue making",
+            "continue to make",
+            "continue making/to make"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Could you ask Francis to come into my office, please?",
+          "keyword": "mind",
+          "prefix": "Do you",
+          "suffix": "Francis to come into my office, please?",
+          "answers": [
+            "mind asking"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete using the correct form of the verbs in the box. Add any other words you need.",
+      "type": "fill-blank",
+      "wordBank": [
+        "ask",
+        "be",
+        "bring",
+        "tidy",
+        "turn",
+        "win"
+      ],
+      "imageRef": "page-155",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Oh, no! I forgot ___ my homework!",
+          "answers": [
+            [
+              "to bring"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I remember ___ on holiday.",
+          "answers": [
+            [
+              "being"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I tried ___ my room, but I couldn't find it!",
+          "answers": [
+            [
+              "to tidy"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Did you remember ___ the tap off?",
+          "answers": [
+            [
+              "to turn"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'll never forget ___ the lottery.",
+          "answers": [
+            [
+              "winning"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Try ___ her to take it off!",
+          "answers": [
+            [
+              "asking"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "passage-fill",
+      "title": "Laughter is the best medicine!",
+      "passage": "The next time you're feeling ill, try (1) ___ a comedy instead of just doing nothing. At least, that's what some doctors suggest (2) ___. If you want (3) ___ better, there's nothing like laughter. First of all, an activity you enjoy (4) ___ takes your mind off your illness. Time seems (5) ___ more quickly and you stop (6) ___ about how you feel.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "watching / to watch",
+          "answers": [
+            "watching"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "doing / to do",
+          "answers": [
+            "doing"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "getting / to get",
+          "answers": [
+            "to get"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "doing / to do",
+          "answers": [
+            "doing"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "passing / to pass",
+          "answers": [
+            "to pass"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "worrying / to worry",
+          "answers": [
+            "worrying"
+          ]
+        }
+      ]
+    }
+  ]
+}

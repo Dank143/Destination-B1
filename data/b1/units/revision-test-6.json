@@ -1,0 +1,460 @@
+{
+  "id": "revision-test-6",
+  "number": 6,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 6",
+  "subtitle": "Units 31–36",
+  "unitsCovered": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "bookPages": "227-228",
+  "pdfPages": [
+    226,
+    227
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Journey to Earth",
+      "passage": "Commander Davenport told the other astronauts (1) ___ get into position, and then asked them (2) ___ they were ready. Diego said (3) ___ he was. So did McLuskey. At the back (4) ___ the spaceship, Lucy put (5) ___ her seatbelt and nodded. (6) ___ the distance, the Earth looked like a little blue ball.\n\n'Well,' said Davenport, 'we're short (7) ___ time. We've got five minutes (8) ___ most to do this. I (9) ___ we had full power, but we don't.' He smiled. 'And if we don't blow (10) ___, we'll be back on Earth in about two hours.' He looked at each of his friends in turn and said, 'Let's do it! See you back on Earth!'",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "if",
+            "whether"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "In"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "wish"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "up"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "Michael is very ___. He loves music and drawing.",
+          "hint": "ART",
+          "answers": [
+            [
+              "artistic"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Why are most plates ___ in shape?",
+          "hint": "CIRCLE",
+          "answers": [
+            [
+              "circular"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "The ___ of the Amazonian rainforests is a very serious problem.",
+          "hint": "DESTROY",
+          "answers": [
+            [
+              "destruction"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "How much ___ do you have to do before each race?",
+          "hint": "PREPARE",
+          "answers": [
+            [
+              "preparation"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "You need a lot of ___ to write a good short story.",
+          "hint": "IMAGINE",
+          "answers": [
+            [
+              "imagination"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Animals in zoos don't live in their ___ environment.",
+          "hint": "NATURE",
+          "answers": [
+            [
+              "natural"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Oh no! I've ___ my camera.",
+          "hint": "BREAK",
+          "answers": [
+            [
+              "broken"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "The museum is quite ___, so it's easy to get to from anywhere in the town.",
+          "hint": "CENTRE",
+          "answers": [
+            [
+              "central"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "The price of bread has increased again.",
+          "keyword": "increase",
+          "prefix": "There has been another",
+          "suffix": "the price of bread.",
+          "answers": [
+            "increase in"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "What were you wearing when it started snowing?",
+          "keyword": "on",
+          "prefix": "What",
+          "suffix": "when it started snowing?",
+          "answers": [
+            "did you have on"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "This painting is like that one.",
+          "keyword": "similar",
+          "prefix": "This painting",
+          "suffix": "that one.",
+          "answers": [
+            "is similar to"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "This wall keeps the animals in.",
+          "keyword": "prevents",
+          "prefix": "This wall",
+          "suffix": "leaving.",
+          "answers": [
+            "prevents the animals from"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Snakes don't frighten Carol.",
+          "keyword": "afraid",
+          "prefix": "Carol",
+          "suffix": "snakes.",
+          "answers": [
+            "isn't afraid of",
+            "is not afraid of"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "You didn't write the final paragraph of your composition.",
+          "keyword": "left",
+          "prefix": "You",
+          "suffix": "the final paragraph of your composition.",
+          "answers": [
+            "left out"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Would you like to help produce a school magazine?",
+          "keyword": "involved",
+          "prefix": "Would you like to",
+          "suffix": "a school magazine?",
+          "answers": [
+            "be involved in producing"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I didn't know that.",
+          "keyword": "aware",
+          "prefix": "I",
+          "suffix": "that.",
+          "answers": [
+            "wasn't aware of",
+            "was not aware of"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Tony asked ___ to go to the cinema with him.",
+          "options": [
+            "me do I want",
+            "if wanted I",
+            "me if I wanted",
+            "if did I want"
+          ],
+          "answer": "me if I wanted"
+        },
+        {
+          "num": 28,
+          "prompt": "Why did you lend ___?",
+          "options": [
+            "my jacket to Angela",
+            "to Angela my jacket",
+            "my jacket Angela",
+            "Angela to my jacket"
+          ],
+          "answer": "my jacket to Angela"
+        },
+        {
+          "num": 29,
+          "prompt": "I wish you ___ here!",
+          "options": [
+            "are",
+            "will be",
+            "were",
+            "to be"
+          ],
+          "answer": "were"
+        },
+        {
+          "num": 30,
+          "prompt": "We all ___ you get well soon!",
+          "options": [
+            "wish",
+            "hope",
+            "tell",
+            "say"
+          ],
+          "answer": "hope"
+        },
+        {
+          "num": 31,
+          "prompt": "I wish I ___ Fame Story last night. It's my favourite programme!",
+          "options": [
+            "don't miss",
+            "haven't missed",
+            "didn't miss",
+            "hadn't missed"
+          ],
+          "answer": "hadn't missed"
+        },
+        {
+          "num": 32,
+          "prompt": "You promised ___ to my birthday party!",
+          "options": [
+            "coming",
+            "to come",
+            "come",
+            "that you come"
+          ],
+          "answer": "to come"
+        },
+        {
+          "num": 33,
+          "prompt": "I told Ed I'd see him the ___ day.",
+          "options": [
+            "forward",
+            "after",
+            "next",
+            "later"
+          ],
+          "answer": "next"
+        },
+        {
+          "num": 34,
+          "prompt": "Jan said she'd been shopping the day ___.",
+          "options": [
+            "before",
+            "yesterday",
+            "ago",
+            "in front"
+          ],
+          "answer": "before"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Do you really think those high-heeled shoes are ___ in the jungle?",
+          "options": [
+            "loose",
+            "ancient",
+            "rough",
+            "suitable"
+          ],
+          "answer": "suitable"
+        },
+        {
+          "num": 36,
+          "prompt": "___ on your jacket if you're cold.",
+          "options": [
+            "Put",
+            "Take",
+            "Get",
+            "Add"
+          ],
+          "answer": "Put"
+        },
+        {
+          "num": 37,
+          "prompt": "There was a sign over the gate saying '___ OUT'.",
+          "options": [
+            "CLEAR",
+            "CONTINUE",
+            "KEEP",
+            "SET"
+          ],
+          "answer": "KEEP"
+        },
+        {
+          "num": 38,
+          "prompt": "Dinosaurs are ___, so there are no dinosaurs alive any more.",
+          "options": [
+            "mild",
+            "extinct",
+            "global",
+            "tight"
+          ],
+          "answer": "extinct"
+        },
+        {
+          "num": 39,
+          "prompt": "There were about twenty people ___ total at the meeting.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "with"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 40,
+          "prompt": "Are you ___ with Elaine Sharp? She's a young writer from Manchester.",
+          "options": [
+            "common",
+            "known",
+            "heard",
+            "familiar"
+          ],
+          "answer": "familiar"
+        },
+        {
+          "num": 41,
+          "prompt": "___ up your shoelaces or you might trip over them.",
+          "options": [
+            "Do",
+            "Put",
+            "Make",
+            "Set"
+          ],
+          "answer": "Do"
+        },
+        {
+          "num": 42,
+          "prompt": "We've got to save the rainforests ___ being destroyed.",
+          "options": [
+            "for",
+            "to",
+            "from",
+            "with"
+          ],
+          "answer": "from"
+        }
+      ]
+    }
+  ]
+}

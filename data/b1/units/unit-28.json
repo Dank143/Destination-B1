@@ -1,0 +1,576 @@
+{
+  "id": "unit-28",
+  "number": 28,
+  "type": "grammar",
+  "title": "Conditionals 1: (zero, first, second)",
+  "bookPages": "118-120",
+  "pdfPages": [
+    117,
+    118,
+    119
+  ],
+  "lessons": [
+    {
+      "heading": "Introduction to conditionals",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Some sentences with the word if are called conditional sentences."
+        },
+        {
+          "label": "rule",
+          "text": "With every conditional sentence, there are two parts: a situation and the result of that situation. It is the situation that starts with if."
+        },
+        {
+          "label": "rule",
+          "text": "There are different types of conditional sentence, depending on what the situation is."
+        }
+      ],
+      "uses": [],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "When we start the sentence with if, we separate the situation and the result with a comma. ✓ If you join a gym, I'll join too.",
+        "When we start the sentence with the result, we don't use a comma. ✓ I'll join too if you join a gym."
+      ]
+    },
+    {
+      "heading": "Zero conditional",
+      "forms": [
+        {
+          "label": "form",
+          "text": "if + present simple, present simple"
+        }
+      ],
+      "uses": [
+        {
+          "use": "General or scientific facts",
+          "example": "If people eat too much, they often get fat."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    },
+    {
+      "heading": "First conditional",
+      "forms": [
+        {
+          "label": "form",
+          "text": "if + present simple, will + bare infinitive"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Real or likely situations in the present or future and their results",
+          "example": "If you take these pills, you'll start to feel better very soon."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We can also use other modals instead of will, depending on the meaning. ✓ If you get some rest, you might feel better tomorrow.",
+        "We can also use an imperative instead of will to give instructions. ✓ If you don't feel well, go home!"
+      ]
+    },
+    {
+      "heading": "Second conditional",
+      "forms": [
+        {
+          "label": "form",
+          "text": "if + past simple, would + bare infinitive"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Impossible or unlikely situations in the present or future and their results",
+          "example": "If my legs were longer, I would be a much faster runner!"
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We can also use the second conditional to give advice. We use the phrases If I were you ... or If I was you ... for this. If I were you ... is more formal than If I was you ... ✓ If I were you, I would eat less chocolate. (more formal) ✓ If I was you, I'd eat less chocolate! (more informal)"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Look at the pictures and complete the sentences. Use the zero conditional.",
+      "type": "fill-blank",
+      "imageRef": "page-118",
+      "items": [
+        {
+          "num": 1,
+          "example": true,
+          "prompt": "If you ___ .",
+          "hint": "heat / water / it / boil",
+          "answers": [
+            [
+              "heat water, it boils"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "If you ___ .",
+          "hint": "send / an e-mail / it / be / free",
+          "answers": [
+            [
+              "send an e-mail, it's free",
+              "send an e-mail, it is free",
+              "send an email, it's free",
+              "send an email, it is free"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It ___ .",
+          "hint": "be / dangerous / you / not / wear / a seatbelt",
+          "answers": [
+            [
+              "is dangerous if you don't wear a seatbelt",
+              "'s dangerous if you don't wear a seatbelt",
+              "is dangerous if you do not wear a seatbelt",
+              "'s dangerous if you do not wear a seatbelt"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "If you ___ .",
+          "hint": "have / an injection / it / not / usually hurt",
+          "answers": [
+            [
+              "have an injection, it doesn't usually hurt",
+              "have an injection, it does not usually hurt"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "If you ___ .",
+          "hint": "not / water / plants and flowers / they die",
+          "answers": [
+            [
+              "don't water plants and flowers, they die",
+              "do not water plants and flowers, they die"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "If the sea ___ .",
+          "hint": "not / be / calm / not / be / safe / to swim",
+          "answers": [
+            [
+              "isn't calm, it isn't safe to swim",
+              "is not calm, it isn't safe to swim",
+              "isn't calm, it is not safe to swim",
+              "is not calm, it is not safe to swim",
+              "isn't calm, it's not safe to swim",
+              "is not calm, it's not safe to swim"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "The words and phrases in bold in each sentence are wrong. Write the correct word or phrase.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If we **will go** shopping tomorrow, I'll probably buy a new top. ___",
+          "answers": [
+            [
+              "go"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "If Mum is tired tonight, **I cook** dinner. ___",
+          "answers": [
+            [
+              "I'll cook",
+              "I will cook"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "John will tell us if there **will be** any news. ___",
+          "answers": [
+            [
+              "is"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "If I **won't get** a good mark in the geography test, I'll be very annoyed! ___",
+          "answers": [
+            [
+              "don't get",
+              "do not get"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You **are** tired in the morning if you don't go to bed soon. ___",
+          "answers": [
+            [
+              "will be",
+              "'ll be"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "If you see Karen, **do** you ask her to call me? ___",
+          "answers": [
+            [
+              "will"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "**Does** Frank come with us if we go to the beach at the weekend? ___",
+          "answers": [
+            [
+              "Will",
+              "will"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "If you need help, **will tell** me! ___",
+          "answers": [
+            [
+              "tell"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the correct form of the verbs in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If I ___ well in the exam, my parents will buy me an MP3 player.",
+          "hint": "do",
+          "answers": [
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "If my sister borrows my clothes again, I ___ !",
+          "hint": "scream",
+          "answers": [
+            [
+              "'ll scream",
+              "will scream"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We'll leave at six o'clock if the weather ___ bad.",
+          "hint": "be",
+          "answers": [
+            [
+              "is"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They ___ if we're a bit late this afternoon.",
+          "hint": "not / mind",
+          "answers": [
+            [
+              "won't mind",
+              "will not mind"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Sarah will be very annoyed if Dave ___ her this evening.",
+          "hint": "not / call",
+          "answers": [
+            [
+              "doesn't call",
+              "does not call"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Will you still go to the concert if the tickets ___ 60 euros?",
+          "hint": "cost",
+          "answers": [
+            [
+              "cost"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "If Rania doesn't come to the party, ___ upset?",
+          "hint": "Greg / be",
+          "answers": [
+            [
+              "will Greg be"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I'll be surprised if Doug and Dana ___ a new car soon.",
+          "hint": "not / get",
+          "answers": [
+            [
+              "don't get",
+              "do not get"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If I ___ a million euros, I'd buy my mum and dad a new house.",
+          "options": [
+            "win",
+            "won"
+          ],
+          "answer": "won"
+        },
+        {
+          "num": 2,
+          "prompt": "If Steve paid more attention in class, he ___ learn more.",
+          "options": [
+            "will",
+            "would"
+          ],
+          "answer": "would"
+        },
+        {
+          "num": 3,
+          "prompt": "___ go on a cruise if they had enough money.",
+          "options": [
+            "They'll",
+            "They'd"
+          ],
+          "answer": "They'd"
+        },
+        {
+          "num": 4,
+          "prompt": "You'd feel a lot healthier if you ___ eat so much fast food.",
+          "options": [
+            "don't",
+            "didn't"
+          ],
+          "answer": "didn't"
+        },
+        {
+          "num": 5,
+          "prompt": "If I ___ a bike, it wouldn't take me so long to get to school.",
+          "options": [
+            "have",
+            "had"
+          ],
+          "answer": "had"
+        },
+        {
+          "num": 6,
+          "prompt": "If you met Tom Hanks, what ___ you ask him?",
+          "options": [
+            "will",
+            "would"
+          ],
+          "answer": "would"
+        },
+        {
+          "num": 7,
+          "prompt": "___ Bobby be upset if I didn't invite him?",
+          "options": [
+            "Will",
+            "Would"
+          ],
+          "answer": "Would"
+        },
+        {
+          "num": 8,
+          "prompt": "If I ___ you, I'd get a haircut!",
+          "options": [
+            "am",
+            "were"
+          ],
+          "answer": "were"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete each second sentence so that it has a similar meaning to the first sentence. Write no more than three words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sylvia doesn't have enough money, so she can't buy a new computer.",
+          "prefix": "If Sylvia",
+          "suffix": "enough money, she'd buy a new computer.",
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The twins don't see their friends often because they're very busy.",
+          "prefix": "If the twins weren't so busy, they",
+          "suffix": "their friends more often.",
+          "answers": [
+            "would see",
+            "'d see"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I don't live in a city, so there's not much to do in the evening.",
+          "prefix": "If I",
+          "suffix": "in a city, there would be lots to do in the evening.",
+          "answers": [
+            "lived"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Grandma won't get a dog because she lives in a small flat.",
+          "prefix": "If Grandma",
+          "suffix": "in a small flat, she'd get a dog.",
+          "answers": [
+            "didn't live",
+            "did not live"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You use your mobile a lot, so you have large phone bills.",
+          "prefix": "If you didn't use your mobile so much, you",
+          "suffix": "large phone bills.",
+          "answers": [
+            "wouldn't have",
+            "would not have"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I think you should tell your parents the truth.",
+          "prefix": "If I",
+          "suffix": "you, I'd tell your parents the truth.",
+          "answers": [
+            "were",
+            "was"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Choose the correct answer.",
+      "type": "passage-fill",
+      "title": "Letters to Marsha",
+      "passage": "Dear Marsha,\nI'm not sure what to do. I'm thinking of becoming a vegetarian, but some of my friends say it's a bad idea. They say that if I (1) ___ eating meat, my body won't get all the things it needs to stay healthy. Are my friends right?\nThanks,\nYuri, age 14\n\nDear Yuri,\nMillions of people are vegetarians and they're perfectly healthy. You have to be careful, though. If you (2) ___ up eating meat completely, and only (3) ___ chocolate and crisps, that would obviously be very bad for you! If people don't eat properly, they (4) ___ ill. It's that simple. If you eat lots of fruit and salad and beans, you (5) ___ get all the things you need to stay healthy. But – you're only 14 years old. If you (6) ___ at home with your parents – and you probably do – you'll have to ask them what they think too. If your mum cooks for you, it (7) ___ be difficult for her to make you special meals. If I were you, I (8) ___ think about this carefully and maybe wait until you're a bit older before making such a big decision.\nMarsha",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "A stop / B stopped",
+          "answers": [
+            "stop",
+            "A"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "A give / B gave",
+          "answers": [
+            "gave",
+            "B"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "A will eat / B ate",
+          "answers": [
+            "ate",
+            "B"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "A get / B would get",
+          "answers": [
+            "get",
+            "A"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "A will / B would",
+          "answers": [
+            "will",
+            "A"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "A live / B will live",
+          "answers": [
+            "live",
+            "A"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "A will / B would",
+          "answers": [
+            "will",
+            "A"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "A will / B would",
+          "answers": [
+            "would",
+            "B"
+          ]
+        }
+      ]
+    }
+  ]
+}

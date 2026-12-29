@@ -42,10 +42,14 @@ let currentUser = null;
 let unsubSnap = null;
 let pushTimer = null;
 let isApplyingRemote = false;
+let bookId = "b1";
 let clientId = Math.random().toString(36).slice(2, 10);
 let onStatus = () => {};
 let onPull = () => {};
 let getLocal = () => ({ exercises: {}, masteredCards: {}, mistakes: {} });
+
+const progressField = () => (bookId === "b1" ? "progress" : `progress_${bookId}`);
+const clientField = () => (bookId === "b1" ? "lastClient" : `lastClient_${bookId}`);
 
 function mergeProgress(local, remote) {
   const L = local && typeof local === "object" ? local : {};
@@ -94,16 +98,18 @@ async function startSyncForUser(user) {
   const ref = doc(db, "users", user.uid);
 
   // 1. Initial pull + smart merge so local progress is never lost
+  const pf = progressField();
+  const cf = clientField();
   try {
     const snap = await getDoc(ref);
     const local = getLocal();
-    const remote = snap.exists() ? snap.data().progress : null;
+    const remote = snap.exists() ? snap.data()[pf] : null;
     const merged = remote ? mergeProgress(local, remote) : local;
 
     isApplyingRemote = true;
     try { onPull(merged); } finally { isApplyingRemote = false; }
 
-    await setDoc(ref, { progress: merged, updatedAt: serverTimestamp(), lastClient: clientId }, { merge: true });
+    await setDoc(ref, { [pf]: merged, updatedAt: serverTimestamp(), [cf]: clientId }, { merge: true });
     onStatus("synced", user, "Synced live");
   } catch (err) {
     console.warn("[DB1 Cloud] Initial sync error:", err);
@@ -117,11 +123,11 @@ async function startSyncForUser(user) {
     (snap) => {
       if (!snap.exists() || snap.metadata.hasPendingWrites) return;
       const data = snap.data();
-      if (!data || !data.progress || data.lastClient === clientId) return;
+      if (!data || !data[pf] || data[cf] === clientId) return;
 
       isApplyingRemote = true;
       try {
-        onPull(data.progress);
+        onPull(data[pf]);
       } finally {
         isApplyingRemote = false;
       }
@@ -139,7 +145,7 @@ async function doPush(progress) {
   onStatus("syncing", currentUser, "Saving…");
   try {
     const ref = doc(db, "users", currentUser.uid);
-    await setDoc(ref, { progress, updatedAt: serverTimestamp(), lastClient: clientId }, { merge: true });
+    await setDoc(ref, { [progressField()]: progress, updatedAt: serverTimestamp(), [clientField()]: clientId }, { merge: true });
     onStatus("synced", currentUser, "Synced live");
   } catch (err) {
     console.warn("[DB1 Cloud] Push error:", err);
@@ -159,11 +165,18 @@ onAuthStateChanged(auth, (user) => {
 window.DB1_CLOUD = {
   ready: true,
   configure(opts) {
+    if (opts.bookId) bookId = opts.bookId;
     if (opts.onStatus) onStatus = opts.onStatus;
     if (opts.onPull) onPull = opts.onPull;
     if (opts.getLocal) getLocal = opts.getLocal;
     if (currentUser) onStatus("synced", currentUser, "Synced live");
     else onStatus("signed-out", null, "");
+  },
+  setBook(nextBookId) {
+    if (!nextBookId || nextBookId === bookId) return;
+    bookId = nextBookId;
+    clearTimeout(pushTimer);
+    if (currentUser) startSyncForUser(currentUser);
   },
   getUser: () => currentUser,
   async signIn() {

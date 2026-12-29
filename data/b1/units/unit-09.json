@@ -1,0 +1,1039 @@
+{
+  "id": "unit-9",
+  "number": 9,
+  "type": "vocabulary",
+  "title": "Coming and going",
+  "bookPages": "36-39",
+  "pdfPages": [
+    35,
+    36,
+    37,
+    38
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "abroad",
+        "pos": "adverb",
+        "definition": "in or to a foreign country",
+        "ipa": "/əˈbrɔːd/"
+      },
+      {
+        "word": "accommodation",
+        "pos": "noun",
+        "definition": "a place for someone to stay, live, or work in",
+        "ipa": "/əˌkɒməˈdeɪʃən/"
+      },
+      {
+        "word": "book",
+        "pos": "verb",
+        "definition": "to arrange to have or use something at a particular time",
+        "ipa": "/bʊk/"
+      },
+      {
+        "word": "break",
+        "pos": "noun",
+        "definition": "a short holiday",
+        "ipa": "/breɪk/"
+      },
+      {
+        "word": "cancel",
+        "pos": "verb",
+        "definition": "to decide that something planned will not happen",
+        "ipa": "/ˈkænsəl/"
+      },
+      {
+        "word": "catch",
+        "pos": "verb",
+        "definition": "to get on a train, bus, plane, etc.",
+        "ipa": "/kætʃ/"
+      },
+      {
+        "word": "coach",
+        "pos": "noun",
+        "definition": "a comfortable bus for long journeys",
+        "ipa": "/kəʊtʃ/"
+      },
+      {
+        "word": "convenient",
+        "pos": "adjective",
+        "definition": "easy, useful, or suitable for a particular situation",
+        "ipa": "/kənˈviːniənt/"
+      },
+      {
+        "word": "crash",
+        "pos": "verb, noun",
+        "definition": "to hit something violently; an accident in which a vehicle hits something",
+        "ipa": "/kræʃ/"
+      },
+      {
+        "word": "crowded",
+        "pos": "adjective",
+        "definition": "full of people",
+        "ipa": "/ˈkraʊdɪd/"
+      },
+      {
+        "word": "cruise",
+        "pos": "noun",
+        "definition": "a holiday on a large ship visiting different places",
+        "ipa": "/kruːz/"
+      },
+      {
+        "word": "delay",
+        "pos": "verb, noun",
+        "definition": "to make something happen later than planned; a period of waiting",
+        "ipa": "/dɪˈleɪ/"
+      },
+      {
+        "word": "destination",
+        "pos": "noun",
+        "definition": "the place where someone or something is going",
+        "ipa": "/ˌdestɪˈneɪʃən/"
+      },
+      {
+        "word": "ferry",
+        "pos": "noun",
+        "definition": "a boat that carries people and vehicles across water",
+        "ipa": "/ˈferi/"
+      },
+      {
+        "word": "flight",
+        "pos": "noun",
+        "definition": "a journey in a plane",
+        "ipa": "/flaɪt/"
+      },
+      {
+        "word": "foreign",
+        "pos": "adjective",
+        "definition": "from or belonging to a country that is not your own",
+        "ipa": "/ˈfɒrən/"
+      },
+      {
+        "word": "harbour",
+        "pos": "noun",
+        "definition": "an area of water next to the land where ships can stay safely",
+        "ipa": "/ˈhɑːbə(r)/"
+      },
+      {
+        "word": "journey",
+        "pos": "noun",
+        "definition": "an occasion when you travel from one place to another",
+        "ipa": "/ˈdʒɜːni/"
+      },
+      {
+        "word": "luggage",
+        "pos": "noun",
+        "definition": "bags and suitcases that you take when you travel",
+        "ipa": "/ˈlʌɡɪdʒ/"
+      },
+      {
+        "word": "nearby",
+        "pos": "adjective, adverb",
+        "definition": "a short distance away; not far",
+        "ipa": "/ˌnɪəˈbaɪ/"
+      },
+      {
+        "word": "pack",
+        "pos": "verb",
+        "definition": "to put things into a bag or suitcase before a journey",
+        "ipa": "/pæk/"
+      },
+      {
+        "word": "passport",
+        "pos": "noun",
+        "definition": "an official document that you need to travel to other countries",
+        "ipa": "/ˈpɑːspɔːt/"
+      },
+      {
+        "word": "platform",
+        "pos": "noun",
+        "definition": "the area next to the track at a train station where passengers get on and off",
+        "ipa": "/ˈplætfɔːm/"
+      },
+      {
+        "word": "public transport",
+        "pos": "noun phrase",
+        "definition": "buses, trains, trams, etc. that anyone can pay to use",
+        "ipa": "/ˌpʌblɪk ˈtrænspɔːt/"
+      },
+      {
+        "word": "reach",
+        "pos": "verb",
+        "definition": "to arrive at a place",
+        "ipa": "/riːtʃ/"
+      },
+      {
+        "word": "resort",
+        "pos": "noun",
+        "definition": "a place where many people go for a holiday",
+        "ipa": "/rɪˈzɔːt/"
+      },
+      {
+        "word": "souvenir",
+        "pos": "noun",
+        "definition": "something you buy or keep to remember a holiday or place",
+        "ipa": "/ˌsuːvəˈnɪə(r)/"
+      },
+      {
+        "word": "traffic",
+        "pos": "noun",
+        "definition": "the vehicles moving along a road",
+        "ipa": "/ˈtræfɪk/"
+      },
+      {
+        "word": "trip",
+        "pos": "noun",
+        "definition": "a journey to a place and back again, usually for a short time",
+        "ipa": "/trɪp/"
+      },
+      {
+        "word": "vehicle",
+        "pos": "noun",
+        "definition": "a machine with wheels and an engine used for transporting people or goods",
+        "ipa": "/ˈviːəkəl/"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "get in(to)",
+        "meaning": "enter a car"
+      },
+      {
+        "verb": "get off",
+        "meaning": "leave a bus/train/etc"
+      },
+      {
+        "verb": "get on(to)",
+        "meaning": "enter a bus/train/etc"
+      },
+      {
+        "verb": "get out (of)",
+        "meaning": "leave a car/building/room/etc"
+      },
+      {
+        "verb": "go away",
+        "meaning": "leave a place/sb"
+      },
+      {
+        "verb": "go back (to)",
+        "meaning": "return (to)"
+      },
+      {
+        "verb": "set off",
+        "meaning": "start a journey"
+      },
+      {
+        "verb": "take off",
+        "meaning": "leave the ground"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "by air/sea/bus/car/etc",
+        "example": "We travelled to France by car."
+      },
+      {
+        "phrase": "on board",
+        "example": "All passengers are now on board the ship."
+      },
+      {
+        "phrase": "on foot",
+        "example": "The hotel is close, so we can go on foot."
+      },
+      {
+        "phrase": "on holiday",
+        "example": "We're going on holiday to Spain next week."
+      },
+      {
+        "phrase": "on schedule",
+        "example": "Our train arrived right on schedule."
+      },
+      {
+        "phrase": "on the coast",
+        "example": "They live in a small town on the coast."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "attract",
+        "forms": [
+          "attractive",
+          "attraction"
+        ]
+      },
+      {
+        "root": "back",
+        "forms": [
+          "backwards"
+        ]
+      },
+      {
+        "root": "choose",
+        "forms": [
+          "chose",
+          "chosen",
+          "choice"
+        ]
+      },
+      {
+        "root": "comfort",
+        "forms": [
+          "(un)comfortable"
+        ]
+      },
+      {
+        "root": "depart",
+        "forms": [
+          "departure"
+        ]
+      },
+      {
+        "root": "direct",
+        "forms": [
+          "direction"
+        ]
+      },
+      {
+        "root": "drive",
+        "forms": [
+          "drove",
+          "driven",
+          "driver"
+        ]
+      },
+      {
+        "root": "fly",
+        "forms": [
+          "flew",
+          "flown",
+          "flight"
+        ]
+      },
+      {
+        "root": "travel",
+        "forms": [
+          "traveller"
+        ]
+      },
+      {
+        "root": "visit",
+        "forms": [
+          "visitor"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "close to"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "famous for"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "far from"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "late for"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "suitable for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "arrive at/in"
+      },
+      {
+        "category": "verbs",
+        "pattern": "ask (sb) about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "ask for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "look at"
+      },
+      {
+        "category": "verbs",
+        "pattern": "prepare for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "provide sb with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "wait for"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using a word formed from the letters given.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The airline say my ___ is too heavy and I have to pay extra.",
+          "hint": "EGULGAG",
+          "answers": [
+            [
+              "luggage"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This model of Big Ben will be a lovely ___ of our holiday.",
+          "hint": "EUNSVORI",
+          "answers": [
+            [
+              "souvenir"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Do you know which ___ our train is on?",
+          "hint": "MLFRAPOT",
+          "answers": [
+            [
+              "platform"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We've had a terrible ___ and now I'm just happy to be home.",
+          "hint": "YUNORJE",
+          "answers": [
+            [
+              "journey"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Let's walk around the ___ and have a look at all the fishing boats.",
+          "hint": "BUROHAR",
+          "answers": [
+            [
+              "harbour",
+              "harbor"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You have to choose your ___ and the ticket machine gives you your ticket.",
+          "hint": "INETIDSOTAN",
+          "answers": [
+            [
+              "destination"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "This ___ is suitable for city driving and for rough country roads.",
+          "hint": "HEICEVL",
+          "answers": [
+            [
+              "vehicle"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The ___ to Australia takes 24 hours!",
+          "hint": "HIGLTF",
+          "answers": [
+            [
+              "flight"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Look out! We're going to ___ if you're not careful!",
+          "hint": "HACSR",
+          "answers": [
+            [
+              "crash"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The cost of the holiday includes ___ at a five-star hotel.",
+          "hint": "CONDIOMACAOMT",
+          "answers": [
+            [
+              "accommodation"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "'Have you ever travelled ___?' 'Yes, I went to Italy last year.'",
+          "hint": "DARAOB",
+          "answers": [
+            [
+              "abroad"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Tina and Julie are going away on a weekend ___ to Berlin.",
+          "hint": "KERAB",
+          "answers": [
+            [
+              "break"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "imageRef": "page-036",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Picture 1: ___",
+          "options": [
+            "ferry",
+            "traffic"
+          ],
+          "answer": "traffic"
+        },
+        {
+          "num": 2,
+          "prompt": "Picture 2: ___",
+          "options": [
+            "crowded",
+            "nearby"
+          ],
+          "answer": "crowded"
+        },
+        {
+          "num": 3,
+          "prompt": "Picture 3: ___",
+          "options": [
+            "cruise",
+            "coach"
+          ],
+          "answer": "cruise"
+        },
+        {
+          "num": 4,
+          "prompt": "Picture 4: ___",
+          "options": [
+            "convenient",
+            "foreign"
+          ],
+          "answer": "foreign"
+        },
+        {
+          "num": 5,
+          "prompt": "Picture 5: ___",
+          "options": [
+            "passport",
+            "public transport"
+          ],
+          "answer": "passport"
+        },
+        {
+          "num": 6,
+          "prompt": "Picture 6: ___",
+          "options": [
+            "resort",
+            "trip"
+          ],
+          "answer": "resort"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the correct form of the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "book",
+        "cancel",
+        "catch",
+        "delay",
+        "pack",
+        "reach"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "They've ___ all today's trains. How are we going to get home?",
+          "answers": [
+            [
+              "cancelled",
+              "canceled"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "What's the first thing you want to do when we ___ New York?",
+          "answers": [
+            [
+              "reach"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It's cold in Moscow, so ___ some warm clothes.",
+          "answers": [
+            [
+              "pack"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You ___ the hotel room and I'll go and buy the train tickets.",
+          "answers": [
+            [
+              "book"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Our plane has been ___ by four hours.",
+          "answers": [
+            [
+              "delayed"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "If we're quick, then maybe we can still ___ the bus.",
+          "answers": [
+            [
+              "catch"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "As the plane took"
+        },
+        {
+          "num": 2,
+          "text": "The door is open, so you can get"
+        },
+        {
+          "num": 3,
+          "text": "We were in a hurry and when we got"
+        },
+        {
+          "num": 4,
+          "text": "The man selling the tickets told us to go"
+        },
+        {
+          "num": 5,
+          "text": "It was raining when we set"
+        },
+        {
+          "num": 6,
+          "text": "We loved the hotel so we went"
+        },
+        {
+          "num": 7,
+          "text": "Ray fell as he was getting"
+        },
+        {
+          "num": 8,
+          "text": "The taxi driver asked us to get"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "away and come back again later."
+        },
+        {
+          "key": "B",
+          "text": "back there the following year."
+        },
+        {
+          "key": "C",
+          "text": "off, I held my mum's hand tightly."
+        },
+        {
+          "key": "D",
+          "text": "off the bus and couldn't walk properly."
+        },
+        {
+          "key": "E",
+          "text": "off on our walk, but it soon stopped."
+        },
+        {
+          "key": "F",
+          "text": "in the car, if you like."
+        },
+        {
+          "key": "G",
+          "text": "out on the right because it was safer."
+        },
+        {
+          "key": "H",
+          "text": "on the bus, I realised I didn't have a ticket."
+        }
+      ],
+      "answers": {
+        "1": "C",
+        "2": "F",
+        "3": "H",
+        "4": "A",
+        "5": "E",
+        "6": "B",
+        "7": "D",
+        "8": "G"
+      }
+    },
+    {
+      "letter": "E",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using the correct form of the phrasal verbs from exercise D.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Before Darren ___ on his journey, he packed some boots and plenty of warm clothes.",
+          "answers": [
+            [
+              "set off"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Why don't you ___ and think about what I've said to you?",
+          "answers": [
+            [
+              "go away"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We should ___ the train at the next station and then find a taxi.",
+          "answers": [
+            [
+              "get off"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The helicopter ___ and suddenly we were in the air!",
+          "answers": [
+            [
+              "took off"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "There was a fire alarm and we all had to ___ of the hotel.",
+          "answers": [
+            [
+              "get out"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Without saying anything, the man ___ his car and drove up the road.",
+          "answers": [
+            [
+              "got into",
+              "got in"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We ran to the train and ___ just before it started to move.",
+          "answers": [
+            [
+              "got on"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "My parents ___ to the little Spanish town where they first met.",
+          "answers": [
+            [
+              "are going back",
+              "'re going back",
+              "went back"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Prepositional phrases",
+      "instruction": "Complete using the words in the box. Add any other words you need.",
+      "type": "fill-blank",
+      "wordBank": [
+        "board",
+        "bus",
+        "coast",
+        "foot",
+        "holiday",
+        "schedule"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When you go ___, it always takes a few days to completely relax.",
+          "answers": [
+            [
+              "on holiday"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I hope our plane arrives ___. I'm bored just sitting here, waiting.",
+          "answers": [
+            [
+              "on schedule"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If you come ___, don't forget to get off at the stop outside the bank.",
+          "answers": [
+            [
+              "by bus"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Living ___ is great. I love walking on the beach every morning.",
+          "answers": [
+            [
+              "on the coast"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The cowboys got off their horses and went the rest of the way ___.",
+          "answers": [
+            [
+              "on foot"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Now we're ___ the ship let's have a look around.",
+          "answers": [
+            [
+              "on board"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "Going abroad",
+      "passage": "Up until the 1960s, not many British people had (1) ___ abroad for their holidays. Although the idea was (2) ___, flying was still too expensive for most people. The only (3) ___ people had was to go to British resorts. Instead of flying, families (4) ___ to the British coast. Places like Blackpool and Brighton had millions of (5) ___ every year. During the 60s and 70s, prices dropped and (6) ___ began to visit places like Spain. At first, hotels were (7) ___, but they slowly got better. These days, the (8) ___ lounges at airports are full and people travel (9) ___ and forwards across the world for work and on holiday. Every summer, tourists go in all (10) ___ in search of the perfect beach and the perfect resort.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "FLY",
+          "answers": [
+            "flown"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "ATTRACT",
+          "answers": [
+            "attractive"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "CHOOSE",
+          "answers": [
+            "choice"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "DRIVE",
+          "answers": [
+            "drove"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "VISIT",
+          "answers": [
+            "visitors"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "TRAVEL",
+          "answers": [
+            "travellers",
+            "travelers"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "COMFORT",
+          "answers": [
+            "uncomfortable"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "DEPART",
+          "answers": [
+            "departure"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "BACK",
+          "answers": [
+            "backwards"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "DIRECT",
+          "answers": [
+            "directions"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sydney is famous ___ its harbour. You should also look ___ the Opera House and the bridge while you're there.",
+          "answers": [
+            [
+              "for"
+            ],
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We arrived ___ the hotel and they provided us ___ a map of the area.",
+          "answers": [
+            [
+              "at"
+            ],
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "When you're preparing ___ a holiday, pack clothes that are suitable ___ the place where you're going.",
+          "answers": [
+            [
+              "for"
+            ],
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I prefer to be far ___ other people when I'm on holiday. I don't like being close ___ crowds of tourists.",
+          "answers": [
+            [
+              "from"
+            ],
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "While we were waiting ___ our train, I asked someone ___ the delay.",
+          "answers": [
+            [
+              "for"
+            ],
+            [
+              "about"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Will was late ___ his appointment so he asked me ___ some money for a taxi.",
+          "answers": [
+            [
+              "for"
+            ],
+            [
+              "for"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

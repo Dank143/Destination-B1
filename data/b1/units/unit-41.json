@@ -1,0 +1,493 @@
+{
+  "id": "unit-41",
+  "number": 41,
+  "type": "grammar",
+  "title": "The causative",
+  "bookPages": "169-171",
+  "pdfPages": [
+    168,
+    169,
+    170
+  ],
+  "lessons": [
+    {
+      "heading": "The causative",
+      "forms": [
+        {
+          "label": "form",
+          "text": "subject + have in the correct form + object + past participle"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To show that someone arranges for someone else to do something for them",
+          "example": "Mrs Taylor has her car cleaned once a month."
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Tense / modal",
+          "Example"
+        ],
+        "rows": [
+          [
+            "present simple",
+            "Mrs Taylor has her car cleaned once a month."
+          ],
+          [
+            "present continuous",
+            "She is having the tyres checked at the moment."
+          ],
+          [
+            "present perfect simple",
+            "She has had the windscreen replaced."
+          ],
+          [
+            "present perfect continuous",
+            "This is not usually used in the causative."
+          ],
+          [
+            "past simple",
+            "She had the car filled up with petrol yesterday."
+          ],
+          [
+            "past continuous",
+            "She was having the car repaired when I last saw her."
+          ],
+          [
+            "past perfect simple",
+            "She had had the engine checked."
+          ],
+          [
+            "past perfect continuous",
+            "This is not usually used in the causative."
+          ],
+          [
+            "will and other modals",
+            "She will have a car alarm fitted when she can afford it. / She would have air bags put in but it's too expensive."
+          ],
+          [
+            "be going to",
+            "She is going to have a new car radio installed."
+          ],
+          [
+            "-ing form",
+            "She might stop having the car cleaned so often."
+          ]
+        ]
+      },
+      "wordList": [],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "Look at the differences between a normal active sentence and a sentence in the causative:",
+          "groups": [
+            {
+              "label": "Normal active sentence",
+              "items": [
+                "Someone cleans Mrs Taylor's car every week."
+              ]
+            },
+            {
+              "label": "In the causative",
+              "items": [
+                "Mrs Taylor has her car cleaned every week."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chips",
+          "intro": "We can also use get instead of have. Get is more informal than have:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "✓ I'm going to have my hair cut tomorrow. (more formal)",
+                "✓ I'm going to get my hair cut tomorrow. (more informal)"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chips",
+          "intro": "Just as with the passive (see Unit 11), we can use by to show who does the action:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "✓ We're having a family photo taken by a local photographer."
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "With the causative, have always comes before the noun and the past participle always comes after the noun.",
+        "When we ask questions using the causative, the past participle stays after the noun. ✓ Did you have the furniture delivered yesterday? ✗ Did you have delivered the furniture yesterday?",
+        "Some verbs have irregular past participle forms. See page 182."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete each second sentence using the correct form of have so that it has a similar meaning to the first sentence.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Let's arrange for someone to knock that wall down.\nLet's ___ that wall knocked down.",
+          "answers": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We paid someone to deliver the furniture.\nWe ___ the furniture delivered.",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm going to pay someone to paint this wall.\nI'm ___ this wall painted.",
+          "answers": [
+            [
+              "going to have"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Has anyone printed the invitations for you yet?\n___ you ___ the invitations printed yet?",
+          "answers": [
+            [
+              "Have"
+            ],
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You should arrange for someone to fix your mobile.\nYou should ___ your mobile fixed.",
+          "answers": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "When did you dye your hair?\nWhen ___ you ___ your hair dyed?",
+          "answers": [
+            [
+              "did"
+            ],
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "A vet is looking at Lucy at the moment.\nThey ___ Lucy looked at by a vet at the moment.",
+          "answers": [
+            [
+              "are having",
+              "'re having"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I haven't taken my suit to the dry-cleaner's yet.\nI ___ my suit dry-cleaned yet.",
+          "answers": [
+            [
+              "haven't had",
+              "have not had"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the correct form of the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "clean",
+        "cut",
+        "deliver",
+        "paint",
+        "repair",
+        "sign"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I have my teeth ___ by a dentist every six months.",
+          "answers": [
+            [
+              "cleaned"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My mum has just had her hair ___ by a hairdresser in the town centre.",
+          "answers": [
+            [
+              "cut"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The car broke down, so we had it ___ by a mechanic.",
+          "answers": [
+            [
+              "repaired"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Let's get a pizza ___ before the film starts.",
+          "answers": [
+            [
+              "delivered"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Did you get your book ___ by the author?",
+          "answers": [
+            [
+              "signed"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Garry is going to have his face ___ blue for the party!",
+          "answers": [
+            [
+              "painted"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "If the phrase in bold is correct, put a tick (✓). If it is wrong, write the correct phrase.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Mandy **is having cut her hair** at the moment.",
+          "answers": [
+            "is having her hair cut"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I might **have the house redecorated** next summer.",
+          "answers": [
+            "✓",
+            "correct",
+            "tick"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Our dog loves **having his back scratching**.",
+          "answers": [
+            "having his back scrubbed",
+            "having his back scratched"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The receptionist **had the suitcases brought up** to the room.",
+          "answers": [
+            "✓",
+            "correct",
+            "tick"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We're not going to **have costumes make** for the play.",
+          "answers": [
+            "have costumes made"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "How often do you **have checked your teeth**?",
+          "answers": [
+            "have your teeth checked"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "You don't like **having your photo taken**, do you?",
+          "answers": [
+            "✓",
+            "correct",
+            "tick"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Look at the pictures and complete the sentences. Use the causative.",
+      "type": "rewrite",
+      "imageRef": "page-171",
+      "items": [
+        {
+          "num": 1,
+          "example": true,
+          "prompt": "Three times a day, a giraffe called Gloria does the washing-up for Mr Lazylion.",
+          "prefix": "Three times a day, Mr Lazylion",
+          "suffix": ".",
+          "answers": [
+            "has the washing-up done by a giraffe called Gloria",
+            "gets the washing-up done by a giraffe called Gloria"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "At the moment, Harry Hippo is cleaning Mr Lazylion's car.",
+          "prefix": "At the moment, Mr Lazylion",
+          "suffix": ".",
+          "answers": [
+            "is having his car cleaned by Harry Hippo",
+            "is getting his car cleaned by Harry Hippo",
+            "'s having his car cleaned by Harry Hippo",
+            "'s getting his car cleaned by Harry Hippo"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Later, the Mice Sisters will cook Mr Lazylion's supper.",
+          "prefix": "Later, Mr Lazylion",
+          "suffix": ".",
+          "answers": [
+            "will have his supper cooked by the Mice Sisters",
+            "will get his supper cooked by the Mice Sisters",
+            "'ll have his supper cooked by the Mice Sisters",
+            "'ll get his supper cooked by the Mice Sisters",
+            "will have his supper cooked by the Mice sisters",
+            "will get his supper cooked by the Mice sisters"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Ellie Phant has just brushed Mr Lazylion's hair.",
+          "prefix": "Mr Lazylion",
+          "suffix": ".",
+          "answers": [
+            "has just had his hair brushed by Ellie Phant",
+            "has just got his hair brushed by Ellie Phant",
+            "'s just had his hair brushed by Ellie Phant",
+            "'s just got his hair brushed by Ellie Phant"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Mr Lazylion loves it when Marty Monkey tickles his feet.",
+          "prefix": "Mr Lazylion loves",
+          "suffix": ".",
+          "answers": [
+            "having his feet tickled by Marty Monkey",
+            "getting his feet tickled by Marty Monkey"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "George is making a suit for Mr Lazylion.",
+          "prefix": "Mr Lazylion",
+          "suffix": ".",
+          "answers": [
+            "is having a suit made by George",
+            "is getting a suit made by George",
+            "is having a suit made for him by George",
+            "is getting a suit made for him by George",
+            "'s having a suit made by George",
+            "'s getting a suit made by George",
+            "'s having a suit made for him by George",
+            "'s getting a suit made for him by George"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "passage-fill",
+      "passage": "Mr Lazylion had a problem. The animals were refusing to help him.\nMr Lazylion had had things (1) ___ for him (2) ___ the other animals for so long that he didn't know what to do. He (3) ___ his meals prepared for him for two days now, and he was starting to get hungry.\nSo, he had some Chinese food (4) ___ – all the way from China. That filled him up, but it's not easy to (5) ___ food delivered in the jungle. He couldn't do that every day. What was he going to do?\nHe felt very sad. He really wanted to have (6) ___ by Ellie and his feet (7) ___ by Marty, but they just said 'No'.\nThere was only one solution, and Mr Lazylion didn't like it at all. He would have to start doing things for himself.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "doing / done",
+          "answers": [
+            "done"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "by / with",
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "hadn't had / hadn't",
+          "answers": [
+            "hadn't had"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "delivering / delivered",
+          "answers": [
+            "delivered"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "get / be",
+          "answers": [
+            "get"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "brushed his hair / his hair brushed",
+          "answers": [
+            "his hair brushed"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "tickling / tickled",
+          "answers": [
+            "tickled"
+          ]
+        }
+      ]
+    }
+  ]
+}

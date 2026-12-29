@@ -1,0 +1,461 @@
+{
+  "id": "review-2",
+  "number": 2,
+  "type": "review",
+  "title": "Review 2",
+  "subtitle": "Units 4, 5 and 6",
+  "unitsCovered": [
+    4,
+    5,
+    6
+  ],
+  "bookPages": "28-29",
+  "pdfPages": [
+    27,
+    28
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the words in the box. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "exam",
+        "fact",
+        "favour",
+        "heart",
+        "instance",
+        "mark",
+        "progress",
+        "skill"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My German teacher says I've made a lot of ___ this term!",
+          "answers": [
+            [
+              "progress"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "What time are you taking the French ___ tomorrow?",
+          "answers": [
+            [
+              "exam"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm not in ___ of giving students lots of homework each night.",
+          "answers": [
+            [
+              "favour"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Being able to drive a car is a very useful ___ .",
+          "answers": [
+            [
+              "skill"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Have we got to learn all these irregular verbs by ___ ?",
+          "answers": [
+            [
+              "heart"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Some languages, like Russian for ___ , don't have words for 'a', 'an' and 'the'.",
+          "answers": [
+            [
+              "instance"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I got a very good ___ in my geography test.",
+          "answers": [
+            [
+              "mark"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Many people hate learning phrasal verbs, but in ___ they're not that difficult.",
+          "answers": [
+            [
+              "fact"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write a phrasal verb in the correct form to replace the words in bold. The first letter of the first word is given to help you. (2 marks per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 9,
+          "prompt": "Simon ___ the wrong answer and wrote the right one.",
+          "hint": "r... (removed with a rubber)",
+          "answers": [
+            [
+              "rubbed out"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Why did you ___ that piece of paper?",
+          "hint": "r... (tear into pieces)",
+          "answers": [
+            [
+              "rip up"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "If you make a mistake, just ___ it ___ .",
+          "hint": "c... (draw a line through)",
+          "answers": [
+            [
+              "cross"
+            ],
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "You should ___ words you don't know in a dictionary.",
+          "hint": "l... (find information about)",
+          "answers": [
+            [
+              "look up"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Carol, will you ___ your poem to the class, please?",
+          "hint": "r... (say out loud)",
+          "answers": [
+            [
+              "read out"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Our teacher ___ that we only had five minutes left.",
+          "hint": "p... (said)",
+          "answers": [
+            [
+              "pointed out"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Have you all ___ what the homework is?",
+          "hint": "w... (made a note of)",
+          "answers": [
+            [
+              "written down"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 16,
+          "prompt": "What's the name of Dave's driving ___ ?",
+          "hint": "INSTRUCT",
+          "answers": [
+            [
+              "instructor"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Dictionaries and encyclopaedias are examples of ___ books.",
+          "hint": "REFER",
+          "answers": [
+            [
+              "reference"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I've only been learning Arabic for a few months, so I'm still a ___ .",
+          "hint": "BEGIN",
+          "answers": [
+            [
+              "beginner"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "In maths, you have to learn to do addition, subtraction, multiplication and ___ .",
+          "hint": "DIVIDE",
+          "answers": [
+            [
+              "division"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Three of your answers were ___ , so you got 17 out of 20.",
+          "hint": "CORRECT",
+          "answers": [
+            [
+              "incorrect"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Are you really going to take part in the singing competition? I admire your ___ !",
+          "hint": "BRAVE",
+          "answers": [
+            [
+              "bravery"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I think every child should get a good ___ .",
+          "hint": "EDUCATE",
+          "answers": [
+            [
+              "education"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "There's a ___ to Albert Einstein in the town square.",
+          "hint": "MEMORY",
+          "answers": [
+            [
+              "memorial"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I want complete ___ , so no talking at all!",
+          "hint": "SILENT",
+          "answers": [
+            [
+              "silence"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "This maths problem is too difficult for you, so I'll ___ it a little.",
+          "hint": "SIMPLE",
+          "answers": [
+            [
+              "simplify"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 26,
+          "prompt": "It's the first time ___ all the answers right in a test!",
+          "options": [
+            "I've got",
+            "I'd got",
+            "I've been getting",
+            "I'd been getting"
+          ],
+          "answer": "I've got"
+        },
+        {
+          "num": 27,
+          "prompt": "The exam ___ when Jimmy finally found the right room.",
+          "options": [
+            "has already started",
+            "already started",
+            "had already started",
+            "already starts"
+          ],
+          "answer": "had already started"
+        },
+        {
+          "num": 28,
+          "prompt": "___ that crossword for over an hour and you still haven't finished it!",
+          "options": [
+            "You've done",
+            "You'd done",
+            "You've been doing",
+            "You'd been doing"
+          ],
+          "answer": "You've been doing"
+        },
+        {
+          "num": 29,
+          "prompt": "When they let us go in, we ___ outside the exam room for over half an hour.",
+          "options": [
+            "have stood",
+            "had been standing",
+            "have been standing",
+            "are standing"
+          ],
+          "answer": "had been standing"
+        },
+        {
+          "num": 30,
+          "prompt": "Clare hasn't finished her homework ___ .",
+          "options": [
+            "already",
+            "yet",
+            "just",
+            "ever"
+          ],
+          "answer": "yet"
+        },
+        {
+          "num": 31,
+          "prompt": "Have you ___ been on a school trip?",
+          "options": [
+            "yet",
+            "for",
+            "before",
+            "ever"
+          ],
+          "answer": "ever"
+        },
+        {
+          "num": 32,
+          "prompt": "Lizzie has been having dance classes ___ she was four years old.",
+          "options": [
+            "for",
+            "from",
+            "since",
+            "when"
+          ],
+          "answer": "since"
+        },
+        {
+          "num": 33,
+          "prompt": "Had you been learning French ___ several years before you took your first exam?",
+          "options": [
+            "for",
+            "from",
+            "since",
+            "when"
+          ],
+          "answer": "for"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Cheating",
+      "passage": "You're doing a history test. Your friend, who's sitting next to you, really wants to succeed (34) ___ the test. There's a question (35) ___ the First World War, which you've been learning (36) ___ recently. You know a lot (37) ___ it, but your friend isn't really capable (38) ___ answering the question properly. Your friend whispers 'Help me!' to you. What should you do? Should you help your friend (39) ___ the question, or just continue (40) ___ your own test? Every student has to cope (41) ___ this difficult situation at some point. What's your opinion (42) ___ cheating? Should you help your friend cheat (43) ___ the test or not?",
+      "blanks": [
+        {
+          "num": 34,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 35,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 36,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 37,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 38,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 39,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 40,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 41,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 42,
+          "answers": [
+            "about",
+            "of"
+          ]
+        },
+        {
+          "num": 43,
+          "answers": [
+            "in"
+          ]
+        }
+      ]
+    }
+  ]
+}

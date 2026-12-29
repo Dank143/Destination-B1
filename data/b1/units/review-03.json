@@ -1,0 +1,468 @@
+{
+  "id": "review-3",
+  "number": 3,
+  "type": "review",
+  "title": "Review 3",
+  "subtitle": "Units 7, 8 and 9",
+  "unitsCovered": [
+    7,
+    8,
+    9
+  ],
+  "bookPages": "40-41",
+  "pdfPages": [
+    39,
+    40
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If a line is correct, put a tick (✓). If there is an extra word in a line, write the word. (1 mark per answer)",
+      "type": "passage-error",
+      "passage": "Unseen London\n1 Of course, London is famous for that its attractions like Big Ben\n2 and the Tower of London. Millions of tourists look at these\n3 buildings every year - but not far distance from these places,\n4 there are other interesting sights. Next time you set off to visit\n5 London, why not plan to go to some of the places close in to the\n6 centre of the city that tourists rarely go to? Get into of a taxi and\n7 ask the driver to take you to Billingsgate fish market, for\n8 example. When you arrive there at the market, you'll be amazed\n9 at the sights and sounds of real London. You can ask to the fish\n10 sellers about their work - and you don't have to wait on for hours to get a ticket!",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "Of course, London is famous for that its attractions like Big Ben",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "and the Tower of London. Millions of tourists look at these",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "buildings every year - but not far distance from these places,",
+          "answers": [
+            "distance"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "there are other interesting sights. Next time you set off to visit",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "London, why not plan to go to some of the places close in to the",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "centre of the city that tourists rarely go to? Get into of a taxi and",
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "ask the driver to take you to Billingsgate fish market, for",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "example. When you arrive there at the market, you'll be amazed",
+          "answers": [
+            "there"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "at the sights and sounds of real London. You can ask to the fish",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "sellers about their work - and you don't have to wait on for hours to get a ticket!",
+          "answers": [
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "Did they give you a map of the area?",
+          "keyword": "provide",
+          "prefix": "Did they",
+          "suffix": "a map of the area?",
+          "answers": [
+            "provide you with"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "My intention is to travel to Malta by ferry.",
+          "keyword": "going",
+          "prefix": "I",
+          "suffix": "travel to Malta by ferry.",
+          "answers": [
+            "am going to",
+            "'m going to"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I like staying by the sea when I'm on holiday.",
+          "keyword": "coast",
+          "prefix": "I like staying",
+          "suffix": "when I'm on holiday.",
+          "answers": [
+            "on the coast"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Be careful when you leave the bus.",
+          "keyword": "off",
+          "prefix": "Be careful when you",
+          "suffix": "the bus.",
+          "answers": [
+            "get off"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "The beach is close to the hotel, so we can walk there.",
+          "keyword": "foot",
+          "prefix": "We can",
+          "suffix": "from the hotel to the beach because it's close.",
+          "answers": [
+            "go on foot"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Why don't you drive to Brighton this weekend?",
+          "keyword": "car",
+          "prefix": "Why don't you go to Brighton",
+          "suffix": "this weekend?",
+          "answers": [
+            "by car"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "We're going to return to Bali again this summer.",
+          "keyword": "back",
+          "prefix": "We're going to",
+          "suffix": "Bali again this summer.",
+          "answers": [
+            "go back to"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I like to watch the planes leaving the ground when I'm at the airport.",
+          "keyword": "off",
+          "prefix": "I like to watch the planes",
+          "suffix": "when I'm at the airport.",
+          "answers": [
+            "taking off",
+            "take off"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "We thought of driving to Berlin, but in the end we ___.",
+          "hint": "FLY",
+          "answers": [
+            [
+              "flew"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Could you ask the ___ to slow down a bit, please?",
+          "hint": "DRIVE",
+          "answers": [
+            [
+              "driver"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Experienced ___ will enjoy our hotel's comfortable double rooms.",
+          "hint": "TRAVEL",
+          "answers": [
+            [
+              "travellers",
+              "travelers"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Paris is really ___ in the spring. Shall we go?",
+          "hint": "ATTRACT",
+          "answers": [
+            [
+              "attractive"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Let's fly in business class – it's much more ___ than the cheap seats!",
+          "hint": "COMFORT",
+          "answers": [
+            [
+              "comfortable"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Please check the ___ time on your ticket carefully.",
+          "hint": "DEPART",
+          "answers": [
+            [
+              "departure"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "We looked at all the hotels and in the end we ___ the Majestic.",
+          "hint": "CHOOSE",
+          "answers": [
+            [
+              "chose"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I think we went in the wrong ___ at the last turning and now we're lost.",
+          "hint": "DIRECT",
+          "answers": [
+            [
+              "direction"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I ___ around the world one day.",
+          "options": [
+            "travel",
+            "am going to travel",
+            "am travelling",
+            "travelled"
+          ],
+          "answer": "am going to travel"
+        },
+        {
+          "num": 28,
+          "prompt": "Do you think Curtis ___ the car race tomorrow?",
+          "options": [
+            "will win",
+            "wins",
+            "is winning",
+            "won"
+          ],
+          "answer": "will win"
+        },
+        {
+          "num": 29,
+          "prompt": "What's the weather like ___ Russia at the moment?",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 30,
+          "prompt": "I can't come to your party because I ___ my cousin that week.",
+          "options": [
+            "visit",
+            "will visit",
+            "visited",
+            "am visiting"
+          ],
+          "answer": "am visiting"
+        },
+        {
+          "num": 31,
+          "prompt": "I think there's a picture of the hotel ___ the first page.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 32,
+          "prompt": "We usually go away somewhere on holiday ___ New Year.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 33,
+          "prompt": "Watch out, or you ___ off the boat!",
+          "options": [
+            "fall",
+            "are going to fall",
+            "are falling",
+            "fell"
+          ],
+          "answer": "are going to fall"
+        },
+        {
+          "num": 34,
+          "prompt": "It's my birthday ___ Friday, so we're spending the weekend in London.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "to"
+          ],
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "I got ___ the car, turned the key and realised I didn't have any petrol!",
+          "options": [
+            "into",
+            "off",
+            "onto",
+            "on"
+          ],
+          "answer": "into"
+        },
+        {
+          "num": 36,
+          "prompt": "I hope our plane leaves on ___.",
+          "options": [
+            "timetable",
+            "plan",
+            "schedule",
+            "hour"
+          ],
+          "answer": "schedule"
+        },
+        {
+          "num": 37,
+          "prompt": "My mum ___ the bus to work every morning, but Dad drives.",
+          "options": [
+            "catches",
+            "does",
+            "runs",
+            "goes"
+          ],
+          "answer": "catches"
+        },
+        {
+          "num": 38,
+          "prompt": "We had a long way to go so we ___ off very early.",
+          "options": [
+            "made",
+            "set",
+            "put",
+            "had"
+          ],
+          "answer": "set"
+        },
+        {
+          "num": 39,
+          "prompt": "I prepared ___ my trip very carefully, and I still forgot my toothbrush!",
+          "options": [
+            "with",
+            "on",
+            "about",
+            "for"
+          ],
+          "answer": "for"
+        },
+        {
+          "num": 40,
+          "prompt": "Public ___ in this city is quite good, and it's not expensive.",
+          "options": [
+            "travel",
+            "journey",
+            "vehicle",
+            "transport"
+          ],
+          "answer": "transport"
+        },
+        {
+          "num": 41,
+          "prompt": "Mum ___ away on business quite often.",
+          "options": [
+            "sets",
+            "takes",
+            "does",
+            "goes"
+          ],
+          "answer": "goes"
+        },
+        {
+          "num": 42,
+          "prompt": "It's easier to travel abroad when you can speak ___ language like English.",
+          "options": [
+            "a strange",
+            "a foreign",
+            "an unknown",
+            "an outside"
+          ],
+          "answer": "a foreign"
+        }
+      ]
+    }
+  ]
+}

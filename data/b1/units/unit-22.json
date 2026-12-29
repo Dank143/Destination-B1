@@ -1,0 +1,485 @@
+{
+  "id": "unit-22",
+  "number": 22,
+  "type": "grammar",
+  "title": "Modals 3: the modal perfect",
+  "bookPages": "94-96",
+  "pdfPages": [
+    93,
+    94,
+    95
+  ],
+  "lessons": [
+    {
+      "heading": "Modals + the perfect infinitive",
+      "forms": [
+        {
+          "label": "form",
+          "text": "modal + have + past participle"
+        },
+        {
+          "label": "statement",
+          "text": "You should have told me you were going shopping."
+        },
+        {
+          "label": "negative",
+          "text": "You shouldn't (should not) have told Liz what Bill said."
+        },
+        {
+          "label": "question",
+          "text": "Should I have invited Carol to the party?"
+        }
+      ],
+      "uses": [],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "Some verbs have irregular past participle forms. See page 182."
+      ]
+    },
+    {
+      "heading": "Ability",
+      "forms": [],
+      "uses": [
+        {
+          "use": "To say that someone had the opportunity or ability to do something, but didn't do it (could)",
+          "example": "We could have gone to the party, but we decided not to in the end."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "We use this for things that someone didn't actually do. For general ability in the past, we use could + bare infinitive (see Unit 19). ✓ I could play the guitar when I was seven. ( = I knew how to play the guitar.) ✓ I could have played the guitar. ( = I had the opportunity to play the guitar, but I didn't actually play it.)"
+      ]
+    },
+    {
+      "heading": "Criticism",
+      "forms": [],
+      "uses": [
+        {
+          "use": "To say that someone's past behaviour was bad or wrong (ought to / should)",
+          "example": "You should have invited Carol to your party. ( = You didn't invite Carol and that was wrong.)"
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    },
+    {
+      "heading": "Probability and possibility",
+      "forms": [],
+      "uses": [
+        {
+          "use": "Strong probability (must / can't)",
+          "example": "They must have had a lovely holiday! ( = It's almost certain that they had a lovely holiday.) / They can't have had any sleep! ( = It's almost certain that they didn't have any sleep.)"
+        },
+        {
+          "use": "Possibility (could / may / might)",
+          "example": "Helen might have found a new house. ( = It's possible, but I'm not certain.)"
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    },
+    {
+      "heading": "Expectation",
+      "forms": [],
+      "uses": [
+        {
+          "use": "To show you expected the past to be different from what actually happened (ought to / should)",
+          "example": "Jim should have arrived half an hour ago. I wonder where he is."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct form of the verbs in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We could ___ (take) the bus, but in the end we decided to walk.",
+          "hint": "take",
+          "answers": [
+            [
+              "have taken"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Although I could ___ (buy) the DVD, I actually got the video.",
+          "hint": "buy",
+          "answers": [
+            [
+              "have bought"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Alan could ___ (go) to the concert with Sindy, but he stayed at home instead.",
+          "hint": "go",
+          "answers": [
+            [
+              "have gone"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They could ___ (catch) an earlier plane, but they decided to get the later one.",
+          "hint": "catch",
+          "answers": [
+            [
+              "have caught"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Could you ___ (stay) longer or did you have to leave then?",
+          "hint": "stay",
+          "answers": [
+            [
+              "have stayed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Look at the pictures and complete the sentences. Use should or shouldn't and the correct form of the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "eat",
+        "get",
+        "kick",
+        "take",
+        "tidy",
+        "wear"
+      ],
+      "imageRef": "page-094",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Mr Appleby ___ an umbrella with him.",
+          "answers": [
+            [
+              "should have taken"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Jenny ___ her room.",
+          "answers": [
+            [
+              "should have tidied"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Alex ___ the ball so hard.",
+          "answers": [
+            [
+              "shouldn't have kicked",
+              "should not have kicked"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Tim ___ a fancy-dress costume.",
+          "answers": [
+            [
+              "should have worn"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "They ___ there earlier.",
+          "answers": [
+            [
+              "should have got"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "They ___ so much!",
+          "answers": [
+            [
+              "shouldn't have eaten",
+              "should not have eaten"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I expect Adrian did a lot of revision.",
+          "keyword": "must",
+          "prefix": "Adrian",
+          "suffix": "a lot of revision.",
+          "answers": [
+            "must have done"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I don't believe that Jim stole the money.",
+          "keyword": "can't",
+          "prefix": "Jim",
+          "suffix": "the money.",
+          "answers": [
+            "can't have stolen",
+            "cannot have stolen"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It's possible that I have made a mistake.",
+          "keyword": "could",
+          "prefix": "I",
+          "suffix": "a mistake.",
+          "answers": [
+            "could have made"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "There's a chance that someone saw us.",
+          "keyword": "may",
+          "prefix": "Someone",
+          "suffix": "us.",
+          "answers": [
+            "may have seen"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's possible that Tim hasn't arrived yet.",
+          "keyword": "might",
+          "prefix": "Tim",
+          "suffix": "yet.",
+          "answers": [
+            "might not have arrived",
+            "mightn't have arrived"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I'm sure that Irene wasn't at the party because she was ill.",
+          "keyword": "have",
+          "prefix": "Irene",
+          "suffix": "at the party because she was ill.",
+          "answers": [
+            "can't have been",
+            "cannot have been"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete each second sentence so that it has a similar meaning to the first sentence.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "example": true,
+          "prompt": "We were expecting Dave to call, but he hasn't.",
+          "prefix": "Dave should",
+          "suffix": ".",
+          "answers": [
+            "have called"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "They said they were going to deliver the computer at lunchtime, but they didn't.",
+          "prefix": "They should",
+          "suffix": ".",
+          "answers": [
+            "have delivered the computer at lunchtime"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I was expecting the film to come out at the cinema last week.",
+          "prefix": "The film ought",
+          "suffix": ".",
+          "answers": [
+            "to have come out at the cinema last week"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The shop wasn't supposed to close so early.",
+          "prefix": "The shop shouldn't",
+          "suffix": ".",
+          "answers": [
+            "have closed so early",
+            "shouldn't have closed so early"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Was the programme supposed to start at eight o'clock?",
+          "prefix": "Should",
+          "suffix": "?",
+          "answers": [
+            "the programme have started at eight o'clock"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Ronny ___ have gone to Switzerland, but I'm not totally sure.",
+          "options": [
+            "must",
+            "could",
+            "can't",
+            "should"
+          ],
+          "answer": "could"
+        },
+        {
+          "num": 2,
+          "prompt": "You ___ have lied to me! Why didn't you tell me the truth?",
+          "options": [
+            "mustn't",
+            "might not",
+            "shouldn't",
+            "couldn't"
+          ],
+          "answer": "shouldn't"
+        },
+        {
+          "num": 3,
+          "prompt": "Helen ___ to have seen a doctor weeks ago. Why didn't she?",
+          "options": [
+            "ought",
+            "should",
+            "must",
+            "can't"
+          ],
+          "answer": "ought"
+        },
+        {
+          "num": 4,
+          "prompt": "They ___ have seen the play last night as they went to a football match instead.",
+          "options": [
+            "could",
+            "must",
+            "might",
+            "can't"
+          ],
+          "answer": "can't"
+        },
+        {
+          "num": 5,
+          "prompt": "Carl ___ have been here by now. Maybe he got stuck in traffic.",
+          "options": [
+            "might",
+            "must",
+            "should",
+            "can't"
+          ],
+          "answer": "should"
+        },
+        {
+          "num": 6,
+          "prompt": "You ___ have been really excited when you heard you'd won the competition!",
+          "options": [
+            "must",
+            "should",
+            "might",
+            "could"
+          ],
+          "answer": "must"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "My cousin Tina",
+      "passage": "My cousin Tina is a professional dancer. Her mum – my aunt – says that Tina (1) ___ dance really well even before she was able to walk!\nWhen Tina was ten, she could (2) ___ gone to a special school for dancers in New York, but she decided not to because she didn't want to leave her friends. Even today, Tina's mum thinks that Tina (3) ___ have gone to the school. I'm sure it (4) ___ have been a very difficult decision for Tina to make, but she says that she doesn't regret not going. She carried on dancing in her spare time, often getting up at five o'clock in the morning for a dance lesson before school. That can't have (5) ___ much fun!\nToday, she's really successful. She's been in lots of shows and she's even appeared on TV a few times. In fact, she (6) ___ have got the main part in a new show in London. She's not sure yet. They (7) ___ to have contacted her yesterday about it, but they didn't. Hopefully she'll hear in the next few days. Whether she gets the part or not, I'm really proud of my cousin!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "could"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "should"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "must"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "might",
+            "could",
+            "may"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "ought"
+          ]
+        }
+      ]
+    }
+  ]
+}

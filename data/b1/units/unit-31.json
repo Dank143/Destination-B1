@@ -1,0 +1,503 @@
+{
+  "id": "unit-31",
+  "number": 31,
+  "type": "grammar",
+  "title": "Reported speech",
+  "bookPages": "130-132",
+  "pdfPages": [
+    129,
+    130,
+    131
+  ],
+  "lessons": [
+    {
+      "heading": "Reported speech",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "When reporting what someone else said with a past reporting verb (e.g. said), the tense usually moves one step back into the past."
+        }
+      ],
+      "uses": [
+        {
+          "use": "To report what someone else said",
+          "example": "My dad said that he'd written a song."
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Direct speech",
+          "Reported speech"
+        ],
+        "rows": [
+          [
+            "present simple: 'I want to build a new house,' said Jill.",
+            "past simple: Jill said she wanted to build a new house."
+          ],
+          [
+            "present continuous: 'We are making a dress,' they said.",
+            "past continuous: They said they were making a dress."
+          ],
+          [
+            "present perfect continuous: 'I have been drawing all day,' said Debbie.",
+            "past perfect continuous: Debbie said she had been drawing all day."
+          ],
+          [
+            "past simple: 'Jim made a card for me yesterday,' Amy said.",
+            "past perfect simple: Amy said Jim had made a card for her the day before."
+          ],
+          [
+            "past continuous: 'I was writing a poem,' said Tina.",
+            "past perfect continuous: Tina said she had been writing a poem."
+          ],
+          [
+            "will: 'I will make you a scarf,' my grandma said.",
+            "would: My grandma said she would make me a scarf."
+          ],
+          [
+            "am/is/are going to: 'They are going to make a new one,' said Joe.",
+            "was/were going to: Joe said they were going to make a new one."
+          ],
+          [
+            "can: 'I can draw quite well,' Emma said.",
+            "could: Emma said she could draw quite well."
+          ],
+          [
+            "must / have to: 'You have to visit the fashion show,' she said.",
+            "had to: She said we had to visit the fashion show."
+          ],
+          [
+            "may: 'I may visit the White House next week,' said Polly.",
+            "might: Polly said she might visit the White House the following week."
+          ]
+        ]
+      },
+      "wordList": [],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "We often have to change other words apart from the verb form.",
+          "groups": [
+            {
+              "label": "pronouns",
+              "items": [
+                "I → he/she",
+                "you → I/me/they/them",
+                "we → they",
+                "us → them",
+                "my → his/her",
+                "your → my/their"
+              ]
+            },
+            {
+              "label": "time and place",
+              "items": [
+                "here → there",
+                "now → then/at that moment",
+                "tomorrow → the next day",
+                "tonight → that night",
+                "next week → the following week",
+                "yesterday → the day before",
+                "last week → the week before",
+                "ago → before"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "We only make tense changes when the reporting verb (say, etc) is in the past. ✓ Tony says he is going to study architecture. ✗ Tony says he was going to study architecture.",
+        "We don't change the past perfect simple and the past perfect continuous. ✓ 'I had seen the picture before.' → He said he had seen the picture before.",
+        "We also don't change would, should, could and might. ✓ 'I might take up painting.' → She said she might take up painting.",
+        "We can use verbs like apologise, deny, promise, refuse and suggest in reported speech. ✓ Jan apologised for losing the picture. ✓ He denied breaking the statue. ✓ Terence promised to help me decorate the house. ✓ Charlotte refused to let me see her painting. ✓ My dad suggested going to an art gallery."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I'm a big fan of U2,' Derek said.\nDerek said he ___ a big fan of U2.",
+          "options": [
+            "was",
+            "has been",
+            "had been"
+          ],
+          "answer": "was"
+        },
+        {
+          "num": 2,
+          "prompt": "'We're watching TV,' said the twins.\nThe twins said they ___ TV.",
+          "options": [
+            "watched",
+            "were watching",
+            "had watched"
+          ],
+          "answer": "were watching"
+        },
+        {
+          "num": 3,
+          "prompt": "'You've been annoying me all day!' my mum said.\nMy mum said I ___ her all day.",
+          "options": [
+            "annoyed",
+            "was annoying",
+            "had been annoying"
+          ],
+          "answer": "had been annoying"
+        },
+        {
+          "num": 4,
+          "prompt": "'The dog ate my homework!' said Ivan.\nIvan said the dog ___ his homework.",
+          "options": [
+            "was eating",
+            "had eaten",
+            "has eaten"
+          ],
+          "answer": "had eaten"
+        },
+        {
+          "num": 5,
+          "prompt": "'At one o'clock, I was having lunch,' said Molly.\nMolly said she ___ lunch at one o'clock.",
+          "options": [
+            "had been having",
+            "has had",
+            "is having"
+          ],
+          "answer": "had been having"
+        },
+        {
+          "num": 6,
+          "prompt": "'You'll get wet without an umbrella,' Dad said.\nDad said I ___ wet without an umbrella.",
+          "options": [
+            "will be getting",
+            "got",
+            "would get"
+          ],
+          "answer": "would get"
+        },
+        {
+          "num": 7,
+          "prompt": "'He can juggle five balls!' said Angie.\nAngie said he ___ five balls.",
+          "options": [
+            "juggled",
+            "would juggle",
+            "could juggle"
+          ],
+          "answer": "could juggle"
+        },
+        {
+          "num": 8,
+          "prompt": "'You must give me your essays,' Mrs Vine said.\nMrs Vine said we ___ give her our essays.",
+          "options": [
+            "were having to",
+            "had to",
+            "would have to"
+          ],
+          "answer": "had to"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the words and phrases in the boxes.",
+      "type": "fill-blank",
+      "wordBank": [
+        "his",
+        "their",
+        "them",
+        "there",
+        "before",
+        "that night",
+        "the day before",
+        "the next day"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I'm seeing Simon tomorrow,' Mary said.\nMary said she was seeing Simon ___.",
+          "answers": [
+            [
+              "the next day"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'We moved into the area two years ago,' Bella said.\nBella said they had moved into the area two years ___.",
+          "answers": [
+            [
+              "before"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'Our teacher is giving us a test!' said Michelle.\nMichelle said their teacher was giving ___ a test.",
+          "answers": [
+            [
+              "them"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'My dad gave me fifty pounds!' said Neil.\nNeil said ___ dad had given him fifty pounds.",
+          "answers": [
+            [
+              "his"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'I scored a great goal yesterday,' Marina said.\nMarina said she had scored a great goal ___.",
+          "answers": [
+            [
+              "the day before"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'We saw our cousin at the fair,' said Ben.\nBen said they had seen ___ cousin at the fair.",
+          "answers": [
+            [
+              "their"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "'I left my wallet here,' Frank said.\nFrank said he had left his wallet ___.",
+          "answers": [
+            [
+              "there"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'I'll sleep well tonight!' said Arnie.\nArnie said he would sleep well ___.",
+          "answers": [
+            [
+              "that night"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Underline the mistake in each second sentence and write the correct words.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'There's a mouse in the kitchen!' said Martha.\nMartha said there had been a mouse in the kitchen. → ___",
+          "hint": "had been",
+          "answers": [
+            [
+              "was"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'We've won every match this year,' Amy said.\nAmy said they won every match that year. → ___",
+          "hint": "won",
+          "answers": [
+            [
+              "had won"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'I broke my leg two weeks ago,' said Spencer.\nSpencer said he had broken his leg two weeks ago. → ___",
+          "hint": "ago",
+          "answers": [
+            [
+              "for",
+              "before"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'We'd heard the song before,' Rory said.\nRory said he had heard the song before. → ___",
+          "hint": "he",
+          "answers": [
+            [
+              "they"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'I've been working since four o'clock,' said Dad.\nDad said he was working since four o'clock. → ___",
+          "hint": "was",
+          "answers": [
+            [
+              "had been"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'We're spending tomorrow by the swimming pool,' Belinda said.\nBelinda said they have spent the next day by the swimming pool. → ___",
+          "hint": "have spent",
+          "answers": [
+            [
+              "were spending"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I'm going to bake a cake,' said Mum.",
+          "keyword": "she",
+          "prefix": "Mum said",
+          "suffix": "to bake a cake.",
+          "answers": [
+            "she was going",
+            "that she was going"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'Richard has passed his driving test,' Andy said.",
+          "keyword": "passed",
+          "prefix": "Andy said",
+          "suffix": "his driving test.",
+          "answers": [
+            "Richard had passed",
+            "that Richard had passed"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'We're staying in tonight to watch TV,' Jim said.",
+          "keyword": "that",
+          "prefix": "Jim said they",
+          "suffix": "to watch TV.",
+          "answers": [
+            "were staying in that night"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'I'm thinking of going on a diet,' said George.",
+          "keyword": "he",
+          "prefix": "George said",
+          "suffix": "of going on a diet.",
+          "answers": [
+            "he was thinking",
+            "that he was thinking"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'My sister lived in Russia for a year,' Carol said.",
+          "keyword": "lived",
+          "prefix": "Carol said",
+          "suffix": "in Russia for a year.",
+          "answers": [
+            "her sister had lived",
+            "that her sister had lived"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'I went snowboarding last year,' Jill said.",
+          "keyword": "year",
+          "prefix": "Jill said she",
+          "suffix": "before.",
+          "answers": [
+            "had been snowboarding the year"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "'I'll call you tomorrow,' Karl said to me.",
+          "keyword": "next",
+          "prefix": "Karl said he",
+          "suffix": "day.",
+          "answers": [
+            "would call me the next",
+            "'d call me the next"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'We're flying home next week,' said Arthur.",
+          "keyword": "the",
+          "prefix": "Arthur said they",
+          "suffix": "week.",
+          "answers": [
+            "were flying home the following"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Rewrite the sentences in reported speech using the verb given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I'm sorry I told everyone your secret,' my sister said.",
+          "keyword": "apologised",
+          "answers": [
+            "My sister apologised for telling everyone my secret.",
+            "My sister apologized for telling everyone my secret."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'I didn't give the money to John,' said Ali.",
+          "keyword": "denied",
+          "answers": [
+            "Ali denied giving the money to John."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'I'll love you forever!' Francis said to Elizabeth.",
+          "keyword": "promised",
+          "answers": [
+            "Francis promised to love Elizabeth for ever.",
+            "Francis promised to love Elizabeth forever."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'No, I won't open the door!' said Mandy.",
+          "keyword": "refused",
+          "answers": [
+            "Mandy refused to open the door."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'Why don't we give Jenny a call?' Albert said.",
+          "keyword": "suggested",
+          "answers": [
+            "Albert suggested giving Jenny a call."
+          ]
+        }
+      ]
+    }
+  ]
+}

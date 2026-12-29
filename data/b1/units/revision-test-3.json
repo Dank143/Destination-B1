@@ -1,0 +1,468 @@
+{
+  "id": "revision-test-3",
+  "number": 3,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 3",
+  "subtitle": "Units 13–18",
+  "unitsCovered": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "bookPages": "221-222",
+  "pdfPages": [
+    220,
+    221
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using a, an or the. If an article is not necessary, put a dash (–). (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Artificial intelligence",
+      "passage": "In (1) ___ 1960s and 1970s, (2) ___ scientists were confident that computers would be able to think very soon. They thought that it was (3) ___ simple problem: just make computers that could think like the human brain. It seemed easy to make computers that could play (4) ___ chess, so why not ones that could think about other things?\nIn fact, it wasn't so easy. People carry (5) ___ information about the world and how it works. We know that (6) ___ apple can't speak, for example, or that (7) ___ Moon is a long way away. Although (8) ___ powerful computer can understand (9) ___ simple situation, it's very difficult to program it to understand (10) ___ real world. It will be a long time before we have computers that are truly intelligent.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "-",
+            "–",
+            "none",
+            "nothing"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "-",
+            "–",
+            "none",
+            "nothing"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "-",
+            "–",
+            "none",
+            "nothing"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "an"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "the"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences. There is one extra half you do not need. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 11,
+          "text": "There's a big difference"
+        },
+        {
+          "num": 12,
+          "text": "Use my credit card to pay"
+        },
+        {
+          "num": 13,
+          "text": "Jim spent all his money"
+        },
+        {
+          "num": 14,
+          "text": "I lent my new computer game"
+        },
+        {
+          "num": 15,
+          "text": "Sometimes a simple idea can result"
+        },
+        {
+          "num": 16,
+          "text": "I saw an advertisement"
+        },
+        {
+          "num": 17,
+          "text": "There's something wrong"
+        },
+        {
+          "num": 18,
+          "text": "You have to connect the computer"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "to Daniel and I don't think I'll get it back for a while!"
+        },
+        {
+          "key": "B",
+          "text": "with the DVD player we bought last week."
+        },
+        {
+          "key": "C",
+          "text": "on playing video games."
+        },
+        {
+          "key": "D",
+          "text": "for a watch that also plays TV programmes."
+        },
+        {
+          "key": "E",
+          "text": "between an ordinary radio and a digital radio."
+        },
+        {
+          "key": "F",
+          "text": "to the power or it won't work."
+        },
+        {
+          "key": "G",
+          "text": "for the tickets and give me the cash later."
+        },
+        {
+          "key": "H",
+          "text": "on which laptop to get for my dad."
+        },
+        {
+          "key": "I",
+          "text": "in an invention that changes the world."
+        }
+      ],
+      "answers": {
+        "11": "E",
+        "12": "G",
+        "13": "C",
+        "14": "A",
+        "15": "I",
+        "16": "D",
+        "17": "B",
+        "18": "F"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "You need to stop the engine and then check to see if there's any oil on the ground.",
+          "keyword": "turn",
+          "prefix": "You need to",
+          "suffix": "and then check to see if there's any oil on the ground.",
+          "answers": [
+            "turn off the engine",
+            "turn the engine off"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Before the aeroplane was invented, people told stories about flying machines.",
+          "keyword": "made",
+          "prefix": "Before the aeroplane was invented, people",
+          "suffix": "stories about flying machines.",
+          "answers": [
+            "made up"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Don't just put your batteries in the bin – recycle them!",
+          "keyword": "away",
+          "prefix": "Don't just",
+          "suffix": "– recycle them!",
+          "answers": [
+            "throw your batteries away",
+            "throw away your batteries"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "It took a long time for scientists to discover what stars are made of.",
+          "keyword": "find",
+          "prefix": "It took a long time for scientists to",
+          "suffix": "what stars are made of.",
+          "answers": [
+            "find out"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I found some old coins in a drawer while I was looking for a pen.",
+          "keyword": "across",
+          "prefix": "I",
+          "suffix": "some old coins in a drawer while I was looking for a pen.",
+          "answers": [
+            "came across"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "If your watch doesn't work, return it to the shop.",
+          "keyword": "back",
+          "prefix": "If your watch doesn't work,",
+          "suffix": "to the shop.",
+          "answers": [
+            "take it back"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Our car stopped working last week and I don't know why.",
+          "keyword": "down",
+          "prefix": "Our car",
+          "suffix": "last week and I don't know why.",
+          "answers": [
+            "broke down"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Did you give Mark the money you borrowed from him?",
+          "keyword": "pay",
+          "prefix": "Did you",
+          "suffix": "the money Mark lent you?",
+          "answers": [
+            "pay back"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I've only got a ___ money left, so we'll have to be careful what we buy.",
+          "options": [
+            "few",
+            "little",
+            "much",
+            "many"
+          ],
+          "answer": "little"
+        },
+        {
+          "num": 28,
+          "prompt": "The money ___ you lent me was really useful. Thanks!",
+          "options": [
+            "that",
+            "where",
+            "who",
+            "whose"
+          ],
+          "answer": "that"
+        },
+        {
+          "num": 29,
+          "prompt": "Do you have ___ advice for someone who wants to become an inventor?",
+          "options": [
+            "any",
+            "an",
+            "few",
+            "piece"
+          ],
+          "answer": "any"
+        },
+        {
+          "num": 30,
+          "prompt": "Is this radio ___?",
+          "options": [
+            "you",
+            "you're",
+            "your",
+            "yours"
+          ],
+          "answer": "yours"
+        },
+        {
+          "num": 31,
+          "prompt": "There's ___ of paper in the drawer.",
+          "options": [
+            "lot",
+            "lots",
+            "a lots",
+            "some lot"
+          ],
+          "answer": "lots"
+        },
+        {
+          "num": 32,
+          "prompt": "I invented a new electric toothbrush all by ___!",
+          "options": [
+            "itself",
+            "themselves",
+            "himself",
+            "myself"
+          ],
+          "answer": "myself"
+        },
+        {
+          "num": 33,
+          "prompt": "That's the girl ___ grandfather helped to develop the Internet.",
+          "options": [
+            "which",
+            "that",
+            "whose",
+            "who"
+          ],
+          "answer": "whose"
+        },
+        {
+          "num": 34,
+          "prompt": "Crossword puzzles, ___ became popular in the 1930s, were invented in 1913.",
+          "options": [
+            "that",
+            "whose",
+            "who",
+            "which"
+          ],
+          "answer": "which"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Did you know that the antibiotic penicillin was discovered ___ chance?",
+          "options": [
+            "from",
+            "for",
+            "with",
+            "by"
+          ],
+          "answer": "by"
+        },
+        {
+          "num": 36,
+          "prompt": "My dad is worried because he ___ a lot of money to the bank.",
+          "options": [
+            "lacks",
+            "costs",
+            "owes",
+            "purchases"
+          ],
+          "answer": "owes"
+        },
+        {
+          "num": 37,
+          "prompt": "I wanted to buy a drink, but the machine was out of ___.",
+          "options": [
+            "work",
+            "order",
+            "position",
+            "operation"
+          ],
+          "answer": "order"
+        },
+        {
+          "num": 38,
+          "prompt": "Try ___ the program again on another computer and see what happens.",
+          "options": [
+            "going",
+            "making",
+            "working",
+            "running"
+          ],
+          "answer": "running"
+        },
+        {
+          "num": 39,
+          "prompt": "Did you see that the house next door is ___ sale?",
+          "options": [
+            "with",
+            "for",
+            "at",
+            "in"
+          ],
+          "answer": "for"
+        },
+        {
+          "num": 40,
+          "prompt": "Spend a ___ amount of just €20 and get a free digital clock!",
+          "options": [
+            "least",
+            "lowest",
+            "minimum",
+            "cheapest"
+          ],
+          "answer": "minimum"
+        },
+        {
+          "num": 41,
+          "prompt": "Do you think we'll all have flying cars ___ the future?",
+          "options": [
+            "on",
+            "at",
+            "to",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 42,
+          "prompt": "The Phillipsons won a ___ on the lottery!",
+          "options": [
+            "fortune",
+            "profit",
+            "bargain",
+            "fee"
+          ],
+          "answer": "fortune"
+        }
+      ]
+    }
+  ]
+}

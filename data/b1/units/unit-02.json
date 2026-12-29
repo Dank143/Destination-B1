@@ -1,0 +1,688 @@
+{
+  "id": "unit-2",
+  "number": 2,
+  "type": "grammar",
+  "title": "Past simple, past continuous, used to",
+  "bookPages": "9-11",
+  "pdfPages": [
+    8,
+    9,
+    10
+  ],
+  "lessons": [
+    {
+      "heading": "Past simple",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I/you/he/she/it/we/they played ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/he/she/it/we/they did not (didn't) play ..."
+        },
+        {
+          "label": "question",
+          "text": "Did I/you/he/she/it/we/they play ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Completed actions",
+          "example": "I saw the new James Bond film yesterday."
+        },
+        {
+          "use": "Repeated actions in the past",
+          "example": "I went to the theatre four times last month."
+        },
+        {
+          "use": "General truths about the past",
+          "example": "Fifty years ago, people didn't spend as much on entertainment as they do today."
+        },
+        {
+          "use": "Main events in a story",
+          "example": "Josh pushed the door open and looked inside the room."
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "Often used with:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "yesterday",
+                "last week/summer/year/etc",
+                "in January/2001/etc",
+                "an hour/a week/a year ago"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "Some verbs have irregular past simple forms. See page 182."
+      ]
+    },
+    {
+      "heading": "Past continuous",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I/he/she/it was playing ... | You/we/they were playing ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/he/she/it was not (wasn't) playing ... | You/we/they were not (weren't) playing ..."
+        },
+        {
+          "label": "question",
+          "text": "Was I/he/she/it playing? | Were you/we/they playing?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions happening at a moment in the past",
+          "example": "At nine o'clock last night, I was watching TV."
+        },
+        {
+          "use": "Two actions in progress at the same time",
+          "example": "I was reading a book while you were doing the washing-up."
+        },
+        {
+          "use": "Background information in a story",
+          "example": "It was raining so Wendy decided to go to the cinema."
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "Often used with:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "at that moment",
+                "at one/two/etc o'clock",
+                "while"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "When one action in the past happens in the middle of another, we use the past simple and the past continuous together. (✓ The phone rang while I was watching a DVD.)",
+        "We do not use the past continuous for regular or repeated actions in the past. (✗ Last year, I was going to the cinema every weekend.)"
+      ]
+    },
+    {
+      "heading": "used to",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "used to + bare infinitive: I/you/he/she/it/we/they used to ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/he/she/it/we/they never used to ... | I/you/he/she/it/we/they didn't use to ..."
+        },
+        {
+          "label": "question",
+          "text": "Did I/you/he/she/it/we/they use to ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Distant past habits and states",
+          "example": "When I was four, I used to eat ice cream every day."
+        }
+      ],
+      "helpfulHints": [],
+      "watchOut": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct past simple form of the verbs in the box. You may have to use some negative forms.",
+      "type": "fill-blank",
+      "wordBank": [
+        "come",
+        "give",
+        "go",
+        "have",
+        "know",
+        "make",
+        "send",
+        "take"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I got to the post office just before it closed and ___ the letter.",
+          "answers": [
+            [
+              "sent"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We invited Stephanie to the party, but she ___.",
+          "answers": [
+            [
+              "didn't come",
+              "did not come"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Jack lost his job because he ___ too many mistakes.",
+          "answers": [
+            [
+              "made"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Everyone ___ that it was Bill's fault, but nobody said anything.",
+          "answers": [
+            [
+              "knew"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Karen ___ the keys from the kitchen table and ran out the door.",
+          "answers": [
+            [
+              "took"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I was bored, so Mum ___ me some money to go shopping.",
+          "answers": [
+            [
+              "gave"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Do you remember the time we ___ to India on holiday?",
+          "answers": [
+            [
+              "went"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It started raining, but luckily I ___ an umbrella in my bag.",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Look at the pictures and complete the sentences. Use the correct form of the past simple.",
+      "type": "fill-blank",
+      "imageRef": "page-009",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't want to go and see the film because ___.",
+          "hint": "last week",
+          "answers": [
+            [
+              "I saw it last week"
+            ]
+          ],
+          "example": true
+        },
+        {
+          "num": 2,
+          "prompt": "I don't need a football because ___.",
+          "hint": "yesterday",
+          "answers": [
+            [
+              "I bought one yesterday",
+              "I bought a football yesterday"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I know a lot about Paris because ___.",
+          "hint": "two years ago",
+          "answers": [
+            [
+              "I went there two years ago",
+              "I visited Paris two years ago",
+              "I was there two years ago",
+              "I was in Paris two years ago"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I don't need to worry about my homework because ___.",
+          "hint": "last night",
+          "answers": [
+            [
+              "I did it last night",
+              "I finished it last night"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I haven't got a PlayStation any more because ___.",
+          "hint": "in June",
+          "answers": [
+            [
+              "I sold it in June"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Mum is angry with me because ___.",
+          "hint": "a week ago",
+          "answers": [
+            [
+              "I broke a window a week ago",
+              "I broke the window a week ago"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the correct past continuous form of the verbs in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Ted ___ his guitar at half past seven.",
+          "hint": "play",
+          "answers": [
+            [
+              "was playing"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "At midnight, I ___, but Jane ___ to music.",
+          "hint": "sleep / listen",
+          "answers": [
+            [
+              "was sleeping"
+            ],
+            [
+              "was listening"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Luke ___ outside the bank when suddenly two robbers ran past him.",
+          "hint": "stand",
+          "answers": [
+            [
+              "was standing"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I know Doug ___ late at the office because I saw him when I ___.",
+          "hint": "work / leave",
+          "answers": [
+            [
+              "was working"
+            ],
+            [
+              "was leaving"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ you ___ a shower when the earthquake happened?",
+          "hint": "have",
+          "answers": [
+            [
+              "Were"
+            ],
+            [
+              "having"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Penny ___ to catch the bus when she slipped and fell.",
+          "hint": "run",
+          "answers": [
+            [
+              "was running"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "When you saw Eugene ___ he ___ home?",
+          "hint": "go",
+          "answers": [
+            [
+              "was"
+            ],
+            [
+              "going"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "At midnight? Erm ... we ___ a DVD, I think.",
+          "hint": "watch",
+          "answers": [
+            [
+              "were watching"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When we were in Canada, we ___ skiing almost every day.",
+          "options": [
+            "went",
+            "were going"
+          ],
+          "answer": "went"
+        },
+        {
+          "num": 2,
+          "prompt": "About four years ago, I ___ to become a chef.",
+          "options": [
+            "decided",
+            "was deciding"
+          ],
+          "answer": "decided"
+        },
+        {
+          "num": 3,
+          "prompt": "Georgia ___ a shower when someone knocked at the door.",
+          "options": [
+            "had",
+            "was having"
+          ],
+          "answer": "was having"
+        },
+        {
+          "num": 4,
+          "prompt": "Holly and I ran from the house to the taxi because it ___ heavily.",
+          "options": [
+            "rained",
+            "was raining"
+          ],
+          "answer": "was raining"
+        },
+        {
+          "num": 5,
+          "prompt": "Two men ___ outside, so I went to see what was happening.",
+          "options": [
+            "argued",
+            "were arguing"
+          ],
+          "answer": "were arguing"
+        },
+        {
+          "num": 6,
+          "prompt": "Daniel ___ you at one o'clock yesterday, but you were here with me.",
+          "options": [
+            "called",
+            "was calling"
+          ],
+          "answer": "called"
+        },
+        {
+          "num": 7,
+          "prompt": "We ___ breakfast when a letter came through the letter box.",
+          "options": [
+            "ate",
+            "were eating"
+          ],
+          "answer": "were eating"
+        },
+        {
+          "num": 8,
+          "prompt": "As I walked past the window, I saw that Paula ___ a cake.",
+          "options": [
+            "made",
+            "was making"
+          ],
+          "answer": "was making"
+        },
+        {
+          "num": 9,
+          "prompt": "I ___ about my favourite band when the alarm clock went off.",
+          "options": [
+            "dreamt",
+            "was dreaming"
+          ],
+          "answer": "was dreaming"
+        },
+        {
+          "num": 10,
+          "prompt": "While I ___ the trumpet late last night, a neighbour came to complain.",
+          "options": [
+            "practised",
+            "was practising"
+          ],
+          "answer": "was practising"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete using the correct past simple or past continuous form of the verbs in the box.",
+      "type": "passage-fill",
+      "wordBank": [
+        "answer",
+        "be",
+        "continue",
+        "get",
+        "go",
+        "have",
+        "open",
+        "practise",
+        "put",
+        "ring",
+        "say",
+        "shine",
+        "sing",
+        "wake"
+      ],
+      "title": "Amber's Big Match",
+      "passage": "One morning, Amber (1) ___ up early. The sun (2) ___ and the birds (3) ___. Amber (4) ___ very excited because it was the day of the big tennis match.\nAmber (5) ___ downstairs and into the kitchen, where her father (6) ___ breakfast.\n'Morning, Amber. Today's the day!' he (7) ___. Amber smiled nervously. 'Don't worry!' he (8) ___. 'You'll be fine.'\nAmber (9) ___ some toast into the toaster and (10) ___ the fridge. Just as she (11) ___ the butter out, the phone (12) ___.\nHer father (13) ___ it. After a few minutes, he put the phone down.\n'Bad news, I'm afraid. The other player (14) ___ yesterday when she had an accident. The match is off.'\nAmber ate her toast slowly. She was surprised she didn't feel disappointed.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "woke"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "was shining"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "were singing"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "went"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "was having"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "said"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "continued"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "put"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "opened"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "was getting"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "rang"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "answered"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "was practising"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using the correct form of used to. You may have to use some negative forms.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When I was younger, I ___ eat pizza almost every day!",
+          "answers": [
+            [
+              "used to"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "___ there ___ be a supermarket on the corner?",
+          "answers": [
+            [
+              "Did"
+            ],
+            [
+              "use to"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Bradley is a teacher, but he ___ want to be a train driver.",
+          "answers": [
+            [
+              "used to"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I ___ like eating cabbage, but now I love it!",
+          "answers": [
+            [
+              "didn't use to",
+              "did not use to",
+              "never used to"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ Rick ___ have blond hair when he was a little boy?",
+          "answers": [
+            [
+              "Did"
+            ],
+            [
+              "use to"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I know Lily ___ cook much, but now I think she makes dinner every day.",
+          "answers": [
+            [
+              "didn't use to",
+              "did not use to",
+              "never used to"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

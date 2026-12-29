@@ -1,0 +1,468 @@
+{
+  "id": "revision-test-1",
+  "number": 1,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 1",
+  "subtitle": "Units 1–6",
+  "unitsCovered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "bookPages": "217-218",
+  "pdfPages": [
+    216,
+    217
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "15th March",
+      "passage": "I had my first driving lesson today. I think it was okay (1) ___ general. Well, I think I coped (2) ___ it quite well, but my instructor seemed a little nervous! She pointed (3) ___ that I was going a bit too fast, so I slowed down and she seemed to relax after that.\n\nShe gave me some homework. I have to (4) ___ up the meanings of some road signs in a book and then learn them (5) ___ heart. I'm quite good (6) ___ that kind of thing, so it shouldn't be too difficult. She thinks I'll be capable (7) ___ passing the test in a few months. I'm not sure about that, but I'll continue (8) ___ the lessons and see what happens.\n\nWish me luck!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "look"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "with"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 9,
+          "prompt": "I was pleased when I got my composition back and there was only one ___ on it!",
+          "hint": "CORRECT",
+          "answers": [
+            [
+              "correction"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "It's important for old people to keep their minds ___ and to learn new things.",
+          "hint": "ACT",
+          "answers": [
+            [
+              "active"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "In the ___, I found karate quite hard, but I soon learned the basics.",
+          "hint": "BEGIN",
+          "answers": [
+            [
+              "beginning"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Do you think that ___ learn languages more easily than adults?",
+          "hint": "CHILD",
+          "answers": [
+            [
+              "children"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "For most people, a good ___ helps them get a better job.",
+          "hint": "EDUCATE",
+          "answers": [
+            [
+              "education"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "My ___ is Helen Keller, who became a writer even though she couldn't see or hear.",
+          "hint": "HERO",
+          "answers": [
+            [
+              "heroine"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Mrs Jones walked around the room while the students worked ___.",
+          "hint": "SILENT",
+          "answers": [
+            [
+              "silently"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Have you ever taken part in any ___ events, like the high jump or the long jump?",
+          "hint": "ATHLETE",
+          "answers": [
+            [
+              "athletics"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "I bought a new computer game, but I don't understand the ___.",
+          "hint": "INSTRUCT",
+          "answers": [
+            [
+              "instructions"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "At the concert last night, the band ___ all their famous hits.",
+          "hint": "SING",
+          "answers": [
+            [
+              "sang"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Let me just make a note of your phone number.",
+          "keyword": "write",
+          "prefix": "Let me just",
+          "suffix": "your phone number.",
+          "answers": [
+            "write down"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Do you think going to university in another country is a good idea?",
+          "keyword": "favour",
+          "prefix": "Are you",
+          "suffix": "going to university in another country?",
+          "answers": [
+            "in favour of",
+            "in favor of"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "The exam started at nine and we wrote for three hours until twelve.",
+          "keyword": "writing",
+          "prefix": "When the exam finished at twelve, we",
+          "suffix": "for three hours.",
+          "answers": [
+            "had been writing"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Why don't you start to run and see if that helps you lose weight?",
+          "keyword": "up",
+          "prefix": "Why don't you",
+          "suffix": "and see if that helps you lose weight?",
+          "answers": [
+            "take up running"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I did German lessons until last year, but I stopped because I didn't have time.",
+          "keyword": "used",
+          "prefix": "I",
+          "suffix": ", but I stopped last year because I didn't have time.",
+          "answers": [
+            "used to do German lessons"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "When you make a mistake, put a line through it and write the correct answer above.",
+          "keyword": "cross",
+          "prefix": "When you make a mistake,",
+          "suffix": "and write the correct answer above.",
+          "answers": [
+            "cross it out"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Have you played Monopoly before?",
+          "keyword": "time",
+          "prefix": "Is this the",
+          "suffix": "played Monopoly?",
+          "answers": [
+            "first time you have",
+            "first time you've"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I started studying at six and now it's ten o'clock.",
+          "keyword": "for",
+          "prefix": "It's ten o'clock and I",
+          "suffix": "four hours.",
+          "answers": [
+            "have been studying for",
+            "'ve been studying for"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I like basketball, but I ___ volleyball.",
+          "options": [
+            "prefer",
+            "have preferred",
+            "am preferring",
+            "had preferred"
+          ],
+          "answer": "prefer"
+        },
+        {
+          "num": 28,
+          "prompt": "We won the match because we ___ hard the week before.",
+          "options": [
+            "have practised",
+            "practise",
+            "had been practising",
+            "have been practising"
+          ],
+          "answer": "had been practising"
+        },
+        {
+          "num": 29,
+          "prompt": "Shirley ___ to speak Russian before she met Ivan.",
+          "options": [
+            "use not",
+            "hasn't used",
+            "wasn't used",
+            "didn't use"
+          ],
+          "answer": "didn't use"
+        },
+        {
+          "num": 30,
+          "prompt": "I don't think Adam ___ what the coach told us.",
+          "options": [
+            "was understanding",
+            "has been understanding",
+            "understood",
+            "had been understanding"
+          ],
+          "answer": "understood"
+        },
+        {
+          "num": 31,
+          "prompt": "Before the exam, I ___ everything – except the questions they asked!",
+          "options": [
+            "had studied",
+            "study",
+            "have studied",
+            "was studying"
+          ],
+          "answer": "had studied"
+        },
+        {
+          "num": 32,
+          "prompt": "You look worried. ___ about what happened last night?",
+          "options": [
+            "Do you think",
+            "Are you thinking",
+            "You think",
+            "You are thinking"
+          ],
+          "answer": "Are you thinking"
+        },
+        {
+          "num": 33,
+          "prompt": "When you rang, I ___ my geography homework.",
+          "options": [
+            "did",
+            "was doing",
+            "have done",
+            "have been doing"
+          ],
+          "answer": "was doing"
+        },
+        {
+          "num": 34,
+          "prompt": "Ivor ___ cricket for long, but he's already quite good at it.",
+          "options": [
+            "isn't playing",
+            "hasn't been playing",
+            "doesn't play",
+            "didn't play"
+          ],
+          "answer": "hasn't been playing"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "My younger sister is really ___, and I'm sure she'll go to university when she's older.",
+          "options": [
+            "mental",
+            "expert",
+            "clever",
+            "entertaining"
+          ],
+          "answer": "clever"
+        },
+        {
+          "num": 36,
+          "prompt": "You should ___ sure you've answered all the questions on the exam paper.",
+          "options": [
+            "do",
+            "have",
+            "take",
+            "make"
+          ],
+          "answer": "make"
+        },
+        {
+          "num": 37,
+          "prompt": "Have you ___ studying astronomy at university?",
+          "options": [
+            "considered",
+            "guessed",
+            "thought",
+            "wondered"
+          ],
+          "answer": "considered"
+        },
+        {
+          "num": 38,
+          "prompt": "Collecting stamps gives me a lot of ___ and helps me to relax.",
+          "options": [
+            "qualification",
+            "instruction",
+            "rhythm",
+            "pleasure"
+          ],
+          "answer": "pleasure"
+        },
+        {
+          "num": 39,
+          "prompt": "Have you always been keen ___ motorbikes?",
+          "options": [
+            "for",
+            "on",
+            "with",
+            "in"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 40,
+          "prompt": "___ conclusion, I would say that having a pet has many advantages.",
+          "options": [
+            "For",
+            "On",
+            "In",
+            "By"
+          ],
+          "answer": "In"
+        },
+        {
+          "num": 41,
+          "prompt": "I ___ a lot of fun at your party. When are you having another one?",
+          "options": [
+            "took",
+            "got",
+            "made",
+            "had"
+          ],
+          "answer": "had"
+        },
+        {
+          "num": 42,
+          "prompt": "When he was at university, my dad did a ___ in maths.",
+          "options": [
+            "study",
+            "subject",
+            "degree",
+            "mark"
+          ],
+          "answer": "degree"
+        }
+      ]
+    }
+  ]
+}

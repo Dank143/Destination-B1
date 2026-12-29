@@ -1,0 +1,553 @@
+{
+  "id": "unit-14",
+  "number": 14,
+  "type": "grammar",
+  "title": "Articles",
+  "bookPages": "57-59",
+  "pdfPages": [
+    56,
+    57,
+    58
+  ],
+  "lessons": [
+    {
+      "heading": "a (indefinite article)",
+      "forms": [],
+      "uses": [
+        {
+          "use": "singular countable nouns (not specific)",
+          "example": "I need to get a new coat."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    },
+    {
+      "heading": "an (indefinite article)",
+      "forms": [],
+      "uses": [
+        {
+          "use": "instead of a when the next word begins with a vowel sound",
+          "example": "I don't have enough money for an expensive dress."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "Whether we use a or an with a word depends on the sound, not the spelling. Be careful with the following words and phrases: an honest person, an hour, a euro, a uniform."
+      ]
+    },
+    {
+      "heading": "the (definite article)",
+      "forms": [],
+      "uses": [
+        {
+          "use": "singular countable nouns (specific)",
+          "example": "Let's go to the new shopping centre."
+        },
+        {
+          "use": "plural countable nouns (specific)",
+          "example": "Where are the books I ordered?"
+        },
+        {
+          "use": "uncountable nouns (specific)",
+          "example": "I gave the shop assistant the money and then left."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    },
+    {
+      "heading": "No article (zero article)",
+      "forms": [],
+      "uses": [
+        {
+          "use": "plural countable nouns (general)",
+          "example": "Prices have gone up a lot recently."
+        },
+        {
+          "use": "uncountable nouns (general)",
+          "example": "Fresh fruit is really good for you."
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    },
+    {
+      "heading": "Special rules",
+      "forms": [],
+      "uses": [
+        {
+          "use": "places",
+          "example": "the: seas (the Atlantic), rivers (the Amazon), areas (the Antarctic), some countries (the USA, the UK), public buildings (the theatre), the Earth, the world, the sky, the moon, the sun, the sea, the environment | no article: towns and cities (Moscow), most countries (France), continents (Europe), streets (Baker Street), planets (Mars)"
+        },
+        {
+          "use": "activities",
+          "example": "a/an: have a job, work as a ... | the: on the radio, the media, play the piano | no article: go to work, on TV, go shopping, play tennis, listen to music, go to school, be at school, be at university, school subjects (maths)"
+        },
+        {
+          "use": "time",
+          "example": "the: in the morning/afternoon/evening, on the 20th March, in the 1950s | no article: days (Thursday), months (May), years (2009), at night"
+        },
+        {
+          "use": "people",
+          "example": "the: the King, the Prime Minister, the army, the navy, the police, the Germans, the English | no article: become king, he's English, speak English"
+        }
+      ],
+      "extraTable": null,
+      "wordList": [],
+      "helpfulHints": [],
+      "watchOut": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using a, an or the.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We had ___ really good science lesson at school today.",
+          "answers": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I found ___ unusual insect on the wall outside our house.",
+          "answers": [
+            [
+              "an"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It's your birthday next week. Are you going to have ___ party?",
+          "answers": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We waited for hours, but we finally saw ___ Queen.",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Why don't we listen to ___ radio?",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Have you got ___ euro I could borrow?",
+          "answers": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Mum has gone to ___ bank, but she'll be back soon.",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Where have you been? I've been waiting for over ___ hour!",
+          "answers": [
+            [
+              "an"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write an article in each gap where necessary. If an article is not necessary, put a dash (–).",
+      "type": "passage-fill",
+      "passage": "I had (1) ___ really bad day on (2) ___ Tuesday. I bought (3) ___ new game on CD-ROM for my computer, but (4) ___ game didn't work properly. I took it back to (5) ___ shop on (6) ___ North Street, but (7) ___ manager blamed me! He pointed to (8) ___ scratch on (9) ___ CD-ROM and said I'd done it. I couldn't believe it! I had to buy (10) ___ new one!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "–",
+            "-"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "–",
+            "-"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "a"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Circle the extra word in each sentence.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Do you think we will ever send a person to the Mars? Extra word: ___",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "When you go to the London, don't forget to see the London Eye. Extra word: ___",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "When we use the cars, we damage the environment. Extra word: ___",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm not telling a lies! It's the truth. Extra word: ___",
+          "answers": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'm looking for a teacher who can teach me the German. Extra word: ___",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Ray needs a warm hat and a new coat for his visit to the Russia. Extra word: ___",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Dad has gone to a work and forgotten the car keys. Extra word: ___",
+          "answers": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Some people have an unusual pets, such as lions or tigers. Extra word: ___",
+          "answers": [
+            [
+              "an"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "In each sentence there is a word missing. Put an arrow (↑) to show where the missing word should go and write the word.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "English music was popular in America in 1960s.",
+          "answers": [
+            "English music was popular in America in the 1960s.",
+            "in the 1960s",
+            "in the sixties",
+            "the"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Would you prefer to read book or watch television?",
+          "answers": [
+            "Would you prefer to read a book or watch television?",
+            "read a book",
+            "a"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We had maths at school yesterday and our teacher gave us surprise test!",
+          "answers": [
+            "We had maths at school yesterday and our teacher gave us a surprise test!",
+            "gave us a surprise test",
+            "a"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Peter joined police and caught ten thieves in his first month!",
+          "answers": [
+            "Peter joined the police and caught ten thieves in his first month!",
+            "joined the police",
+            "the"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Gordon wanted to be writer, so he studied English at university.",
+          "answers": [
+            "Gordon wanted to be a writer, so he studied English at university.",
+            "to be a writer",
+            "a"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Suddenly, two UFOs appeared in sky over Washington.",
+          "answers": [
+            "Suddenly, two UFOs appeared in the sky over Washington.",
+            "in the sky",
+            "the"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Rewrite the sentences correctly, adding articles where necessary.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We had great time in USA.",
+          "answers": [
+            "We had a great time in the USA."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Let's go to Belgium for week this summer.",
+          "answers": [
+            "Let's go to Belgium for a week this summer."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Where's money I gave you on fifteenth of last month?",
+          "answers": [
+            "Where's the money I gave you on the fifteenth of last month?"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'd like to join army and become soldier.",
+          "answers": [
+            "I'd like to join the army and become a soldier."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "For Christmas, I got book, DVD and latest CD by my favourite band.",
+          "answers": [
+            "For Christmas, I got a book, a DVD and the latest CD by my favourite band."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "They say that English drink lot of tea.",
+          "answers": [
+            "They say that the English drink a lot of tea."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I heard song on radio that I really liked.",
+          "answers": [
+            "I heard a song on the radio that I really liked."
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Do Japanese and other people in Asia eat cheese?",
+          "answers": [
+            "Do the Japanese and other people in Asia eat cheese?"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Underline ten mistakes in the dialogue and correct them.",
+      "type": "passage-error",
+      "passage": "Gary: It's the lovely day, isn't it? Let's walk down to a shops and look around.\nHelen: That's an good idea. I'll just have a look in a kitchen and see what we need.\nGary: I got a milk yesterday, so we don't need any more. We might need a bread, though.\nHelen: Okay. Bread ... oh, and the packet of sugar. After shopping, we could go to a new market in a town centre and see what they have.\nGary: Right. You get your coat and I'll get a car keys.",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "the lovely day",
+          "answers": [
+            "a",
+            "a lovely day"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "a shops",
+          "answers": [
+            "the",
+            "the shops"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "an good idea",
+          "answers": [
+            "a",
+            "a good idea"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "a kitchen",
+          "answers": [
+            "the",
+            "the kitchen"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "a milk",
+          "answers": [
+            "some",
+            "some milk"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "a bread",
+          "answers": [
+            "some",
+            "some bread"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "the packet of sugar",
+          "answers": [
+            "a",
+            "a packet of sugar"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "a new market",
+          "answers": [
+            "the",
+            "the new market"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "a town centre",
+          "answers": [
+            "the",
+            "the town centre"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "a car keys",
+          "answers": [
+            "the",
+            "the car keys"
+          ]
+        }
+      ]
+    }
+  ]
+}

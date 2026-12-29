@@ -1,12 +1,35 @@
+"""Compile data/<book>/units/*.json into data/<book>/units-data.js.
+
+Usage:
+    python scripts/merge_full_book.py          # defaults to b1
+    python scripts/merge_full_book.py b2
+    python scripts/merge_full_book.py c1c2
+"""
 import json
 import os
 import re
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-JSON_PATH = os.path.join(ROOT, "data", "units-data.json")
-JS_PATH = os.path.join(ROOT, "data", "units-data.js")
-MODULES_DIR = os.path.join(ROOT, "data", "modules")
-UNITS_DIR = os.path.join(ROOT, "data", "units")
+
+BOOK_META = {
+    "b1": {
+        "book": "Destination B1: Grammar & Vocabulary",
+        "authors": "Malcolm Mann & Steve Taylore-Knowles",
+        "global": "DESTINATION_B1_DATA",
+        "totalPdfPages": 256,
+    },
+    "b2": {
+        "book": "Destination B2: Grammar & Vocabulary",
+        "authors": "Malcolm Mann & Steve Taylore-Knowles",
+        "global": "DESTINATION_B2_DATA",
+    },
+    "c1c2": {
+        "book": "Destination C1 & C2: Grammar & Vocabulary",
+        "authors": "Malcolm Mann & Steve Taylore-Knowles",
+        "global": "DESTINATION_C1C2_DATA",
+    },
+}
 
 POS_MAP = {
     "v": "verb",
@@ -38,100 +61,54 @@ def normalize_pos(pos: str) -> str:
     return ", ".join(parts)
 
 
-def shift_unit_pages(unit: dict, delta: int):
-    if "pdfPages" in unit and isinstance(unit["pdfPages"], list):
-        unit["pdfPages"] = [p + delta for p in unit["pdfPages"]]
-    for ex in unit.get("exercises", []):
-        ref = ex.get("imageRef")
-        if ref:
-            m = re.search(r"(\d+)", str(ref))
-            if m:
-                new_p = int(m.group(1)) + delta
-                ex["imageRef"] = f"page-{new_p:03d}"
-
-
-def load_json_safe(path):
-    if not os.path.exists(path):
-        return None
-    try:
-        with open(path, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception as e:
-        print(f"Skipping invalid JSON {path}: {e}")
-        return None
+def sort_key(u: dict):
+    """Canonical Destination book order:
+    Modules of 3 units + 1 review, Progress Test 1 after Review 7,
+    Progress Test 2 after Review 14, then Revision Tests 1..N.
+    """
+    uid = u.get("id", "")
+    num = int(u.get("number") or 0)
+    if uid.startswith("unit-"):
+        mod = (num - 1) // 3 + 1
+        pos_in_mod = (num - 1) % 3
+        return (0, mod, 0, pos_in_mod, uid)
+    if uid.startswith("review-"):
+        return (0, num, 1, 0, uid)
+    if uid == "progress-test-1":
+        return (0, 7, 2, 0, uid)
+    if uid == "progress-test-2":
+        return (0, 14, 2, 0, uid)
+    if uid.startswith("progress-test-"):
+        return (1, num, 0, 0, uid)
+    if uid.startswith("revision-test-"):
+        return (2, num, 0, 0, uid)
+    return (3, num, 0, 0, uid)
 
 
 def main():
-    existing = load_json_safe(JSON_PATH)
-    by_id = {}
+    book_id = sys.argv[1] if len(sys.argv) > 1 else "b1"
+    meta = BOOK_META.get(book_id)
+    if not meta:
+        raise SystemExit(f"Unknown book id '{book_id}'. Expected one of: {', '.join(BOOK_META)}")
 
-    # 1. Start with existing Units 1-12 + Reviews 1-4
-    base_ids = [
-        "unit-1", "unit-2", "unit-3", "review-1",
-        "unit-4", "unit-5", "unit-6", "review-2",
-        "unit-7", "unit-8", "unit-9", "review-3",
-        "unit-10", "unit-11", "unit-12", "review-4",
-    ]
-    for u in existing["units"]:
-        if u["id"] in base_ids:
-            by_id[u["id"]] = u
+    book_dir = os.path.join(ROOT, "data", book_id)
+    units_dir = os.path.join(book_dir, "units")
+    js_path = os.path.join(book_dir, "units-data.js")
 
-    # Shift old truncated PDF page numbers (-2) ONLY if unit-1 still starts at page 7
-    if by_id["unit-1"].get("pdfPages", [0])[0] == 7:
-        for uid in base_ids:
-            shift_unit_pages(by_id[uid], -2)
-        print("Shifted Units 1-12 & Reviews 1-4 pdfPages by -2 to match full 256-page PDF.")
-
-    # 2. Merge Review 4 Part 2 (Exercises D & E)
-    r4p2 = load_json_safe(os.path.join(MODULES_DIR, "review-4-part2.json"))
-    if r4p2:
-        r4 = by_id["review-4"]
-        existing_letters = {e["letter"] for e in r4["exercises"]}
-        new_exs = r4p2.get("exercises") or (r4p2.get("units", [{}])[0].get("exercises", []))
-        for ex in new_exs:
-            if ex["letter"] not in existing_letters:
-                r4["exercises"].append(ex)
-        r4["title"] = "Review 4"
-        r4["bookPages"] = "52-53"
-        r4["pdfPages"] = [51, 52]
-        r4["totalMarks"] = 50
-
-    # 3. Load completed module files (module-05 .. module-14)
-    for mod_num in range(5, 15):
-        mod_data = load_json_safe(os.path.join(MODULES_DIR, f"module-{mod_num:02d}.json"))
-        if mod_data and isinstance(mod_data.get("units"), list):
-            for u in mod_data["units"]:
-                if isinstance(u, dict) and u.get("id"):
-                    by_id[u["id"]] = u
-
-    # 4. Also load any individual unit files in data/units/ (covers partial modules like module-07, 11, 12, 14)
-    if os.path.isdir(UNITS_DIR):
-        for fname in sorted(os.listdir(UNITS_DIR)):
-            if not fname.endswith(".json"):
-                continue
-            u = load_json_safe(os.path.join(UNITS_DIR, fname))
-            if isinstance(u, dict) and u.get("id") and u.get("exercises"):
-                by_id[u["id"]] = u
-
-    # Canonical book order (Modules 1-14 + Progress Tests 1 & 2)
-    canonical_order = []
-    for m in range(1, 15):
-        start_u = (m - 1) * 3 + 1
-        canonical_order.extend([f"unit-{start_u}", f"unit-{start_u+1}", f"unit-{start_u+2}", f"review-{m}"])
-        if m == 7:
-            canonical_order.append("progress-test-1")
-        elif m == 14:
-            canonical_order.append("progress-test-2")
+    if not os.path.isdir(units_dir):
+        raise SystemExit(f"Missing directory: {units_dir}")
 
     all_units = []
-    missing = []
-    for uid in canonical_order:
-        if uid in by_id:
-            all_units.append(by_id[uid])
-        else:
-            missing.append(uid)
+    for fname in sorted(os.listdir(units_dir)):
+        if not fname.endswith(".json"):
+            continue
+        with open(os.path.join(units_dir, fname), "r", encoding="utf-8") as f:
+            u = json.load(f)
+        if isinstance(u, dict) and u.get("id"):
+            all_units.append(u)
 
-    # Normalize POS & imageRef formatting across all units
+    all_units.sort(key=sort_key)
+
     for u in all_units:
         if u.get("vocabulary"):
             for item in u["vocabulary"].get("topicVocabulary", []):
@@ -144,18 +121,15 @@ def main():
                     ex["imageRef"] = f"page-{int(m.group(1)):03d}"
 
     dataset = {
-        "book": "Destination B1: Grammar & Vocabulary",
-        "authors": "Malcolm Mann & Steve Taylore-Knowles",
-        "sourcePdf": "Destination B1 Grammar and Vocabulary with Answer key.pdf",
-        "totalPdfPages": 256,
+        "book": meta["book"],
+        "authors": meta["authors"],
         "units": all_units,
     }
+    if "totalPdfPages" in meta:
+        dataset["totalPdfPages"] = meta["totalPdfPages"]
 
-    with open(JSON_PATH, "w", encoding="utf-8") as f:
-        json.dump(dataset, f, ensure_ascii=False, indent=2)
-
-    with open(JS_PATH, "w", encoding="utf-8") as f:
-        f.write("window.DESTINATION_B1_DATA = ")
+    with open(js_path, "w", encoding="utf-8") as f:
+        f.write(f"window.{meta['global']} = ")
         json.dump(dataset, f, ensure_ascii=False)
         f.write(";\n")
 
@@ -173,8 +147,10 @@ def main():
             else:
                 total_items += len([it for it in ex.get("items", []) if not it.get("example")])
 
-    print(f"MERGED: {len(all_units)} / 56 units+reviews, {total_ex} exercises, {total_items} interactive questions, {vocab_words} topic vocabulary words.")
-    print(f"MISSING ({len(missing)}): {missing}")
+    print(
+        f"COMPILED [{book_id}]: {len(all_units)} units/reviews/tests, "
+        f"{total_ex} exercises, {total_items} interactive questions, {vocab_words} topic vocabulary words."
+    )
 
 
 if __name__ == "__main__":

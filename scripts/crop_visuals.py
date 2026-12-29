@@ -3,8 +3,8 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = ROOT / "assets" / "pages"
-OUT = ROOT / "assets" / "crops"
+PAGES = ROOT / "assets" / "pages" / "b1"
+OUT = ROOT / "assets" / "crops" / "b1"
 OUT.mkdir(parents=True, exist_ok=True)
 
 # Normalized crop boxes: (page_num, x0, y0, x1, y1) in [0..1]

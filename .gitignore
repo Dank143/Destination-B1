@@ -1,5 +1,6 @@
-# Source PDF, personal progress & local reports (keep private/local)
+# Source PDF, full page scans, personal progress & local reports (keep private/local)
 *.pdf
+assets/pages/
 progress.json
 session-memory.json
 full_book_audit_report.md

@@ -1,0 +1,629 @@
+{
+  "id": "unit-4",
+  "number": 4,
+  "type": "grammar",
+  "title": "Present perfect simple, present perfect continuous",
+  "bookPages": "18-20",
+  "pdfPages": [
+    17,
+    18,
+    19
+  ],
+  "lessons": [
+    {
+      "heading": "Present perfect simple",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "have/has + past participle"
+        },
+        {
+          "label": "statement",
+          "text": "I/you/we/they have ('ve) learnt ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/we/they have not (haven't) learnt ..."
+        },
+        {
+          "label": "question",
+          "text": "Have I/you/we/they learnt ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Situations that started in the past and are still true",
+          "example": "Mrs Jenkins has been the head teacher for three years."
+        },
+        {
+          "use": "Completed actions at a time in the past which is not mentioned",
+          "example": "I've already read that book."
+        },
+        {
+          "use": "Completed actions where the important thing is the result now",
+          "example": "They've all done their homework."
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "pairs",
+          "intro": "Often used with:",
+          "rows": [
+            [
+              "for",
+              "She's taught German here **for** over five years."
+            ],
+            [
+              "since",
+              "Mr Gray has taught French here **since** 2006."
+            ],
+            [
+              "just",
+              "We've **just** done this exercise."
+            ],
+            [
+              "already",
+              "We've **already** done this exercise."
+            ],
+            [
+              "yet",
+              "We haven't checked the answers **yet**."
+            ],
+            [
+              "ever",
+              "Have you **ever** had guitar lessons?"
+            ],
+            [
+              "never",
+              "I've **never** understood why they give us so much homework!"
+            ],
+            [
+              "it's the first time",
+              "**It's the first time** we've watched a video in class."
+            ]
+          ]
+        }
+      ],
+      "watchOut": [
+        "We don't use the present perfect simple when we want to say when something happened in the past. We use the past simple. (✓ I did my homework last night.)",
+        "We don't use the past simple when we want to show that something happened before now or is still important now. We use the present perfect simple. (✓ I've finished! Can I go home now?)",
+        "Some verbs have irregular past participle forms. See page 182."
+      ],
+      "wordList": []
+    },
+    {
+      "heading": "Present perfect continuous",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "have/has + been + -ing"
+        },
+        {
+          "label": "statement",
+          "text": "I/you/we/they have ('ve) been studying ... / He/she/it has('s) been studying ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/we/they have not (haven't) been studying ... / He/she/it has not (hasn't) been studying ..."
+        },
+        {
+          "label": "question",
+          "text": "Have I/you/we/they been studying...? / Has he/she/it been studying ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions continuing up to now or just before now",
+          "example": "We've been doing grammar exercises for over an hour. Can we have a break now? / They're having a break now because they've been working so hard."
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "pairs",
+          "intro": "Often used with:",
+          "rows": [
+            [
+              "for",
+              "I've been learning English **for** over three years."
+            ],
+            [
+              "since",
+              "He's been learning Chinese **since** 2004."
+            ],
+            [
+              "just",
+              "I've **just** been reading the school newspaper."
+            ]
+          ]
+        }
+      ],
+      "watchOut": [
+        "The present perfect simple often emphasises the result of an action: ✓ She's written an article for the school newspaper. (= She's finished it.)",
+        "The present perfect continuous often emphasises the action, and the time spent on the action, rather than the result: ✓ She's been writing an article for the school newspaper. (= She's started, but she hasn't finished it yet.)"
+      ],
+      "wordList": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct present perfect simple form of the verbs in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ this film already.",
+          "hint": "see",
+          "answers": [
+            [
+              "have seen",
+              "'ve seen"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "John and Julie ___ their car for about a year.",
+          "hint": "had",
+          "answers": [
+            [
+              "have had",
+              "'ve had"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "She ___ her driving test yet.",
+          "hint": "not / take",
+          "answers": [
+            [
+              "has not taken",
+              "hasn't taken",
+              "'s not taken"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Sue ___ a tour guide since she left university.",
+          "hint": "be",
+          "answers": [
+            [
+              "has been",
+              "'s been"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ into town on your new bike yet?",
+          "hint": "you / ride",
+          "answers": [
+            [
+              "Have you ridden"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "This new computer ___ my life a lot easier.",
+          "hint": "make",
+          "answers": [
+            [
+              "has made",
+              "'s made"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We ___ what to get Mark for his birthday yet.",
+          "hint": "not / decide",
+          "answers": [
+            [
+              "have not decided",
+              "haven't decided",
+              "'ve not decided"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ a famous person?",
+          "hint": "Paul / ever / meet",
+          "answers": [
+            [
+              "Has Paul ever met"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ never played this game before.",
+          "options": [
+            "I've",
+            "I"
+          ],
+          "answer": "I've"
+        },
+        {
+          "num": 2,
+          "prompt": "Adam ___ his room last night.",
+          "options": [
+            "has tidied",
+            "tidied"
+          ],
+          "answer": "tidied"
+        },
+        {
+          "num": 3,
+          "prompt": "___ here since 2005?",
+          "options": [
+            "Have you lived",
+            "Did you live"
+          ],
+          "answer": "Have you lived"
+        },
+        {
+          "num": 4,
+          "prompt": "Carol and I ___ to the cinema three nights ago.",
+          "options": [
+            "have been",
+            "went"
+          ],
+          "answer": "went"
+        },
+        {
+          "num": 5,
+          "prompt": "It's the first time ___ our flat, isn't it?",
+          "options": [
+            "you've visited",
+            "you visited"
+          ],
+          "answer": "you've visited"
+        },
+        {
+          "num": 6,
+          "prompt": "They ___ the baby a name yet.",
+          "options": [
+            "haven't given",
+            "didn't give"
+          ],
+          "answer": "haven't given"
+        },
+        {
+          "num": 7,
+          "prompt": "___ to New York when you went to the States last summer?",
+          "options": [
+            "Have you been",
+            "Did you go"
+          ],
+          "answer": "Did you go"
+        },
+        {
+          "num": 8,
+          "prompt": "___ an e-mail before?",
+          "options": [
+            "Have you ever sent",
+            "Did you ever send"
+          ],
+          "answer": "Have you ever sent"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Look at the picture and use the prompts to write sentences. Use the correct form of the present perfect simple.",
+      "type": "rewrite",
+      "imageRef": "page-018",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "lesson / not / start / yet",
+          "answers": [
+            "The lesson hasn't started yet.",
+            "The lesson has not started yet."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "teacher / already / write / on the board",
+          "answers": [
+            "The teacher has already written on the board.",
+            "The teacher's already written on the board.",
+            "He has already written on the board.",
+            "She has already written on the board."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Joe and Tim / just / come / into the classroom",
+          "answers": [
+            "Joe and Tim have just come into the classroom.",
+            "They have just come into the classroom."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Tony / not / finished / getting / books ready",
+          "answers": [
+            "Tony hasn't finished getting his books ready.",
+            "Tony has not finished getting his books ready.",
+            "He hasn't finished getting his books ready."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Christine / already / open / book",
+          "answers": [
+            "Christine has already opened her book.",
+            "Christine's already opened her book.",
+            "She has already opened her book."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Dave / drop / pen / on the floor",
+          "answers": [
+            "Dave has dropped his pen on the floor.",
+            "Dave's dropped his pen on the floor.",
+            "He has dropped his pen on the floor."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "he / not / pick it up / yet",
+          "answers": [
+            "He hasn't picked it up yet.",
+            "He has not picked it up yet.",
+            "Dave hasn't picked it up yet."
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the correct present perfect continuous form of the verbs in brackets. Use short forms where possible.",
+      "type": "passage-fill",
+      "title": "Dialogue",
+      "passage": "Mandy: Hi Matt. How are you? What (1) ___ (you / do) recently?\nMatt: Oh, hi Mandy! Well, (2) ___ (I / study) for my exams.\nMandy: That sounds boring! (3) ___ (you / work) hard?\nMatt: Very! Basically, (4) ___ (I / just / sit) at my desk in my bedroom for the past three weeks and (5) ___ (I / not / go) out at all. (6) ___ (I / work) with Michael, my best friend, some of the time, though, so at least I've had some company. How about you?\nMandy: Well, my mum and (7) ___ (I / paint) my bedroom for the last few days. That has been fun! And (8) ___ (we / also / plan) our summer holiday.\nMatt: Great! Where are you going?\nMandy: Well, we haven't decided yet. (9) ___ (We / look) at different places to see which we like best.\nMatt: I'm sure you'll have a great time, wherever you go. Oh, by the way, (10) ___ (I / think) of having a party when I finish my exams. Would you like to come?\nMandy: Sure! That would be great!",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "you / do",
+          "answers": [
+            "have you been doing"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "I / study",
+          "answers": [
+            "I've been studying",
+            "I have been studying"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "you / work",
+          "answers": [
+            "Have you been working"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "I / just / sit",
+          "answers": [
+            "I've just been sitting",
+            "I have just been sitting"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "I / not / go",
+          "answers": [
+            "I haven't been going",
+            "I have not been going"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "I / work",
+          "answers": [
+            "I've been working",
+            "I have been working"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "I / paint",
+          "answers": [
+            "I have been painting",
+            "I've been painting"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "we / also / plan",
+          "answers": [
+            "we've also been planning",
+            "we have also been planning"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "We / look",
+          "answers": [
+            "We've been looking",
+            "We have been looking"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "I / think",
+          "answers": [
+            "I've been thinking",
+            "I have been thinking"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think I've ___ that song before.",
+          "options": [
+            "heard",
+            "been hearing"
+          ],
+          "answer": "heard"
+        },
+        {
+          "num": 2,
+          "prompt": "They haven't ___ yet, but they should be here soon.",
+          "options": [
+            "arrived",
+            "been arriving"
+          ],
+          "answer": "arrived"
+        },
+        {
+          "num": 3,
+          "prompt": "You've ___ that e-mail for over an hour. How long is it going to take you?",
+          "options": [
+            "written",
+            "been writing"
+          ],
+          "answer": "been writing"
+        },
+        {
+          "num": 4,
+          "prompt": "Have you ___ on the phone since eight o'clock?",
+          "options": [
+            "talked",
+            "been talking"
+          ],
+          "answer": "been talking"
+        },
+        {
+          "num": 5,
+          "prompt": "Jo has already ___ Shirley to dinner.",
+          "options": [
+            "invited",
+            "been inviting"
+          ],
+          "answer": "invited"
+        },
+        {
+          "num": 6,
+          "prompt": "I've ___ an interview with Brad Pitt, but I haven't finished it yet.",
+          "options": [
+            "read",
+            "been reading"
+          ],
+          "answer": "been reading"
+        },
+        {
+          "num": 7,
+          "prompt": "Have the boys ___ computer games since this morning?",
+          "options": [
+            "played",
+            "been playing"
+          ],
+          "answer": "been playing"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "already",
+        "ever",
+        "for",
+        "just",
+        "never",
+        "since",
+        "yet"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I haven't listened to their new CD ___ . Is it any good?",
+          "answers": [
+            [
+              "yet"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We've been waiting for you ___ over an hour. Where have you been?",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Have you ___ been to the UK before?",
+          "answers": [
+            [
+              "ever"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm afraid we've ___ made plans for this weekend, so we won't be free.",
+          "answers": [
+            [
+              "already"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Pedro has been having English lessons ___ he was five years old.",
+          "answers": [
+            [
+              "since"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It's strange that you mention the film Crash. I've ___ been reading about it in the paper.",
+          "answers": [
+            [
+              "just"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I've ___ heard of a 'sudoku'. What is it?",
+          "answers": [
+            [
+              "never"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

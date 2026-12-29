@@ -1,0 +1,455 @@
+{
+  "id": "review-11",
+  "number": 11,
+  "type": "review",
+  "title": "Review 11",
+  "subtitle": "Units 31, 32 and 33",
+  "unitsCovered": [
+    31,
+    32,
+    33
+  ],
+  "bookPages": "140-141",
+  "pdfPages": [
+    139,
+    140
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "",
+      "passage": "Dear Gemma,\nHi! How are you? I finally persuaded my mum to take me shopping yesterday. It was great! I tried (1) ___ lots of clothes and I was amazed (2) ___ the choice in all the shops. It reminded me (3) ___ the time we went shopping when you came to stay. We had a lot of fun, didn't we?\nAnyway, I found one of those jackets that are (4) ___ fashion at the moment – but I couldn't do it (5) ___ ! I needed a bigger size, but they didn't have any. Oh, well. Maybe I'll have another look (6) ___ the end of this week. I bought some shoes, though – they're similar (7) ___ the ones you've got, the pink ones. I have them (8) ___ at the moment and they look great!\nOh, and you know that old blouse I had? Well, I've changed it (9) ___ a T-shirt! I cut the sleeves (10) ___ and now it'll be perfect for the summer.\nI have to go now. Write soon and tell me all your news.\nLots of love,\nOlivia",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "at",
+            "by"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "off"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 11,
+          "text": "She described the picture she was painting"
+        },
+        {
+          "num": 12,
+          "text": "My sister's an architect, so she's involved"
+        },
+        {
+          "num": 13,
+          "text": "I like Picasso's paintings, but I'm not familiar"
+        },
+        {
+          "num": 14,
+          "text": "I tried to explain how to use oil paints"
+        },
+        {
+          "num": 15,
+          "text": "They had to remove one of the paintings"
+        },
+        {
+          "num": 16,
+          "text": "Vincent Van Gogh has had an influence"
+        },
+        {
+          "num": 17,
+          "text": "Darren drew a picture"
+        },
+        {
+          "num": 18,
+          "text": "Adding flowers to my picture changed it"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "in designing buildings."
+        },
+        {
+          "key": "B",
+          "text": "to Martin, but he didn't understand."
+        },
+        {
+          "key": "C",
+          "text": "from the exhibition because it was damaged."
+        },
+        {
+          "key": "D",
+          "text": "from a winter scene into a spring scene."
+        },
+        {
+          "key": "E",
+          "text": "of a horse and it was brilliant."
+        },
+        {
+          "key": "F",
+          "text": "on many other painters."
+        },
+        {
+          "key": "G",
+          "text": "as modern, but it looked quite old-fashioned to me."
+        },
+        {
+          "key": "H",
+          "text": "with his sculptures."
+        }
+      ],
+      "answers": {
+        "11": "G",
+        "12": "A",
+        "13": "H",
+        "14": "B",
+        "15": "C",
+        "16": "F",
+        "17": "E",
+        "18": "D"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "'I want to learn how to paint,' Janet said.",
+          "keyword": "said",
+          "prefix": "Janet",
+          "suffix": "to learn how to paint.",
+          "answers": [
+            "said that she wanted",
+            "said she wanted"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "'We're building a house outside town,' said Mrs Turner.",
+          "keyword": "they",
+          "prefix": "Mrs Turner",
+          "suffix": "a house outside town.",
+          "answers": [
+            "said that they were building",
+            "said they were building"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "'We're working on our website tomorrow,' Keith said.",
+          "keyword": "day",
+          "prefix": "Keith said they were working on their website",
+          "suffix": ".",
+          "answers": [
+            "the next day",
+            "the following day"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "'Will you draw me a picture?' Jenny asked.",
+          "keyword": "draw",
+          "prefix": "Jenny asked",
+          "suffix": "a picture.",
+          "answers": [
+            "me to draw her"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "'We have to paint a picture for art class,' John said.",
+          "keyword": "they",
+          "prefix": "John",
+          "suffix": "to paint a picture for art class.",
+          "answers": [
+            "said that they had",
+            "said they had"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "'Can I see your drawing?' I asked Amy.",
+          "keyword": "if",
+          "prefix": "I asked Amy",
+          "suffix": "see her drawing.",
+          "answers": [
+            "if I could"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "'You'll enjoy the show,' Belinda said to me.",
+          "keyword": "I",
+          "prefix": "Belinda said",
+          "suffix": "the show.",
+          "answers": [
+            "I would enjoy",
+            "I'd enjoy"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "'Please don't take my photograph,' Hans said.",
+          "keyword": "take",
+          "prefix": "Hans asked me",
+          "suffix": "photograph.",
+          "answers": [
+            "not to take his"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I asked her when ___ finish making her model.",
+          "options": [
+            "will she",
+            "she will",
+            "would she",
+            "she would"
+          ],
+          "answer": "she would"
+        },
+        {
+          "num": 28,
+          "prompt": "Don said he had an art lesson ___ night.",
+          "options": [
+            "that",
+            "the",
+            "this",
+            "those"
+          ],
+          "answer": "that"
+        },
+        {
+          "num": 29,
+          "prompt": "My mum told ___ my paints.",
+          "options": [
+            "that I move",
+            "me to move",
+            "to move to me",
+            "to move me"
+          ],
+          "answer": "me to move"
+        },
+        {
+          "num": 30,
+          "prompt": "Tom apologised ___ ink on my picture.",
+          "options": [
+            "for getting",
+            "that he got",
+            "to get",
+            "for he gets"
+          ],
+          "answer": "for getting"
+        },
+        {
+          "num": 31,
+          "prompt": "Molly denied ___ my camera.",
+          "options": [
+            "to lose",
+            "for losing",
+            "losing",
+            "on losing"
+          ],
+          "answer": "losing"
+        },
+        {
+          "num": 32,
+          "prompt": "Gary promised ___ me paint the outside of the house.",
+          "options": [
+            "helping",
+            "to help",
+            "that he helps",
+            "for helping"
+          ],
+          "answer": "to help"
+        },
+        {
+          "num": 33,
+          "prompt": "My brother refused ___ me use his digital camera.",
+          "options": [
+            "to let",
+            "that he let",
+            "letting",
+            "for letting"
+          ],
+          "answer": "to let"
+        },
+        {
+          "num": 34,
+          "prompt": "I suggest ___ a new architect who will understand what you want.",
+          "options": [
+            "to find",
+            "you to find",
+            "for finding",
+            "finding"
+          ],
+          "answer": "finding"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Just put the statue ___ the corner of the room for now.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "over"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 36,
+          "prompt": "Do these shoes ___ my new skirt?",
+          "options": [
+            "suit",
+            "go",
+            "match",
+            "look"
+          ],
+          "answer": "match"
+        },
+        {
+          "num": 37,
+          "prompt": "Don't get that colour – green went out ___ fashion last year!",
+          "options": [
+            "from",
+            "of",
+            "with",
+            "on"
+          ],
+          "answer": "of"
+        },
+        {
+          "num": 38,
+          "prompt": "This shirt is too ___ around the neck. I can't breathe!",
+          "options": [
+            "tight",
+            "smooth",
+            "rough",
+            "practical"
+          ],
+          "answer": "tight"
+        },
+        {
+          "num": 39,
+          "prompt": "The gallery was too big to see it all in one day, so we ___ out the modern paintings.",
+          "options": [
+            "put",
+            "left",
+            "went",
+            "made"
+          ],
+          "answer": "left"
+        },
+        {
+          "num": 40,
+          "prompt": "Why don't you ___ your clothes in half before you put them in the drawer?",
+          "options": [
+            "fix",
+            "stretch",
+            "create",
+            "fold"
+          ],
+          "answer": "fold"
+        },
+        {
+          "num": 41,
+          "prompt": "My new shirt has a ___ like a Chinese dragon on the back.",
+          "options": [
+            "tear",
+            "pile",
+            "design",
+            "cotton"
+          ],
+          "answer": "design"
+        },
+        {
+          "num": 42,
+          "prompt": "I filled the bucket ___ with water.",
+          "options": [
+            "out",
+            "on",
+            "in",
+            "up"
+          ],
+          "answer": "up"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1080 @@
+{
+  "id": "unit-24",
+  "number": 24,
+  "type": "vocabulary",
+  "title": "People and daily life",
+  "bookPages": "100-103",
+  "pdfPages": [
+    99,
+    100,
+    101,
+    102
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "admit",
+        "pos": "verb",
+        "ipa": "/ədˈmɪt/",
+        "definition": "to say that you have done something wrong, especially something criminal"
+      },
+      {
+        "word": "arrest",
+        "pos": "verb",
+        "ipa": "/əˈrest/",
+        "definition": "if the police arrest someone, they take them to a police station because they think they have committed a crime"
+      },
+      {
+        "word": "charity",
+        "pos": "noun",
+        "ipa": "/ˈtʃærəti/",
+        "definition": "an organisation that gives money and help to people who need it"
+      },
+      {
+        "word": "commit",
+        "pos": "verb",
+        "ipa": "/kəˈmɪt/",
+        "definition": "to do something that is illegal or morally wrong"
+      },
+      {
+        "word": "community",
+        "pos": "noun",
+        "ipa": "/kəˈmjuːnəti/",
+        "definition": "the people who live in an area"
+      },
+      {
+        "word": "court",
+        "pos": "noun",
+        "ipa": "/kɔːt/",
+        "definition": "a place where trials take place and legal cases are decided"
+      },
+      {
+        "word": "criminal",
+        "pos": "noun, adjective",
+        "ipa": "/ˈkrɪmɪnl/",
+        "definition": "someone who has committed a crime; relating to crime"
+      },
+      {
+        "word": "culture",
+        "pos": "noun",
+        "ipa": "/ˈkʌltʃə(r)/",
+        "definition": "a society that has its own set of ideas, beliefs and ways of behaving"
+      },
+      {
+        "word": "familiar",
+        "pos": "adjective",
+        "ipa": "/fəˈmɪliə(r)/",
+        "definition": "well known to you, or easily recognised by you"
+      },
+      {
+        "word": "government",
+        "pos": "noun",
+        "ipa": "/ˈɡʌvənmənt/",
+        "definition": "the people who control a country or area and make decisions about its laws and taxes"
+      },
+      {
+        "word": "habit",
+        "pos": "noun",
+        "ipa": "/ˈhæbɪt/",
+        "definition": "something that you do often or regularly, often without thinking about it"
+      },
+      {
+        "word": "identity card",
+        "pos": "noun phrase",
+        "ipa": "/aɪˈdentəti kɑːd/",
+        "definition": "an official document that shows who you are"
+      },
+      {
+        "word": "illegal",
+        "pos": "adjective",
+        "ipa": "/ɪˈliːɡl/",
+        "definition": "not allowed by the law"
+      },
+      {
+        "word": "politics",
+        "pos": "noun",
+        "ipa": "/ˈpɒlətɪks/",
+        "definition": "the ideas and activities that are involved in getting power in an area or governing it"
+      },
+      {
+        "word": "population",
+        "pos": "noun",
+        "ipa": "/ˌpɒpjuˈleɪʃn/",
+        "definition": "the number of people who live in a particular area"
+      },
+      {
+        "word": "prison",
+        "pos": "noun",
+        "ipa": "/ˈprɪzn/",
+        "definition": "an institution where people are kept as a punishment for committing a crime"
+      },
+      {
+        "word": "protest",
+        "pos": "verb, noun",
+        "ipa": "/prəˈtest/, /ˈprəʊtest/",
+        "definition": "to show publicly that you oppose something; an occasion when people show strong public opposition to something"
+      },
+      {
+        "word": "resident",
+        "pos": "noun",
+        "ipa": "/ˈrezɪdənt/",
+        "definition": "someone who lives in a particular place"
+      },
+      {
+        "word": "responsible",
+        "pos": "adjective",
+        "ipa": "/rɪˈspɒnsəbl/",
+        "definition": "sensible and reliable; having caused something to happen"
+      },
+      {
+        "word": "rob",
+        "pos": "verb",
+        "ipa": "/rɒb/",
+        "definition": "to take money or property from someone illegally"
+      },
+      {
+        "word": "routine",
+        "pos": "noun, adjective",
+        "ipa": "/ruːˈtiːn/",
+        "definition": "your usual way of doing things; ordinary and not interesting or special"
+      },
+      {
+        "word": "schedule",
+        "pos": "noun",
+        "ipa": "/ˈʃedjuːl/",
+        "definition": "a plan of activities or events and when they will happen"
+      },
+      {
+        "word": "situation",
+        "pos": "noun",
+        "ipa": "/ˌsɪtʃuˈeɪʃn/",
+        "definition": "the set of conditions that exist at a particular time in a particular place"
+      },
+      {
+        "word": "social",
+        "pos": "adjective",
+        "ipa": "/ˈsəʊʃl/",
+        "definition": "relating to society and to people's lives in general"
+      },
+      {
+        "word": "society",
+        "pos": "noun",
+        "ipa": "/səˈsaɪəti/",
+        "definition": "people in general living together in organised communities, with laws and traditions"
+      },
+      {
+        "word": "steal",
+        "pos": "verb",
+        "ipa": "/stiːl/",
+        "definition": "to take something that belongs to someone else without permission"
+      },
+      {
+        "word": "tradition",
+        "pos": "noun",
+        "ipa": "/trəˈdɪʃn/",
+        "definition": "a very old custom, belief or story"
+      },
+      {
+        "word": "typical",
+        "pos": "adjective",
+        "ipa": "/ˈtɪpɪkl/",
+        "definition": "like most things of the same type"
+      },
+      {
+        "word": "vote",
+        "pos": "verb, noun",
+        "ipa": "/vəʊt/",
+        "definition": "to decide something or choose a representative by officially stating your choice; an official choice made in an election"
+      },
+      {
+        "word": "youth club",
+        "pos": "noun phrase",
+        "ipa": "/ˈjuːθ klʌb/",
+        "definition": "a place where young people can go to meet and take part in activities"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "break in(to)",
+        "meaning": "enter illegally"
+      },
+      {
+        "verb": "catch up (with)",
+        "meaning": "reach the same point/level as"
+      },
+      {
+        "verb": "get away with",
+        "meaning": "escape punishment for"
+      },
+      {
+        "verb": "get up",
+        "meaning": "leave your bed"
+      },
+      {
+        "verb": "move in",
+        "meaning": "start living in a new house, etc"
+      },
+      {
+        "verb": "put away",
+        "meaning": "return sth to where it belongs"
+      },
+      {
+        "verb": "wake up",
+        "meaning": "stop being asleep"
+      },
+      {
+        "verb": "wash up",
+        "meaning": "wash plates, cups, cutlery, etc"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "against the law",
+        "example": "Driving without a seatbelt is against the law."
+      },
+      {
+        "phrase": "at the age of",
+        "example": "She left school at the age of sixteen."
+      },
+      {
+        "phrase": "in public",
+        "example": "He doesn't like speaking in public."
+      },
+      {
+        "phrase": "in response to",
+        "example": "I am writing in response to your letter."
+      },
+      {
+        "phrase": "in touch (with)",
+        "example": "Are you still in touch with your old school friends?"
+      },
+      {
+        "phrase": "in your teens/twenties/etc",
+        "example": "My brother is in his twenties."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "agree",
+        "forms": [
+          "agreement",
+          "disagree"
+        ]
+      },
+      {
+        "root": "belief",
+        "forms": [
+          "believe",
+          "(un)believable"
+        ]
+      },
+      {
+        "root": "courage",
+        "forms": [
+          "courageous"
+        ]
+      },
+      {
+        "root": "elect",
+        "forms": [
+          "election"
+        ]
+      },
+      {
+        "root": "equal",
+        "forms": [
+          "equality",
+          "unequal"
+        ]
+      },
+      {
+        "root": "life",
+        "forms": [
+          "live",
+          "alive"
+        ]
+      },
+      {
+        "root": "nation",
+        "forms": [
+          "nationality",
+          "(inter)national"
+        ]
+      },
+      {
+        "root": "peace",
+        "forms": [
+          "peaceful(ly)"
+        ]
+      },
+      {
+        "root": "prison",
+        "forms": [
+          "prisoner"
+        ]
+      },
+      {
+        "root": "shoot",
+        "forms": [
+          "shot",
+          "shooting"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "angry (with sb) about"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "guilty of"
+      },
+      {
+        "category": "verbs",
+        "pattern": "accuse sb of"
+      },
+      {
+        "category": "verbs",
+        "pattern": "blame sb for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "blame sth on"
+      },
+      {
+        "category": "verbs",
+        "pattern": "criticise sb for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "forget about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "forgive sb for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "invite sb to"
+      },
+      {
+        "category": "verbs",
+        "pattern": "punish sb for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "share sth with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "smile at"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Is it ___ to drive without wearing a seatbelt?",
+          "options": [
+            "illegal",
+            "familiar"
+          ],
+          "answer": "illegal"
+        },
+        {
+          "num": 2,
+          "prompt": "Rob is very ___. You can trust him completely.",
+          "options": [
+            "typical",
+            "responsible"
+          ],
+          "answer": "responsible"
+        },
+        {
+          "num": 3,
+          "prompt": "The area where I live has a lot of ___ problems.",
+          "options": [
+            "illegal",
+            "social"
+          ],
+          "answer": "social"
+        },
+        {
+          "num": 4,
+          "prompt": "Her face looked ___ but I wasn't sure who she was.",
+          "options": [
+            "responsible",
+            "familiar"
+          ],
+          "answer": "familiar"
+        },
+        {
+          "num": 5,
+          "prompt": "It was just another ___ day at the office.",
+          "options": [
+            "typical",
+            "social"
+          ],
+          "answer": "typical"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Complete the crossword.",
+      "type": "fill-blank",
+      "imageRef": "page-100",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "(2 Across) If you've broken the law, you're a ___. (8)",
+          "hint": "2 Across (8 letters)",
+          "answers": [
+            [
+              "criminal"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "(7 Across) A new ___ is elected every four years. (10)",
+          "hint": "7 Across (10 letters)",
+          "answers": [
+            [
+              "government"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "(9 Across) Are you a ___ or are you just visiting? (8)",
+          "hint": "9 Across (8 letters)",
+          "answers": [
+            [
+              "resident"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "(10 Across) How much money do you give to ___? (7)",
+          "hint": "10 Across (7 letters)",
+          "answers": [
+            [
+              "charity"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "(12 Across) I really feel part of the local ___. (9)",
+          "hint": "12 Across (9 letters)",
+          "answers": [
+            [
+              "community"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "(14 Across) The ___ of our village is decreasing. Soon there will be no one living here at all. (10)",
+          "hint": "14 Across (10 letters)",
+          "answers": [
+            [
+              "population"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "(16 Across) It's a ___ in my family to go for a walk on New Year's Day. (9)",
+          "hint": "16 Across (9 letters)",
+          "answers": [
+            [
+              "tradition"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "(1 Down) Biting your fingernails is a horrible ___! (5)",
+          "hint": "1 Down (5 letters)",
+          "answers": [
+            [
+              "habit"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "(3 Down) The police officer asked to see my ___ card. (8)",
+          "hint": "3 Down (8 letters)",
+          "answers": [
+            [
+              "identity"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "(4 Down) I've had to change my ___ now I start work earlier. (7)",
+          "hint": "4 Down (7 letters)",
+          "answers": [
+            [
+              "routine"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "(5 Down) She's got a very busy ___ today. (8)",
+          "hint": "5 Down (8 letters)",
+          "answers": [
+            [
+              "schedule"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "(6 Down) Let's go to the ___ club after school! (5)",
+          "hint": "6 Down (5 letters)",
+          "answers": [
+            [
+              "youth"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "(8 Down) He was sent to ___ for six years. (6)",
+          "hint": "8 Down (6 letters)",
+          "answers": [
+            [
+              "prison"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "(10 Down) The judge entered the ___ and everyone stood up. (5)",
+          "hint": "10 Down (5 letters)",
+          "answers": [
+            [
+              "court"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "(11 Down) I'm in a very difficult ___. I should tell my parents that I lost the money, but I'm afraid they'll be angry! (9)",
+          "hint": "11 Down (9 letters)",
+          "answers": [
+            [
+              "situation"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "(13 Down) In a democratic ___, people have the right to vote. (7)",
+          "hint": "13 Down (7 letters)",
+          "answers": [
+            [
+              "society"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "(15 Down) My brother is very interested in ___. He'd like to be a member of parliament one day. (8)",
+          "hint": "15 Down (8 letters)",
+          "answers": [
+            [
+              "politics"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the correct form of the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "admit",
+        "arrest",
+        "commit",
+        "protest",
+        "rob",
+        "steal",
+        "vote"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You've never ___ a crime, have you?",
+          "answers": [
+            [
+              "committed"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Most people who ___ banks get caught eventually.",
+          "answers": [
+            [
+              "rob"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I think we should ___ about the council's plans to close the playground.",
+          "answers": [
+            [
+              "protest"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "John finally ___ that he had broken the window after all.",
+          "answers": [
+            [
+              "admitted"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "If you didn't have enough money for food, would you ___ from a supermarket?",
+          "answers": [
+            [
+              "steal"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "A man has been ___ in connection with the bank robbery last Tuesday.",
+          "answers": [
+            [
+              "arrested"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Are you going to ___ in the local elections next week?",
+          "answers": [
+            [
+              "vote"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "Someone has broken"
+        },
+        {
+          "num": 2,
+          "text": "I missed a few lessons but I'm catching"
+        },
+        {
+          "num": 3,
+          "text": "You'll never get"
+        },
+        {
+          "num": 4,
+          "text": "I didn't want to get"
+        },
+        {
+          "num": 5,
+          "text": "Our new neighbours moved"
+        },
+        {
+          "num": 6,
+          "text": "Do you want me to help you put"
+        },
+        {
+          "num": 7,
+          "text": "When I woke"
+        },
+        {
+          "num": 8,
+          "text": "You're going to wash"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "up with the rest of the class quite quickly."
+        },
+        {
+          "key": "B",
+          "text": "those plates up, aren't you?"
+        },
+        {
+          "key": "C",
+          "text": "up when the alarm clock rang this morning."
+        },
+        {
+          "key": "D",
+          "text": "up, I realised I was late for school."
+        },
+        {
+          "key": "E",
+          "text": "into my car and stolen the CD player."
+        },
+        {
+          "key": "F",
+          "text": "all these clothes away?"
+        },
+        {
+          "key": "G",
+          "text": "away with this!"
+        },
+        {
+          "key": "H",
+          "text": "in next door today."
+        }
+      ],
+      "answers": {
+        "1": "E",
+        "2": "A",
+        "3": "G",
+        "4": "C",
+        "5": "H",
+        "6": "F",
+        "7": "D",
+        "8": "B"
+      }
+    },
+    {
+      "letter": "E",
+      "section": "Prepositional phrases",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Letter to The Village Times",
+      "passage": "Dear Sir,\nI am writing (1) ___ response (2) ___ the letter from Mrs A Taylor, which was published in the last issue of The Village Times.\nMrs Taylor spoke quite rudely about the young people who hang around in the park after school and at weekends. She seems to suggest that a group of teenagers meeting and having fun (3) ___ public is (4) ___ the law. Well, it isn't! She should try to remember what she was like (5) ___ the age (6) ___ fifteen. I know several people (7) ___ their teens who like to spend time in the park. They are polite, honest and helpful, and I am proud to have them in the village. Perhaps I could put Mrs Taylor (8) ___ touch (9) ___ them. They might teach her not to be so rude and unpleasant in future.\nYours,\nWendy Partridge",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "against",
+            "breaking"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "with"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word formation",
+      "instruction": "Complete by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Running after that thief was very ___ of you!",
+          "hint": "COURAGE",
+          "answers": [
+            [
+              "courageous"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "You looked so ___ when you fell asleep on the sofa.",
+          "hint": "PEACE",
+          "answers": [
+            [
+              "peaceful"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "All four of my grandparents are still ___.",
+          "hint": "LIVE",
+          "answers": [
+            [
+              "alive",
+              "living"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Did you vote in the last ___?",
+          "hint": "ELECT",
+          "answers": [
+            [
+              "election"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It can be very difficult for ___ when they leave prison and go back into the community.",
+          "hint": "PRISON",
+          "answers": [
+            [
+              "prisoners"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "At the end of the film, you hear a single ___ and then Al Pacino falls to the ground.",
+          "hint": "SHOOT",
+          "answers": [
+            [
+              "shot"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It's ___! I've lost my glasses again!",
+          "hint": "BELIEVE",
+          "answers": [
+            [
+              "unbelievable"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I think we're all in ___ that something must be done about the problem.",
+          "hint": "AGREE",
+          "answers": [
+            [
+              "agreement"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Should I write 'British' or 'English' as my ___?",
+          "hint": "NATION",
+          "answers": [
+            [
+              "nationality"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We'll only have real ___ when women earn as much money as men.",
+          "hint": "EQUAL",
+          "answers": [
+            [
+              "equality"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Don't blame the theft ___ Tim. He didn't steal anything!",
+          "options": [
+            "on",
+            "for"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 2,
+          "prompt": "I'll share these sandwiches ___ you, if you like.",
+          "options": [
+            "to",
+            "with"
+          ],
+          "answer": "with"
+        },
+        {
+          "num": 3,
+          "prompt": "They accused Tonya ___ telling lies, but she was telling the truth.",
+          "options": [
+            "of",
+            "for"
+          ],
+          "answer": "of"
+        },
+        {
+          "num": 4,
+          "prompt": "Are you still angry ___ me?",
+          "options": [
+            "with",
+            "about"
+          ],
+          "answer": "with"
+        },
+        {
+          "num": 5,
+          "prompt": "I'd completely forgotten ___ the party. I'm not ready!",
+          "options": [
+            "for",
+            "about"
+          ],
+          "answer": "about"
+        },
+        {
+          "num": 6,
+          "prompt": "Trudy is such a lovely baby. She always smiles ___ you when you sing to her.",
+          "options": [
+            "at",
+            "to"
+          ],
+          "answer": "at"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You can't blame me ___ the bad weather!",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "You shouldn't criticise people ___ the way that they look.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm thinking of inviting Eliot ___ the barbecue.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You're not angry ___ what I said, are you?",
+          "answers": [
+            [
+              "about"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The head teacher is going to punish us ___ being late for class.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Ronald Jennings, you have been found guilty ___ murder.",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'll never forgive you ___ what you've done!",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

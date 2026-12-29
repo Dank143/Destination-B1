@@ -1,0 +1,627 @@
+{
+  "id": "unit-7",
+  "number": 7,
+  "type": "grammar",
+  "title": "Future time (present continuous, will, be going to, present simple)",
+  "bookPages": "30-32",
+  "pdfPages": [
+    29,
+    30,
+    31
+  ],
+  "lessons": [
+    {
+      "heading": "Present continuous",
+      "forms": [
+        {
+          "label": "form",
+          "text": "For the form of the present continuous, see Unit 1."
+        }
+      ],
+      "uses": [
+        {
+          "use": "Arrangements",
+          "example": "We're driving to Berlin this weekend."
+        }
+      ],
+      "helpfulHints": [],
+      "watchOut": [
+        "Things we want to do in the future but have not arranged are called 'intentions'. We do not use the present continuous for intentions. We use be going to instead. ✗ I'm becoming an explorer when I grow up.",
+        "We do not use the present continuous for predictions. We use will or be going to instead. ✗ Do you think you're enjoying your trip to Berlin next week?"
+      ],
+      "extraTable": null
+    },
+    {
+      "heading": "will",
+      "forms": [
+        {
+          "label": "form",
+          "text": "will + bare infinitive"
+        },
+        {
+          "label": "statement",
+          "text": "I/you/he/she/it/we/they will ('ll) go ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/he/she/it/we/they will not (won't) go ..."
+        },
+        {
+          "label": "question",
+          "text": "Will I/you/he/she/it/we/they go ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Facts about the future",
+          "example": "The new airport will be the biggest in Europe."
+        },
+        {
+          "use": "Predictions",
+          "example": "You'll have a great time in the Bahamas."
+        },
+        {
+          "use": "Offers and requests",
+          "example": "We'll help you get ready for your holiday."
+        },
+        {
+          "use": "Decisions made now",
+          "example": "I know! I'll go to China this summer."
+        }
+      ],
+      "helpfulHints": [],
+      "watchOut": [
+        "With offers which are questions, we use Shall with I and we. ✓ Shall I drive you to the airport?",
+        "We do not use will for arrangements. ✗ We'll visit my grandma this weekend."
+      ],
+      "extraTable": null
+    },
+    {
+      "heading": "be going to",
+      "forms": [
+        {
+          "label": "form",
+          "text": "be going to + bare infinitive"
+        },
+        {
+          "label": "statement",
+          "text": "I am ('m) going to travel ... / He/she/it is ('s) going to travel ... / You/we/they are ('re) going to travel ..."
+        },
+        {
+          "label": "negative",
+          "text": "I am ('m) not going to travel ... / He/she/it is not (isn't / 's not) going to travel ... / You/we/they are not (aren't / 're not) going to travel ..."
+        },
+        {
+          "label": "question",
+          "text": "Am I going to travel ...? / Is he/she/it going to travel ...? / Are you/we/they going to travel ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Intentions",
+          "example": "I'm going to become an explorer when I grow up."
+        },
+        {
+          "use": "Predictions (often with evidence we can see)",
+          "example": "It's going to rain, so take an umbrella."
+        },
+        {
+          "use": "Facts about the future",
+          "example": "The new airport is going to be the biggest in Europe."
+        }
+      ],
+      "helpfulHints": [],
+      "watchOut": [],
+      "extraTable": null
+    },
+    {
+      "heading": "Present simple",
+      "forms": [
+        {
+          "label": "form",
+          "text": "For the form of the present simple, see Unit 1."
+        }
+      ],
+      "uses": [
+        {
+          "use": "Timetables",
+          "example": "My plane leaves at six."
+        }
+      ],
+      "helpfulHints": [],
+      "watchOut": [],
+      "extraTable": null
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Look at Shelley's diary and use the prompts to write sentences. Use the correct form of the present continuous.",
+      "type": "rewrite",
+      "imageRef": "page-030",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "meet Alison – Friends Cafe",
+          "prefix": "On Monday, she",
+          "answers": [
+            "is meeting Alison at Friends Café.",
+            "is meeting Alison at Friends Cafe.",
+            "'s meeting Alison at Friends Cafe.",
+            "is meeting Alison at Friends Cafe",
+            "'s meeting Alison at Friends Cafe"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "go shopping – Mum",
+          "prefix": "On Tuesday, she",
+          "answers": [
+            "is going shopping with her mum.",
+            "'s going shopping with her mum.",
+            "is going shopping with Mum.",
+            "'s going shopping with Mum.",
+            "is going shopping with her mum",
+            "'s going shopping with her mum",
+            "is going shopping with Mum",
+            "'s going shopping with Mum"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "catch train – Brighton",
+          "prefix": "On Wednesday, she",
+          "answers": [
+            "is catching the train to Brighton.",
+            "'s catching the train to Brighton.",
+            "is catching a train to Brighton.",
+            "'s catching a train to Brighton.",
+            "is catching the train to Brighton",
+            "'s catching the train to Brighton"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "spend day – Charlie in Brighton",
+          "prefix": "On Thursday, she",
+          "answers": [
+            "is spending the day with Charlie in Brighton.",
+            "'s spending the day with Charlie in Brighton.",
+            "is spending the day with Charlie in Brighton",
+            "'s spending the day with Charlie in Brighton"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "catch train – home – 10 am",
+          "prefix": "On Friday, she",
+          "answers": [
+            "is catching the train home at 10 am.",
+            "'s catching the train home at 10 am.",
+            "is catching the train home at 10 am",
+            "'s catching the train home at 10 am"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "work – Dad's shop – all morning",
+          "prefix": "On Saturday, she",
+          "answers": [
+            "is working in her dad's shop all morning.",
+            "'s working in her dad's shop all morning.",
+            "is working in Dad's shop all morning.",
+            "'s working in Dad's shop all morning.",
+            "is working at her dad's shop all morning.",
+            "'s working at her dad's shop all morning.",
+            "is working in her dad's shop all morning",
+            "'s working in her dad's shop all morning"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using will or shall and the verbs in the box. You may have to use some negative forms.",
+      "type": "fill-blank",
+      "wordBank": [
+        "be",
+        "come",
+        "find",
+        "have",
+        "lend",
+        "live",
+        "take",
+        "visit"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "This year, more than a million tourists ___ our local area.",
+          "answers": [
+            [
+              "will visit",
+              "'ll visit"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm sure we ___ your bag soon. Where did you last see it?",
+          "answers": [
+            [
+              "will find",
+              "'ll find"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ you ___ me some money until Saturday?",
+          "answers": [
+            [
+              "Will"
+            ],
+            [
+              "lend"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Everything on the menu looks delicious! Erm ... I ___ Chicken Kiev, please.",
+          "answers": [
+            [
+              "will have",
+              "'ll have"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I ___ you to the bus station, if you like.",
+          "answers": [
+            [
+              "will take",
+              "'ll take"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "One day, people ___ on Mars in special buildings.",
+          "answers": [
+            [
+              "will live",
+              "'ll live"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "No, there ___ any problems with delivering your new furniture next week.",
+          "answers": [
+            [
+              "won't be",
+              "will not be"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ we ___ at six to help you get things ready for dinner?",
+          "answers": [
+            [
+              "Shall"
+            ],
+            [
+              "come"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the correct form of be going to and the verbs in brackets. You may have to use some negative forms.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When I grow up, I ___ guitar in a rock group!",
+          "hint": "play",
+          "answers": [
+            [
+              "am going to play",
+              "'m going to play"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Rick and Mark ___ going to the gym twice a week.",
+          "hint": "start",
+          "answers": [
+            [
+              "are going to start",
+              "'re going to start"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ Lauren ___ her mum about what happened?",
+          "hint": "tell",
+          "answers": [
+            [
+              "Is"
+            ],
+            [
+              "going to tell"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I ___ on the Internet for information about snowboarding.",
+          "hint": "look",
+          "answers": [
+            [
+              "am going to look",
+              "'m going to look"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "No, Nadine ___ everyone from class – just her close friends.",
+          "hint": "invite",
+          "answers": [
+            [
+              "isn't going to invite",
+              "is not going to invite",
+              "'s not going to invite"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ Harry ___ ready on time or not?",
+          "hint": "be",
+          "answers": [
+            [
+              "Is"
+            ],
+            [
+              "going to be"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Careful! You ___ something with that ball! Go outside!",
+          "hint": "break",
+          "answers": [
+            [
+              "are going to break",
+              "'re going to break"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I ___ for half an hour. Call me at six o'clock.",
+          "hint": "lie down",
+          "answers": [
+            [
+              "am going to lie down",
+              "'m going to lie down"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the correct present simple form of the verbs in the box.",
+      "type": "passage-fill",
+      "wordBank": [
+        "arrive",
+        "come",
+        "leave",
+        "take"
+      ],
+      "title": "",
+      "passage": "'I'm so excited about my holiday! My plane (1) ___ the airport here at nine o'clock and we (2) ___ in Paris two hours later. We then (3) ___ the train from the airport to the city. We'll have a great week, and then we (4) ___ back on the 17th. I can't wait!'",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "leaves"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "arrive"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "take"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "come"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Oscar says he ___ the washing-up after dinner.",
+          "options": [
+            "is doing",
+            "will do"
+          ],
+          "answer": "will do"
+        },
+        {
+          "num": 2,
+          "prompt": "I'm a bit scared because I ___ the dentist this afternoon.",
+          "options": [
+            "am seeing",
+            "will see"
+          ],
+          "answer": "am seeing"
+        },
+        {
+          "num": 3,
+          "prompt": "What ___ this evening?",
+          "options": [
+            "are you going to do",
+            "do you do"
+          ],
+          "answer": "are you going to do"
+        },
+        {
+          "num": 4,
+          "prompt": "___ Rupert I'm sorry about yesterday?",
+          "options": [
+            "Shall you tell",
+            "Will you tell"
+          ],
+          "answer": "Will you tell"
+        },
+        {
+          "num": 5,
+          "prompt": "My dad ___ a beard, but my mum doesn't like the idea.",
+          "options": [
+            "will grow",
+            "is going to grow"
+          ],
+          "answer": "is going to grow"
+        },
+        {
+          "num": 6,
+          "prompt": "I have to revise tonight because we ___ an exam tomorrow.",
+          "options": [
+            "are having",
+            "will have"
+          ],
+          "answer": "are having"
+        },
+        {
+          "num": 7,
+          "prompt": "I ___ this day for the rest of my life!",
+          "options": [
+            "am remembering",
+            "will remember"
+          ],
+          "answer": "will remember"
+        },
+        {
+          "num": 8,
+          "prompt": "___ to Australia next Christmas?",
+          "options": [
+            "Do you go",
+            "Are you going"
+          ],
+          "answer": "Are you going"
+        },
+        {
+          "num": 9,
+          "prompt": "I'm sure you ___ your driving test. Don't worry.",
+          "options": [
+            "are passing",
+            "will pass"
+          ],
+          "answer": "will pass"
+        },
+        {
+          "num": 10,
+          "prompt": "If you want me to, I ___ to the manager about it.",
+          "options": [
+            "will complain",
+            "am going to complain"
+          ],
+          "answer": "will complain"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'Have you made plans for the summer?' 'Yes ___ to Spain.'",
+          "options": [
+            "We'll go",
+            "We're going",
+            "We go"
+          ],
+          "answer": "We're going"
+        },
+        {
+          "num": 2,
+          "prompt": "'We're moving house tomorrow.' 'Really? ___ you with the furniture.'",
+          "options": [
+            "I help",
+            "I'm helping",
+            "I'll help"
+          ],
+          "answer": "I'll help"
+        },
+        {
+          "num": 3,
+          "prompt": "'Do you need this paintbrush?' 'Ah, yes ___ it to me, please?'",
+          "options": [
+            "Do you pass",
+            "Will you pass",
+            "Are you passing"
+          ],
+          "answer": "Will you pass"
+        },
+        {
+          "num": 4,
+          "prompt": "'What do you want to be when you grow up, Stevie?' '___ a scientist. That's what I want to do, anyway.'",
+          "options": [
+            "I be",
+            "I'm going to be",
+            "I'm being"
+          ],
+          "answer": "I'm going to be"
+        },
+        {
+          "num": 5,
+          "prompt": "'John is a better player than Martin, isn't he?' 'Oh, yes ___ the match tomorrow, I expect.'",
+          "options": [
+            "He'll win",
+            "He wins",
+            "He's winning"
+          ],
+          "answer": "He'll win"
+        },
+        {
+          "num": 6,
+          "prompt": "'The weather has been terrible, hasn't it?' 'Yes, I think ___ again later.'",
+          "options": [
+            "it's going to rain",
+            "it's raining",
+            "it rains"
+          ],
+          "answer": "it's going to rain"
+        }
+      ]
+    }
+  ]
+}

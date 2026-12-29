@@ -1,0 +1,1134 @@
+{
+  "id": "unit-12",
+  "number": 12,
+  "type": "vocabulary",
+  "title": "Friends and relations",
+  "bookPages": "48-51",
+  "pdfPages": [
+    47,
+    48,
+    49,
+    50
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "apologise",
+        "pos": "verb",
+        "definition": "to tell someone that you are sorry for doing something wrong",
+        "ipa": "/əˈpɒlədʒaɪz/"
+      },
+      {
+        "word": "boyfriend",
+        "pos": "noun",
+        "definition": "a man or boy that you are having a romantic relationship with",
+        "ipa": "/ˈbɔɪfrend/"
+      },
+      {
+        "word": "close",
+        "pos": "adjective",
+        "definition": "connected by shared feelings such as love and respect",
+        "ipa": "/kləʊs/"
+      },
+      {
+        "word": "confident",
+        "pos": "adjective",
+        "definition": "certain about your abilities and not nervous or frightened",
+        "ipa": "/ˈkɒnfɪdənt/"
+      },
+      {
+        "word": "cool",
+        "pos": "adjective",
+        "definition": "fashionable, attractive and often different",
+        "ipa": "/kuːl/"
+      },
+      {
+        "word": "couple",
+        "pos": "noun",
+        "definition": "two people who are married to each other, or who have a romantic relationship",
+        "ipa": "/ˈkʌpəl/"
+      },
+      {
+        "word": "decorate",
+        "pos": "verb",
+        "definition": "to put new paint or paper on the walls of a room",
+        "ipa": "/ˈdekəreɪt/"
+      },
+      {
+        "word": "defend",
+        "pos": "verb",
+        "definition": "to say things to support someone or something",
+        "ipa": "/dɪˈfend/"
+      },
+      {
+        "word": "divorced",
+        "pos": "adjective",
+        "definition": "no longer married because your marriage has been legally ended",
+        "ipa": "/dɪˈvɔːst/"
+      },
+      {
+        "word": "flat",
+        "pos": "noun",
+        "definition": "a set of rooms for living in, usually on one floor of a large building",
+        "ipa": "/flæt/"
+      },
+      {
+        "word": "generous",
+        "pos": "adjective",
+        "definition": "giving people more of your time or money than is usual or expected",
+        "ipa": "/ˈdʒenərəs/"
+      },
+      {
+        "word": "girlfriend",
+        "pos": "noun",
+        "definition": "a girl or woman that you are having a romantic relationship with",
+        "ipa": "/ˈɡɜːlfrend/"
+      },
+      {
+        "word": "grateful",
+        "pos": "adjective",
+        "definition": "feeling that you want to thank someone because they have given you something or done something for you",
+        "ipa": "/ˈɡreɪtfəl/"
+      },
+      {
+        "word": "guest",
+        "pos": "noun",
+        "definition": "someone that you have invited to your home or to a party, or who is staying at a hotel",
+        "ipa": "/ɡest/"
+      },
+      {
+        "word": "independent",
+        "pos": "adjective",
+        "definition": "not depending on other people for help or money",
+        "ipa": "/ˌɪndɪˈpendənt/"
+      },
+      {
+        "word": "introduce",
+        "pos": "verb",
+        "definition": "to tell someone another person's name when they meet for the first time",
+        "ipa": "/ˌɪntrəˈdjuːs/"
+      },
+      {
+        "word": "loving",
+        "pos": "adjective",
+        "definition": "feeling or showing love",
+        "ipa": "/ˈlʌvɪŋ/"
+      },
+      {
+        "word": "loyal",
+        "pos": "adjective",
+        "definition": "willing to support, work for, or be a friend to someone, even in difficult times",
+        "ipa": "/ˈlɔɪəl/"
+      },
+      {
+        "word": "mood",
+        "pos": "noun",
+        "definition": "the way that someone is feeling, or the way that a group of people is feeling at a particular time",
+        "ipa": "/muːd/"
+      },
+      {
+        "word": "neighbourhood",
+        "pos": "noun",
+        "definition": "a particular area of a town",
+        "ipa": "/ˈneɪbəhʊd/"
+      },
+      {
+        "word": "ordinary",
+        "pos": "adjective",
+        "definition": "normal or average, and not unusual or special",
+        "ipa": "/ˈɔːdənəri/"
+      },
+      {
+        "word": "patient",
+        "pos": "adjective",
+        "definition": "able to wait for a long time or deal with a difficult situation without becoming angry or upset",
+        "ipa": "/ˈpeɪʃənt/"
+      },
+      {
+        "word": "private",
+        "pos": "adjective",
+        "definition": "for use by one person or group, not for everyone",
+        "ipa": "/ˈpraɪvət/"
+      },
+      {
+        "word": "recognise",
+        "pos": "verb",
+        "definition": "to know someone or something because you have seen, heard, or met them before",
+        "ipa": "/ˈrekəɡnaɪz/"
+      },
+      {
+        "word": "relation",
+        "pos": "noun",
+        "definition": "a member of your family",
+        "ipa": "/rɪˈleɪʃən/"
+      },
+      {
+        "word": "rent",
+        "pos": "verb, noun",
+        "definition": "to pay money regularly to use a house, room, office, etc.; the money you pay to do this",
+        "ipa": "/rent/"
+      },
+      {
+        "word": "respect",
+        "pos": "verb, noun",
+        "definition": "to admire someone because of their good qualities or achievements; a feeling of admiration for someone",
+        "ipa": "/rɪˈspekt/"
+      },
+      {
+        "word": "single",
+        "pos": "adjective",
+        "definition": "not married, or not in a romantic relationship",
+        "ipa": "/ˈsɪŋɡəl/"
+      },
+      {
+        "word": "stranger",
+        "pos": "noun",
+        "definition": "someone who you do not know",
+        "ipa": "/ˈstreɪndʒə(r)/"
+      },
+      {
+        "word": "trust",
+        "pos": "verb, noun",
+        "definition": "to believe that someone is honest and will not harm or cheat you; the belief that someone is honest",
+        "ipa": "/trʌst/"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "bring up",
+        "meaning": "take care of a child until he or she becomes an adult"
+      },
+      {
+        "verb": "fall out (with)",
+        "meaning": "have an argument with sb and stop being friends"
+      },
+      {
+        "verb": "get on (with)",
+        "meaning": "have a good relationship (with)"
+      },
+      {
+        "verb": "go out with",
+        "meaning": "be the boyfriend/girlfriend of"
+      },
+      {
+        "verb": "grow up",
+        "meaning": "become older (for children)"
+      },
+      {
+        "verb": "let down",
+        "meaning": "disappoint"
+      },
+      {
+        "verb": "look after",
+        "meaning": "take care of"
+      },
+      {
+        "verb": "split up",
+        "meaning": "end a relationship"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "by yourself",
+        "example": "Did you paint the whole room by yourself?"
+      },
+      {
+        "phrase": "in common (with)",
+        "example": "I have a lot in common with my best friend."
+      },
+      {
+        "phrase": "in contact (with)",
+        "example": "Are you still in contact with your old school friends?"
+      },
+      {
+        "phrase": "in love (with)",
+        "example": "Mike and Julie are in love with each other."
+      },
+      {
+        "phrase": "on purpose",
+        "example": "She didn't break your cup on purpose; it was an accident."
+      },
+      {
+        "phrase": "on your own",
+        "example": "Would you like to live on your own when you leave school?"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "able",
+        "forms": [
+          "ability",
+          "disabled",
+          "unable"
+        ]
+      },
+      {
+        "root": "admire",
+        "forms": [
+          "admiration"
+        ]
+      },
+      {
+        "root": "care",
+        "forms": [
+          "careful",
+          "careless"
+        ]
+      },
+      {
+        "root": "confident",
+        "forms": [
+          "confidence"
+        ]
+      },
+      {
+        "root": "forgive",
+        "forms": [
+          "forgave",
+          "forgiven",
+          "forgiveness"
+        ]
+      },
+      {
+        "root": "honest",
+        "forms": [
+          "dishonest",
+          "honesty"
+        ]
+      },
+      {
+        "root": "introduce",
+        "forms": [
+          "introduction"
+        ]
+      },
+      {
+        "root": "lie",
+        "forms": [
+          "liar",
+          "lying"
+        ]
+      },
+      {
+        "root": "person",
+        "forms": [
+          "personality",
+          "personal"
+        ]
+      },
+      {
+        "root": "relate",
+        "forms": [
+          "relative",
+          "relation",
+          "relationship"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "fond of"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "jealous of"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "kind to"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "married to"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "proud of"
+      },
+      {
+        "category": "verbs",
+        "pattern": "admire sb for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "apologise (to sb) for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "argue (with sb) about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "care about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "chat (to sb) about"
+      },
+      {
+        "category": "nouns",
+        "pattern": "an argument (with sb) about"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a relationship with"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "close",
+        "confident",
+        "cool",
+        "divorced",
+        "generous",
+        "grateful",
+        "independent",
+        "loving",
+        "loyal",
+        "ordinary",
+        "patient",
+        "private",
+        "single"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Thanks for looking after my dog for the weekend. I'm really ___ .",
+          "answers": [
+            [
+              "grateful"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Judy is one of the most ___ people I know. She's always giving me presents!",
+          "answers": [
+            [
+              "generous"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I don't want a girlfriend. I like being ___ .",
+          "answers": [
+            [
+              "single"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It will take a while for Simon to forgive you. You'll just have to be ___ .",
+          "answers": [
+            [
+              "patient"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Adam's parents are ___ , so he only sees his dad at the weekend.",
+          "answers": [
+            [
+              "divorced"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Cats are more ___ than dogs. They live their own lives and don't need human company.",
+          "answers": [
+            [
+              "independent"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'm very ___ to my best friend. I'd never talk about her behind her back.",
+          "answers": [
+            [
+              "loyal"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Sandy's such a ___ dog. He's always so happy to see us when we come home!",
+          "answers": [
+            [
+              "loving"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I'm not a very ___ person. I get nervous when I have to speak in public.",
+          "answers": [
+            [
+              "confident"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "My diary is ___ . No one is allowed to read it apart from me.",
+          "answers": [
+            [
+              "private"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I tell my sister all my problems and secrets. We have a very ___ relationship.",
+          "answers": [
+            [
+              "close"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "My uncle's really ___ ! He's in a rock band!",
+          "answers": [
+            [
+              "cool"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I'm just a/an ___ person with a normal life - but I'm quite happy!",
+          "answers": [
+            [
+              "ordinary"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using a word formed from the letters given.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Don't you think Ben and Angie make a lovely ___ ?",
+          "hint": "L E O P U C",
+          "answers": [
+            [
+              "couple"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "How many ___ are staying at the hotel at the moment?",
+          "hint": "S E G U T S",
+          "answers": [
+            [
+              "guests"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "All our ___ are coming to the wedding.",
+          "hint": "S N O R E A L I T",
+          "answers": [
+            [
+              "relations"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "A ___ is just a friend you haven't met yet!",
+          "hint": "G R A N T E R S",
+          "answers": [
+            [
+              "stranger"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "How long have you been going out with your ___ ?",
+          "hint": "D R I N F E Y O B",
+          "answers": [
+            [
+              "boyfriend"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Why are you in such a bad ___ ?",
+          "hint": "O D O M",
+          "answers": [
+            [
+              "mood"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "My grandparents live in a really quiet ___ .",
+          "hint": "O H I D R O U G H B O N E",
+          "answers": [
+            [
+              "neighbourhood"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "My cousin has just moved into a ___ in the city centre.",
+          "hint": "A T L F",
+          "answers": [
+            [
+              "flat"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I'm going to the cinema with my ___ tonight.",
+          "hint": "R E D G I N F L I R",
+          "answers": [
+            [
+              "girlfriend"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Each of the words in bold is in the wrong sentence. Write the correct word.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I was first **respected** to Jake at a party.",
+          "answers": [
+            "introduced"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I shouldn't have **rented** you. Now I know you can't keep a secret!",
+          "answers": [
+            "trusted"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Our house is being **recognised** so we're staying with my grandparents at the moment.",
+          "answers": [
+            "decorated"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Everyone **apologised** Mr Turner because he was strict but fair.",
+          "answers": [
+            "respected"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Have you **introduced** to Kelly for losing her CD?",
+          "answers": [
+            "apologised"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Sarah said I was a liar but Carol **trusted** me and said I wasn't.",
+          "answers": [
+            "defended"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We **decorated** a small house in the countryside for the summer.",
+          "answers": [
+            "rented"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "No one **defended** Phil when he came to the party dressed as an old man.",
+          "answers": [
+            "recognised"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I thought I could trust you! You've really let me ___ .",
+          "options": [
+            "off",
+            "down"
+          ],
+          "answer": "down"
+        },
+        {
+          "num": 2,
+          "prompt": "Do you get ___ well with your older sister?",
+          "options": [
+            "on",
+            "in"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 3,
+          "prompt": "As children grow ___ , they want more independence from their parents.",
+          "options": [
+            "off",
+            "up"
+          ],
+          "answer": "up"
+        },
+        {
+          "num": 4,
+          "prompt": "Dave has fallen ___ with Jason and they're not talking to each other at the moment.",
+          "options": [
+            "off",
+            "out"
+          ],
+          "answer": "out"
+        },
+        {
+          "num": 5,
+          "prompt": "Ed was brought ___ by his aunt because his parents lived abroad.",
+          "options": [
+            "in",
+            "up"
+          ],
+          "answer": "up"
+        },
+        {
+          "num": 6,
+          "prompt": "I used to go ___ with Tony but we split ___ about a year ago.",
+          "options": [
+            "out ... up",
+            "out ... off",
+            "by ... up",
+            "by ... off"
+          ],
+          "answer": "out ... up"
+        },
+        {
+          "num": 7,
+          "prompt": "I hate looking ___ my baby brother!",
+          "options": [
+            "after",
+            "over"
+          ],
+          "answer": "after"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Advice for parents of teenagers",
+      "passage": "You've always (1) ___ up your children to come to you when they're in trouble. You feel it's your job to (2) ___ after them when they're having problems. But now, as your children are (3) ___ up, they often don't want to share their problems with you. That's perfectly normal, so don't worry! Of course, you want to (4) ___ on well with your children, but that means you have to give them some freedom.\nMaybe they've (5) ___ out with their best friend and feel upset and angry. Maybe they've just (6) ___ up with the boyfriend or girlfriend they've been (7) ___ out with. Maybe they've been (8) ___ down by a friend who they trusted. Teenagers go through all these problems. If they want to talk to you about it, then that's fine. But if they don't, don't force them. They'll come to you when they're ready.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "brought"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "look"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "growing"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "get"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "fallen"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "split"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "going"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "let"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Prepositional phrases",
+      "instruction": "Each of the words in bold is wrong. Write the correct word.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Are you still **on** contact with any friends from university?",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm going to split up with Dan because we've got nothing **from** common.",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I don't think I'd like to live **on** myself.",
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Would you like to live **by** your own?",
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Fiona didn't break your MP3 player **with** purpose. It was an accident!",
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Guess what! Mike and Julie are **at** love with each other.",
+          "answers": [
+            "in"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word formation",
+      "instruction": "Complete by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'm asking for your ___ !",
+          "hint": "FORGIVE",
+          "answers": [
+            [
+              "forgiveness"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Doug is such a ___ . I never believe a word he says!",
+          "hint": "LIE",
+          "answers": [
+            [
+              "liar"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Be ___ ! I've just painted the walls and they're wet.",
+          "hint": "CARE",
+          "answers": [
+            [
+              "careful"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Lying to your dad like that was really ___ .",
+          "hint": "HONEST",
+          "answers": [
+            [
+              "dishonest"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "My brother is ___ but that doesn't stop him from doing lots of sport.",
+          "hint": "ABLE",
+          "answers": [
+            [
+              "disabled"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I haven't got the ___ to go up to a stranger at a party and introduce myself.",
+          "hint": "CONFIDENT",
+          "answers": [
+            [
+              "confidence"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "My best friend gives me lots of help with my ___ problems.",
+          "hint": "PERSON",
+          "answers": [
+            [
+              "personal"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "My ___ with Chris lasted for over three years.",
+          "hint": "RELATION",
+          "answers": [
+            [
+              "relationship"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word formation",
+      "instruction": "Complete the words.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Liz has got a really lively person___ .",
+          "answers": [
+            [
+              "ality",
+              "personality",
+              "-ality"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Roger is always losing things. He's so care___ !",
+          "answers": [
+            [
+              "less",
+              "careless",
+              "-less"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I really admire you for your honest___ .",
+          "answers": [
+            [
+              "y",
+              "honesty",
+              "-y"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I have a lot of admir___ for Linda. She's achieved such a lot.",
+          "answers": [
+            [
+              "ation",
+              "admiration",
+              "-ation"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Uncle Alan has an amazing mental ab___ - he can guess the number you're thinking of.",
+          "answers": [
+            [
+              "ility",
+              "ability",
+              "-ility"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "In the introduc___ to this book, it says that moving house is extremely stressful.",
+          "answers": [
+            [
+              "tion",
+              "introduction",
+              "-tion"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Most of my relat___ live in Canada so I don't see them very often.",
+          "answers": [
+            [
+              "ives",
+              "relatives",
+              "-ives",
+              "ions",
+              "-ions",
+              "relations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "passage": "I'm very fond (1) ___ my husband, William. I've been married (2) ___ him for over sixty years. I know he cares (3) ___ me now just as much as when we first met all those years ago. I'd got lost, and I asked him for directions. He was so kind (4) ___ me. He offered to drive me wherever I wanted to go. It was love at first sight and since then my relationship (5) ___ him has always been wonderful.\nWilliam is proud (6) ___ my success as an artist, and he's never been jealous (7) ___ my fame. I really admire him (8) ___ supporting me so much over the years. Every evening, we chat (9) ___ each other (10) ___ the day's events. Of course, we do sometimes argue (11) ___ things. All couples do. But whenever I have an argument (12) ___ him, we soon start laughing and both apologise (13) ___ each other (14) ___ getting angry. I can't imagine life without him!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "to",
+            "with"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "for"
+          ]
+        }
+      ]
+    }
+  ]
+}

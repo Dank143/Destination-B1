@@ -1,0 +1,461 @@
+{
+  "id": "revision-test-7",
+  "number": 7,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 7",
+  "subtitle": "Units 37–42",
+  "unitsCovered": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+  ],
+  "bookPages": "229-230",
+  "pdfPages": [
+    228,
+    229
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Problems at work",
+      "passage": "Charlotte felt (1) ___ pressure, and she didn't like it. Things were going badly at work. The company was (2) ___ trouble, and she was being blamed for it. She didn't know how to deal (3) ___ her problems. She wanted to run (4) ___ from everything. She didn't feel (5) ___ going to work at all. She almost quit her job. But then she thought, 'I can (6) ___ leave things (7) ___ a mess, or I can stay and try to find solutions (8) ___ all these problems. I'm not a quitter, so I think I'll stay.' As soon as she thought this, she cheered (9) ___. And in (10) ___ of all the pressure, Charlotte started going to work with a smile on her face, looking forward to the challenges she would face each day.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "under"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "away"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "like"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "either"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "spite"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "I'm ___! Let's play a game.",
+          "hint": "BORE",
+          "answers": [
+            [
+              "bored"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "This film is ___. I can't understand what's happening!",
+          "hint": "CONFUSE",
+          "answers": [
+            [
+              "confusing"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "What's wrong with kids being ___ in class?",
+          "hint": "NOISE",
+          "answers": [
+            [
+              "noisy"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I hope I haven't hurt your ___ by saying that.",
+          "hint": "FEEL",
+          "answers": [
+            [
+              "feelings"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Did you see that ___ on TV last night? He was really funny!",
+          "hint": "COMEDY",
+          "answers": [
+            [
+              "comedian"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Tim's ___ to help with the washing-up shocked his mother.",
+          "hint": "REFUSE",
+          "answers": [
+            [
+              "refusal"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Thanks for being so ___ yesterday.",
+          "hint": "HELP",
+          "answers": [
+            [
+              "helpful"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "___ is nothing to do with how much money you have.",
+          "hint": "HAPPY",
+          "answers": [
+            [
+              "Happiness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "I don't think you should go swimming so soon after lunch.",
+          "keyword": "against",
+          "prefix": "I would",
+          "suffix": "swimming so soon after lunch.",
+          "answers": [
+            "advise against",
+            "advise against your",
+            "advise against you"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "'Alex, hurry up or we'll be late!'",
+          "keyword": "on",
+          "prefix": "'Alex,",
+          "suffix": "or we'll be late!'",
+          "answers": [
+            "come on"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Why don't you throw that old furniture away?",
+          "keyword": "rid",
+          "prefix": "Why don't you",
+          "suffix": "that old furniture?",
+          "answers": [
+            "get rid of"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "What you said really surprised me.",
+          "keyword": "by",
+          "prefix": "I",
+          "suffix": "what you said.",
+          "answers": [
+            "was really surprised by"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I can't hear you, so can you talk more loudly, please?",
+          "keyword": "up",
+          "prefix": "I can't hear you, so can you",
+          "suffix": ", please?",
+          "answers": [
+            "speak up"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I don't want to play computer games any more.",
+          "keyword": "tired",
+          "prefix": "I",
+          "suffix": "computer games.",
+          "answers": [
+            "am tired of playing",
+            "'m tired of playing"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I haven't got any money left.",
+          "keyword": "run",
+          "prefix": "I",
+          "suffix": "money.",
+          "answers": [
+            "have run out of",
+            "'ve run out of"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "That tree might fall down.",
+          "keyword": "danger",
+          "prefix": "That tree",
+          "suffix": "down.",
+          "answers": [
+            "is in danger of falling"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "___ me a joke!",
+          "options": [
+            "Tell",
+            "Speak",
+            "Say",
+            "Do"
+          ],
+          "answer": "Tell"
+        },
+        {
+          "num": 28,
+          "prompt": "Ruth has got a great ___ of humour.",
+          "options": [
+            "emotion",
+            "feeling",
+            "sense",
+            "mood"
+          ],
+          "answer": "sense"
+        },
+        {
+          "num": 29,
+          "prompt": "How did you ___ when you heard the news?",
+          "options": [
+            "make",
+            "cause",
+            "do",
+            "react"
+          ],
+          "answer": "react"
+        },
+        {
+          "num": 30,
+          "prompt": "I've passed all my exams! Let's ___!",
+          "options": [
+            "behave",
+            "praise",
+            "celebrate",
+            "investigate"
+          ],
+          "answer": "celebrate"
+        },
+        {
+          "num": 31,
+          "prompt": "Congratulations ___ getting into the final!",
+          "options": [
+            "on",
+            "with",
+            "for",
+            "by"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 32,
+          "prompt": "You'll never ___ me the world is flat.",
+          "options": [
+            "doubt",
+            "convince",
+            "criticise",
+            "pretend"
+          ],
+          "answer": "convince"
+        },
+        {
+          "num": 33,
+          "prompt": "I was very ___ when I was little. I was always getting into trouble!",
+          "options": [
+            "bad-tempered",
+            "polite",
+            "depressed",
+            "naughty"
+          ],
+          "answer": "naughty"
+        },
+        {
+          "num": 34,
+          "prompt": "I heard a ___ that you're having a party. Is it true?",
+          "options": [
+            "rumour",
+            "news",
+            "gossip",
+            "fact"
+          ],
+          "answer": "rumour"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Simon ___ stand at the front of the class because he wouldn't stop talking.",
+          "options": [
+            "made to",
+            "was made to",
+            "was made",
+            "has made"
+          ],
+          "answer": "was made to"
+        },
+        {
+          "num": 36,
+          "prompt": "___ Mum had a cold, she still went to work.",
+          "options": [
+            "Despite",
+            "In spite",
+            "However",
+            "Although"
+          ],
+          "answer": "Although"
+        },
+        {
+          "num": 37,
+          "prompt": "When are you going to ___?",
+          "options": [
+            "get fixed your computer",
+            "get your computer fixed",
+            "have fixed your computer",
+            "have your computer fixing"
+          ],
+          "answer": "get your computer fixed"
+        },
+        {
+          "num": 38,
+          "prompt": "I'll do my homework as soon as I ___ home.",
+          "options": [
+            "get",
+            "would get",
+            "will get",
+            "got"
+          ],
+          "answer": "get"
+        },
+        {
+          "num": 39,
+          "prompt": "Neither Alec ___ Rob came to school today.",
+          "options": [
+            "or",
+            "and",
+            "nor",
+            "either"
+          ],
+          "answer": "nor"
+        },
+        {
+          "num": 40,
+          "prompt": "You can't make a snowman ___ there's some snow!",
+          "options": [
+            "if",
+            "while",
+            "unless",
+            "after"
+          ],
+          "answer": "unless"
+        },
+        {
+          "num": 41,
+          "prompt": "I suggest ___ pizza this evening.",
+          "options": [
+            "have",
+            "having",
+            "to have",
+            "us to have"
+          ],
+          "answer": "having"
+        },
+        {
+          "num": 42,
+          "prompt": "I passed the exam in spite of ___ no revision!",
+          "options": [
+            "doing",
+            "I did",
+            "to do",
+            "I had done"
+          ],
+          "answer": "doing"
+        }
+      ]
+    }
+  ]
+}

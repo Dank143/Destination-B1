@@ -8,19 +8,60 @@
   "use strict";
 
   /* ---------------------------------------------------------------------- */
-  /* Data & constants                                                       */
+  /* Book registry & active book state                                      */
   /* ---------------------------------------------------------------------- */
-  const DATA = window.DESTINATION_B1_DATA || { units: [] };
-  const UNITS = DATA.units || [];
-  const BY_ID = Object.fromEntries(UNITS.map((u) => [u.id, u]));
-  const TOTAL_PAGES = DATA.totalPdfPages || 256;
-  const PAGE_DIR = "assets/pages/";
+  const REGISTRY = window.DESTINATION_BOOKS || { defaultBook: "b1", books: [] };
+  const BOOKS = REGISTRY.books || [];
+  const getBookById = (id) => BOOKS.find((b) => b.id === id) || BOOKS.find((b) => b.id === REGISTRY.defaultBook) || BOOKS[0];
+  let activeBook = getBookById(REGISTRY.defaultBook);
 
   const KEYS = {
-    progress: "destination_b1_progress_v1",
-    legacy: "destination_b1_proposal_progress_v1",
+    progress: (activeBook && activeBook.storageKey) || "destination_b1_progress_v1",
+    legacy: (activeBook && activeBook.legacyStorageKey) || "",
     prefs: "destination_b1_studio_prefs_v1",
   };
+
+  let DATA = { units: [] };
+  let UNITS = [];
+  let BY_ID = {};
+  let MODULES = [];
+  let MODULE_OF = {};
+  let VISUAL_AIDS = {};
+  let CROSSWORDS = {};
+
+  function applyBookData(book) {
+    activeBook = book;
+    KEYS.progress = book.storageKey || `destination_${book.id}_progress_v1`;
+    KEYS.legacy = book.legacyStorageKey || "";
+    DATA = (book.dataGlobal && window[book.dataGlobal]) || { units: [] };
+    UNITS = DATA.units || [];
+    BY_ID = Object.fromEntries(UNITS.map((u) => [u.id, u]));
+    MODULES = (book.modules || []).map((m) => ({ ...m, ids: [...(m.ids || [])] }));
+    const known = new Set(MODULES.flatMap((m) => m.ids));
+    const rest = UNITS.filter((u) => !known.has(u.id)).map((u) => u.id);
+    if (rest.length) MODULES.push({ num: "+", title: "More", sub: "Additional units", ids: rest });
+    MODULE_OF = {};
+    MODULES.forEach((m) => m.ids.forEach((id) => (MODULE_OF[id] = m)));
+    VISUAL_AIDS = book.visualAids || {};
+    CROSSWORDS = book.crosswords || {};
+  }
+  if (activeBook) applyBookData(activeBook);
+
+  const _loadedScripts = new Set();
+  function loadScriptOnce(src) {
+    if (!src || _loadedScripts.has(src)) return Promise.resolve();
+    if (document.querySelector(`script[src="${src}"]`)) {
+      _loadedScripts.add(src);
+      return Promise.resolve();
+    }
+    return new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = src;
+      s.onload = () => (_loadedScripts.add(src), resolve());
+      s.onerror = () => reject(new Error(`Failed to load ${src}`));
+      document.body.appendChild(s);
+    });
+  }
 
   const FONT_STACKS = {
     "crimson-pro": '"Crimson Pro", Georgia, serif',
@@ -36,33 +77,6 @@
     "source-serif": '"Source Serif 4", Georgia, serif',
     system: '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif',
   };
-
-  const MODULES = [
-    { num: 1, title: "Present, Past & Fun and Games", sub: "Units 1–3 + Review 1", ids: ["unit-1", "unit-2", "unit-3", "review-1"] },
-    { num: 2, title: "Perfect Tenses & Learning", sub: "Units 4–6 + Review 2", ids: ["unit-4", "unit-5", "unit-6", "review-2"] },
-    { num: 3, title: "Future, Prepositions & Travel", sub: "Units 7–9 + Review 3", ids: ["unit-7", "unit-8", "unit-9", "review-3"] },
-    { num: 4, title: "The Passive & Friends", sub: "Units 10–12 + Review 4", ids: ["unit-10", "unit-11", "unit-12", "review-4"] },
-    { num: 5, title: "Nouns, Articles & Buying", sub: "Units 13–15 + Review 5", ids: ["unit-13", "unit-14", "unit-15", "review-5"] },
-    { num: 6, title: "Pronouns, Clauses & Inventions", sub: "Units 16–18 + Review 6", ids: ["unit-16", "unit-17", "unit-18", "review-6"] },
-    { num: 7, title: "Modals 1–2 & Sending", sub: "Units 19–21 + Review 7", ids: ["unit-19", "unit-20", "unit-21", "review-7"] },
-    { num: "PT1", title: "Progress Test 1", sub: "Units 1–21 · 100 marks", ids: ["progress-test-1"] },
-    { num: 8, title: "Modal Perfect, Questions & Daily Life", sub: "Units 22–24 + Review 8", ids: ["unit-22", "unit-23", "unit-24", "review-8"] },
-    { num: 9, title: "So/Such, Comparatives & Working", sub: "Units 25–27 + Review 9", ids: ["unit-25", "unit-26", "unit-27", "review-9"] },
-    { num: 10, title: "Conditionals & Body/Lifestyle", sub: "Units 28–30 + Review 10", ids: ["unit-28", "unit-29", "unit-30", "review-10"] },
-    { num: 11, title: "Reported Speech & Creating", sub: "Units 31–33 + Review 11", ids: ["unit-31", "unit-32", "unit-33", "review-11"] },
-    { num: 12, title: "Objects, Wish & Nature", sub: "Units 34–36 + Review 12", ids: ["unit-34", "unit-35", "unit-36", "review-12"] },
-    { num: 13, title: "-ing/Infinitive, Both/Neither & Emotions", sub: "Units 37–39 + Review 13", ids: ["unit-37", "unit-38", "unit-39", "review-13"] },
-    { num: 14, title: "Connectives, Causative & Problems", sub: "Units 40–42 + Review 14", ids: ["unit-40", "unit-41", "unit-42", "review-14"] },
-    { num: "PT2", title: "Progress Test 2", sub: "Units 22–42 · 100 marks", ids: ["progress-test-2"] },
-  ];
-  // Any unit not covered by MODULES is appended to a catch-all group so nothing disappears.
-  (() => {
-    const known = new Set(MODULES.flatMap((m) => m.ids));
-    const rest = UNITS.filter((u) => !known.has(u.id)).map((u) => u.id);
-    if (rest.length) MODULES.push({ num: "+", title: "More", sub: "Additional units", ids: rest });
-  })();
-  const MODULE_OF = {};
-  MODULES.forEach((m) => m.ids.forEach((id) => (MODULE_OF[id] = m)));
 
   const IRREGULAR_VERBS = [
     ["be", "was / were", "been"], ["beat", "beat", "beaten"], ["become", "became", "become"], ["begin", "began", "begun"],
@@ -154,7 +168,7 @@
   const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
   const blanks = (html) => html.replace(/_{3,}/g, '<span class="blank-mark">_____</span>');
   const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
-  const VI = () => window.DB1_I18N_VI || {};
+  const VI = () => (activeBook && activeBook.i18nGlobal && window[activeBook.i18nGlobal]) || {};
   const vi = (bucket, key, cls = "") => {
     const t = VI()[bucket] && VI()[bucket][key];
     return t ? `<span class="vi${cls ? ` ${cls}` : ""}" data-vi="${esc(bucket)}">${md(t)}</span>` : "";
@@ -204,14 +218,10 @@
     }
     return arr;
   };
-  const pageSrc = (n) => {
-    const num = parseInt(String(n).replace(/\D/g, ""), 10);
-    return num >= 1 && num <= TOTAL_PAGES ? `${PAGE_DIR}page-${String(num).padStart(3, "0")}.jpg` : "";
-  };
-  const unitCode = (u) => (u.isProgressTest ? `PT${u.number}` : u.type === "review" ? `R${u.number}` : `U${u.number}`);
+  const unitCode = (u) => (u.isProgressTest ? `PT${u.number}` : u.isRevisionTest ? `RT${u.number}` : u.type === "review" ? `R${u.number}` : `U${u.number}`);
   const unitLabel = (u) =>
-    u.isProgressTest ? `Progress Test ${u.number}` : u.type === "review" ? `Review ${u.number}` : `Unit ${u.number}`;
-  const typeName = (u) => (u.type === "review" ? (u.isProgressTest ? "Test" : "Review") : u.type === "grammar" ? "Grammar" : "Vocabulary");
+    u.isProgressTest ? `Progress Test ${u.number}` : u.isRevisionTest ? `Revision Test ${u.number}` : u.type === "review" ? `Review ${u.number}` : `Unit ${u.number}`;
+  const typeName = (u) => (u.type === "review" ? (u.isProgressTest || u.isRevisionTest ? "Test" : "Review") : u.type === "grammar" ? "Grammar" : "Vocabulary");
   const modLabel = (m) => (typeof m.num === "number" ? `Module ${m.num}` : m.num === "+" ? "More" : m.title);
 
   /* ---------------------------------------------------------------------- */
@@ -223,7 +233,7 @@
   };
   function loadProgress() {
     try {
-      const raw = localStorage.getItem(KEYS.progress) || localStorage.getItem(KEYS.legacy);
+      const raw = localStorage.getItem(KEYS.progress) || (KEYS.legacy && localStorage.getItem(KEYS.legacy));
       if (raw) return normProgress(JSON.parse(raw));
     } catch (_) {}
     return normProgress(null);
@@ -240,7 +250,6 @@
       size: "md",
       touch: legacyTouch === "1",
       collapsed: localStorage.getItem("destination_b1_sidebar_collapsed") === "1",
-      showScan: false,
       shortcuts: false,
       assistMode: false,
       assistLevel: 1,
@@ -526,8 +535,6 @@
     $("#touchSwitch").checked = !!p.touch;
     const sc = $("#shortcutsSwitch");
     if (sc) sc.checked = !!p.shortcuts;
-    const scanSw = $("#scanSwitch");
-    if (scanSw) scanSw.checked = !!p.showScan;
     const assistSw = $("#assistSwitch");
     if (assistSw) assistSw.checked = !!p.assistMode;
     const alRow = $("#assistLevelRow");
@@ -536,9 +543,9 @@
     const alDesc = $("#assistLevelDesc");
     if (alDesc) {
       const descs = {
-        "1": "Titles, instructions, vocab, flashcards & verbs",
-        "2": "+ Uses, hints, warnings, tables, patterns & roots",
-        "3": "+ Examples, labels, UI & first item worked",
+        "1": "Titles, instructions, grammar rules, tables & warnings",
+        "2": "+ All vocabulary, phrasal verbs, patterns & flashcards",
+        "3": "Full dual language (all examples, UI & 1st item worked)",
       };
       alDesc.textContent = descs[al] || descs["1"];
     }
@@ -566,7 +573,6 @@
     tabs.push({ id: "exercises", label: "Exercises", icon: "pen", n });
     if (u.type === "grammar") tabs.push({ id: "split", label: "Guide + exercises", icon: "columns" });
     if (u.type === "vocabulary") tabs.push({ id: "split", label: "Words + exercises", icon: "columns" });
-    tabs.push({ id: "pages", label: "Book pages", icon: "pages", n: (u.pdfPages || []).length });
     return tabs;
   }
 
@@ -757,14 +763,14 @@
 
     main.innerHTML = `
       <section class="page-head">
-        <div class="eyebrow">Destination B1 · Grammar &amp; Vocabulary</div>
+        <div class="eyebrow">${esc((activeBook && activeBook.title) || "Destination B1")} · ${esc((activeBook && activeBook.subtitle) || "Grammar & Vocabulary")}</div>
         <h1>${greet}.</h1>
-        <p class="lead">${UNITS.length} units and reviews, every exercise checkable, with the original book scans one click away.</p>
+        <p class="lead">${UNITS.length} units, reviews and tests — every exercise checkable, with flashcards and progress tracking.</p>
       </section>
 
       <section class="home-top">
         ${cont ? `<article class="card continue-card">
-          <div class="eyebrow">${started ? "Continue where you left off" : "Start here"}</div>
+          <div class="eyebrow">${started ? "Continue where you left off" : "Start here"}${vi("ui", started ? "Continue where you left off" : "Start here", "vi-inline")}</div>
           <div class="continue-meta"><span class="tag tag-${cont.type}">${esc(unitLabel(cont))} · ${typeName(cont)}</span><span>p. ${esc(cont.bookPages || "—")}</span></div>
           <h2>${esc(cont.title)}${vi("titles", cont.title)}</h2>
           <div class="continue-prog"><div class="bar"><i style="width:${pct(cs.doneEx, cs.totalEx)}%"></i></div><span>${cs.doneEx}/${cs.totalEx} exercises</span></div>
@@ -783,7 +789,7 @@
       </section>
 
       <div class="section-head">
-        <div><h2>Course</h2><p>${g.items.toLocaleString()} interactive questions across ${MODULES.length} modules</p></div>
+        <div><h2>Course${vi("ui", "Course", "vi-inline")}</h2><p>${g.items.toLocaleString()} interactive questions across ${MODULES.length} modules</p></div>
         <div class="segmented" id="homeFilterSeg" role="tablist">
           ${filters.map(([id, l]) => `<button data-filter="${id}" class="${f === id ? "active" : ""}">${l} <span class="n">${counts[id]}</span></button>`).join("")}
         </div>
@@ -831,8 +837,9 @@
         const key = u.id;
         if (state.fc.key !== key) resetFlashcards(key, [u]);
         renderFlashcards(body);
-      } else if (tab === "exercises") renderExercises(body, u, state.prefs.showScan);
-      else renderPages(body, u);
+      } else {
+        renderExercises(body, u);
+      }
     };
 
     if (sameUnit) {
@@ -884,11 +891,11 @@
     if (typeof h === "string") return `<p>${md(h)}${vi("helpfulHints", h)}</p>`;
     const intro = h.intro ? `<div class="hint-intro">${md(h.intro)}${vi("helpfulHints", h.intro)}</div>` : "";
     if (h.type === "chips")
-      return `<div class="hint-block">${intro}${(h.groups || []).map((g) => `<div class="hint-group">${g.label ? `<span class="hint-group-label">${esc(g.label)}${vi("labels", g.label)}</span>` : ""}<div class="hint-pills">${(g.items || []).map((i) => `<span class="hint-pill">${esc(i)}</span>`).join("")}</div></div>`).join("")}</div>`;
+      return `<div class="hint-block">${intro}<div class="hint-groups">${(h.groups || []).map((g) => `<div class="hint-group">${g.label ? `<span class="hint-group-label">${esc(g.label)}${vi("labels", g.label)}</span>` : `<span class="hint-group-label"></span>`}<div class="hint-pills">${(g.items || []).map((i) => `<span class="hint-pill">${esc(i)}${vi("hintChips", i, "vi-inline")}</span>`).join("")}</div></div>`).join("")}</div></div>`;
     if (h.type === "note")
       return `<div class="hint-block"><div>${md(h.text || "")}${vi("helpfulHints", h.text || "")}</div>${h.examples && h.examples.length ? `<ul>${h.examples.map((e) => `<li>${md(e)}${vi("hintExamples", e)}</li>`).join("")}</ul>` : ""}</div>`;
     if (h.type === "pairs")
-      return `<div class="hint-block">${intro}${(h.rows || []).map(([k, e]) => `<div class="hint-pair"><span class="hint-pill">${esc(k)}</span><span>${md(e)}${vi("hintPairs", e)}</span></div>`).join("")}</div>`;
+      return `<div class="hint-block">${intro}<div class="hint-pairs">${(h.rows || []).map(([k, e]) => `<div class="hint-pair"><span class="hint-pill">${esc(k)}${vi("hintPairKeys", k, "vi-inline")}</span><span class="hint-pair-text">${md(e)}${vi("hintPairs", e)}</span></div>`).join("")}</div></div>`;
     if (h.type === "steps") return `<div class="hint-block">${intro}<ol>${(h.items || []).map((s) => `<li>${md(s)}${vi("helpfulHints", s)}</li>`).join("")}</ol></div>`;
     return "";
   }
@@ -1285,16 +1292,14 @@
     return s.score === exItemCount(ex) ? "perfect" : "checked";
   };
 
-  function renderExercises(el, u, withScan) {
+  function renderExercises(el, u) {
     const exs = u.exercises || [];
     if (!exs.length) {
       el.innerHTML = `<div class="card empty"><p>No exercises in this unit.</p></div>`;
       return;
     }
-    const hasScan = withScan && (u.pdfPages || []).length > 0;
-    const firstPage = exPage(u, exs[0], 0);
     el.innerHTML = `
-      <div class="ex-layout ${hasScan ? "" : "no-scan"}">
+      <div class="ex-layout no-scan">
         <div class="ex-list" id="exList">
           <div class="ex-jump">
             <span class="lbl">Jump to</span>
@@ -1302,17 +1307,6 @@
           </div>
           ${exs.map((ex, i) => exerciseCard(u, ex, exPage(u, ex, i))).join("")}
         </div>
-        ${hasScan ? `<aside class="card scan" id="scan">
-          <div class="scan-head">
-            <div><strong id="scanTitle">Exercise ${esc(exs[0].letter)}</strong><span class="muted" id="scanSub">Book scan · page ${firstPage}</span></div>
-            <div style="display:flex">
-              <button class="icon-btn sm" id="scanPrev" aria-label="Previous page">${ic("chevL", 16)}</button>
-              <button class="icon-btn sm" id="scanNext" aria-label="Next page">${ic("chevR", 16)}</button>
-              <button class="icon-btn sm" id="scanZoom" aria-label="Open full size">${ic("eye", 16)}</button>
-            </div>
-          </div>
-          <div class="scan-body"><img id="scanImg" src="${pageSrc(firstPage)}" alt="Book page for the current exercise" /></div>
-        </aside>` : ""}
       </div>`;
 
     const list = $("#exList", el);
@@ -1324,119 +1318,7 @@
         if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
       })
     );
-
-    if (!hasScan) return;
-    let cur = firstPage;
-    const pages = u.pdfPages;
-    const setPage = (p, letter) => {
-      if (!p) return;
-      cur = p;
-      const img = $("#scanImg", el);
-      if (img && img.getAttribute("src") !== pageSrc(p)) img.src = pageSrc(p);
-      $("#scanTitle", el).textContent = letter ? `Exercise ${letter}` : u.title;
-      $("#scanSub", el).textContent = `Book scan · page ${p}`;
-    };
-    list._onCard = (card) => card.dataset.page && setPage(+card.dataset.page, card.dataset.letter);
-    $("#scanImg", el).addEventListener("click", () => openPage(cur, `${u.title}`));
-    $("#scanZoom", el).addEventListener("click", () => openPage(cur, `${u.title}`));
-    $("#scanPrev", el).addEventListener("click", () => {
-      const i = pages.indexOf(cur);
-      setPage(i > 0 ? pages[i - 1] : Math.max(1, cur - 1));
-    });
-    $("#scanNext", el).addEventListener("click", () => {
-      const i = pages.indexOf(cur);
-      setPage(i >= 0 && i < pages.length - 1 ? pages[i + 1] : Math.min(TOTAL_PAGES, cur + 1));
-    });
-    if ("IntersectionObserver" in window) {
-      const io = new IntersectionObserver((entries) => {
-        const vis = entries.filter((e) => e.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
-        if (vis && vis.target.dataset.page) setPage(+vis.target.dataset.page, vis.target.dataset.letter);
-      }, { rootMargin: "-15% 0px -45% 0px", threshold: [0.15, 0.4, 0.7] });
-      $$(".ex-card", list).forEach((c) => io.observe(c));
-      list._io = io;
-    }
   }
-
-  const VISUAL_AIDS = {
-    "unit-2::B": "assets/crops/unit-2-B.jpg",
-    "unit-7::A": "assets/crops/unit-7-A.jpg",
-    "unit-8::C": "assets/crops/unit-8-C.jpg",
-    "unit-9::B": "assets/crops/unit-9-B.jpg",
-    "unit-10::C": "assets/crops/unit-10-C.jpg",
-    "unit-11::A": "assets/crops/unit-11-A.jpg",
-    "unit-11::B": "assets/crops/unit-11-A.jpg",
-    "unit-15::D": "assets/crops/unit-15-D.jpg",
-    "unit-17::D": "assets/crops/unit-17-D.jpg",
-    "unit-18::A": "assets/crops/unit-18-A.jpg",
-    "unit-22::B": "assets/crops/unit-22-B.jpg",
-    "unit-26::F": "assets/crops/unit-26-F.jpg",
-    "unit-27::F": "assets/crops/unit-27-F.jpg",
-    "unit-29::D": "assets/crops/unit-29-D.jpg",
-    "unit-30::A": "assets/crops/unit-30-A.jpg",
-    "unit-32::D": "assets/crops/unit-32-D.jpg",
-    "unit-33::A": "assets/crops/unit-33-A.jpg",
-    "unit-38::F": "assets/crops/unit-38-F.jpg",
-    "unit-42::D": "assets/crops/unit-42-D.jpg",
-  };
-
-  const CROSSWORDS = {
-    "unit-3::A": [
-      { num: 1, dir: "A", r: 0, c: 0, w: "champion", field: "1_0" },
-      { num: 4, dir: "A", r: 2, c: 1, w: "gym", field: "4_0" },
-      { num: 5, dir: "A", r: 3, c: 5, w: "coach", field: "5_0" },
-      { num: 8, dir: "A", r: 5, c: 3, w: "referee", field: "8_0" },
-      { num: 9, dir: "A", r: 7, c: 0, w: "support", field: "9_0" },
-      { num: 11, dir: "A", r: 10, c: 2, w: "folk", field: "11_0" },
-      { num: 2, dir: "D", r: 0, c: 3, w: "member", field: "2_0" },
-      { num: 3, dir: "D", r: 0, c: 6, w: "opponent", field: "3_0" },
-      { num: 6, dir: "D", r: 3, c: 8, w: "cheat", field: "6_0" },
-      { num: 7, dir: "D", r: 4, c: 1, w: "group", field: "7_0" },
-      { num: 10, dir: "D", r: 7, c: 5, w: "risk", field: "10_0" },
-    ],
-    "unit-6::C": [
-      { num: 2, dir: "A", r: 1, c: 3, w: "revise", field: "2_0" },
-      { num: 4, dir: "A", r: 3, c: 0, w: "smart", field: "4_0" },
-      { num: 6, dir: "A", r: 5, c: 6, w: "subject", field: "6_0" },
-      { num: 8, dir: "A", r: 7, c: 0, w: "concentrated", field: "8_0" },
-      { num: 1, dir: "D", r: 0, c: 4, w: "mental", field: "1_0" },
-      { num: 3, dir: "D", r: 2, c: 2, w: "mark", field: "3_0" },
-      { num: 4, dir: "D", r: 3, c: 0, w: "search", field: "4d_0" },
-      { num: 5, dir: "D", r: 3, c: 6, w: "hesitated", field: "5_0" },
-      { num: 7, dir: "D", r: 5, c: 8, w: "brain", field: "7_0" },
-    ],
-    "unit-24::B": [
-      { num: 2, dir: "A", r: 1, c: 3, w: "criminal", field: "1_0" },
-      { num: 7, dir: "A", r: 4, c: 0, w: "government", field: "2_0" },
-      { num: 9, dir: "A", r: 6, c: 7, w: "resident", field: "3_0" },
-      { num: 10, dir: "A", r: 7, c: 0, w: "charity", field: "4_0" },
-      { num: 12, dir: "A", r: 10, c: 2, w: "community", field: "5_0" },
-      { num: 14, dir: "A", r: 12, c: 4, w: "population", field: "6_0" },
-      { num: 16, dir: "A", r: 16, c: 1, w: "tradition", field: "7_0" },
-      { num: 1, dir: "D", r: 0, c: 9, w: "habit", field: "8_0" },
-      { num: 3, dir: "D", r: 1, c: 5, w: "identity", field: "9_0" },
-      { num: 4, dir: "D", r: 1, c: 13, w: "routine", field: "10_0" },
-      { num: 5, dir: "D", r: 2, c: 11, w: "schedule", field: "11_0" },
-      { num: 6, dir: "D", r: 3, c: 1, w: "youth", field: "12_0" },
-      { num: 8, dir: "D", r: 6, c: 3, w: "prison", field: "13_0" },
-      { num: 10, dir: "D", r: 7, c: 0, w: "court", field: "14_0" },
-      { num: 11, dir: "D", r: 8, c: 9, w: "situation", field: "15_0" },
-      { num: 13, dir: "D", r: 11, c: 12, w: "society", field: "16_0" },
-      { num: 15, dir: "D", r: 12, c: 6, w: "politics", field: "17_0" },
-    ],
-    "unit-39::A": [
-      { num: 5, dir: "A", r: 1, c: 0, w: "naughty", field: "5_0" },
-      { num: 9, dir: "A", r: 5, c: 0, w: "senseofhumour", field: "9_0", breaks: [5, 7] },
-      { num: 11, dir: "A", r: 11, c: 0, w: "celebrate", field: "11_0" },
-      { num: 1, dir: "D", r: 0, c: 0, w: "enthusiastic", field: "1_0" },
-      { num: 2, dir: "D", r: 0, c: 4, w: "shy", field: "2_0" },
-      { num: 3, dir: "D", r: 0, c: 8, w: "ridiculous", field: "3_0" },
-      { num: 4, dir: "D", r: 0, c: 12, w: "embarrassing", field: "4_0" },
-      { num: 6, dir: "D", r: 3, c: 2, w: "annoy", field: "6_0" },
-      { num: 7, dir: "D", r: 4, c: 5, w: "noisy", field: "7_0" },
-      { num: 8, dir: "D", r: 4, c: 10, w: "romantic", field: "8_0" },
-      { num: 10, dir: "D", r: 8, c: 3, w: "rude", field: "10_0" },
-    ],
-  };
 
   function cwStrip(s) {
     return String(s || "").replace(/[^a-zA-Z]/g, "").toLowerCase();
@@ -1495,9 +1377,8 @@
     }
     return `<div class="cw-wrap" data-vis data-cw="${esc(key)}">
       <div class="ex-visual-head">
-        <span class="ex-visual-lbl">${ic("grid", 14)} Interactive crossword · type in the grid or clues below</span>
+        <span class="ex-visual-lbl">${ic("grid", 14)}<span>Interactive crossword<span class="ex-visual-lbl-sub"> · type in the grid or clues below</span></span></span>
         <div class="ex-visual-tools">
-          ${page ? `<button type="button" class="btn btn-ghost btn-sm" data-zoom="${page}">${ic("eye", 14)} Full page</button>` : ""}
           <button type="button" class="btn btn-ghost btn-sm" data-vis-toggle>Hide</button>
         </div>
       </div>
@@ -1528,7 +1409,6 @@
           <div class="ex-visual-head">
             <span class="ex-visual-lbl">${ic("image", 14)} Illustration / visual reference</span>
             <div class="ex-visual-tools">
-              ${page ? `<button type="button" class="btn btn-ghost btn-sm" data-zoom="${page}">${ic("eye", 14)} Full page</button>` : ""}
               <button type="button" class="btn btn-ghost btn-sm" data-vis-toggle>Hide</button>
             </div>
           </div>
@@ -1547,12 +1427,10 @@
       ${bank}
       <div class="ex-body">${body}</div>
       <footer class="ex-actions">
-        <button type="button" class="btn btn-primary btn-sm" data-act="check">${ic("check", 15)} Check</button>
-        ${canHint ? `<button type="button" class="btn btn-ghost btn-sm" data-act="hint">${ic("bulb", 15)} Hint</button>` : ""}
-        <button type="button" class="btn btn-ghost btn-sm" data-act="reveal">${ic("eye", 15)} Answers</button>
-        <button type="button" class="btn btn-ghost btn-sm" data-act="reset">${ic("rotate", 15)} Reset</button>
-        <span class="spacer"></span>
-        ${page ? `<button type="button" class="btn btn-ghost btn-sm" data-zoom="${page}">${ic("image", 15)} Page ${page}</button>` : ""}
+        <button type="button" class="btn btn-primary btn-sm" data-act="check">${ic("check", 15)} Check${vi("ui", "Check", "vi-inline")}</button>
+        ${canHint ? `<button type="button" class="btn btn-ghost btn-sm" data-act="hint">${ic("bulb", 15)} Hint${vi("ui", "Hint", "vi-inline")}</button>` : ""}
+        <button type="button" class="btn btn-ghost btn-sm" data-act="reveal">${ic("eye", 15)} Answers${vi("ui", "Answers", "vi-inline")}</button>
+        <button type="button" class="btn btn-ghost btn-sm" data-act="reset">${ic("rotate", 15)} Reset${vi("ui", "Reset", "vi-inline")}</button>
       </footer>
     </section>`;
   }
@@ -1563,6 +1441,13 @@
   const isTickVal = (v) => TICK_WORDS.has(normalize(v));
   const tickBtn = (f, v) => `<button type="button" class="tick-btn ${isTickVal(v) ? "active" : ""}" data-tick="${f}" title="Mark as correct (✓)" aria-label="Mark as correct">✓</button>`;
   const exampleRow = (num, inner) => `<div class="q is-example"><span class="q-num">${num}</span><div class="q-body"><span class="example-badge">Example</span>${inner}</div></div>`;
+  const formatPassage = (text) =>
+    esc(text || "")
+      .trim()
+      .split(/\n+/)
+      .filter((p) => p.trim())
+      .map((p) => `<p class="passage-p">${p.trim()}</p>`)
+      .join("");
 
   const BODIES = {
     "fill-blank"(ex, saved, key) {
@@ -1590,7 +1475,8 @@
       }).join("")}</div>`;
     },
     choice(ex, saved) {
-      return `<div class="qs">${(ex.items || []).map((item, idx) => {
+      const passage = ex.passage ? `<div class="passage">${ex.title ? `<h4>${esc(ex.title)}</h4>` : ""}${formatPassage(ex.passage)}</div>` : "";
+      return passage + `<div class="qs">${(ex.items || []).map((item, idx) => {
         const kw = item.keyword ? `<span class="kw">${esc(item.keyword)}</span>` : "";
         if (isItemExample(ex, item, idx)) {
           const s = (item.answers && item.answers[0]) || item.answer || "";
@@ -1613,7 +1499,7 @@
     },
     rewrite(ex, saved, key) {
       const showTick = isTickEx(ex);
-      const passage = ex.passage ? `<div class="passage">${ex.title ? `<h4>${esc(ex.title)}</h4>` : ""}${esc(ex.passage).replace(/\n/g, "<br><br>")}</div>` : "";
+      const passage = ex.passage ? `<div class="passage">${ex.title ? `<h4>${esc(ex.title)}</h4>` : ""}${formatPassage(ex.passage)}</div>` : "";
       return passage + `<div class="qs">${(ex.items || []).map((item, idx) => {
         const kw = item.keyword ? `<span class="kw">${esc(item.keyword)}</span>` : "";
         if (isItemExample(ex, item, idx)) {
@@ -1637,7 +1523,7 @@
       const blanksList = ex.blanks || [];
       const exBlankNum = autoExampleIdx(ex) === 0 && blanksList[0] ? String(blanksList[0].num) : null;
       const byNum = Object.fromEntries(blanksList.map((b) => [String(b.num), b]));
-      const html = esc(ex.passage || "").replace(/\n/g, "<br><br>").replace(/\((\d+)\)\s*___/g, (_, n) => {
+      const html = formatPassage(ex.passage).replace(/\((\d+)\)\s*___/g, (_, n) => {
         const b = byNum[n];
         if (n === exBlankNum && b) {
           return `<strong>(${n})</strong> <span class="example-answer">${esc((b.answers || [])[0] || "")}</span> <span class="example-badge">Example</span>`;
@@ -1670,7 +1556,7 @@
     },
     "passage-error"(ex, saved, key) {
       const showTick = isTickEx(ex);
-      return `<div class="passage">${esc(ex.passage || "")}</div><div class="qs">${(ex.items || []).map((item, idx) => {
+      return `<div class="passage">${formatPassage(ex.passage)}</div><div class="qs">${(ex.items || []).map((item, idx) => {
         if (isItemExample(ex, item, idx))
           return exampleRow(item.num, `<span class="muted">${esc(item.wrong)}</span> → <span class="example-answer">${esc((item.answers && item.answers[0]) || "")}</span>`);
         const f = `${item.num}`;
@@ -1998,12 +1884,8 @@
       }
       const visZoom = e.target.closest("[data-vis-zoom]");
       if (visZoom) {
-        const pageNum = card.dataset.page;
-        if (pageNum) return openPage(pageNum, u.title);
-        return;
+        return openVisual(visZoom.dataset.visZoom, `${unitLabel(u)} · Exercise ${card.dataset.letter}`);
       }
-      const zoom = e.target.closest("[data-zoom]");
-      if (zoom) return openPage(zoom.dataset.zoom, u.title);
 
       const act = e.target.closest("[data-act]");
       if (!act || !ex) return;
@@ -2167,15 +2049,6 @@
     else if (ex.type === "match") Object.entries(ex.answers || {}).forEach(([k, v]) => (s.values[k] = v));
   }
 
-  /* ----- Book pages ----- */
-  function renderPages(el, u) {
-    const pages = u.pdfPages || [];
-    el.innerHTML = pages.length
-      ? `<div class="pages">${pages.map((p) => `<button class="card page-thumb" data-page="${p}"><img src="${pageSrc(p)}" alt="Book page ${p}" loading="lazy" /><span>Page ${p}</span></button>`).join("")}</div>`
-      : `<div class="card empty"><p>No scanned pages linked to this unit.</p></div>`;
-    $$("[data-page]", el).forEach((b) => b.addEventListener("click", () => openPage(b.dataset.page, u.title)));
-  }
-
   /* ---------------------------------------------------------------------- */
   /* Vocabulary bank                                                        */
   /* ---------------------------------------------------------------------- */
@@ -2185,8 +2058,8 @@
     $("#main").innerHTML = `
       <section class="page-head page-head-row">
         <div>
-          <div class="eyebrow">Vocabulary</div>
-          <h1>All words &amp; flashcards</h1>
+          <div class="eyebrow">Vocabulary${vi("ui", "Vocabulary", "vi-inline")}</div>
+          <h1>All words &amp; flashcards${vi("ui", "All words & flashcards")}</h1>
           <p class="lead">Review every topic word, phrasal verb, prepositional phrase and word-formation root from ${vu.length} vocabulary units.</p>
         </div>
         <a class="btn btn-secondary" href="#/">${ic("arrowL", 16)} Back</a>
@@ -2537,9 +2410,10 @@
     const ins = (ex.instruction || "").toLowerCase();
     if (d === "phrasal") return sec.includes("phrasal") || ins.includes("phrasal");
     if (d === "word-formation") return sec.includes("word formation") || ins.includes("capitals");
-    if (d === "patterns-preps") return sec.includes("pattern") || sec.includes("prepositional") || u.id === "unit-8";
+    const isPrepUnit = (u.title || "").toLowerCase().includes("preposition");
+    if (d === "patterns-preps") return sec.includes("pattern") || sec.includes("prepositional") || isPrepUnit;
     if (d === "transformations") return ex.type === "rewrite" && (ins.includes("similar meaning") || ins.includes("between two and five"));
-    if (d === "grammar-tenses") return u.type === "grammar" && u.id !== "unit-8";
+    if (d === "grammar-tenses") return u.type === "grammar" && !isPrepUnit;
     return true;
   }
   function quizPool(ids, d) {
@@ -2568,15 +2442,15 @@
       main.innerHTML = `
         <section class="page-head page-head-row">
           <div>
-            <div class="eyebrow">Quiz Lab</div><h1>Build a practice session</h1>
+            <div class="eyebrow">Quiz Lab${vi("ui", "Quiz Lab", "vi-inline")}</div><h1>Build a practice session${vi("ui", "Build a practice session")}</h1>
             <p class="lead">Target one exam skill or mix everything. Missed questions go straight to your Mistakes list.</p>
           </div>
           <a class="btn btn-secondary" href="#/">${ic("arrowL", 16)} Back</a>
         </section>
         <div class="card quiz-setup">
-          <div><div class="step-head"><span class="step-num">1</span><h3>Focus</h3></div>
+          <div><div class="step-head"><span class="step-num">1</span><h3>Focus${vi("ui", "Focus", "vi-inline")}</h3></div>
             <div class="drills">${DRILLS.map((d) => `<button class="drill ${q.drill === d.id ? "active" : ""}" data-drill="${d.id}"><strong>${esc(d.label)}${vi("ui", d.label, "vi-inline")}</strong><span>${esc(d.desc)}${vi("ui", d.desc)}</span></button>`).join("")}</div></div>
-          <div><div class="step-head"><span class="step-num">2</span><h3>Units <span class="muted" style="font-weight:500">· ${q.selected.length} selected</span></h3>
+          <div><div class="step-head"><span class="step-num">2</span><h3>Units${vi("ui", "Units", "vi-inline")} <span class="muted" style="font-weight:500">· ${q.selected.length} selected</span></h3>
               <button class="btn btn-ghost btn-sm" id="qAll">Select all</button><button class="btn btn-ghost btn-sm" id="qNone">Clear</button></div>
             <div class="quiz-mods">${MODULES.map((m) => {
               const us = m.ids.map((id) => BY_ID[id]).filter(Boolean);
@@ -2807,29 +2681,15 @@
   }
 
   /* ---------------------------------------------------------------------- */
-  /* Modals: page viewer, verbs, settings                                   */
+  /* Modals: visual zoom, verbs, settings                                   */
   /* ---------------------------------------------------------------------- */
-  function openPage(n, title) {
-    state.modalPage = Math.max(1, Math.min(TOTAL_PAGES, parseInt(String(n).replace(/\D/g, ""), 10) || 1));
-    state.modalTitle = title || "Book page";
-    updatePage();
+  function openVisual(src, title) {
+    if (!src) return;
+    $("#pageTitle").textContent = title || "Visual reference";
+    $("#pageSub").textContent = "";
+    $("#pageImg").src = src;
     $("#pageModal").hidden = false;
   }
-  function updatePage() {
-    const p = state.modalPage;
-    $("#pageTitle").textContent = state.modalTitle;
-    $("#pageSub").textContent = `Page ${p} of ${TOTAL_PAGES} · scanned original`;
-    $("#pageImg").src = pageSrc(p);
-    $("#pagePrev").disabled = p <= 1;
-    $("#pageNext").disabled = p >= TOTAL_PAGES;
-  }
-  const stepPage = (d) => {
-    const n = state.modalPage + d;
-    if (n >= 1 && n <= TOTAL_PAGES) {
-      state.modalPage = n;
-      updatePage();
-    }
-  };
 
   function openVerbs(q = "") {
     $("#verbsModal").hidden = false;
@@ -2923,9 +2783,64 @@
         }
       }
     };
+    const updateBookBrand = () => {
+      if (!activeBook) return;
+      document.title = `${activeBook.title} — ${activeBook.subtitle}`;
+      const bt = $("#brandTitle"), bs = $("#brandSub");
+      if (bt) bt.textContent = activeBook.title;
+      if (bs) bs.textContent = activeBook.subtitle;
+      const sw = $("#bookSwitcher");
+      if (sw) sw.value = activeBook.id;
+    };
+    async function switchBook(bookId) {
+      const book = BOOKS.find((b) => b.id === bookId);
+      if (!book || !book.available || book.id === activeBook.id) {
+        updateBookBrand();
+        return;
+      }
+      try {
+        if (book.dataScript && !window[book.dataGlobal]) await loadScriptOnce(book.dataScript);
+        if (book.i18nScript && !window[book.i18nGlobal]) await loadScriptOnce(book.i18nScript).catch(() => {});
+      } catch (err) {
+        toast(`Could not load ${book.title}`);
+        updateBookBrand();
+        return;
+      }
+      applyBookData(book);
+      state.prefs.bookId = book.id;
+      savePrefs();
+      state.progress = loadProgress();
+      state.hints = {};
+      state.openModules = new Set(MODULES.length ? [MODULES[0]] : []);
+      state.fc.key = null;
+      state.quiz.active = false;
+      state.quiz.selected = [];
+      state.mistakesUi.unitFilter = "all";
+      state.mistakesUi.index = 0;
+      if (window.DB1_CLOUD && window.DB1_CLOUD.setBook) window.DB1_CLOUD.setBook(book.id);
+      updateBookBrand();
+      renderSidebar();
+      updateGlobalProgress();
+      go("/");
+      toast(`Switched to ${book.title}`);
+    }
+    const bookSw = $("#bookSwitcher");
+    if (bookSw && BOOKS.length) {
+      bookSw.innerHTML = BOOKS.map((b) => `<option value="${esc(b.id)}" ${b.available ? "" : "disabled"}>${esc(b.code)}${b.available ? "" : " · Soon"}</option>`).join("");
+      bookSw.addEventListener("change", (e) => switchBook(e.target.value));
+    }
+    updateBookBrand();
+    const urlBook = new URLSearchParams(location.search).get("book");
+    const initBookId = urlBook || state.prefs.bookId;
+    if (initBookId && activeBook && initBookId !== activeBook.id) {
+      const target = BOOKS.find((b) => b.id === initBookId && b.available);
+      if (target) switchBook(target.id);
+    }
+
     const bindCloud = () => {
       if (!window.DB1_CLOUD) return;
       window.DB1_CLOUD.configure({
+        bookId: (activeBook && activeBook.id) || "b1",
         onStatus: updateCloudUI,
         getLocal: () => state.progress,
         onPull: (merged) => {
@@ -3007,9 +2922,7 @@
       }
     });
 
-    // Page modal / verbs
-    $("#pagePrev").addEventListener("click", () => stepPage(-1));
-    $("#pageNext").addEventListener("click", () => stepPage(1));
+    // Verbs search
     $("#verbsInput").addEventListener("input", (e) => renderVerbs(e.target.value));
 
     // Settings
@@ -3055,12 +2968,6 @@
         if (uh) $("#main").style.setProperty("--unit-head-h", `${uh.offsetHeight}px`);
       })
     );
-    $("#scanSwitch").addEventListener("change", (e) => {
-      state.prefs.showScan = e.target.checked;
-      savePrefs();
-      if (state.route.view === "unit") render();
-      toast(state.prefs.showScan ? "Scan + practice on" : "Scan + practice off");
-    });
     $("#btnLink").addEventListener("click", linkFile);
     $("#btnExport").addEventListener("click", () => {
       const url = URL.createObjectURL(new Blob([JSON.stringify(state.progress, null, 2) + "\n"], { type: "application/json" }));
@@ -3108,11 +3015,6 @@
       if (e.key === "Escape") {
         if (anyOverlayOpen()) return closeTopOverlay();
         if (document.body.classList.contains("drawer-open")) return closeDrawer();
-      }
-      if (!$("#pageModal").hidden) {
-        if (e.key === "ArrowLeft") stepPage(-1);
-        if (e.key === "ArrowRight") stepPage(1);
-        return;
       }
       if (anyOverlayOpen() || typing) return;
       if (e.key === "/") {

@@ -1,0 +1,686 @@
+{
+  "id": "unit-1",
+  "number": 1,
+  "type": "grammar",
+  "title": "Present simple, present continuous, stative verbs",
+  "bookPages": "6-8",
+  "pdfPages": [
+    5,
+    6,
+    7
+  ],
+  "lessons": [
+    {
+      "heading": "Present simple",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I/you/we/they play ... | He/she/it plays ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/we/they do not (don't) play ... | He/she/it does not (doesn't) play ..."
+        },
+        {
+          "label": "question",
+          "text": "Do I/you/we/they play ...? | Does he/she/it play ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Present habits",
+          "example": "Marsha goes to dance lessons every Saturday."
+        },
+        {
+          "use": "Permanent situations",
+          "example": "Does Dan work at the cinema?"
+        },
+        {
+          "use": "States",
+          "example": "I like the new James Bond film."
+        },
+        {
+          "use": "General truths",
+          "example": "You play chess with 32 pieces."
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "Often used with:",
+          "groups": [
+            {
+              "label": "Adverbs",
+              "items": [
+                "always",
+                "usually",
+                "often",
+                "sometimes",
+                "rarely",
+                "never"
+              ]
+            },
+            {
+              "label": "Phrases",
+              "items": [
+                "every Monday/week/etc",
+                "each Monday/week/etc",
+                "once/twice a week/month/etc",
+                "three times a week/month/etc"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Adverbs usually go **before** the verb, but **after** the verb *be*:",
+          "examples": [
+            "I **often** play football with my friends.",
+            "I am **often** late for my piano lessons."
+          ]
+        }
+      ],
+      "watchOut": [
+        "The verbs be and have have irregular present forms. See page 182."
+      ]
+    },
+    {
+      "heading": "Present continuous",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I am ('m) playing ... | He/she/it is ('s) playing ... | You/we/they are ('re) playing ..."
+        },
+        {
+          "label": "negative",
+          "text": "I am not ('m not) playing ... | He/she/it is not (isn't/'s not) playing ... | You/we/they are not (aren't/'re not) playing ..."
+        },
+        {
+          "label": "question",
+          "text": "Am I playing ...? | Is he/she/it playing ...? | Are you/we/they playing ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions happening now",
+          "example": "Jan is watching a DVD upstairs."
+        },
+        {
+          "use": "Temporary situations",
+          "example": "She is working at the museum until the end of the month."
+        },
+        {
+          "use": "Annoying habits (usually with always)",
+          "example": "My brother is always borrowing my CDs without asking!"
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "Often used with:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "now",
+                "right now",
+                "at the moment",
+                "today",
+                "this week/month/etc"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": []
+    },
+    {
+      "heading": "Stative verbs",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "Stative verbs do not usually describe actions. They describe states (feelings, thoughts, etc). They are not normally used in continuous tenses. (✓ I like reading books in my free time. / ✗ I am liking reading books in my free time.)"
+        }
+      ],
+      "uses": [],
+      "helpfulHints": [],
+      "watchOut": [
+        "Some of these verbs (such as be, have and think) are used in continuous tenses when they describe actions. (✓ What do you think about his new song? / ✓ I'm thinking about last night's match.)"
+      ],
+      "wordList": [
+        "appear",
+        "be",
+        "believe",
+        "belong to",
+        "hate",
+        "have",
+        "include",
+        "know",
+        "like",
+        "love",
+        "need",
+        "prefer",
+        "see",
+        "seem",
+        "taste",
+        "think",
+        "understand",
+        "want"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Look at the pictures of Helen and use the prompts to write sentences. Use the correct form of the present simple.",
+      "type": "rewrite",
+      "imageRef": "page-006",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "every day / get up / at half past seven",
+          "answers": [
+            "Every day, Helen gets up at half past seven.",
+            "Helen gets up at half past seven every day."
+          ],
+          "example": true
+        },
+        {
+          "num": 2,
+          "prompt": "often / eat fast food for lunch",
+          "answers": [
+            "Helen often eats fast food for lunch.",
+            "She often eats fast food for lunch."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "in the evening / usually / meet her friends for coffee",
+          "answers": [
+            "In the evening, Helen usually meets her friends for coffee.",
+            "Helen usually meets her friends for coffee in the evening.",
+            "In the evening, she usually meets her friends for coffee.",
+            "She usually meets her friends for coffee in the evening."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "once a week / watch a film at the cinema",
+          "answers": [
+            "Once a week, Helen watches a film at the cinema.",
+            "Helen watches a film at the cinema once a week.",
+            "Once a week, she watches a film at the cinema.",
+            "She watches a film at the cinema once a week."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "rarely / go to the gym",
+          "answers": [
+            "Helen rarely goes to the gym.",
+            "She rarely goes to the gym."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "have a driving lesson / twice a week",
+          "answers": [
+            "Helen has a driving lesson twice a week.",
+            "Twice a week, Helen has a driving lesson.",
+            "She has a driving lesson twice a week.",
+            "Twice a week, she has a driving lesson."
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the correct present continuous form of the verbs in brackets. You may have to use some negative forms.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Gordon? I think he ___ a letter at the moment.",
+          "hint": "write",
+          "answers": [
+            [
+              "is writing",
+              "'s writing"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Yes, the match is on TV now, but we ___.",
+          "hint": "lose",
+          "answers": [
+            [
+              "are losing",
+              "'re losing"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Right now, Margaret ___ a shower. Do you want to ring later?",
+          "hint": "have",
+          "answers": [
+            [
+              "is having",
+              "'s having"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Sally ___ with her aunt for a few days.",
+          "hint": "stay",
+          "answers": [
+            [
+              "is staying",
+              "'s staying"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I ___! It's true! I did see Madonna at the supermarket.",
+          "hint": "lie",
+          "answers": [
+            [
+              "am not lying",
+              "'m not lying"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Josh ___ my bike! It's so annoying.",
+          "hint": "always / use",
+          "answers": [
+            [
+              "is always using",
+              "'s always using"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We ___ lunch, but I can come round and help you later.",
+          "hint": "have",
+          "answers": [
+            [
+              "are having",
+              "'re having"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ music up there? It's really noisy!",
+          "hint": "you / play",
+          "answers": [
+            [
+              "Are you playing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Rewrite correctly. Change the words or phrases in bold.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "**Are top musicians studying** for many years?",
+          "answers": [
+            "Do top musicians study",
+            "Do top musicians study for many years?"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "What's going on? I hope you **don't touch** my things!",
+          "answers": [
+            "aren't touching",
+            "are not touching",
+            "'re not touching",
+            "What's going on? I hope you aren't touching my things!",
+            "What's going on? I hope you're not touching my things!",
+            "What's going on? I hope you are not touching my things!"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It's a small business, so each person **is doing** lots of different jobs.",
+          "answers": [
+            "does",
+            "It's a small business, so each person does lots of different jobs."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "**Does Christine listen** to the radio, or is that the TV I can hear?",
+          "answers": [
+            "Is Christine listening",
+            "Is Christine listening to the radio, or is that the TV I can hear?"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I **am usually buying** a special ticket each week for the bus because it's cheaper.",
+          "answers": [
+            "usually buy",
+            "I usually buy a special ticket each week for the bus because it's cheaper."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Our washing machine **is starting** when you press this button.",
+          "answers": [
+            "starts",
+            "Our washing machine starts when you press this button."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "How's the match going? **Does our team win**?",
+          "answers": [
+            "Is our team winning?",
+            "Is our team winning",
+            "How's the match going? Is our team winning?"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Many people **are enjoying** spending time on the beach on holiday.",
+          "answers": [
+            "enjoy",
+            "Many people enjoy spending time on the beach on holiday."
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ at the local library for the summer.",
+          "options": [
+            "work",
+            "am working"
+          ],
+          "answer": "am working"
+        },
+        {
+          "num": 2,
+          "prompt": "We ___ to the theatre very often.",
+          "options": [
+            "don't go",
+            "aren't going"
+          ],
+          "answer": "don't go"
+        },
+        {
+          "num": 3,
+          "prompt": "Stacy ___ ready for school, so she can't come to the phone.",
+          "options": [
+            "gets",
+            "is getting"
+          ],
+          "answer": "is getting"
+        },
+        {
+          "num": 4,
+          "prompt": "___ about his expedition to the Amazon jungle?",
+          "options": [
+            "Does Gary ever talk",
+            "Is Gary ever talking"
+          ],
+          "answer": "Does Gary ever talk"
+        },
+        {
+          "num": 5,
+          "prompt": "In squash, you ___ a ball against a wall.",
+          "options": [
+            "hit",
+            "are hitting"
+          ],
+          "answer": "hit"
+        },
+        {
+          "num": 6,
+          "prompt": "I ___ a newspaper at least once a week.",
+          "options": [
+            "read",
+            "am reading"
+          ],
+          "answer": "read"
+        },
+        {
+          "num": 7,
+          "prompt": "___ the piano for two hours every day?",
+          "options": [
+            "Do you practise",
+            "Are you practising"
+          ],
+          "answer": "Do you practise"
+        },
+        {
+          "num": 8,
+          "prompt": "Nadine and Claire ___ quite well at school at the moment.",
+          "options": [
+            "do",
+            "are doing"
+          ],
+          "answer": "are doing"
+        },
+        {
+          "num": 9,
+          "prompt": "A good friend ___ when you're upset about something.",
+          "options": [
+            "knows",
+            "is knowing"
+          ],
+          "answer": "knows"
+        },
+        {
+          "num": 10,
+          "prompt": "How ___ your name?",
+          "options": [
+            "do you spell",
+            "are you spelling"
+          ],
+          "answer": "do you spell"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete using the correct present simple or present continuous form of the verbs in the box. You may have to use some negative forms.",
+      "type": "fill-blank",
+      "wordBank": [
+        "belong",
+        "do",
+        "have",
+        "help",
+        "hold",
+        "move",
+        "use",
+        "watch"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "In Monopoly, you ___ around the board, buying houses and hotels.",
+          "answers": [
+            [
+              "move"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "___ you ___ this programme or can I turn the TV off?",
+          "answers": [
+            [
+              "Are"
+            ],
+            [
+              "watching"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Regular exercise ___ you to stay healthy.",
+          "answers": [
+            [
+              "helps"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I ___ my brother's guitar until I get a new one.",
+          "answers": [
+            [
+              "am using",
+              "'m using"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ Simon always ___ the washing-up after lunch?",
+          "answers": [
+            [
+              "Does"
+            ],
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ you ___ any sweaters in a larger size?",
+          "answers": [
+            [
+              "Do"
+            ],
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "You ___ the kite right. Let me show you.",
+          "answers": [
+            [
+              "aren't holding",
+              "are not holding",
+              "'re not holding"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Dad ___ to the local astronomy club.",
+          "answers": [
+            [
+              "belongs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Underline ten verbs in the wrong tense and rewrite them correctly.",
+      "type": "passage-error",
+      "passage": "'One game I am loving is backgammon. You are throwing the dice and then you move your pieces around the board. It is seeming quite easy, but in fact you are needing to be quite careful. When your piece lands on one of the other person's pieces, you are taking it off the board and you send it back to the beginning. You are winning by getting all your pieces to the end and off the board. Some people are preferring chess, but I am not understanding that game. Right now, I wait to have a game with my brother. He does his homework. I usually win, so I think he doesn't want to play a game with me!'",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "am loving",
+          "answers": [
+            "love"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "are throwing",
+          "answers": [
+            "throw"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "is seeming",
+          "answers": [
+            "seems"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "are needing",
+          "answers": [
+            "need"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "are taking",
+          "answers": [
+            "take"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "are winning",
+          "answers": [
+            "win"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "are preferring",
+          "answers": [
+            "prefer"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "am not understanding",
+          "answers": [
+            "don't understand",
+            "do not understand"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "wait",
+          "answers": [
+            "am waiting",
+            "'m waiting"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "does",
+          "answers": [
+            "is doing",
+            "'s doing"
+          ]
+        }
+      ]
+    }
+  ]
+}

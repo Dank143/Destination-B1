@@ -1,0 +1,1066 @@
+{
+  "id": "unit-6",
+  "number": 6,
+  "type": "vocabulary",
+  "title": "Learning and doing",
+  "bookPages": "24-27",
+  "pdfPages": [
+    23,
+    24,
+    25,
+    26
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "achieve",
+        "pos": "verb",
+        "definition": "to succeed in doing something, especially after trying hard",
+        "ipa": "/əˈtʃiːv/"
+      },
+      {
+        "word": "brain",
+        "pos": "noun",
+        "definition": "the organ inside your head that allows you to think and feel",
+        "ipa": "/breɪn/"
+      },
+      {
+        "word": "clever",
+        "pos": "adjective",
+        "definition": "good at learning or understanding things",
+        "ipa": "/ˈklevə(r)/"
+      },
+      {
+        "word": "concentrate",
+        "pos": "verb",
+        "definition": "to give all your attention to the thing you are doing",
+        "ipa": "/ˈkɒnsəntreɪt/"
+      },
+      {
+        "word": "consider",
+        "pos": "verb",
+        "definition": "to think about something carefully before making a decision",
+        "ipa": "/kənˈsɪdə(r)/"
+      },
+      {
+        "word": "course",
+        "pos": "noun",
+        "definition": "a series of lessons in a particular subject",
+        "ipa": "/kɔːs/"
+      },
+      {
+        "word": "degree",
+        "pos": "noun",
+        "definition": "a qualification given for completing a university course",
+        "ipa": "/dɪˈɡriː/"
+      },
+      {
+        "word": "experience",
+        "pos": "verb, noun",
+        "definition": "knowledge or skill gained from doing something; something that happens to you",
+        "ipa": "/ɪkˈspɪəriəns/"
+      },
+      {
+        "word": "expert",
+        "pos": "noun, adjective",
+        "definition": "someone who has a lot of skill or knowledge in a particular subject",
+        "ipa": "/ˈekspɜːt/"
+      },
+      {
+        "word": "fail",
+        "pos": "verb",
+        "definition": "to be unsuccessful in a test or exam",
+        "ipa": "/feɪl/"
+      },
+      {
+        "word": "guess",
+        "pos": "verb, noun",
+        "definition": "to say or decide what you think is true without being certain",
+        "ipa": "/ɡes/"
+      },
+      {
+        "word": "hesitate",
+        "pos": "verb",
+        "definition": "to pause before doing or saying something because you are uncertain",
+        "ipa": "/ˈhezɪteɪt/"
+      },
+      {
+        "word": "instruction",
+        "pos": "noun",
+        "definition": "a statement of something that must be done, or an explanation of how to do something",
+        "ipa": "/ɪnˈstrʌkʃən/"
+      },
+      {
+        "word": "make progress",
+        "pos": "verb phrase",
+        "definition": "to develop and improve over time",
+        "ipa": "/meɪk ˈprəʊɡres/"
+      },
+      {
+        "word": "make sure",
+        "pos": "verb phrase",
+        "definition": "to check something so that you can be sure about it",
+        "ipa": "/meɪk ˈʃʊə(r)/"
+      },
+      {
+        "word": "mark",
+        "pos": "verb, noun",
+        "definition": "to judge the quality of a student's work and write a score; a score given for work",
+        "ipa": "/mɑːk/"
+      },
+      {
+        "word": "mental",
+        "pos": "adjective",
+        "definition": "existing in the mind, or relating to the mind",
+        "ipa": "/ˈmentəl/"
+      },
+      {
+        "word": "pass",
+        "pos": "verb",
+        "definition": "to be successful in an examination or test",
+        "ipa": "/pɑːs/"
+      },
+      {
+        "word": "qualification",
+        "pos": "noun",
+        "definition": "something such as a degree or diploma that you get when you successfully finish a course",
+        "ipa": "/ˌkwɒlɪfɪˈkeɪʃən/"
+      },
+      {
+        "word": "remind",
+        "pos": "verb",
+        "definition": "to help someone to remember something",
+        "ipa": "/rɪˈmaɪnd/"
+      },
+      {
+        "word": "report",
+        "pos": "noun",
+        "definition": "a spoken or written description of a particular subject, situation, or event",
+        "ipa": "/rɪˈpɔːt/"
+      },
+      {
+        "word": "revise",
+        "pos": "verb",
+        "definition": "to study your notes and information again in order to prepare for an examination",
+        "ipa": "/rɪˈvaɪz/"
+      },
+      {
+        "word": "search",
+        "pos": "verb, noun",
+        "definition": "to try to find something or someone by looking carefully",
+        "ipa": "/sɜːtʃ/"
+      },
+      {
+        "word": "skill",
+        "pos": "noun",
+        "definition": "the ability to do something well, usually as a result of experience and training",
+        "ipa": "/skɪl/"
+      },
+      {
+        "word": "smart",
+        "pos": "adjective",
+        "definition": "intelligent; clever",
+        "ipa": "/smɑːt/"
+      },
+      {
+        "word": "subject",
+        "pos": "noun",
+        "definition": "something that you learn or teach in a school, such as English, mathematics, or biology",
+        "ipa": "/ˈsʌbdʒɪkt/"
+      },
+      {
+        "word": "take an exam",
+        "pos": "verb phrase",
+        "definition": "to have an important test",
+        "ipa": "/teɪk ən ɪɡˈzæm/"
+      },
+      {
+        "word": "talented",
+        "pos": "adjective",
+        "definition": "very good at something",
+        "ipa": "/ˈtæləntɪd/"
+      },
+      {
+        "word": "term",
+        "pos": "noun",
+        "definition": "a period of time that the school year is divided into",
+        "ipa": "/tɜːm/"
+      },
+      {
+        "word": "wonder",
+        "pos": "verb",
+        "definition": "to think about something because you want to know more facts",
+        "ipa": "/ˈwʌndə(r)/"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "cross out",
+        "meaning": "draw a line through sth written"
+      },
+      {
+        "verb": "look up",
+        "meaning": "try to find information in a book, etc"
+      },
+      {
+        "verb": "point out",
+        "meaning": "tell sb important information"
+      },
+      {
+        "verb": "read out",
+        "meaning": "say sth out loud which you are reading"
+      },
+      {
+        "verb": "rip up",
+        "meaning": "tear into pieces"
+      },
+      {
+        "verb": "rub out",
+        "meaning": "remove with a rubber"
+      },
+      {
+        "verb": "turn over",
+        "meaning": "turn sth so the other side is towards you"
+      },
+      {
+        "verb": "write down",
+        "meaning": "write information on a piece of paper"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "by heart",
+        "example": "We had to learn the whole poem by heart."
+      },
+      {
+        "phrase": "for instance",
+        "example": "Many people, for instance my brother, prefer sports to homework."
+      },
+      {
+        "phrase": "in conclusion",
+        "example": "In conclusion, I think learning languages is very useful."
+      },
+      {
+        "phrase": "in fact",
+        "example": "I thought the test would be hard, but in fact it was easy."
+      },
+      {
+        "phrase": "in favour (of)",
+        "example": "Are you in favour of wearing school uniforms?"
+      },
+      {
+        "phrase": "in general",
+        "example": "In general, the teachers at our school are very helpful."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "begin",
+        "forms": [
+          "began",
+          "begun",
+          "beginner",
+          "beginning"
+        ]
+      },
+      {
+        "root": "brave",
+        "forms": [
+          "bravery"
+        ]
+      },
+      {
+        "root": "correct",
+        "forms": [
+          "correction",
+          "incorrect"
+        ]
+      },
+      {
+        "root": "divide",
+        "forms": [
+          "division"
+        ]
+      },
+      {
+        "root": "educate",
+        "forms": [
+          "education"
+        ]
+      },
+      {
+        "root": "instruct",
+        "forms": [
+          "instruction",
+          "instructor"
+        ]
+      },
+      {
+        "root": "memory",
+        "forms": [
+          "memorise",
+          "memorial"
+        ]
+      },
+      {
+        "root": "refer",
+        "forms": [
+          "reference"
+        ]
+      },
+      {
+        "root": "silent",
+        "forms": [
+          "silence",
+          "silently"
+        ]
+      },
+      {
+        "root": "simple",
+        "forms": [
+          "simplify",
+          "simplicity"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "capable of"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "talented at"
+      },
+      {
+        "category": "verbs",
+        "pattern": "cheat at/in"
+      },
+      {
+        "category": "verbs",
+        "pattern": "confuse sth with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "continue with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "cope with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "help (sb) with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "know about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "learn about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "succeed in"
+      },
+      {
+        "category": "nouns",
+        "pattern": "an opinion about/of"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a question about"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the correct form of the words and phrases in the boxes.",
+      "type": "fill-blank",
+      "wordBank": [
+        "achieve",
+        "fail",
+        "pass",
+        "degree",
+        "experience",
+        "instruction",
+        "course",
+        "qualification",
+        "skill",
+        "make progress",
+        "make sure",
+        "take an exam"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We had our English exam this morning. I hope I've ___ !",
+          "hint": "achieve / fail / pass",
+          "answers": [
+            [
+              "passed"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Pete couldn't answer any questions, so he thinks he has ___ .",
+          "hint": "achieve / fail / pass",
+          "answers": [
+            [
+              "failed"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Our teacher said that we've all ___ a lot this year.",
+          "hint": "achieve / fail / pass",
+          "answers": [
+            [
+              "achieved"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I've left you a list of ___ on the kitchen table. Make sure you follow them!",
+          "hint": "degree / experience / instruction",
+          "answers": [
+            [
+              "instructions"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Meeting Brad Pitt was an amazing ___ !",
+          "hint": "degree / experience / instruction",
+          "answers": [
+            [
+              "experience"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "My sister left Warwick University after she got her ___ .",
+          "hint": "degree / experience / instruction",
+          "answers": [
+            [
+              "degree"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Being able to use a computer is a very useful ___ .",
+          "hint": "course / qualification / skill",
+          "answers": [
+            [
+              "skill"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I'm thinking of going on a computer ___ .",
+          "hint": "course / qualification / skill",
+          "answers": [
+            [
+              "course"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "You can only apply for this job if you've got a ___ in website design.",
+          "hint": "course / qualification / skill",
+          "answers": [
+            [
+              "qualification"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "You've all ___ a lot of ___ this year. Well done!",
+          "hint": "make progress / make sure / take an exam",
+          "answers": [
+            [
+              "made"
+            ],
+            [
+              "progress"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I always get nervous before I ___ .",
+          "hint": "make progress / make sure / take an exam",
+          "answers": [
+            [
+              "take an exam"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I ___ that I'd answered all the questions and then I handed in my test paper.",
+          "hint": "make progress / make sure / take an exam",
+          "answers": [
+            [
+              "made sure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ how difficult the maths test tomorrow will be.",
+          "options": [
+            "search",
+            "wonder"
+          ],
+          "answer": "wonder"
+        },
+        {
+          "num": 2,
+          "prompt": "It's nearly the end of ___ , so it will be the holidays soon!",
+          "options": [
+            "term",
+            "mark"
+          ],
+          "answer": "term"
+        },
+        {
+          "num": 3,
+          "prompt": "Could you ___ me to take this book back to the library?",
+          "options": [
+            "revise",
+            "remind"
+          ],
+          "answer": "remind"
+        },
+        {
+          "num": 4,
+          "prompt": "Carl is a computer ___ . Why don't you ask him to fix your computer?",
+          "options": [
+            "brain",
+            "expert"
+          ],
+          "answer": "expert"
+        },
+        {
+          "num": 5,
+          "prompt": "Rosalind is a really ___ musician, but she doesn't practise enough.",
+          "options": [
+            "smart",
+            "talented"
+          ],
+          "answer": "talented"
+        },
+        {
+          "num": 6,
+          "prompt": "Rebecca is really ___ . She always knows the answer!",
+          "options": [
+            "clever",
+            "mental"
+          ],
+          "answer": "clever"
+        },
+        {
+          "num": 7,
+          "prompt": "I wasn't sure of the answer so I ___ and I was right!",
+          "options": [
+            "guessed",
+            "hesitated"
+          ],
+          "answer": "guessed"
+        },
+        {
+          "num": 8,
+          "prompt": "Have you ever ___ becoming a professional singer?",
+          "options": [
+            "concentrated",
+            "considered"
+          ],
+          "answer": "considered"
+        },
+        {
+          "num": 9,
+          "prompt": "After every experiment in chemistry, we have to write a ___ on what happened.",
+          "options": [
+            "subject",
+            "report"
+          ],
+          "answer": "report"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Complete the crossword. All the answers are words in bold in exercise B.",
+      "type": "fill-blank",
+      "imageRef": "page-025",
+      "items": [
+        {
+          "num": 2,
+          "prompt": "Across: I want you to ___ Unit 6 at the weekend because you've got a test on Monday.",
+          "hint": "2 Across (6)",
+          "answers": [
+            [
+              "revise"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Across: Another word for 'clever' is ' ___ '.",
+          "hint": "4 Across (5)",
+          "answers": [
+            [
+              "smart"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Across: What's your favourite ___ at school?",
+          "hint": "6 Across (7)",
+          "answers": [
+            [
+              "subject"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Across: The other students were talking and laughing but Jamie ___ on his work.",
+          "hint": "8 Across (12)",
+          "answers": [
+            [
+              "concentrated"
+            ]
+          ]
+        },
+        {
+          "num": 1,
+          "prompt": "Down: If you can do maths problems in your head, then you're good at ___ arithmetic.",
+          "hint": "1 Down (6)",
+          "answers": [
+            [
+              "mental"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Down: I got a ___ of nineteen out of twenty in the test.",
+          "hint": "3 Down (4)",
+          "answers": [
+            [
+              "mark"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Down: I'll have to ___ for that book because I've no idea where it is.",
+          "hint": "4 Down (6)",
+          "answers": [
+            [
+              "search"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Down: Kelly didn't know what to say so she ___ before she answered.",
+          "hint": "5 Down (9)",
+          "answers": [
+            [
+              "hesitated"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Down: Everyone uses their ___ when they think.",
+          "hint": "7 Down (5)",
+          "answers": [
+            [
+              "brain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "24th June",
+      "passage": "We had our English exam today. It was a disaster! We all sat there nervously, waiting for Mrs Jennings to say we could start. Finally, she told us to turn our exam papers (1) ___ . Then she read (2) ___ the instructions to make sure we all understood. We had to write three essays in two hours! We weren't allowed to look (3) ___ any words in the dictionary, and we had to write in pen. That meant we couldn't rub anything (4) ___ if we made a mistake. We had to cross it (5) ___ neatly or just rip (6) ___ the whole piece of paper and start again. So, I read through the three questions very carefully and thought about what I was going to write. I'd just written my name (7) ___ at the top of the first piece of paper, and was about to start writing the first essay, when Mrs Jennings pointed (8) ___ that there were only five minutes left. Oh dear!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "over"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "out"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Prepositional phrases",
+      "instruction": "Each of the words in bold is in the wrong sentence. Write the correct word.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We learnt that poem by **conclusion** but I've forgotten it now.",
+          "answers": [
+            "heart"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Are you in **general** of teenagers leaving school at the age of sixteen?",
+          "answers": [
+            "favour"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I thought the exam would be difficult but, in **instance**, it was really easy.",
+          "answers": [
+            "fact"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Many people, for **heart** my brother, prefer to do something active rather than do homework.",
+          "answers": [
+            "instance"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "In **fact**, the teachers at this school are really nice, but some are nicer than others!",
+          "answers": [
+            "general"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It's a good idea to start the final paragraph of your composition with the phrase 'In **favour**'.",
+          "answers": [
+            "conclusion"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word formation",
+      "instruction": "Complete by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Do you think you get a good ___ at your school?",
+          "hint": "EDUCATE",
+          "answers": [
+            [
+              "education"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm not an expert. I'm only a ___ !",
+          "hint": "BEGIN",
+          "answers": [
+            [
+              "beginner"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The police are going to give Tracy an award for ___ .",
+          "hint": "BRAVE",
+          "answers": [
+            [
+              "bravery"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm writing in ___ to your advertisement for a guitar teacher.",
+          "hint": "REFER",
+          "answers": [
+            [
+              "reference"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I want ___ at all times during the exam.",
+          "hint": "SILENT",
+          "answers": [
+            [
+              "silence"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Rupert is an ___ at a local extreme sports centre.",
+          "hint": "INSTRUCT",
+          "answers": [
+            [
+              "instructor"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'm afraid that answer is ___ so you haven't won today's top prize. What a shame!",
+          "hint": "CORRECT",
+          "answers": [
+            [
+              "incorrect"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You don't understand ___ ? Look! Twelve divided by four is three. It's easy!",
+          "hint": "DIVIDE",
+          "answers": [
+            [
+              "division"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "This is really difficult to understand. Why don't we ___ it a little?",
+          "hint": "SIMPLE",
+          "answers": [
+            [
+              "simplify"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Actors have to ___ a lot of words when they are in a play.",
+          "hint": "MEMORY",
+          "answers": [
+            [
+              "memorise",
+              "memorize"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You didn't cheat ___ the exam, did you?",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We're learning ___ dinosaurs at the moment at school.",
+          "answers": [
+            [
+              "about"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "What's your opinion ___ children going to school at a very young age?",
+          "answers": [
+            [
+              "about",
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I think you've confused astronomy ___ astrology – they're not the same!",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I hope Mr Aziz doesn't ask me a question ___ the book because I haven't read it!",
+          "answers": [
+            [
+              "about"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I can't cope ___ all this homework I've got to do!",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word patterns",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sasha is a really good tango dancer.",
+          "keyword": "talented",
+          "prefix": "Sasha is really",
+          "suffix": "tango dancing.",
+          "answers": [
+            "talented at"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Our teacher wasn't feeling well but she didn't stop the lesson.",
+          "keyword": "continued",
+          "prefix": "Our teacher wasn't feeling well but she",
+          "suffix": "the lesson.",
+          "answers": [
+            "continued with",
+            "continued"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I've got no experience at designing clothes.",
+          "keyword": "know",
+          "prefix": "I",
+          "suffix": "designing clothes at all!",
+          "answers": [
+            "don't know anything about",
+            "do not know anything about",
+            "know nothing about"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Dan couldn't do his homework on his own so I've been helping him.",
+          "keyword": "helping",
+          "prefix": "I've been",
+          "suffix": "his homework because he couldn't do it on his own.",
+          "answers": [
+            "helping Dan with",
+            "helping Dan to do",
+            "helping him with",
+            "helping him to do"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "No one can learn all that in one day!",
+          "keyword": "capable",
+          "prefix": "No one",
+          "suffix": "all that in one day!",
+          "answers": [
+            "is capable of learning"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I really hope you find a solution to the problem.",
+          "keyword": "succeed",
+          "prefix": "I really hope you",
+          "suffix": "a solution to the problem.",
+          "answers": [
+            "succeed in finding"
+          ]
+        }
+      ]
+    }
+  ]
+}

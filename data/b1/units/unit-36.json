@@ -1,0 +1,1048 @@
+{
+  "id": "unit-36",
+  "number": 36,
+  "type": "vocabulary",
+  "title": "Nature and the universe",
+  "bookPages": "148-151",
+  "pdfPages": [
+    147,
+    148,
+    149,
+    150
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "amazing",
+        "pos": "adjective",
+        "ipa": "/əˈmeɪzɪŋ/",
+        "definition": "very surprising, especially in a way that you like or admire"
+      },
+      {
+        "word": "climate",
+        "pos": "noun",
+        "ipa": "/ˈklaɪmət/",
+        "definition": "the general weather conditions usually found in a particular place"
+      },
+      {
+        "word": "countryside",
+        "pos": "noun",
+        "ipa": "/ˈkʌntrisaɪd/",
+        "definition": "areas away from towns and cities, with farms, fields, and trees"
+      },
+      {
+        "word": "environment",
+        "pos": "noun",
+        "ipa": "/ɪnˈvaɪrənmənt/",
+        "definition": "the natural world, including the land, water, air, plants, and animals"
+      },
+      {
+        "word": "extinct",
+        "pos": "adjective",
+        "ipa": "/ɪkˈstɪŋkt/",
+        "definition": "no longer existing as a type of plant or animal"
+      },
+      {
+        "word": "forecast",
+        "pos": "verb, noun",
+        "ipa": "/ˈfɔːkɑːst/",
+        "definition": "to say what is likely to happen in the future, especially about the weather; a statement about what is likely to happen"
+      },
+      {
+        "word": "freezing",
+        "pos": "adjective",
+        "ipa": "/ˈfriːzɪŋ/",
+        "definition": "very cold, below 0°C"
+      },
+      {
+        "word": "global",
+        "pos": "adjective",
+        "ipa": "/ˈɡləʊbəl/",
+        "definition": "including or affecting the whole world"
+      },
+      {
+        "word": "heatwave",
+        "pos": "noun",
+        "ipa": "/ˈhiːtweɪv/",
+        "definition": "a continuous period of very hot weather, especially when this is unusual"
+      },
+      {
+        "word": "insect",
+        "pos": "noun",
+        "ipa": "/ˈɪnsekt/",
+        "definition": "a small animal that has six legs and often has wings"
+      },
+      {
+        "word": "lightning",
+        "pos": "noun",
+        "ipa": "/ˈlaɪtnɪŋ/",
+        "definition": "the bright flashes of light that you see in the sky during a storm"
+      },
+      {
+        "word": "litter",
+        "pos": "verb, noun",
+        "ipa": "/ˈlɪtə(r)/",
+        "definition": "to drop rubbish on the ground in a public place; rubbish dropped on the ground in a public place"
+      },
+      {
+        "word": "local",
+        "pos": "adjective",
+        "ipa": "/ˈləʊkəl/",
+        "definition": "in or related to the area that you live in, or to a particular area"
+      },
+      {
+        "word": "locate",
+        "pos": "verb",
+        "ipa": "/ləʊˈkeɪt/",
+        "definition": "to find out the exact place where someone or something is; to be situated in a particular place"
+      },
+      {
+        "word": "mammal",
+        "pos": "noun",
+        "ipa": "/ˈmæməl/",
+        "definition": "an animal that is born from its mother's body and drinks its mother's milk as a baby"
+      },
+      {
+        "word": "mild",
+        "pos": "adjective",
+        "ipa": "/maɪld/",
+        "definition": "warm and pleasant, especially warmer than usual for the time of year"
+      },
+      {
+        "word": "name",
+        "pos": "verb, noun",
+        "ipa": "/neɪm/",
+        "definition": "to give someone or something a name; a word or set of words used to refer to a person or thing"
+      },
+      {
+        "word": "origin",
+        "pos": "noun",
+        "ipa": "/ˈɒrɪdʒɪn/",
+        "definition": "the place or moment at which something begins to exist"
+      },
+      {
+        "word": "planet",
+        "pos": "noun",
+        "ipa": "/ˈplænɪt/",
+        "definition": "a very large round object that moves around the Sun or another star"
+      },
+      {
+        "word": "preserve",
+        "pos": "verb",
+        "ipa": "/prɪˈzɜːv/",
+        "definition": "to take care of a place or building in order to prevent it from being harmed or destroyed"
+      },
+      {
+        "word": "recycle",
+        "pos": "verb",
+        "ipa": "/ˌriːˈsaɪkəl/",
+        "definition": "to treat waste materials so that they can be used again"
+      },
+      {
+        "word": "reptile",
+        "pos": "noun",
+        "ipa": "/ˈreptaɪl/",
+        "definition": "a cold-blooded animal such as a snake or lizard that usually lays eggs"
+      },
+      {
+        "word": "rescue",
+        "pos": "verb, noun",
+        "ipa": "/ˈreskjuː/",
+        "definition": "to save someone or something from a dangerous situation; an act of saving someone or something from danger"
+      },
+      {
+        "word": "satellite",
+        "pos": "noun",
+        "ipa": "/ˈsætəlaɪt/",
+        "definition": "an object sent into space to travel round the Earth, or a natural object such as a moon moving round a planet"
+      },
+      {
+        "word": "shower",
+        "pos": "noun",
+        "ipa": "/ˈʃaʊə(r)/",
+        "definition": "a short period when it rains"
+      },
+      {
+        "word": "solar system",
+        "pos": "noun phrase",
+        "ipa": "/ˈsəʊlə ˌsɪstəm/",
+        "definition": "the Sun and the group of planets that move around it"
+      },
+      {
+        "word": "species",
+        "pos": "noun",
+        "ipa": "/ˈspiːʃiːz/",
+        "definition": "a plant or animal group whose members all have similar general features"
+      },
+      {
+        "word": "thunder",
+        "pos": "noun",
+        "ipa": "/ˈθʌndə(r)/",
+        "definition": "the loud noise that you sometimes hear in the sky during a storm"
+      },
+      {
+        "word": "wild",
+        "pos": "adjective",
+        "ipa": "/waɪld/",
+        "definition": "living or growing in natural conditions and not raised by humans"
+      },
+      {
+        "word": "wildlife",
+        "pos": "noun",
+        "ipa": "/ˈwaɪldlaɪf/",
+        "definition": "animals, birds, and plants that live in natural conditions"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "blow up",
+        "meaning": "explode"
+      },
+      {
+        "verb": "build up",
+        "meaning": "increase"
+      },
+      {
+        "verb": "clear up",
+        "meaning": "tidy"
+      },
+      {
+        "verb": "go out",
+        "meaning": "stop burning"
+      },
+      {
+        "verb": "keep out",
+        "meaning": "prevent from entering"
+      },
+      {
+        "verb": "put down",
+        "meaning": "stop holding"
+      },
+      {
+        "verb": "put out",
+        "meaning": "make something stop burning"
+      },
+      {
+        "verb": "put up",
+        "meaning": "put something on a wall (eg, a picture)"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "at most",
+        "example": "It will take an hour at most to pick up this rubbish."
+      },
+      {
+        "phrase": "at the top/bottom (of)",
+        "example": "There are lots of strange fish at the bottom of the sea."
+      },
+      {
+        "phrase": "in the beginning",
+        "example": "In the beginning, I didn't think I'd enjoy camping in the snow."
+      },
+      {
+        "phrase": "in the distance",
+        "example": "I could just see the top of the mountain in the distance."
+      },
+      {
+        "phrase": "in total",
+        "example": "In total, there are over eighty different types of animal in the zoo."
+      },
+      {
+        "phrase": "on top (of)",
+        "example": "A beautiful golden eagle was sitting on top of the tree."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "centre",
+        "forms": [
+          "central"
+        ]
+      },
+      {
+        "root": "circle",
+        "forms": [
+          "circular"
+        ]
+      },
+      {
+        "root": "danger",
+        "forms": [
+          "dangerous"
+        ]
+      },
+      {
+        "root": "deep",
+        "forms": [
+          "deeply",
+          "depth"
+        ]
+      },
+      {
+        "root": "destroy",
+        "forms": [
+          "destruction",
+          "destructive"
+        ]
+      },
+      {
+        "root": "fog",
+        "forms": [
+          "foggy"
+        ]
+      },
+      {
+        "root": "garden",
+        "forms": [
+          "gardener",
+          "gardening"
+        ]
+      },
+      {
+        "root": "invade",
+        "forms": [
+          "invasion",
+          "invader"
+        ]
+      },
+      {
+        "root": "nature",
+        "forms": [
+          "natural",
+          "naturally"
+        ]
+      },
+      {
+        "root": "pollute",
+        "forms": [
+          "pollution",
+          "polluted"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "afraid of"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "aware of"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "enthusiastic about"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "serious about"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "short of"
+      },
+      {
+        "category": "verbs",
+        "pattern": "escape from"
+      },
+      {
+        "category": "verbs",
+        "pattern": "prevent sb from"
+      },
+      {
+        "category": "verbs",
+        "pattern": "save sth from"
+      },
+      {
+        "category": "verbs",
+        "pattern": "think about"
+      },
+      {
+        "category": "verbs",
+        "pattern": "worry about"
+      },
+      {
+        "category": "nouns",
+        "pattern": "damage to"
+      },
+      {
+        "category": "nouns",
+        "pattern": "an increase in"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the words in the boxes.",
+      "type": "fill-blank",
+      "wordBank": [
+        "climate",
+        "forecast",
+        "heatwave",
+        "lightning",
+        "shower",
+        "thunder",
+        "insect",
+        "mammal",
+        "reptile",
+        "species",
+        "wildlife"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Have you heard what the weather ___ is for tomorrow?",
+          "answers": [
+            [
+              "forecast"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Britain is experiencing a ___ at the moment. It's unusually hot and it hasn't rained for several weeks.",
+          "answers": [
+            [
+              "heatwave"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It's not going to rain much, but there might be the occasional ___.",
+          "answers": [
+            [
+              "shower"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "During the thunderstorm, the ___ was so loud I hid under the bed!",
+          "answers": [
+            [
+              "thunder"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ hit a tree in the garden during the thunderstorm and a branch came off.",
+          "answers": [
+            [
+              "Lightning",
+              "lightning"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I wish I lived in a country with a warmer ___.",
+          "answers": [
+            [
+              "climate"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I don't see a lot of ___ because I live in a big city.",
+          "answers": [
+            [
+              "wildlife"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It's very unusual to see this ___ of bird round here at this time of year.",
+          "answers": [
+            [
+              "species"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "If it's got six legs, it's probably a/an ___.",
+          "answers": [
+            [
+              "insect"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Humans and monkeys are different types of ___.",
+          "answers": [
+            [
+              "mammal"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Snakes and lizards are different kinds of ___.",
+          "answers": [
+            [
+              "reptile"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Write one word in each gap. The first letter is given to help you.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If we all r___ our paper, fewer trees would be cut down.",
+          "hint": "r...",
+          "answers": [
+            [
+              "recycled",
+              "ecycled"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The castle is perfectly p___, so it's just like it was four hundred years ago.",
+          "hint": "p...",
+          "answers": [
+            [
+              "preserved",
+              "reserved"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If only we could go to the c___ to get some fresh air.",
+          "hint": "c...",
+          "answers": [
+            [
+              "countryside",
+              "ountryside"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Many plants and animals are in danger of becoming e___. If they do, we'll never see them again.",
+          "hint": "e...",
+          "answers": [
+            [
+              "extinct",
+              "xtinct"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Zoos give us the opportunity to see w___ animals up close.",
+          "hint": "w...",
+          "answers": [
+            [
+              "wild",
+              "ild"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The weather is quite m___ here, even in the winter. It rarely snows.",
+          "hint": "m...",
+          "answers": [
+            [
+              "mild",
+              "ild"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The l___ weather forecast is usually much more accurate than the national one.",
+          "hint": "l...",
+          "answers": [
+            [
+              "local",
+              "ocal"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I wish you wouldn't drop your l___ on the ground. Put it in the bin!",
+          "hint": "l...",
+          "answers": [
+            [
+              "litter",
+              "itter"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Scientists have n___ the new planet 'Sedna'.",
+          "hint": "n...",
+          "answers": [
+            [
+              "named",
+              "amed"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Looking down at the Earth from space must be an a___ experience.",
+          "hint": "a...",
+          "answers": [
+            [
+              "amazing",
+              "mazing"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "It's f___ in here! Let's put the heating on.",
+          "hint": "f...",
+          "answers": [
+            [
+              "freezing",
+              "reezing"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The wildlife park is l___ 15 km outside the town.",
+          "hint": "l...",
+          "answers": [
+            [
+              "located",
+              "ocated"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "If you get lost in the desert, there will be no one around to r___ you!",
+          "hint": "r...",
+          "answers": [
+            [
+              "rescue",
+              "escue"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Climate change is a g___ problem. Every country in the world is affected.",
+          "hint": "g...",
+          "answers": [
+            [
+              "global",
+              "lobal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Each of the words in bold is in the wrong sentence. Write the correct word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The sun is at the centre of the solar **origin**. → ___",
+          "answers": [
+            [
+              "system"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The Earth is the **satellite** that we live on. → ___",
+          "answers": [
+            [
+              "planet"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The moon goes round the Earth so it's a/an **planet**. → ___",
+          "answers": [
+            [
+              "satellite"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The **system** on the moon is very different to the one on Earth. For example, there are no plants on the moon. → ___",
+          "answers": [
+            [
+              "environment"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Scientists aren't sure of the **environment** of the moon, but they think that maybe it was once part of the Earth. → ___",
+          "answers": [
+            [
+              "origin"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "They're going to blow"
+        },
+        {
+          "num": 2,
+          "text": "Let's clear"
+        },
+        {
+          "num": 3,
+          "text": "I'm going to put"
+        },
+        {
+          "num": 4,
+          "text": "There was a sign saying 'Keep"
+        },
+        {
+          "num": 5,
+          "text": "How long did it take to put"
+        },
+        {
+          "num": 6,
+          "text": "I'll just put this box"
+        },
+        {
+          "num": 7,
+          "text": "The traffic has built"
+        },
+        {
+          "num": 8,
+          "text": "The fire will go"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "up a sign to tell people not to drop any litter."
+        },
+        {
+          "key": "B",
+          "text": "down and then I'll help you with the tent."
+        },
+        {
+          "key": "C",
+          "text": "up the old bridge with dynamite."
+        },
+        {
+          "key": "D",
+          "text": "up a lot round here over recent years."
+        },
+        {
+          "key": "E",
+          "text": "Out' on the gate."
+        },
+        {
+          "key": "F",
+          "text": "up this rubbish and put it in the bin."
+        },
+        {
+          "key": "G",
+          "text": "out unless we put some more wood on."
+        },
+        {
+          "key": "H",
+          "text": "out the forest fire?"
+        }
+      ],
+      "answers": {
+        "1": "C",
+        "2": "F",
+        "3": "A",
+        "4": "E",
+        "5": "H",
+        "6": "B",
+        "7": "D",
+        "8": "G"
+      }
+    },
+    {
+      "letter": "E",
+      "section": "Prepositional phrases",
+      "instruction": "Complete using the word given. Write between two and four words.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "A beautiful golden eagle was sitting ___ the tree.",
+          "hint": "top",
+          "answers": [
+            [
+              "on top of"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I could just see the top of the mountain ___.",
+          "hint": "distance",
+          "answers": [
+            [
+              "in the distance"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It will take an hour ___ to pick up this rubbish.",
+          "hint": "most",
+          "answers": [
+            [
+              "at most"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___, there are over eighty different types of animal in the zoo.",
+          "hint": "total",
+          "answers": [
+            [
+              "In total",
+              "in total"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___, I didn't think I'd enjoy camping in the snow, but it was actually great fun!",
+          "hint": "beginning",
+          "answers": [
+            [
+              "In the beginning",
+              "in the beginning"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "There are lots of strange fish ___ the sea.",
+          "hint": "bottom",
+          "answers": [
+            [
+              "at the bottom of"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word formation",
+      "instruction": "One of the words in each sentence is in the wrong form. Write the correct word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "This path looks a bit danger to me. → ___",
+          "answers": [
+            [
+              "dangerous"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This submarine only goes to a deep of 500 metres. → ___",
+          "answers": [
+            [
+              "depth"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Scientists worry about the destroying of the Amazonian rainforests. → ___",
+          "answers": [
+            [
+              "destruction"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Garden must be a very interesting hobby. → ___",
+          "answers": [
+            [
+              "Gardening",
+              "gardening"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Air pollute is a serious problem, especially in cities. → ___",
+          "answers": [
+            [
+              "pollution"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "What's it like living in centre London? → ___",
+          "answers": [
+            [
+              "central"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We should let animals live in their nature environment rather than keep them in zoos. → ___",
+          "answers": [
+            [
+              "natural"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It's so fog that I can't see where I'm going. → ___",
+          "answers": [
+            [
+              "foggy"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "What would you do if there was an invade of the Earth by aliens? → ___",
+          "answers": [
+            [
+              "invasion"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The island is almost completely circle. → ___",
+          "answers": [
+            [
+              "circular"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "EarthWatch — the environmental organisation that cares",
+      "passage": "Are you worried (1) ___ our planet?\n\nWe at EarthWatch care about the damage that's being done (2) ___ our environment. We're aware (3) ___ the problems that this damage will cause in the future, and we believe that we're extremely short (4) ___ time. If we don't act soon, it will be too late!\n\nThere's been an increase (5) ___ all kinds of pollution in the past hundred years. This pollution is destroying the ozone layer, and creating global warming. We've got to prevent people (6) ___ polluting the planet further. It's not going to be easy to save the Earth (7) ___ destruction, but we have to try.\n\nIf you're afraid (8) ___ what might happen if we don't all change our ways, if you're serious (9) ___ helping to save the world, if you're enthusiastic (10) ___ fighting for the only planet we've got, then we want to hear from you!\n\nThink (11) ___ it! You can't escape (12) ___ the facts. The Earth is in danger and it's going to take every single one of us to help save it. Join us today!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "from"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+{
+  "id": "unit-11",
+  "number": 11,
+  "type": "grammar",
+  "title": "The passive 2",
+  "bookPages": "45-47",
+  "pdfPages": [
+    44,
+    45,
+    46
+  ],
+  "lessons": [
+    {
+      "heading": "The passive (present continuous, present perfect simple, past continuous, past perfect simple, be going to, modals)",
+      "forms": [
+        {
+          "label": "form",
+          "text": "be in the right form + past participle"
+        },
+        {
+          "label": "statement",
+          "text": "The pizzas are being ..."
+        },
+        {
+          "label": "negative",
+          "text": "The pizzas aren't (are not) being ..."
+        },
+        {
+          "label": "question",
+          "text": "Are the pizzas being ...?"
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Tense",
+          "Active",
+          "Passive"
+        ],
+        "rows": [
+          [
+            "present continuous",
+            "My aunt is doing the washing-up.",
+            "The washing-up is being done by my aunt."
+          ],
+          [
+            "present perfect simple",
+            "My cousin has sent the invitations.",
+            "The invitations have been sent by my cousin."
+          ],
+          [
+            "past continuous",
+            "My uncle was cleaning the car.",
+            "The car was being cleaned by my uncle."
+          ],
+          [
+            "past perfect simple",
+            "Our neighbours had taken the twins to the zoo.",
+            "The twins had been taken to the zoo by our neighbours."
+          ],
+          [
+            "be going to",
+            "They're going to invite Phil to the party.",
+            "Phil is going to be invited to the party."
+          ],
+          [
+            "modals",
+            "They might invite Kyle to the party.",
+            "Kyle might be invited to the party."
+          ],
+          [
+            "modals",
+            "We should tell Jenny about the party.",
+            "Jenny should be told about the party."
+          ],
+          [
+            "modals",
+            "We must tell Dominic about the concert.",
+            "Dominic must be told about the concert."
+          ],
+          [
+            "modals",
+            "We can hold the party at Jack's house.",
+            "The party can be held at Jack's house."
+          ]
+        ]
+      },
+      "uses": [],
+      "helpfulHints": [
+        "For the passive form of the present simple, past simple and will, see Unit 10.",
+        "For the uses of the passive, see Unit 10."
+      ],
+      "watchOut": [
+        "We can use by to emphasise who does something. ✓ My sister's bedroom was painted by my parents. (= My parents painted my sister's bedroom.)",
+        "We can use with to emphasise what someone uses. ✓ Soup is usually eaten with a spoon. (= You usually use a spoon to eat soup.)",
+        "We don't use by or with when we don't need to say, or don't know, who does something. ✓ Mrs Fisher was taken to hospital yesterday."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Look at the picture and match to make sentences.",
+      "type": "match",
+      "imageRef": "page-045",
+      "left": [
+        {
+          "num": 1,
+          "text": "The carnival lorry is"
+        },
+        {
+          "num": 2,
+          "text": "The lorry has"
+        },
+        {
+          "num": 3,
+          "text": "The gorilla has"
+        },
+        {
+          "num": 4,
+          "text": "Everyone watching is"
+        },
+        {
+          "num": 5,
+          "text": "The best song might"
+        },
+        {
+          "num": 6,
+          "text": "Have the costumes"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "been given a banana by the pirate."
+        },
+        {
+          "key": "B",
+          "text": "going to be given a balloon by the astronaut."
+        },
+        {
+          "key": "C",
+          "text": "be sung by the cowboy."
+        },
+        {
+          "key": "D",
+          "text": "being driven by a clown."
+        },
+        {
+          "key": "E",
+          "text": "been bought from a fancy-dress shop?"
+        },
+        {
+          "key": "F",
+          "text": "been decorated with lots of flowers."
+        }
+      ],
+      "answers": {
+        "1": "D",
+        "2": "F",
+        "3": "A",
+        "4": "B",
+        "5": "C",
+        "6": "E"
+      }
+    },
+    {
+      "letter": "B",
+      "instruction": "Look at the picture again and circle the correct word.",
+      "type": "choice",
+      "imageRef": "page-045",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The balloons had all been ___ up before the carnival started.",
+          "options": [
+            "blowing",
+            "blown"
+          ],
+          "answer": "blown"
+        },
+        {
+          "num": 2,
+          "prompt": "The bananas ___ all been eaten yet.",
+          "options": [
+            "haven't",
+            "aren't"
+          ],
+          "answer": "haven't"
+        },
+        {
+          "num": 3,
+          "prompt": "The lorry isn't ___ driven by the gorilla.",
+          "options": [
+            "been",
+            "being"
+          ],
+          "answer": "being"
+        },
+        {
+          "num": 4,
+          "prompt": "A young boy ___ just taken a balloon from the astronaut.",
+          "options": [
+            "was",
+            "has"
+          ],
+          "answer": "has"
+        },
+        {
+          "num": 5,
+          "prompt": "A prize is going to ___ given to the person in the best fancy dress.",
+          "options": [
+            "have",
+            "be"
+          ],
+          "answer": "be"
+        },
+        {
+          "num": 6,
+          "prompt": "The prize might not be ___ to the clown.",
+          "options": [
+            "awarding",
+            "awarded"
+          ],
+          "answer": "awarded"
+        },
+        {
+          "num": 7,
+          "prompt": "___ the lorry been decorated well?",
+          "options": [
+            "Has",
+            "Is"
+          ],
+          "answer": "Has"
+        },
+        {
+          "num": 8,
+          "prompt": "Can songs be sung ___ people in the crowd, too?",
+          "options": [
+            "by",
+            "with"
+          ],
+          "answer": "by"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using by or with.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "That book was written ___ my uncle!",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Are the best photos usually taken ___ digital cameras?",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "That song has been sung ___ lots of famous singers.",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Is your hair cut ___ a professional hairdresser?",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Should the paper be cut ___ a pair of scissors?",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "All the candles had been lit ___ the same match.",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The film isn't going to be directed ___ Steven Spielberg after all.",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete each second sentence so that it has a similar meaning to the first sentence. Write no more than four words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think John has taken my jacket.",
+          "prefix": "I think my jacket",
+          "suffix": "John.",
+          "answers": [
+            "has been taken by",
+            "'s been taken by"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "You should cook the chicken for at least an hour.",
+          "prefix": "The chicken",
+          "suffix": "for at least an hour.",
+          "answers": [
+            "should be cooked"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "They're showing that film at the cinema in town.",
+          "prefix": "That film",
+          "suffix": "at the cinema in town.",
+          "answers": [
+            "is being shown",
+            "'s being shown"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They hadn't invented digital cameras when we took that photo.",
+          "prefix": "Digital cameras",
+          "suffix": "when that photo was taken.",
+          "answers": [
+            "hadn't been invented",
+            "had not been invented"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When I got there, Carly was doing the ironing, so I didn't have to do it!",
+          "prefix": "When I got there, the ironing",
+          "suffix": "Carly, so I didn't have to do it!",
+          "answers": [
+            "was being done by",
+            "was being done"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "They were using hot soapy water to wash all the cars.",
+          "prefix": "All the cars",
+          "suffix": "hot soapy water.",
+          "answers": [
+            "were being washed with"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Read the text and answer the questions. Use the correct form of the passive.",
+      "type": "rewrite",
+      "title": "Doing the housework (by Lisa Porter, Class 4b)",
+      "passage": "At home, we all share the housework. My dad loves cooking, so he cooks all the food. Sometimes we help him, though. Next weekend, for example, we're having a party so I'm going to help him. In the past, my mum did all the shopping. She started a new job last year though, so I've done most of the shopping since then. It's easy, because I shop online. That means I order everything on the Internet (my dad lets me use his credit card!) and someone from the supermarket delivers it to our house.\nMy brother, Andy, cleans the bathroom nearly every day. He didn't do it yesterday, so he might do it later today. My sister Angelina sweeps the floors. She uses a really old brush. I think she should use a vacuum cleaner! You can save time if you use electrical equipment.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Does only one person do the housework in Lisa's house?",
+          "prefix": "No, the housework",
+          "suffix": ".",
+          "answers": [
+            "is shared",
+            "is shared by everyone",
+            "is shared by all of them"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Who cooks the food?",
+          "prefix": "The food",
+          "suffix": ".",
+          "answers": [
+            "is cooked by Lisa's dad",
+            "is cooked by her dad"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Who is going to help Lisa's dad next weekend?",
+          "prefix": "Lisa's dad",
+          "suffix": ".",
+          "answers": [
+            "is going to be helped by Lisa",
+            "is going to be helped by her"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Who did all the shopping until about a year ago?",
+          "prefix": "Until about a year ago, the shopping",
+          "suffix": ".",
+          "answers": [
+            "was done by Lisa's mum",
+            "was done by her mum",
+            "was all done by Lisa's mum"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Who has done most of the shopping since then?",
+          "prefix": "Since then, most of the shopping",
+          "suffix": ".",
+          "answers": [
+            "has been done by Lisa",
+            "has been done by her"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Does Lisa take the shopping home from the supermarket?",
+          "prefix": "No, it",
+          "suffix": ".",
+          "answers": [
+            "is delivered to their house",
+            "is delivered",
+            "'s delivered to their house",
+            "'s delivered",
+            "is delivered by someone from the supermarket"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "How often does someone clean the bathroom?",
+          "prefix": "It",
+          "suffix": ".",
+          "answers": [
+            "is cleaned nearly every day",
+            "'s cleaned nearly every day"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "When might someone next clean the bathroom?",
+          "prefix": "It",
+          "suffix": ".",
+          "answers": [
+            "might be cleaned later today",
+            "might next be cleaned later today"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "How does Angelina sweep the floors?",
+          "prefix": "The floors",
+          "suffix": ".",
+          "answers": [
+            "are swept with a really old brush",
+            "are swept with an old brush"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "What does Lisa think Angelina should use?",
+          "prefix": "Lisa thinks a vacuum cleaner",
+          "suffix": ".",
+          "answers": [
+            "should be used"
+          ]
+        }
+      ]
+    }
+  ]
+}

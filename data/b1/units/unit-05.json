@@ -1,0 +1,555 @@
+{
+  "id": "unit-5",
+  "number": 5,
+  "type": "grammar",
+  "title": "Past perfect simple, past perfect continuous",
+  "bookPages": "21-23",
+  "pdfPages": [
+    20,
+    21,
+    22
+  ],
+  "lessons": [
+    {
+      "heading": "Past perfect simple",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "had + past participle"
+        },
+        {
+          "label": "statement",
+          "text": "I/you/he/she/it/we/they had ('d) written ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/he/she/it/we/they had not (hadn't) written ..."
+        },
+        {
+          "label": "question",
+          "text": "Had I/you/he/she/it/we/they written ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions and states before a moment in the past",
+          "example": "I'd finished my homework a few minutes before the lesson started. / Mrs Cross had been a teacher for twenty years before she became a head teacher."
+        },
+        {
+          "use": "Finished actions and states where the important thing is the result at a moment in the past",
+          "example": "We were happy because we'd all done our homework."
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "pairs",
+          "intro": "Often used with:",
+          "rows": [
+            [
+              "by",
+              "I'd finished my homework **by** eight o'clock."
+            ],
+            [
+              "by the time",
+              "**By the time** I got to class, the lesson had started."
+            ],
+            [
+              "before",
+              "The teacher had checked the answers **before** the lesson."
+            ],
+            [
+              "after",
+              "I left **after** I'd finished the test."
+            ],
+            [
+              "just",
+              "Simon had **just** finished the test when the bell rang."
+            ],
+            [
+              "when",
+              "I left **when** I'd finished the test."
+            ]
+          ]
+        }
+      ],
+      "watchOut": [
+        "Whether we use the past simple or the past perfect simple can change the meaning of a sentence. ✓ The lesson started when I arrived. (= I arrived and then the lesson started.) ✓ The lesson had started when I arrived. (= The lesson started and then I arrived.)",
+        "Some verbs have irregular past participle forms. See page 182."
+      ],
+      "wordList": []
+    },
+    {
+      "heading": "Past perfect continuous",
+      "forms": [
+        {
+          "label": "rule",
+          "text": "had + been + -ing"
+        },
+        {
+          "label": "statement",
+          "text": "I/you/he/she/it/we/they had ('d) been writing..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/he/she/it/we/they had not (hadn't) been writing..."
+        },
+        {
+          "label": "question",
+          "text": "Had I/you/he/she/it/we/they been writing...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions continuing up to, or stopping just before, a moment in the past",
+          "example": "We'd been doing grammar exercises for over an hour, so we were really bored! / They had a break because they'd been working so hard."
+        }
+      ],
+      "helpfulHints": [
+        {
+          "type": "pairs",
+          "intro": "Often used with:",
+          "rows": [
+            [
+              "for",
+              "Tony had been studying **for** hours, so he had a headache."
+            ],
+            [
+              "since",
+              "She'd been hoping to win the competition **since** the summer."
+            ],
+            [
+              "before",
+              "We'd been talking about the Internet **before** the lesson started."
+            ],
+            [
+              "all day/night/etc",
+              "I'd been studying **all day**."
+            ]
+          ]
+        }
+      ],
+      "watchOut": [
+        "The past perfect simple often emphasises the result of an action: ✓ She'd written an article for the school newspaper. (= She'd finished it.)",
+        "The past perfect continuous often emphasises the action, and the time spent on the action, rather than the result: ✓ She'd been writing an article for the newspaper. (= She'd started, but she hadn't finished it.)"
+      ],
+      "wordList": []
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct past perfect simple form of the verbs in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "By the time I arrived, everyone ___ !",
+          "hint": "leave",
+          "answers": [
+            [
+              "had left",
+              "'d left"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Steve ___ the film, so he didn't come with us to the cinema.",
+          "hint": "already / see",
+          "answers": [
+            [
+              "had already seen",
+              "'d already seen"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Tina ___ doing the housework by seven o'clock, so she called Andrea to tell her she would be late.",
+          "hint": "not / finish",
+          "answers": [
+            [
+              "hadn't finished",
+              "had not finished"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___ to Billy when I rang?",
+          "hint": "you / just / speak",
+          "answers": [
+            [
+              "Had you just spoken"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The car broke down just after ___ .",
+          "hint": "we / set off",
+          "answers": [
+            [
+              "we had set off",
+              "we'd set off"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I didn't eat anything at the party because ___ at home.",
+          "hint": "I / already / eat",
+          "answers": [
+            [
+              "I had already eaten",
+              "I'd already eaten"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ about the accident before you saw it on TV?",
+          "hint": "you / hear",
+          "answers": [
+            [
+              "Had you heard"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Choose the sentence (A or B) which means the same as the first sentence.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We'd had dinner when Wendy arrived.",
+          "options": [
+            "Wendy arrived and then we had dinner.",
+            "We had dinner and then Wendy arrived."
+          ],
+          "answer": "We had dinner and then Wendy arrived."
+        },
+        {
+          "num": 2,
+          "prompt": "I read the book after I'd seen the film.",
+          "options": [
+            "I saw the film and then I read the book.",
+            "I read the book and then I saw the film."
+          ],
+          "answer": "I saw the film and then I read the book."
+        },
+        {
+          "num": 3,
+          "prompt": "By the time Dad came home, I'd gone to bed.",
+          "options": [
+            "I went to bed before Dad came home.",
+            "I went to bed after Dad came home."
+          ],
+          "answer": "I went to bed before Dad came home."
+        },
+        {
+          "num": 4,
+          "prompt": "She didn't go to bed until her mum had come home.",
+          "options": [
+            "She went to bed and then her mum came home.",
+            "Her mum came home and then she went to bed."
+          ],
+          "answer": "Her mum came home and then she went to bed."
+        },
+        {
+          "num": 5,
+          "prompt": "Mr Banks hadn't arrived at the office by the time I got there.",
+          "options": [
+            "I arrived before Mr Banks.",
+            "Mr Banks arrived before me."
+          ],
+          "answer": "I arrived before Mr Banks."
+        },
+        {
+          "num": 6,
+          "prompt": "They'd bought the plane tickets before they heard about the cheaper flight.",
+          "options": [
+            "They bought the plane tickets and later they heard about the cheaper flight.",
+            "They heard about the cheaper flight and then they bought the plane tickets."
+          ],
+          "answer": "They bought the plane tickets and later they heard about the cheaper flight."
+        },
+        {
+          "num": 7,
+          "prompt": "The girls had tidied the house when the visitors arrived.",
+          "options": [
+            "The visitors arrived and later the girls tidied the house.",
+            "The girls tidied the house and then the visitors arrived."
+          ],
+          "answer": "The girls tidied the house and then the visitors arrived."
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write sentences using the prompts. One of the verbs must be in the past perfect simple.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "we / just / hear / the news / when / you / ring",
+          "answers": [
+            "We'd just heard the news when you rang.",
+            "We had just heard the news when you rang."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I / already / think of / that / before / you / suggest / it",
+          "answers": [
+            "I'd already thought of that before you suggested it.",
+            "I had already thought of that before you suggested it."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "when / I / turn on / the TV / the programme / already / start",
+          "answers": [
+            "When I turned on the TV, the programme had already started."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "she / be / hungry / because / she / not / eat / anything / all day",
+          "answers": [
+            "She was hungry because she hadn't eaten anything all day.",
+            "She was hungry because she had not eaten anything all day."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "by the time / I leave / school / I / decide / to become / a musician",
+          "answers": [
+            "By the time I left school, I'd decided to become a musician.",
+            "By the time I left school, I had decided to become a musician."
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Look at the pictures and complete the sentences. Use the correct form of the past perfect continuous.",
+      "type": "fill-blank",
+      "imageRef": "page-022",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "She was tired because ___ .",
+          "hint": "run",
+          "answers": [
+            [
+              "she'd been running",
+              "she had been running"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "They were hot because ___ .",
+          "hint": "dance",
+          "answers": [
+            [
+              "they'd been dancing",
+              "they had been dancing"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The garden was flooded because ___ .",
+          "hint": "it / rain / all night",
+          "answers": [
+            [
+              "it had been raining all night",
+              "it'd been raining all night"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Did they crash because ___ ?",
+          "hint": "drive / too fast",
+          "answers": [
+            [
+              "they'd been driving too fast",
+              "they had been driving too fast"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When I arrived, ___ .",
+          "hint": "they / wait / for over half an hour",
+          "answers": [
+            [
+              "they'd been waiting for over half an hour",
+              "they had been waiting for over half an hour"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "When I got there, ___ .",
+          "hint": "they / not / wait / long",
+          "answers": [
+            [
+              "they hadn't been waiting long",
+              "they had not been waiting long"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'd only ___ the washing-up for a few minutes when Clare came home, so she offered to finish it.",
+          "options": [
+            "done",
+            "been doing"
+          ],
+          "answer": "been doing"
+        },
+        {
+          "num": 2,
+          "prompt": "Had you already ___ James his birthday present when we gave him ours?",
+          "options": [
+            "given",
+            "been giving"
+          ],
+          "answer": "given"
+        },
+        {
+          "num": 3,
+          "prompt": "Gail hadn't ___ me that she would help me, so I wasn't angry when she didn't.",
+          "options": [
+            "told",
+            "been telling"
+          ],
+          "answer": "told"
+        },
+        {
+          "num": 4,
+          "prompt": "Mum had ___ her cup of tea for several minutes before she realised it had salt in it!",
+          "options": [
+            "drunk",
+            "been drinking"
+          ],
+          "answer": "been drinking"
+        },
+        {
+          "num": 5,
+          "prompt": "We'd ___ ready all day when they called to say the party had been cancelled.",
+          "options": [
+            "got",
+            "been getting"
+          ],
+          "answer": "been getting"
+        },
+        {
+          "num": 6,
+          "prompt": "It was a fantastic experience because I'd never ___ in a plane before.",
+          "options": [
+            "flown",
+            "been flying"
+          ],
+          "answer": "flown"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "If a line is correct, put a tick (✓). If there is an extra word in a line, write the word.",
+      "type": "passage-error",
+      "passage": "Dear Diary,\n(1) This morning my exam results finally had came. I'd been expecting\n(2) them for the last week. I knew I'd been done quite well, but I was\n(3) still nervous as I had opened the envelope. Before I'd had a chance to\n(4) look at them, my sister ran up and pulled them out of my hand! She\n(5) had read them out one by one. 'English A, maths A, biology A,\n(6) French A ... ' This was the news I'd been waiting for. I'd got As in\n(7) every subject - even geography, which I hadn't been making sure\n(8) about! When Mum and Dad heard the news, they immediately started\n(9) been shouting with joy. By the time I'd had breakfast, Mum had\n(10) already called Grandma and Grandpa and had yet told the neighbours!",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "This morning my exam results finally had came. I'd been expecting",
+          "answers": [
+            "had"
+          ],
+          "example": true
+        },
+        {
+          "num": 2,
+          "wrong": "them for the last week. I knew I'd been done quite well, but I was",
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "still nervous as I had opened the envelope. Before I'd had a chance to",
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "look at them, my sister ran up and pulled them out of my hand! She",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "had read them out one by one. 'English A, maths A, biology A,",
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "French A ... ' This was the news I'd been waiting for. I'd got As in",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "every subject - even geography, which I hadn't been making sure",
+          "answers": [
+            "making"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "about! When Mum and Dad heard the news, they immediately started",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "been shouting with joy. By the time I'd had breakfast, Mum had",
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "already called Grandma and Grandpa and had yet told the neighbours!",
+          "answers": [
+            "yet"
+          ]
+        }
+      ]
+    }
+  ]
+}

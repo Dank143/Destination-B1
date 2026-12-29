@@ -1,0 +1,1006 @@
+{
+  "id": "unit-3",
+  "number": 3,
+  "type": "vocabulary",
+  "title": "Fun and games",
+  "bookPages": "12-15",
+  "pdfPages": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "beat",
+        "pos": "verb",
+        "definition": "to defeat someone in a game, competition, or fight",
+        "ipa": "/biːt/"
+      },
+      {
+        "word": "board game",
+        "pos": "noun phrase",
+        "definition": "any game in which you move pieces on a flat board",
+        "ipa": "/ˈbɔːd ɡeɪm/"
+      },
+      {
+        "word": "captain",
+        "pos": "noun",
+        "definition": "the leader of a sports team",
+        "ipa": "/ˈkæptɪn/"
+      },
+      {
+        "word": "challenge",
+        "pos": "verb, noun",
+        "definition": "to invite someone to compete; something difficult that tests your ability",
+        "ipa": "/ˈtʃælɪndʒ/"
+      },
+      {
+        "word": "champion",
+        "pos": "noun",
+        "definition": "someone who has won a competition, especially in sport",
+        "ipa": "/ˈtʃæmpiən/"
+      },
+      {
+        "word": "cheat",
+        "pos": "verb",
+        "definition": "to behave dishonestly in order to win a game or test",
+        "ipa": "/tʃiːt/"
+      },
+      {
+        "word": "classical music",
+        "pos": "noun phrase",
+        "definition": "serious music written by composers like Mozart or Beethoven",
+        "ipa": "/ˌklæsɪkəl ˈmjuːzɪk/"
+      },
+      {
+        "word": "club",
+        "pos": "noun",
+        "definition": "an organisation for people who share an interest or sport",
+        "ipa": "/klʌb/"
+      },
+      {
+        "word": "coach",
+        "pos": "noun",
+        "definition": "someone who trains a person or team in a sport",
+        "ipa": "/kəʊtʃ/"
+      },
+      {
+        "word": "competition",
+        "pos": "noun",
+        "definition": "an organised event in which people try to win",
+        "ipa": "/ˌkɒmpəˈtɪʃən/"
+      },
+      {
+        "word": "concert",
+        "pos": "noun",
+        "definition": "a live performance of music by musicians or singers",
+        "ipa": "/ˈkɒnsət/"
+      },
+      {
+        "word": "defeat",
+        "pos": "verb, noun",
+        "definition": "to win against someone; failure to win a game or battle",
+        "ipa": "/dɪˈfiːt/"
+      },
+      {
+        "word": "entertaining",
+        "pos": "adjective",
+        "definition": "enjoyable, amusing, and interesting",
+        "ipa": "/ˌentəˈteɪnɪŋ/"
+      },
+      {
+        "word": "folk music",
+        "pos": "noun phrase",
+        "definition": "traditional music from a particular country or region",
+        "ipa": "/ˈfəʊk ˌmjuːzɪk/"
+      },
+      {
+        "word": "group",
+        "pos": "noun",
+        "definition": "several people who play or sing music together",
+        "ipa": "/ɡruːp/"
+      },
+      {
+        "word": "gym",
+        "pos": "noun",
+        "definition": "a building or room with equipment for doing physical exercise",
+        "ipa": "/dʒɪm/"
+      },
+      {
+        "word": "have fun",
+        "pos": "verb phrase",
+        "definition": "to enjoy yourself",
+        "ipa": "/hæv ˈfʌn/"
+      },
+      {
+        "word": "interest",
+        "pos": "verb, noun",
+        "definition": "to make someone want to know more; a feeling of wanting to learn about something",
+        "ipa": "/ˈɪntrəst/"
+      },
+      {
+        "word": "member",
+        "pos": "noun",
+        "definition": "a person who belongs to a club, group, or organisation",
+        "ipa": "/ˈmembə(r)/"
+      },
+      {
+        "word": "opponent",
+        "pos": "noun",
+        "definition": "the person or team you compete against in a game or sport",
+        "ipa": "/əˈpəʊnənt/"
+      },
+      {
+        "word": "organise",
+        "pos": "verb",
+        "definition": "to plan and arrange an event or activity",
+        "ipa": "/ˈɔːɡənaɪz/"
+      },
+      {
+        "word": "pleasure",
+        "pos": "noun",
+        "definition": "a feeling of happiness or enjoyment",
+        "ipa": "/ˈpleʒə(r)/"
+      },
+      {
+        "word": "referee",
+        "pos": "noun",
+        "definition": "the official who controls a sports match and makes sure players follow the rules",
+        "ipa": "/ˌrefəˈriː/"
+      },
+      {
+        "word": "rhythm",
+        "pos": "noun",
+        "definition": "a regular, repeated pattern of sounds or beats in music",
+        "ipa": "/ˈrɪðəm/"
+      },
+      {
+        "word": "risk",
+        "pos": "verb, noun",
+        "definition": "to do something that might have a bad result; the possibility of danger or failure",
+        "ipa": "/rɪsk/"
+      },
+      {
+        "word": "score",
+        "pos": "verb, noun",
+        "definition": "to win a point or goal in a game; the number of points in a game",
+        "ipa": "/skɔː(r)/"
+      },
+      {
+        "word": "support",
+        "pos": "verb, noun",
+        "definition": "to like and encourage a particular sports team; help or encouragement",
+        "ipa": "/səˈpɔːt/"
+      },
+      {
+        "word": "team",
+        "pos": "noun",
+        "definition": "a group of people who play a sport or game together",
+        "ipa": "/tiːm/"
+      },
+      {
+        "word": "train",
+        "pos": "verb",
+        "definition": "to practise a sport regularly to prepare for a competition",
+        "ipa": "/treɪn/"
+      },
+      {
+        "word": "video game",
+        "pos": "noun phrase",
+        "definition": "an electronic game played on a screen or console",
+        "ipa": "/ˈvɪdiəʊ ɡeɪm/"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "carry on",
+        "meaning": "continue"
+      },
+      {
+        "verb": "eat out",
+        "meaning": "eat at a restaurant"
+      },
+      {
+        "verb": "give up",
+        "meaning": "stop doing sth you do regularly"
+      },
+      {
+        "verb": "join in",
+        "meaning": "participate, take part"
+      },
+      {
+        "verb": "send off",
+        "meaning": "make a player leave a game (eg, football)"
+      },
+      {
+        "verb": "take up",
+        "meaning": "start (a hobby, sport, etc)"
+      },
+      {
+        "verb": "turn down",
+        "meaning": "lower the volume of"
+      },
+      {
+        "verb": "turn up",
+        "meaning": "increase the volume of"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "for a long time",
+        "example": "We waited outside the stadium for a long time."
+      },
+      {
+        "phrase": "for fun",
+        "example": "He doesn't play professionally; he just does it for fun."
+      },
+      {
+        "phrase": "in the middle (of)",
+        "example": "She was in the middle of watching a film when I called."
+      },
+      {
+        "phrase": "in time (for)",
+        "example": "We arrived at the stadium just in time for the match."
+      },
+      {
+        "phrase": "on CD/DVD/video",
+        "example": "I've got that concert on DVD."
+      },
+      {
+        "phrase": "on stage",
+        "example": "Everyone clapped when the singer came on stage."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "act",
+        "forms": [
+          "action",
+          "(in)active",
+          "actor"
+        ]
+      },
+      {
+        "root": "athlete",
+        "forms": [
+          "athletic",
+          "athletics"
+        ]
+      },
+      {
+        "root": "child",
+        "forms": [
+          "children",
+          "childhood"
+        ]
+      },
+      {
+        "root": "collect",
+        "forms": [
+          "collection",
+          "collector"
+        ]
+      },
+      {
+        "root": "entertain",
+        "forms": [
+          "entertainment"
+        ]
+      },
+      {
+        "root": "hero",
+        "forms": [
+          "heroic",
+          "heroine"
+        ]
+      },
+      {
+        "root": "music",
+        "forms": [
+          "musical",
+          "musician"
+        ]
+      },
+      {
+        "root": "play",
+        "forms": [
+          "player",
+          "playful"
+        ]
+      },
+      {
+        "root": "sail",
+        "forms": [
+          "sailing",
+          "sailor"
+        ]
+      },
+      {
+        "root": "sing",
+        "forms": [
+          "sang",
+          "sung",
+          "song",
+          "singer",
+          "singing"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "bored with"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "crazy about"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "good at"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "interested in"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "keen on"
+      },
+      {
+        "category": "adjectives",
+        "pattern": "popular with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "feel like"
+      },
+      {
+        "category": "verbs",
+        "pattern": "listen to"
+      },
+      {
+        "category": "verbs",
+        "pattern": "take part in"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a book (by sb) about"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a fan of"
+      },
+      {
+        "category": "nouns",
+        "pattern": "a game against"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Complete the crossword.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "(Across, 8 letters) If he wins this match, he'll be the world ___!",
+          "answers": [
+            [
+              "champion"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "(Across, 3 letters) I'm thinking of joining a ___ to get more exercise.",
+          "answers": [
+            [
+              "gym"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "(Across, 5 letters) Our basketball ___ said that I can play on Saturday!",
+          "answers": [
+            [
+              "coach"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "(Across, 7 letters) The ___ blew his whistle and the game started.",
+          "answers": [
+            [
+              "referee"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "(Across, 7 letters) Which team do you ___?",
+          "answers": [
+            [
+              "support"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "(Across, 4 letters) Mark's band play traditional ___ music – they often perform at country fairs and festivals.",
+          "answers": [
+            [
+              "folk"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "(Down, 6 letters) I'm sorry, but you have to be a ___ of the golf club to play here.",
+          "answers": [
+            [
+              "member"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "(Down, 8 letters) My ___ was a brilliant player and I didn't manage to win the match.",
+          "answers": [
+            [
+              "opponent"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "(Down, 5 letters) Tom is really good at cards. He would never ___!",
+          "answers": [
+            [
+              "cheat"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "(Down, 5 letters) Lisa's ___ has just reached number one with their new song!",
+          "answers": [
+            [
+              "group"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "(Down, 4 letters) I took a big ___ by doing the parachute jump, but I loved every second of it!",
+          "answers": [
+            [
+              "risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the correct form of the words and phrases in the box.",
+      "type": "passage-fill",
+      "wordBank": [
+        "beat",
+        "challenge",
+        "have fun",
+        "interest",
+        "organise",
+        "score",
+        "train"
+      ],
+      "title": "Start your own sports club!",
+      "passage": "Do you dream of (1) ___ the winning goal in a football match, or (2) ___ a top tennis player? Sport (3) ___ most young people, and it's a great way to stay healthy and (4) ___ at the same time. That's why the local council has decided to help young people who want to (5) ___ their own sports club. We know it's a big (6) ___, and that's why we'll give you the money you need to get started. We'll help you find a place to (7) ___ and give you money to find good players in your area. Contact the Town Hall for details.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "scoring"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "beating"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "interests"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "have fun"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "organise"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "challenge"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "train"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I really like playing ___ games like Monopoly and Cluedo.",
+          "options": [
+            "board",
+            "video"
+          ],
+          "answer": "board"
+        },
+        {
+          "num": 2,
+          "prompt": "Roy was the best player, so he wasn't surprised when he became ___ of the team.",
+          "options": [
+            "captain",
+            "club"
+          ],
+          "answer": "captain"
+        },
+        {
+          "num": 3,
+          "prompt": "Lots of people get ___ from just watching sport from their armchairs.",
+          "options": [
+            "defeat",
+            "pleasure"
+          ],
+          "answer": "pleasure"
+        },
+        {
+          "num": 4,
+          "prompt": "I thought the music at the ___ we went to last night was great.",
+          "options": [
+            "concert",
+            "rhythm"
+          ],
+          "answer": "concert"
+        },
+        {
+          "num": 5,
+          "prompt": "Everyone in my family supports the same ___.",
+          "options": [
+            "competition",
+            "team"
+          ],
+          "answer": "team"
+        },
+        {
+          "num": 6,
+          "prompt": "I find ___ music really boring, and I prefer pop.",
+          "options": [
+            "classical",
+            "entertaining"
+          ],
+          "answer": "classical"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You should take ___ a sport and then you would get more exercise.",
+          "options": [
+            "off",
+            "up",
+            "down"
+          ],
+          "answer": "up"
+        },
+        {
+          "num": 2,
+          "prompt": "I'm trying to work! Could you please turn your music ___?",
+          "options": [
+            "down",
+            "in",
+            "out"
+          ],
+          "answer": "down"
+        },
+        {
+          "num": 3,
+          "prompt": "Just ask and I'm sure the other children will let you join ___.",
+          "options": [
+            "out",
+            "up",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 4,
+          "prompt": "The referee sent David ___ for arguing with him.",
+          "options": [
+            "off",
+            "down",
+            "up"
+          ],
+          "answer": "off"
+        },
+        {
+          "num": 5,
+          "prompt": "This is my favourite song! Turn it ___!",
+          "options": [
+            "off",
+            "out",
+            "up"
+          ],
+          "answer": "up"
+        },
+        {
+          "num": 6,
+          "prompt": "A mobile phone rang, but the musician just carried ___ playing.",
+          "options": [
+            "on",
+            "up",
+            "in"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 7,
+          "prompt": "We can't afford to eat ___ very often.",
+          "options": [
+            "off",
+            "up",
+            "out"
+          ],
+          "answer": "out"
+        },
+        {
+          "num": 8,
+          "prompt": "I've decided to become a vegetarian and give ___ meat.",
+          "options": [
+            "up",
+            "off",
+            "out"
+          ],
+          "answer": "up"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Prepositional phrases",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We were waiting outside the stadium ___ a long time before they finally let us in.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I've got that concert ___ DVD – it's fantastic!",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I ran all the way home and I was just ___ time for my favourite programme.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Everyone clapped when the singer came ___ stage.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "At the cinema, Mum sat on the right, Dad sat on the left and I sat ___ the middle.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Ed doesn't want to become a professional footballer. He just does it ___ fun.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word formation",
+      "instruction": "Complete by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "What's the name of that ___ you were singing earlier?",
+          "hint": "SING",
+          "answers": [
+            [
+              "song"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I started to learn the piano, but I don't think I've got much ___ talent, to be honest.",
+          "hint": "MUSIC",
+          "answers": [
+            [
+              "musical"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My dad used to be really fit and was on his college ___ team.",
+          "hint": "ATHLETE",
+          "answers": [
+            [
+              "athletics"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "When you were young, did you ever play in the street with other local ___?",
+          "hint": "CHILD",
+          "answers": [
+            [
+              "children"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Alan is studying to be an ___, but I don't think he's enjoying it.",
+          "hint": "ACT",
+          "answers": [
+            [
+              "actor"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "They have a wonderful ___ of old toys at the museum in town.",
+          "hint": "COLLECT",
+          "answers": [
+            [
+              "collection"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "My grandad loves to ___ and we often go out on his boat.",
+          "hint": "SAIL",
+          "answers": [
+            [
+              "sail"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You have to practise a lot if you want to work as a ___.",
+          "hint": "MUSIC",
+          "answers": [
+            [
+              "musician"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "The need to play",
+      "passage": "Why are kittens such (1) ___ animals? They love chasing a ball or a piece of wool, and they always play in a very (2) ___ way. But why? All of a kitten's (3) ___ when playing are, in fact, important for the future. It might look like (4) ___, but the kitten is practising its hunting skills. That (5) ___ jump onto a toy teaches the kitten a lot. Think about your own (6) ___ and you'll see that you learnt a lot through play.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "PLAY",
+          "answers": [
+            "playful"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "ATHLETE",
+          "answers": [
+            "athletic"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "ACT",
+          "answers": [
+            "actions"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "ENTERTAIN",
+          "answers": [
+            "entertainment"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "HERO",
+          "answers": [
+            "heroic"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "CHILD",
+          "answers": [
+            "childhood"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Dialogue",
+      "passage": "Diana: Hello, is that Jenny? I'm bored (1) ___ watching TV and I felt (2) ___ a chat. What are you doing?\nJenny: Hi, Diana. Well, I'm reading a book (3) ___ a Russian writer. It's (4) ___ how to become a great actor.\nDiana: Really? Oh, I'm really interested (5) ___ acting. Tell me about it.\nJenny: He says it takes a long time to get good (6) ___ acting. To become popular (7) ___ the public, you need to really understand people.\nDiana: That sounds just like me! Tell me more. What else does he say?",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "like"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "with"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Word patterns",
+      "instruction": "Each of the words in bold is wrong. Write the correct word.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'm completely crazy **with** skateboarding! I love it!",
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "In my free time I listen **on** music on CD or on the radio.",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Elsa isn't very keen **for** this group, but they're one of my favourites.",
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Next week we've got a game **to** a team from Hungary.",
+          "answers": [
+            "against"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Is that Kylie? Oh, I'm a really big fan **from** hers.",
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I was really scared when I took part **to** the singing competition last year.",
+          "answers": [
+            "in"
+          ]
+        }
+      ]
+    }
+  ]
+}

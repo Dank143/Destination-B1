@@ -1,0 +1,452 @@
+{
+  "id": "review-13",
+  "number": 13,
+  "type": "review",
+  "title": "Review 13",
+  "subtitle": "Units 37, 38 and 39",
+  "unitsCovered": [
+    37,
+    38,
+    39
+  ],
+  "bookPages": "164-165",
+  "pdfPages": [
+    163,
+    164
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "How are you?",
+      "passage": "People don't always show their true (1) ___. Somebody with a big smile on their face might actually be (2) ___. One of the reasons for this is that our (3) ___ life is very personal. Not everyone is (4) ___ to our problems, so we have to protect ourselves. Some people, particularly teenagers, appear (5) ___ by everything, even things that they actually find (6) ___. This may be because they think it's not very cool to be (7) ___ about things, or to be too (8) ___ and enthusiastic.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "FEEL",
+          "answers": [
+            "feelings"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "HAPPY",
+          "answers": [
+            "unhappy"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "EMOTION",
+          "answers": [
+            "emotional"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "SYMPATHY",
+          "answers": [
+            "sympathetic"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "BORE",
+          "answers": [
+            "bored"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "EXCITE",
+          "answers": [
+            "exciting"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "EXCITE",
+          "answers": [
+            "excited"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "ENERGY",
+          "answers": [
+            "energetic"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 9,
+          "prompt": "Come ___, or we're going to be late!",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Just hang ___ one second while I find my mobile phone.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Peter is so noisy! I wish he would just shut ___!",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "It annoyed me that Jason just went ___ talking when he could see I was crying.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Try to calm ___ and tell us exactly what has happened.",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "You'll have to speak ___ because I can't hear what you're saying.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Did you know that Sarah ran ___ from home when she was fourteen?",
+          "answers": [
+            [
+              "away"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I was feeling sad, but seeing my cousins really cheered me ___.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 17,
+          "prompt": "I'm depressed because I don't have enough money to buy a new pair of jeans.",
+          "keyword": "afford",
+          "prefix": "I'm depressed because I",
+          "suffix": "a new pair of jeans.",
+          "answers": [
+            "can't afford to buy",
+            "cannot afford to buy"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Pam looked like she was happy, but I knew she was sad.",
+          "keyword": "pretended",
+          "prefix": "Pam",
+          "suffix": "happy, but I knew she was sad.",
+          "answers": [
+            "pretended to be"
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "Toby made me feel bad about what I'd done.",
+          "keyword": "made",
+          "prefix": "I",
+          "suffix": "bad by Toby about what I'd done.",
+          "answers": [
+            "was made to feel"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I made up my mind to apologise to Mary.",
+          "keyword": "decided",
+          "prefix": "I",
+          "suffix": "to Mary.",
+          "answers": [
+            "decided to apologise"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "We finally succeeded in cheering Michael up.",
+          "keyword": "managed",
+          "prefix": "We finally",
+          "suffix": "Michael up.",
+          "answers": [
+            "managed to cheer"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I don't argue with friends if I can avoid it.",
+          "keyword": "avoid",
+          "prefix": "I",
+          "suffix": "with friends if I can.",
+          "answers": [
+            "avoid arguing"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I don't care what other people think any more.",
+          "keyword": "stopped",
+          "prefix": "I've",
+          "suffix": "what other people think.",
+          "answers": [
+            "stopped caring about"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Claudia dislikes arguments and so do I.",
+          "keyword": "both",
+          "prefix": "Claudia",
+          "suffix": "dislike arguments.",
+          "answers": [
+            "and I both"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Martha isn't very kind and neither is Vicky.",
+          "keyword": "nor",
+          "prefix": "Neither Martha",
+          "suffix": "very kind.",
+          "answers": [
+            "nor Vicky are"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 26,
+          "prompt": "I want ___ me what's wrong, but she won't.",
+          "options": [
+            "Lisa to tell",
+            "to tell Lisa",
+            "Lisa telling",
+            "Lisa to telling"
+          ],
+          "answer": "Lisa to tell"
+        },
+        {
+          "num": 27,
+          "prompt": "Matt hates people who tell lies and ___ do I.",
+          "options": [
+            "nor",
+            "so",
+            "neither",
+            "both"
+          ],
+          "answer": "so"
+        },
+        {
+          "num": 28,
+          "prompt": "I feel like ___ out tonight. What about you?",
+          "options": [
+            "to go",
+            "going",
+            "we go",
+            "to going"
+          ],
+          "answer": "going"
+        },
+        {
+          "num": 29,
+          "prompt": "Jane and I listened to Guy's explanation, but ___ of us believed him.",
+          "options": [
+            "both",
+            "either",
+            "none",
+            "neither"
+          ],
+          "answer": "neither"
+        },
+        {
+          "num": 30,
+          "prompt": "Do you remember ___ excited the first time you went on a train?",
+          "options": [
+            "to feel",
+            "you feel",
+            "to feeling",
+            "feeling"
+          ],
+          "answer": "feeling"
+        },
+        {
+          "num": 31,
+          "prompt": "You need to either ask Neil to apologise ___ forget it.",
+          "options": [
+            "or",
+            "both",
+            "either",
+            "nor"
+          ],
+          "answer": "or"
+        },
+        {
+          "num": 32,
+          "prompt": "Be quiet and let me ___ you how I feel!",
+          "options": [
+            "telling",
+            "to tell",
+            "tell",
+            "to telling"
+          ],
+          "answer": "tell"
+        },
+        {
+          "num": 33,
+          "prompt": "I'm really looking forward ___ you next week.",
+          "options": [
+            "to see",
+            "to seeing",
+            "seeing",
+            "see"
+          ],
+          "answer": "to seeing"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 34,
+          "prompt": "I was quite nervous ___ starting at a new school, but it was okay.",
+          "options": [
+            "on",
+            "about",
+            "with",
+            "in"
+          ],
+          "answer": "about"
+        },
+        {
+          "num": 35,
+          "prompt": "The newspapers congratulated the writer ___ producing a very funny show.",
+          "options": [
+            "with",
+            "for",
+            "on",
+            "of"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 36,
+          "prompt": "Oscar and Pauline met ___ secret to discuss the surprise party.",
+          "options": [
+            "in",
+            "with",
+            "at",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 37,
+          "prompt": "Are you scared ___ snakes?",
+          "options": [
+            "with",
+            "on",
+            "for",
+            "of"
+          ],
+          "answer": "of"
+        },
+        {
+          "num": 38,
+          "prompt": "Isaac ___ us a really funny joke, but I can't remember it!",
+          "options": [
+            "said",
+            "told",
+            "spoke",
+            "mentioned"
+          ],
+          "answer": "told"
+        },
+        {
+          "num": 39,
+          "prompt": "You should be ashamed ___ yourself!",
+          "options": [
+            "with",
+            "on",
+            "of",
+            "in"
+          ],
+          "answer": "of"
+        },
+        {
+          "num": 40,
+          "prompt": "It's important to have a sense of ___ or it's easy to get depressed.",
+          "options": [
+            "laughter",
+            "amusement",
+            "comedy",
+            "humour"
+          ],
+          "answer": "humour"
+        },
+        {
+          "num": 41,
+          "prompt": "Marina was ___ tears after the lesson, so I asked her what was wrong.",
+          "options": [
+            "to",
+            "on",
+            "at",
+            "in"
+          ],
+          "answer": "in"
+        }
+      ]
+    }
+  ]
+}

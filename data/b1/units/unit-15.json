@@ -1,0 +1,998 @@
+{
+  "id": "unit-15",
+  "number": 15,
+  "type": "vocabulary",
+  "title": "Buying and selling",
+  "bookPages": "60-63",
+  "pdfPages": [
+    59,
+    60,
+    61,
+    62
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "advertisement",
+        "pos": "noun",
+        "ipa": "/ədˈvɜːtɪsmənt/",
+        "definition": "a notice, picture, or film telling people about a product, job, or service"
+      },
+      {
+        "word": "afford",
+        "pos": "verb",
+        "ipa": "/əˈfɔːd/",
+        "definition": "to have enough money to buy or pay for something"
+      },
+      {
+        "word": "bargain",
+        "pos": "noun",
+        "ipa": "/ˈbɑːɡɪn/",
+        "definition": "something you buy cheaply or for less than its usual price"
+      },
+      {
+        "word": "brand",
+        "pos": "noun",
+        "ipa": "/brænd/",
+        "definition": "a product or group of products made by a particular company under a particular name"
+      },
+      {
+        "word": "catalogue",
+        "pos": "noun",
+        "ipa": "/ˈkætəlɒɡ/",
+        "definition": "a book that contains pictures and details of things that you can buy"
+      },
+      {
+        "word": "change",
+        "pos": "noun",
+        "ipa": "/tʃeɪndʒ/",
+        "definition": "coins rather than notes, or the money you get back when you pay more than something costs"
+      },
+      {
+        "word": "coin",
+        "pos": "noun",
+        "ipa": "/kɔɪn/",
+        "definition": "a flat, usually round piece of metal used as money"
+      },
+      {
+        "word": "cost",
+        "pos": "verb, noun",
+        "ipa": "/kɒst/",
+        "definition": "to require a particular amount of money to buy; the amount of money you need to buy or do something"
+      },
+      {
+        "word": "customer",
+        "pos": "noun",
+        "ipa": "/ˈkʌstəmə(r)/",
+        "definition": "a person or company that buys goods or services from a shop or business"
+      },
+      {
+        "word": "debt",
+        "pos": "noun",
+        "ipa": "/det/",
+        "definition": "an amount of money that you owe to a person, bank, or company"
+      },
+      {
+        "word": "demand",
+        "pos": "verb",
+        "ipa": "/dɪˈmɑːnd/",
+        "definition": "to ask for something very firmly, or to need a particular quality or action"
+      },
+      {
+        "word": "export",
+        "pos": "verb",
+        "ipa": "/ɪkˈspɔːt/",
+        "definition": "to send goods to another country to be sold there"
+      },
+      {
+        "word": "fee",
+        "pos": "noun",
+        "ipa": "/fiː/",
+        "definition": "money that you pay to a professional person or organisation for their work or services"
+      },
+      {
+        "word": "fortune",
+        "pos": "noun",
+        "ipa": "/ˈfɔːtʃuːn/",
+        "definition": "a very large amount of money"
+      },
+      {
+        "word": "import",
+        "pos": "verb",
+        "ipa": "/ɪmˈpɔːt/",
+        "definition": "to bring goods from another country into your own country to sell"
+      },
+      {
+        "word": "invest",
+        "pos": "verb",
+        "ipa": "/ɪnˈvest/",
+        "definition": "to put money into a business, property, or bank in order to make a profit"
+      },
+      {
+        "word": "obtain",
+        "pos": "verb",
+        "ipa": "/əbˈteɪn/",
+        "definition": "to get something, especially by making an effort"
+      },
+      {
+        "word": "owe",
+        "pos": "verb",
+        "ipa": "/əʊ/",
+        "definition": "to have to pay money to someone because they have lent it to you or done something for you"
+      },
+      {
+        "word": "own",
+        "pos": "verb",
+        "ipa": "/əʊn/",
+        "definition": "to legally have something as your possession"
+      },
+      {
+        "word": "profit",
+        "pos": "noun",
+        "ipa": "/ˈprɒfɪt/",
+        "definition": "money that a business makes after paying all its costs"
+      },
+      {
+        "word": "property",
+        "pos": "noun",
+        "ipa": "/ˈprɒpəti/",
+        "definition": "the things that belong to someone, or land and buildings"
+      },
+      {
+        "word": "purchase",
+        "pos": "verb, noun",
+        "ipa": "/ˈpɜːtʃəs/",
+        "definition": "to buy something; something that you buy"
+      },
+      {
+        "word": "receipt",
+        "pos": "noun",
+        "ipa": "/rɪˈsiːt/",
+        "definition": "a piece of paper showing that you have paid for goods or services"
+      },
+      {
+        "word": "require",
+        "pos": "verb",
+        "ipa": "/rɪˈkwaɪə(r)/",
+        "definition": "to need something or make something necessary"
+      },
+      {
+        "word": "sale",
+        "pos": "noun",
+        "ipa": "/seɪl/",
+        "definition": "an occasion when a shop sells things at lower prices than usual"
+      },
+      {
+        "word": "save",
+        "pos": "verb",
+        "ipa": "/seɪv/",
+        "definition": "to keep money instead of spending it, especially to use later"
+      },
+      {
+        "word": "select",
+        "pos": "verb",
+        "ipa": "/sɪˈlekt/",
+        "definition": "to choose someone or something carefully from a group"
+      },
+      {
+        "word": "supply",
+        "pos": "verb, noun",
+        "ipa": "/səˈplaɪ/",
+        "definition": "to provide someone with something they need; an amount of something available to use"
+      },
+      {
+        "word": "variety",
+        "pos": "noun",
+        "ipa": "/vəˈraɪəti/",
+        "definition": "a number of different types of things or people"
+      },
+      {
+        "word": "waste",
+        "pos": "verb, noun",
+        "ipa": "/weɪst/",
+        "definition": "to use more money, time, or energy than is necessary; a bad or unnecessary use of something"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "add up",
+        "meaning": "find the total of"
+      },
+      {
+        "verb": "come back (from)",
+        "meaning": "return (from)"
+      },
+      {
+        "verb": "give away",
+        "meaning": "give sth free of charge"
+      },
+      {
+        "verb": "hurry up",
+        "meaning": "do sth more quickly"
+      },
+      {
+        "verb": "pay back",
+        "meaning": "return money (to sb)"
+      },
+      {
+        "verb": "save up (for)",
+        "meaning": "save money (for a specific purpose)"
+      },
+      {
+        "verb": "take back",
+        "meaning": "return sth to the place it came from"
+      },
+      {
+        "verb": "take down",
+        "meaning": "remove (from a high place)"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "by credit card/cheque",
+        "example": "Can I pay for this coat by credit card or cheque?"
+      },
+      {
+        "phrase": "for rent",
+        "example": "There is a small flat for rent near the station."
+      },
+      {
+        "phrase": "for sale",
+        "example": "The house next door is for sale."
+      },
+      {
+        "phrase": "in cash",
+        "example": "They gave me a discount because I paid in cash."
+      },
+      {
+        "phrase": "in debt",
+        "example": "It can be very stressful when you are in debt."
+      },
+      {
+        "phrase": "in good/bad condition",
+        "example": "The second-hand car is still in very good condition."
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "add",
+        "forms": [
+          "addition"
+        ]
+      },
+      {
+        "root": "afford",
+        "forms": [
+          "affordable"
+        ]
+      },
+      {
+        "root": "compare",
+        "forms": [
+          "comparison"
+        ]
+      },
+      {
+        "root": "decide",
+        "forms": [
+          "decision"
+        ]
+      },
+      {
+        "root": "expense",
+        "forms": [
+          "(in)expensive"
+        ]
+      },
+      {
+        "root": "judge",
+        "forms": [
+          "judgement"
+        ]
+      },
+      {
+        "root": "serve",
+        "forms": [
+          "service",
+          "servant"
+        ]
+      },
+      {
+        "root": "true",
+        "forms": [
+          "truth",
+          "untrue",
+          "truthful"
+        ]
+      },
+      {
+        "root": "use",
+        "forms": [
+          "useful",
+          "useless"
+        ]
+      },
+      {
+        "root": "value",
+        "forms": [
+          "valuable"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "adjectives",
+        "pattern": "wrong about/with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "belong to"
+      },
+      {
+        "category": "verbs",
+        "pattern": "borrow sth from"
+      },
+      {
+        "category": "verbs",
+        "pattern": "buy sth from"
+      },
+      {
+        "category": "verbs",
+        "pattern": "choose between"
+      },
+      {
+        "category": "verbs",
+        "pattern": "compare sth to/with"
+      },
+      {
+        "category": "verbs",
+        "pattern": "decide on"
+      },
+      {
+        "category": "verbs",
+        "pattern": "lend sth to"
+      },
+      {
+        "category": "verbs",
+        "pattern": "pay for"
+      },
+      {
+        "category": "verbs",
+        "pattern": "spend sth on"
+      },
+      {
+        "category": "nouns",
+        "pattern": "an advert(isement) for"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "So, you've seen ___ for someone to work in business?",
+          "options": [
+            "an advertisement",
+            "a bargain"
+          ],
+          "answer": "an advertisement"
+        },
+        {
+          "num": 2,
+          "prompt": "But do you really know what you're doing? Do you know how to keep the ___ happy?",
+          "options": [
+            "customers",
+            "debts"
+          ],
+          "answer": "customers"
+        },
+        {
+          "num": 3,
+          "prompt": "Can you make a ___ again and again?",
+          "options": [
+            "cost",
+            "profit"
+          ],
+          "answer": "profit"
+        },
+        {
+          "num": 4,
+          "prompt": "At 'Getting to the Top Business Education' we'll help you to help yourself. Why don't you attend our specialist business seminar and ... learn how to make a ___ in business!",
+          "options": [
+            "catalogue",
+            "fortune"
+          ],
+          "answer": "fortune"
+        },
+        {
+          "num": 5,
+          "prompt": "Our course leader, Richard Sugar, says, 'Being big in business ___ a certain way of thinking.",
+          "options": [
+            "exports",
+            "requires"
+          ],
+          "answer": "requires"
+        },
+        {
+          "num": 6,
+          "prompt": "You need to know what your customers will ___",
+          "options": [
+            "afford",
+            "demand"
+          ],
+          "answer": "demand"
+        },
+        {
+          "num": 7,
+          "prompt": "and then find a way to ___ them with it at the right price.' Come and join our seminar and we'll ... 'get you to the top'!",
+          "options": [
+            "owe",
+            "supply"
+          ],
+          "answer": "supply"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary",
+      "instruction": "Complete using the correct form of the verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "import",
+        "invest",
+        "obtain",
+        "own",
+        "purchase",
+        "save",
+        "select",
+        "waste"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We've decided to ___ money in Jake's new business. Hope it's successful!",
+          "answers": [
+            [
+              "invest"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Let's stay in tonight and ___ our money for the trip next week.",
+          "answers": [
+            [
+              "save"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Don't ___ all your pocket money on sweets and chocolate.",
+          "answers": [
+            [
+              "waste"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The company has ___ permission to start selling in China.",
+          "answers": [
+            [
+              "obtained"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You usually have to pay tax when you ___ things from other countries.",
+          "answers": [
+            [
+              "import"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Colin is so rich that he ___ four Rolls-Royces!",
+          "answers": [
+            [
+              "owns"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Joan ___ a few pairs of jeans and went to try them on.",
+          "answers": [
+            [
+              "selected"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It says here that they give you a free glass with every pint of milk you ___!",
+          "answers": [
+            [
+              "purchase"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary",
+      "instruction": "Each of the words in bold is in the wrong sentence. Write the correct word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We don't usually get that **property** of washing powder. ___",
+          "answers": [
+            [
+              "brand"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We can only take the item back if you've still got the **change**. ___",
+          "answers": [
+            [
+              "receipt"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The best thing about the new shopping centre is that there's a lot of **fee**. ___",
+          "answers": [
+            [
+              "variety"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "What's the design on a French one euro **sale**? ___",
+          "answers": [
+            [
+              "coin"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Carter and Sons have got some really good things in the **receipt**. ___",
+          "answers": [
+            [
+              "sale"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "My mum didn't like me selling my bike, but she said it was my **coin**, so it was my decision. ___",
+          "answers": [
+            [
+              "property"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "When we bought the house, we had to pay a huge **brand** to a lawyer. ___",
+          "answers": [
+            [
+              "fee"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The taxi driver wasn't very happy when I told him I didn't have any **variety**. ___",
+          "answers": [
+            [
+              "change"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "imageRef": "page-061",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "He's taking it ___.",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "She's ___ up.",
+          "answers": [
+            [
+              "saving"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "He's trying to ___ up.",
+          "answers": [
+            [
+              "hurry"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They're ___ them away.",
+          "answers": [
+            [
+              "giving"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "He's ___ it up.",
+          "answers": [
+            [
+              "adding"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "She's paying him ___.",
+          "answers": [
+            [
+              "back"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "He's just ___ back.",
+          "answers": [
+            [
+              "come"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "She's ___ it back.",
+          "answers": [
+            [
+              "taking"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Prepositional phrases",
+      "instruction": "Complete using the words in the box. You have to use some words more than once.",
+      "type": "fill-blank",
+      "wordBank": [
+        "by",
+        "for",
+        "in"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It can be very worrying when you're ___ a lot of debt.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Can I pay for this ___ cheque?",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Did you see that the house next door is ___ sale?",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They took ten per cent off because I paid ___ cash.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We need to find an office ___ rent in the centre of town.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I got quite a lot of money for the car because it was ___ such good condition.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word formation",
+      "instruction": "One of the words in each sentence is in the wrong form. Write the correct word.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The serve in this place is absolutely terrible and I want to see the manager. ___",
+          "answers": [
+            [
+              "service"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Could you help me make a decide? I don't know which phone to get. ___",
+          "answers": [
+            [
+              "decision"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Even very good quality clothes are quite afford in this shop. ___",
+          "answers": [
+            [
+              "affordable"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Companies should always tell the true in advertisements. ___",
+          "answers": [
+            [
+              "truth"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Credit cards are really use, but you have to be careful with them. ___",
+          "answers": [
+            [
+              "useful"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I read a compare of all the supermarkets and Safeshop was the most expensive. ___",
+          "answers": [
+            [
+              "comparison"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "My grandma had no idea that her old vase was so value. ___",
+          "answers": [
+            [
+              "valuable"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Pete never shops at Mayfield's because he says it's too expense. ___",
+          "answers": [
+            [
+              "expensive"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Before you borrow from the bank, you have to make a judge about whether you can pay it back or not. ___",
+          "answers": [
+            [
+              "judgement",
+              "judgment"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Is the bill right? Could you just check your add, please? ___",
+          "answers": [
+            [
+              "addition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Don't lend any money ___ George because you'll never get it back.",
+          "options": [
+            "on",
+            "to"
+          ],
+          "answer": "to"
+        },
+        {
+          "num": 2,
+          "prompt": "Where did you buy your new shoes ___? They're great!",
+          "options": [
+            "at",
+            "from"
+          ],
+          "answer": "from"
+        },
+        {
+          "num": 3,
+          "prompt": "Let me just pay ___ these things and then we can go home.",
+          "options": [
+            "about",
+            "for"
+          ],
+          "answer": "for"
+        },
+        {
+          "num": 4,
+          "prompt": "There's something wrong ___ the CD player I've just bought.",
+          "options": [
+            "in",
+            "with"
+          ],
+          "answer": "with"
+        },
+        {
+          "num": 5,
+          "prompt": "Carol seems to spend all her pocket money ___ going out.",
+          "options": [
+            "for",
+            "on"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 6,
+          "prompt": "Look inside the wallet and maybe we can find out who it belongs ___.",
+          "options": [
+            "in",
+            "to"
+          ],
+          "answer": "to"
+        },
+        {
+          "num": 7,
+          "prompt": "Have you decided ___ a name for your new business?",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word patterns",
+      "instruction": "Complete using the words in the box. Add any other words you need.",
+      "type": "fill-blank",
+      "wordBank": [
+        "advertisement",
+        "borrowed",
+        "choose",
+        "compare",
+        "wrong"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I need to get a new bag for school but I can't ___ these two. What do you think?",
+          "answers": [
+            [
+              "choose between"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This CD player seems expensive, but if you ___ it ___ the one in the other shop, it's actually not bad.",
+          "answers": [
+            [
+              "compare"
+            ],
+            [
+              "with",
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Madeleine ___ a really nice top ___ me and she still hasn't given it back!",
+          "answers": [
+            [
+              "borrowed"
+            ],
+            [
+              "from"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The ___ the website said you could sell your old things to people all over the country.",
+          "answers": [
+            [
+              "advertisement for",
+              "advertisement on"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The shop assistant was ___ the price so I had to show her the label.",
+          "answers": [
+            [
+              "wrong about"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

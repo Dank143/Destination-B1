@@ -1,0 +1,710 @@
+{
+  "id": "unit-8",
+  "number": 8,
+  "type": "grammar",
+  "title": "Prepositions of time and place",
+  "bookPages": "33-35",
+  "pdfPages": [
+    32,
+    33,
+    34
+  ],
+  "lessons": [
+    {
+      "heading": "in",
+      "forms": [],
+      "uses": [],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "Also used in these phrases:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "in a minute/an hour",
+                "in front of",
+                "in the middle (of)",
+                "in the future"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "With verbs of motion (come, go, move, run, walk, etc), we usually use to instead of in, on or at. ✓ Was it hot when you went to Japan?"
+      ],
+      "extraTable": {
+        "headers": [
+          "Category",
+          "Use",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Time",
+            "months",
+            "Paris is wonderful in April."
+          ],
+          [
+            "Time",
+            "years",
+            "I first went to Russia in 2005."
+          ],
+          [
+            "Time",
+            "seasons",
+            "We often go skiing in winter."
+          ],
+          [
+            "Time",
+            "parts of the day",
+            "My train leaves in the afternoon."
+          ],
+          [
+            "Place",
+            "towns and cities",
+            "There's a famous castle in Edinburgh."
+          ],
+          [
+            "Place",
+            "countries and continents",
+            "My brother is in Mexico."
+          ],
+          [
+            "Place",
+            "areas and regions",
+            "What's life like in the desert?"
+          ],
+          [
+            "Place",
+            "inside an object",
+            "Your passport is in the drawer."
+          ],
+          [
+            "Place",
+            "inside a room",
+            "I've left the tickets in the living room!"
+          ],
+          [
+            "Place",
+            "inside a building",
+            "Sharon has been in the travel agent's for an hour!"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "on",
+      "forms": [],
+      "uses": [],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "Also used in these phrases:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "on the beach",
+                "on the left/right",
+                "on my birthday"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "We say in the morning/afternoon/evening, but on Monday morning/Wednesday evening/etc. ✓ We're flying to Washington in the morning / on Tuesday morning.",
+        "We don't use a preposition with tomorrow, yesterday, tomorrow morning, yesterday evening, etc. ✓ We're flying to Washington tomorrow afternoon."
+      ],
+      "extraTable": {
+        "headers": [
+          "Category",
+          "Use",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Time",
+            "days",
+            "I got a new car on Saturday."
+          ],
+          [
+            "Time",
+            "dates",
+            "My birthday is on 19th March."
+          ],
+          [
+            "Place",
+            "islands",
+            "Last year, we stayed on Mykonos."
+          ],
+          [
+            "Place",
+            "pages",
+            "There are some useful Italian phrases on page 97."
+          ],
+          [
+            "Place",
+            "on top of an object",
+            "Did you put your car keys on the kitchen table?"
+          ],
+          [
+            "Place",
+            "on a surface",
+            "There's a timetable on the wall."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "at",
+      "forms": [],
+      "uses": [],
+      "helpfulHints": [
+        {
+          "type": "chips",
+          "intro": "Also used in these phrases:",
+          "groups": [
+            {
+              "label": "",
+              "items": [
+                "at the moment",
+                "at night",
+                "at the top/bottom",
+                "at the door/window"
+              ]
+            }
+          ]
+        }
+      ],
+      "watchOut": [
+        "Compare how we use in and at for places. We use in for larger areas that are all around us when we are there. We use at for smaller places and points on a journey. ✓ We're spending our next holiday in the countryside. ✓ Let's meet at the train station."
+      ],
+      "extraTable": {
+        "headers": [
+          "Category",
+          "Use",
+          "Example"
+        ],
+        "rows": [
+          [
+            "Time",
+            "clock times",
+            "There's a bus at ten past three."
+          ],
+          [
+            "Time",
+            "holiday periods",
+            "What are you doing at Christmas?"
+          ],
+          [
+            "Place",
+            "exact places",
+            "What's it like at the North Pole?"
+          ],
+          [
+            "Place",
+            "addresses",
+            "My cousin lives at 132 London Road."
+          ],
+          [
+            "Place",
+            "buildings, when we are talking about the activities that happen there",
+            "I think John is at the cinema, watching Titanic."
+          ],
+          [
+            "Place",
+            "activities",
+            "Rania isn't here. She's at a party."
+          ]
+        ]
+      }
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If the word in bold in each sentence is correct, put a tick (✓). If it is wrong, write the correct word.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We first visited China **on** 2006.",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My birthday is **at** the second of July.",
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Let's meet **on** five o'clock, shall we?",
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "School starts again **in** September.",
+          "answers": [
+            "✓",
+            "correct",
+            "in"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "There's a party at Emily's **at** Saturday.",
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "What do you want to do **on** the morning?",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Let's go and see Grandma **on** Easter.",
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Where do you usually go **in** Christmas Day?",
+          "answers": [
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using on, in or at.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "There are lots of people ___ the restaurant.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The people who live ___ number 44 are away on holiday.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You should go to the Louvre when you're ___ Paris.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Gorillas live ___ forests in Africa and eat fruit.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "What does that sign ___ the wall say?",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "What did Ethan say ___ his letter?",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Have you heard of the strange statues ___ Easter Island?",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Do you really want to spend the whole day ___ the beach?",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Look at the pictures and complete the sentences.",
+      "type": "fill-blank",
+      "imageRef": "page-033",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "This photo was taken ___ winter.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We're ___ a concert.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "She's ___ the sea.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It's ___ page 62.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's ___ the middle.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "He's ___ an island.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It's ___ the mountain.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "They're ___ a wedding.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "at",
+        "in",
+        "on",
+        "to"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My aunt and uncle have decided to move ___ New Zealand.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Do you want to go ___ the theatre tomorrow?",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We stayed ___ a great hotel in Dubai.",
+          "answers": [
+            [
+              "at",
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Wait ___ the end of the street and I'll come and meet you.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You can come ___ my house for dinner, if you like.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Connor was walking ___ the corner shop when he realised he'd lost his wallet.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We drove all night and finally arrived ___ Lisbon at eight o'clock.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Did you leave your book ___ the teacher's desk, so she can see it?",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Look at those sheep ___ that field over there.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "It takes about six hours to fly ___ Asia from here.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'm meeting Andy ___ the cinema in an hour.",
+          "options": [
+            "at",
+            "on"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 2,
+          "prompt": "Have you seen the new building ___ front of the school?",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 3,
+          "prompt": "My new job starts ___ the first day of August.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 4,
+          "prompt": "We're going to Martin's to see their new baby ___ Wednesday evening.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 5,
+          "prompt": "See if there are any tomatoes ___ the fridge, will you?",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 6,
+          "prompt": "We'll all have computers connected to our brains ___ the future.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 7,
+          "prompt": "I don't feel like playing chess ___ the moment.",
+          "options": [
+            "at",
+            "on"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 8,
+          "prompt": "I think there's someone ___ the door. I'll go and check.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": "at"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Jetlag",
+      "passage": "When you travel (1) ___ the other side of the world, jetlag is a real problem. You find yourself awake (2) ___ the middle of the night and you feel like going to bed (3) ___ the morning, just when everyone around you is getting up.\nJetlag happens when you go (4) ___ a country where the time is very different. For example, you might leave London (5) ___ midday and fly (6) ___ Los Angeles. The flight takes about eleven hours, so when you arrive (7) ___ Los Angeles airport, your body thinks you're there (8) ___ 11 pm. But Los Angeles is eight hours behind London, so you actually get there (9) ___ 3 pm local time. So, (10) ___ midnight Los Angeles time, your body (which still thinks it's (11) ___ London) says it's 8 am. It takes a few days for your body clock to change.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "in"
+          ]
+        }
+      ]
+    }
+  ]
+}
