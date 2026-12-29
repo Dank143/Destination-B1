@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400..700&family=DM+Sans:wght@400..700&family=EB+Garamond:wght@400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Literata:opsz,wght@7..72,400..700&family=Lora:wght@400..700&family=Merriweather:wght@300;400;700&family=Nunito:wght@400..700&family=Plus+Jakarta+Sans:wght@400..700&family=Roboto+Slab:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=16" />
 </head>
 <body>
   <div class="app">
@@ -30,11 +30,11 @@
       </button>
 
       <nav class="sb-nav" id="sbNav">
-        <a href="#/" class="sb-link" data-nav="home"><span data-icon="layers"></span><span>Dashboard</span></a>
-        <a href="#/quiz" class="sb-link" data-nav="quiz"><span data-icon="zap"></span><span>Quiz Lab</span></a>
-        <a href="#/vocab" class="sb-link" data-nav="vocab"><span data-icon="book"></span><span>Vocabulary</span></a>
-        <a href="#/mistakes" class="sb-link" data-nav="mistakes"><span data-icon="target"></span><span>Mistakes</span><span class="count-badge" id="sbMistakes" hidden>0</span></a>
-        <button type="button" class="sb-link" data-open-verbs><span data-icon="table"></span><span>Irregular verbs</span></button>
+        <a href="#/" class="sb-link" data-nav="home"><span data-icon="layers"></span><span>Dashboard<span class="vi vi-inline" data-vi="ui">· Trang chủ</span></span></a>
+        <a href="#/quiz" class="sb-link" data-nav="quiz"><span data-icon="zap"></span><span>Quiz Lab<span class="vi vi-inline" data-vi="ui">· Luyện tập</span></span></a>
+        <a href="#/vocab" class="sb-link" data-nav="vocab"><span data-icon="book"></span><span>Vocabulary<span class="vi vi-inline" data-vi="ui">· Từ vựng</span></span></a>
+        <a href="#/mistakes" class="sb-link" data-nav="mistakes"><span data-icon="target"></span><span>Mistakes<span class="vi vi-inline" data-vi="ui">· Lỗi sai</span></span><span class="count-badge" id="sbMistakes" hidden>0</span></a>
+        <button type="button" class="sb-link" data-open-verbs><span data-icon="table"></span><span>Irregular verbs<span class="vi vi-inline" data-vi="ui">· Bất quy tắc</span></span></button>
       </nav>
 
       <div class="sb-progress">
@@ -93,7 +93,7 @@
       </header>
       <div class="sheet-body">
         <section class="set-group">
-          <h3>Appearance</h3>
+          <h3>Appearance<span class="vi vi-inline" data-vi="ui">· Giao diện</span></h3>
           <div class="set-row">
             <span>Theme</span>
             <div class="segmented" id="themeSeg">
@@ -183,7 +183,7 @@
           </div>
         </section>
         <section class="set-group">
-          <h3>Account &amp; Sync</h3>
+          <h3>Account &amp; Sync<span class="vi vi-inline" data-vi="ui">· Tài khoản &amp; Đồng bộ</span></h3>
           <p class="set-note">Your progress is saved automatically in this browser. For future use, sign in with Google to sync your progress across phone, tablet, and desktop.</p>
           <div id="cloudOut">
             <button class="btn btn-secondary btn-google" id="btnGoogleSignIn" type="button">
@@ -261,8 +261,8 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="data/units-data.js?v=4"></script>
-  <script src="data/i18n-vi.js?v=5"></script>
-  <script src="app.js?v=14"></script>
+  <script src="data/i18n-vi.js?v=6"></script>
+  <script src="app.js?v=23"></script>
   <script type="module" src="firebase-sync.js?v=2"></script>
 </body>
 </html>

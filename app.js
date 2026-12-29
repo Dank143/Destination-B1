@@ -106,6 +106,7 @@
     book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>',
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
     table: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>',
+    grid: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/>',
     search: '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
@@ -302,8 +303,22 @@
   /* Stats                                                                  */
   /* ---------------------------------------------------------------------- */
   const exKey = (unitId, letter) => `${unitId}::${letter}`;
-  const exItemCount = (ex) =>
-    ex.type === "passage-fill" ? (ex.blanks || []).length : ex.type === "match" ? (ex.left || []).length : (ex.items || []).filter((i) => !i.example).length;
+  const isFullAssist = () => !!state.prefs.assistMode && Number(state.prefs.assistLevel || 1) === 3;
+  const autoExampleIdx = (ex) => {
+    if (!isFullAssist() || ex.openEnded) return -1;
+    if (ex.type === "passage-fill") return (ex.blanks || []).length > 1 ? 0 : -1;
+    if (ex.type === "match") return (ex.left || []).length > 1 ? 0 : -1;
+    const items = ex.items || [];
+    if (items.length <= 1 || items.some((i) => i.example)) return -1;
+    return 0;
+  };
+  const isItemExample = (ex, item, idx) => Boolean(item && item.example) || autoExampleIdx(ex) === idx;
+  const exItemCount = (ex) => {
+    const auto = autoExampleIdx(ex) >= 0 ? 1 : 0;
+    if (ex.type === "passage-fill") return Math.max(0, (ex.blanks || []).length - auto);
+    if (ex.type === "match") return Math.max(0, (ex.left || []).length - auto);
+    return Math.max(0, (ex.items || []).filter((i) => !i.example).length - auto);
+  };
 
   function unitStats(u) {
     const r = { totalEx: 0, doneEx: 0, items: 0, checkedItems: 0, correct: 0 };
@@ -315,7 +330,7 @@
       if (s && s.checked) {
         r.doneEx++;
         r.checkedItems += n;
-        r.correct += s.score || 0;
+        r.correct += Math.min(s.score || 0, n);
       }
     });
     return r;
@@ -378,15 +393,19 @@
       return ea === eu || hasFix(ea) === hasFix(eu);
     });
   }
-  function hintPattern(answer) {
+  function hintPattern(answer, extra = 0) {
     const clean = String(answer || "").trim();
     if (!clean) return "";
+    const mask = (w) => {
+      const show = Math.min(1 + extra, Math.max(1, w.length - 1));
+      return `${w.slice(0, show)}${"_".repeat(Math.max(1, w.length - show))}`;
+    };
     const words = clean.split(/\s+/);
     if (words.length === 1) {
       const w = words[0];
-      return w.length <= 2 ? `${w[0]}_ (${w.length})` : `${w[0]}${"_".repeat(w.length - 1)} (${w.length} letters)`;
+      return `${mask(w)} (${w.length} ${w.length === 1 ? "letter" : "letters"})`;
     }
-    return words.map((w) => `${w[0]}${"_".repeat(Math.max(1, w.length - 1))}`).join(" ") + ` (${words.length} words)`;
+    return words.map(mask).join(" ") + ` (${words.length} words)`;
   }
   function recordMistake(id, payload) {
     state.progress.mistakes[id] = { ...payload, id, updatedAt: Date.now() };
@@ -517,9 +536,9 @@
     const alDesc = $("#assistLevelDesc");
     if (alDesc) {
       const descs = {
-        "1": "Titles, instructions & vocabulary",
-        "2": "+ Uses, hints, warnings & word roots",
-        "3": "+ Examples, patterns, derived forms & labels",
+        "1": "Titles, instructions, vocab, flashcards & verbs",
+        "2": "+ Uses, hints, warnings, tables, patterns & roots",
+        "3": "+ Examples, labels, UI & first item worked",
       };
       alDesc.textContent = descs[al] || descs["1"];
     }
@@ -587,7 +606,8 @@
       const u = BY_ID[r.unitId];
       const m = MODULE_OF[u.id];
       if (m) parts.push(`<span class="sep">/</span><span>${esc(modLabel(m))}</span>`);
-      parts.push(`<span class="sep">/</span><span class="cur">${esc(unitLabel(u))} · ${esc(u.title)}</span>`);
+      const uTitle = u.title && u.title !== unitLabel(u) ? `${unitLabel(u)} · ${u.title}` : unitLabel(u);
+      parts.push(`<span class="sep">/</span><span class="cur">${esc(uTitle)}</span>`);
     } else if (r.view === "quiz") parts.push(`<span class="sep">/</span><span class="cur">Quiz Lab</span>`);
     else if (r.view === "vocab") parts.push(`<span class="sep">/</span><span class="cur">Vocabulary</span>`);
     else if (r.view === "mistakes") parts.push(`<span class="sep">/</span><span class="cur">Mistakes</span>`);
@@ -705,7 +725,7 @@
       return `<section class="card module">
         <header class="module-head">
           <span class="module-num">${typeof m.num === "number" ? String(m.num).padStart(2, "0") : esc(m.num)}</span>
-          <div><h3>${esc(m.title)}</h3><p>${esc(m.sub)}</p></div>
+          <div><h3>${esc(m.title)}${vi("modules", m.title)}</h3><p>${esc(m.sub)}</p></div>
           <div class="module-prog"><div class="bar thin"><i style="width:${mp}%"></i></div><span>${mp}%</span></div>
         </header>
         ${units.map((u) => {
@@ -714,7 +734,7 @@
           return `<a class="unit-row" href="#/unit/${u.id}">
             <span class="code code-${u.type}">${unitCode(u)}</span>
             <span class="unit-row-main">
-              <span class="unit-row-title">${esc(u.title)}</span>
+              <span class="unit-row-title">${esc(u.title)}${vi("titles", u.title)}</span>
               <span class="unit-row-meta">${typeName(u)} · p. ${esc(u.bookPages || "—")} · ${s.totalEx} exercises</span>
             </span>
             <span class="unit-row-stat">${s.doneEx}/${s.totalEx}</span>
@@ -746,7 +766,7 @@
         ${cont ? `<article class="card continue-card">
           <div class="eyebrow">${started ? "Continue where you left off" : "Start here"}</div>
           <div class="continue-meta"><span class="tag tag-${cont.type}">${esc(unitLabel(cont))} · ${typeName(cont)}</span><span>p. ${esc(cont.bookPages || "—")}</span></div>
-          <h2>${esc(cont.title)}</h2>
+          <h2>${esc(cont.title)}${vi("titles", cont.title)}</h2>
           <div class="continue-prog"><div class="bar"><i style="width:${pct(cs.doneEx, cs.totalEx)}%"></i></div><span>${cs.doneEx}/${cs.totalEx} exercises</span></div>
           <div class="continue-actions">
             <a class="btn btn-primary" href="#/unit/${cont.id}">${started ? "Resume" : "Start unit"} ${ic("arrowR", 16)}</a>
@@ -755,10 +775,10 @@
           </div>
         </article>` : ""}
         <div class="stat-grid">
-          <div class="card stat"><span class="stat-label">${ic("trophy", 14)} Progress</span><span class="stat-value">${overall}<small> %</small></span><div class="bar thin"><i style="width:${overall}%"></i></div><span class="stat-foot">${g.doneEx} / ${g.totalEx} exercises checked</span></div>
-          <div class="card stat"><span class="stat-label">${ic("check", 14)} Accuracy</span><span class="stat-value">${g.checkedItems ? acc : "—"}${g.checkedItems ? "<small> %</small>" : ""}</span><div class="bar thin"><i style="width:${g.checkedItems ? acc : 0}%"></i></div><span class="stat-foot">${g.correct} / ${g.checkedItems} answers correct</span></div>
-          <a class="card stat" href="#/mistakes"><span class="stat-label">${ic("target", 14)} To review</span><span class="stat-value">${mistakeCount()}</span><div class="bar thin"><i style="width:${g.checkedItems ? pct(mistakeCount(), g.checkedItems) : 0}%;background:var(--bad)"></i></div><span class="stat-foot">missed questions saved</span></a>
-          <a class="card stat" href="#/vocab"><span class="stat-label">${ic("star", 14)} Words mastered</span><span class="stat-value">${masteredCount()}<small> / ${g.vocab}</small></span><div class="bar thin"><i style="width:${pct(masteredCount(), g.vocab)}%"></i></div><span class="stat-foot">flashcards marked</span></a>
+          <div class="card stat"><span class="stat-label">${ic("trophy", 14)} Progress${vi("ui", "Progress", "vi-inline")}</span><span class="stat-value">${overall}<small> %</small></span><div class="bar thin"><i style="width:${overall}%"></i></div><span class="stat-foot">${g.doneEx} / ${g.totalEx} exercises checked</span></div>
+          <div class="card stat"><span class="stat-label">${ic("check", 14)} Accuracy${vi("ui", "Accuracy", "vi-inline")}</span><span class="stat-value">${g.checkedItems ? acc : "—"}${g.checkedItems ? "<small> %</small>" : ""}</span><div class="bar thin"><i style="width:${g.checkedItems ? acc : 0}%"></i></div><span class="stat-foot">${g.correct} / ${g.checkedItems} answers correct</span></div>
+          <a class="card stat" href="#/mistakes"><span class="stat-label">${ic("target", 14)} To review${vi("ui", "To review", "vi-inline")}</span><span class="stat-value">${mistakeCount()}</span><div class="bar thin"><i style="width:${g.checkedItems ? pct(mistakeCount(), g.checkedItems) : 0}%;background:var(--bad)"></i></div><span class="stat-foot">missed questions saved</span></a>
+          <a class="card stat" href="#/vocab"><span class="stat-label">${ic("star", 14)} Words mastered${vi("ui", "Words mastered", "vi-inline")}</span><span class="stat-value">${masteredCount()}<small> / ${g.vocab}</small></span><div class="bar thin"><i style="width:${pct(masteredCount(), g.vocab)}%"></i></div><span class="stat-foot">flashcards marked</span></a>
         </div>
       </section>
 
@@ -835,10 +855,10 @@
         <h1>${esc(u.title)}${vi("titles", u.title)}</h1>
         <div class="unit-head-bottom">
           <div class="unit-head-meta">
-            <span>Book p. ${esc(u.bookPages || "—")}</span><span>·</span>
+            <span>Book p. ${esc(u.bookPages || "—")}</span><span class="meta-sep">·</span>
             <div class="bar thin"><i id="unitBar" style="width:${pct(s.doneEx, s.totalEx)}%"></i></div>
             <span id="unitProg">${s.doneEx}/${s.totalEx} exercises checked</span>
-            ${u.totalMarks ? `<span>· ${u.totalMarks} marks</span>` : ""}
+            ${u.totalMarks ? `<span class="meta-sep">·</span><span>${u.totalMarks} marks</span>` : ""}
           </div>
           <div class="segmented" id="unitTabSeg" role="tablist">
             ${tabs.map((t) => `<button data-tab="${t.id}" class="${tab === t.id ? "active" : ""}">${ic(t.icon, 15)}${t.label}</button>`).join("")}
@@ -866,9 +886,9 @@
     if (h.type === "chips")
       return `<div class="hint-block">${intro}${(h.groups || []).map((g) => `<div class="hint-group">${g.label ? `<span class="hint-group-label">${esc(g.label)}${vi("labels", g.label)}</span>` : ""}<div class="hint-pills">${(g.items || []).map((i) => `<span class="hint-pill">${esc(i)}</span>`).join("")}</div></div>`).join("")}</div>`;
     if (h.type === "note")
-      return `<div class="hint-block"><div>${md(h.text || "")}${vi("helpfulHints", h.text || "")}</div>${h.examples && h.examples.length ? `<ul>${h.examples.map((e) => `<li>${md(e)}</li>`).join("")}</ul>` : ""}</div>`;
+      return `<div class="hint-block"><div>${md(h.text || "")}${vi("helpfulHints", h.text || "")}</div>${h.examples && h.examples.length ? `<ul>${h.examples.map((e) => `<li>${md(e)}${vi("hintExamples", e)}</li>`).join("")}</ul>` : ""}</div>`;
     if (h.type === "pairs")
-      return `<div class="hint-block">${intro}${(h.rows || []).map(([k, e]) => `<div class="hint-pair"><span class="hint-pill">${esc(k)}</span><span>${md(e)}</span></div>`).join("")}</div>`;
+      return `<div class="hint-block">${intro}${(h.rows || []).map(([k, e]) => `<div class="hint-pair"><span class="hint-pill">${esc(k)}</span><span>${md(e)}${vi("hintPairs", e)}</span></div>`).join("")}</div>`;
     if (h.type === "steps") return `<div class="hint-block">${intro}<ol>${(h.items || []).map((s) => `<li>${md(s)}${vi("helpfulHints", s)}</li>`).join("")}</ol></div>`;
     return "";
   }
@@ -880,10 +900,10 @@
       ? `<div class="table-wrap"><table class="table"><thead><tr><th style="width:36%">Use${vi("labels", "Use", "vi-inline")}</th><th>Example${vi("labels", "Example", "vi-inline")}</th></tr></thead><tbody>${l.uses.map((x) => `<tr><td>${esc(x.use)}${vi("uses", x.use)}</td><td>${md(x.example)}${vi("examples", x.example)}</td></tr>`).join("")}</tbody></table></div>`
       : "";
     const extra = l.extraTable && l.extraTable.rows && l.extraTable.rows.length
-      ? `<div class="table-wrap"><table class="table"><thead><tr>${l.extraTable.headers.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${l.extraTable.rows.map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
+      ? `<div class="table-wrap"><table class="table"><thead><tr>${l.extraTable.headers.map((h) => `<th>${esc(h)}${vi("extraHeaders", h, "vi-inline")}</th>`).join("")}</tr></thead><tbody>${l.extraTable.rows.map((r) => `<tr>${r.map((c) => `<td>${md(c)}${vi("extraCells", c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
       : "";
     const words = l.wordList && l.wordList.length
-      ? `<div><div class="form-label">Common verbs / words${vi("labels", "Common verbs / words", "vi-inline")}</div><div class="word-chips">${l.wordList.map((w) => `<span class="word-chip">${esc(w)}</span>`).join("")}</div></div>`
+      ? `<div><div class="form-label">Common verbs / words${vi("labels", "Common verbs / words", "vi-inline")}</div><div class="word-chips">${l.wordList.map((w) => `<span class="word-chip wp-chip">${esc(w)}${vi("wordList", w, "vi-inline")}</span>`).join("")}</div></div>`
       : "";
     const hints = l.helpfulHints && l.helpfulHints.length
       ? `<div class="callout callout-hint"><div class="callout-title">${ic("bulb", 15)} Helpful hints${vi("labels", "Helpful hints", "vi-inline")}</div>${l.helpfulHints.map(hintBlock).join("")}</div>`
@@ -1033,7 +1053,7 @@
     if (v.phrasalVerbs && v.phrasalVerbs.length)
       cols.push(table("Phrasal verbs", ["Phrasal verb", "Meaning"], v.phrasalVerbs.map((p) => `<tr><td><span class="inline-term">${esc(p.verb)}${speakBtn(p.verb)}</span></td><td>${esc(p.meaning)}${vi("phrasals", p.verb)}</td></tr>`)));
     if (v.prepositionalPhrases && v.prepositionalPhrases.length)
-      cols.push(table("Prepositional phrases", ["Phrase", "Example"], v.prepositionalPhrases.map((p) => `<tr><td><span class="inline-term">${esc(p.phrase)}${speakBtn(p.phrase)}</span></td><td>${esc(p.example || "")}${vi("preps", p.phrase)}</td></tr>`)));
+      cols.push(table("Prepositional phrases", ["Phrase", "Example"], v.prepositionalPhrases.map((p) => `<tr><td><span class="inline-term">${esc(p.phrase)}${speakBtn(p.phrase)}</span>${vi("preps", p.phrase)}</td><td>${esc(p.example || "")}${vi("prepExamples", p.example || "")}</td></tr>`)));
     if (v.wordFormation && v.wordFormation.length)
       cols.push(table("Word formation", ["Root", "Derived forms"], v.wordFormation.map((w) => `<tr><td>${esc(w.root)}${vi("wfRoots", w.root)}</td><td><div class="word-chips">${(w.forms || []).map((f) => `<span class="word-chip wp-chip">${esc(f)}${vi("wfForms", f, "vi-inline")}</span>`).join("")}</div></td></tr>`)));
     if (v.wordPatterns && v.wordPatterns.length) {
@@ -1069,18 +1089,18 @@
       if (!v) return;
       const ut = `Unit ${u.number}`;
       if (cat === "all" || cat === "topic")
-        (v.topicVocabulary || []).forEach((i) => cards.push({ id: `${u.id}:topic:${i.word}`, unit: ut, cat: "Topic vocabulary", front: i.word, ipa: i.ipa || "", sub: i.pos || "", back: i.definition || "" }));
+        (v.topicVocabulary || []).forEach((i) => cards.push({ id: `${u.id}:topic:${i.word}`, unit: ut, cat: "Topic vocabulary", front: i.word, ipa: i.ipa || "", sub: i.pos || "", back: i.definition || "", viBucket: "vocab", viKey: i.word }));
       if (cat === "all" || cat === "phrasal")
-        (v.phrasalVerbs || []).forEach((i) => cards.push({ id: `${u.id}:phrasal:${i.verb}`, unit: ut, cat: "Phrasal verb", front: i.verb, sub: "phrasal verb", back: i.meaning || "" }));
+        (v.phrasalVerbs || []).forEach((i) => cards.push({ id: `${u.id}:phrasal:${i.verb}`, unit: ut, cat: "Phrasal verb", front: i.verb, sub: "phrasal verb", back: i.meaning || "", viBucket: "phrasals", viKey: i.verb }));
       if (cat === "all" || cat === "prepositional")
-        (v.prepositionalPhrases || []).forEach((i) => cards.push({ id: `${u.id}:prep:${i.phrase}`, unit: ut, cat: "Prepositional phrase", front: i.phrase, sub: "prepositional phrase", back: i.example || "Use it in a sentence" }));
+        (v.prepositionalPhrases || []).forEach((i) => cards.push({ id: `${u.id}:prep:${i.phrase}`, unit: ut, cat: "Prepositional phrase", front: i.phrase, sub: "prepositional phrase", back: i.example || "Use it in a sentence", viBucket: "preps", viKey: i.phrase }));
       if (cat === "all" || cat === "formation")
-        (v.wordFormation || []).forEach((i) => cards.push({ id: `${u.id}:form:${i.root}`, unit: ut, cat: "Word formation", front: i.root.toUpperCase(), sub: "root word", back: (i.forms || []).join(", ") }));
+        (v.wordFormation || []).forEach((i) => cards.push({ id: `${u.id}:form:${i.root}`, unit: ut, cat: "Word formation", front: i.root.toUpperCase(), sub: "root word", back: (i.forms || []).join(", "), viBucket: "wfRoots", viKey: i.root }));
     });
     return cards;
   }
   function resetFlashcards(key, units) {
-    Object.assign(state.fc, { key, units, category: "all", cards: buildCards(units, "all"), index: 0, flipped: false, feedback: null });
+    Object.assign(state.fc, { key, units, category: "all", cards: buildCards(units, "all"), index: 0, flipped: false, feedback: null, extraHint: false, showAnswer: false });
   }
   function renderFlashcards(host) {
     const fc = state.fc;
@@ -1103,7 +1123,7 @@
           </div>
           <div class="fc-face fc-back">
             <div class="fc-meta"><span>${esc(card.cat)}</span><span>${isM ? "Mastered ✓" : esc(card.unit)}</span></div>
-            <div class="fc-meaning">${esc(card.back)}</div>
+            <div class="fc-meaning">${esc(card.back)}${card.viBucket ? vi(card.viBucket, card.viKey) : ""}</div>
             <div class="fc-hint">${esc(card.front)}</div>
           </div>
         </div>
@@ -1112,15 +1132,21 @@
       const fb = fc.feedback;
       const solved = fb && fb.kind === "ok";
       const val = solved ? card.front : (fb && fb.typed) || "";
+      const clean = card.front.replace(/\([^)]*\)/g, "").trim();
+      const pat = hintPattern(clean, fc.extraHint ? 1 : 0);
       stage = `<div class="card fc-type">
         <div class="eyebrow">${esc(card.cat)} · ${esc(card.unit)}</div>
-        <div class="fc-meaning">${esc(card.back)}</div>
-        ${card.sub ? `<div class="fc-sub">${esc(card.sub)} · <span style="font-family:var(--font-mono);font-style:normal">${esc(hintPattern(card.front.replace(/\([^)]*\)/g, "").trim()))}</span></div>` : ""}
+        <div class="fc-meaning">${esc(card.back)}${card.viBucket ? vi(card.viBucket, card.viKey) : ""}</div>
+        <div class="fc-sub">${card.sub ? `${esc(card.sub)} · ` : ""}<span style="font-family:var(--font-mono);font-style:normal">${esc(pat)}</span></div>
         <div class="fc-type-row">
           <input id="fcInput" class="field ${solved ? "ok" : fb && fb.kind === "err" ? "bad" : ""}" style="margin:0" value="${esc(val)}" ${solved ? "readonly" : ""} placeholder="Type the English word or phrase…" autocomplete="off" />
           <button class="btn ${solved ? "btn-soft" : "btn-primary"}" id="fcCheck">${solved ? "Next" : "Check"}</button>
         </div>
-        <div class="feedback ${fb ? fb.kind : ""}">${fb ? esc(fb.text) : ""}</div>
+        ${!solved ? `<div class="mistake-sub-actions" style="justify-content:center">
+          <button type="button" class="btn-link ${fc.extraHint ? "active" : ""}" id="fcHint" ${fc.extraHint ? "disabled" : ""}>${ic("bulb", 14)} ${fc.extraHint ? "Hint shown" : "Hint"}</button>
+          <button type="button" class="btn-link ${fc.showAnswer ? "active" : ""}" id="fcReveal">${ic("eye", 14)} ${fc.showAnswer ? "Hide answer" : "Answer"}</button>
+        </div>` : ""}
+        <div class="feedback ${fb ? fb.kind : fc.showAnswer ? "ok" : ""}">${fb ? esc(fb.text) : ""}${!solved && fc.showAnswer ? `${fb ? " · " : ""}Answer: “${esc(card.front)}”` : ""}</div>
       </div>`;
     }
 
@@ -1152,9 +1178,11 @@
       fc.index = (fc.index + d + fc.cards.length) % fc.cards.length;
       fc.flipped = false;
       fc.feedback = null;
+      fc.extraHint = false;
+      fc.showAnswer = false;
       rerender();
     };
-    $$("[data-fc-mode]", host).forEach((b) => b.addEventListener("click", () => ((fc.mode = b.dataset.fcMode), (fc.feedback = null), (fc.flipped = false), rerender())));
+    $$("[data-fc-mode]", host).forEach((b) => b.addEventListener("click", () => ((fc.mode = b.dataset.fcMode), (fc.feedback = null), (fc.flipped = false), (fc.extraHint = false), (fc.showAnswer = false), rerender())));
     $$("[data-fc-cat]", host).forEach((b) =>
       b.addEventListener("click", () => {
         fc.category = b.dataset.fcCat;
@@ -1162,6 +1190,8 @@
         fc.index = 0;
         fc.flipped = false;
         fc.feedback = null;
+        fc.extraHint = false;
+        fc.showAnswer = false;
         rerender();
       })
     );
@@ -1189,14 +1219,33 @@
         const clean = card.front.replace(/\([^)]*\)/g, "").trim();
         if (matches(inp.value, [card.front, clean])) {
           fc.feedback = { kind: "ok", text: `Correct — “${card.front}”. Press Enter for the next card.` };
+          fc.showAnswer = false;
           speak(card.front);
           state.progress.masteredCards[card.id] = true;
           save();
-        } else fc.feedback = { kind: "err", typed: inp.value, text: `Not quite — answer: “${card.front}”` };
+        } else {
+          fc.extraHint = true;
+          fc.feedback = { kind: "err", typed: inp.value, text: "Not quite — try again." };
+        }
         rerender();
       };
       $("#fcCheck", host).addEventListener("click", check);
       inp.addEventListener("keydown", (e) => e.key === "Enter" && (e.preventDefault(), check()));
+      const hBtn = $("#fcHint", host);
+      if (hBtn) hBtn.addEventListener("click", () => {
+        if (fc.extraHint) return;
+        fc.extraHint = true;
+        if (fc.feedback) fc.feedback.typed = inp.value;
+        else fc.feedback = { kind: "", typed: inp.value, text: "" };
+        rerender();
+      });
+      const rBtn = $("#fcReveal", host);
+      if (rBtn) rBtn.addEventListener("click", () => {
+        fc.showAnswer = !fc.showAnswer;
+        if (fc.feedback) fc.feedback.typed = inp.value;
+        else fc.feedback = { kind: "", typed: inp.value, text: "" };
+        rerender();
+      });
     }
     $("#fcPrev", host).addEventListener("click", () => step(-1));
     $("#fcNext", host).addEventListener("click", () => step(1));
@@ -1205,6 +1254,8 @@
       fc.index = 0;
       fc.flipped = false;
       fc.feedback = null;
+      fc.extraHint = false;
+      fc.showAnswer = false;
       toast("Cards shuffled");
       rerender();
     });
@@ -1306,22 +1357,193 @@
     }
   }
 
+  const VISUAL_AIDS = {
+    "unit-2::B": "assets/crops/unit-2-B.jpg",
+    "unit-7::A": "assets/crops/unit-7-A.jpg",
+    "unit-8::C": "assets/crops/unit-8-C.jpg",
+    "unit-9::B": "assets/crops/unit-9-B.jpg",
+    "unit-10::C": "assets/crops/unit-10-C.jpg",
+    "unit-11::A": "assets/crops/unit-11-A.jpg",
+    "unit-11::B": "assets/crops/unit-11-A.jpg",
+    "unit-15::D": "assets/crops/unit-15-D.jpg",
+    "unit-17::D": "assets/crops/unit-17-D.jpg",
+    "unit-18::A": "assets/crops/unit-18-A.jpg",
+    "unit-22::B": "assets/crops/unit-22-B.jpg",
+    "unit-26::F": "assets/crops/unit-26-F.jpg",
+    "unit-27::F": "assets/crops/unit-27-F.jpg",
+    "unit-29::D": "assets/crops/unit-29-D.jpg",
+    "unit-30::A": "assets/crops/unit-30-A.jpg",
+    "unit-32::D": "assets/crops/unit-32-D.jpg",
+    "unit-33::A": "assets/crops/unit-33-A.jpg",
+    "unit-38::F": "assets/crops/unit-38-F.jpg",
+    "unit-42::D": "assets/crops/unit-42-D.jpg",
+  };
+
+  const CROSSWORDS = {
+    "unit-3::A": [
+      { num: 1, dir: "A", r: 0, c: 0, w: "champion", field: "1_0" },
+      { num: 4, dir: "A", r: 2, c: 1, w: "gym", field: "4_0" },
+      { num: 5, dir: "A", r: 3, c: 5, w: "coach", field: "5_0" },
+      { num: 8, dir: "A", r: 5, c: 3, w: "referee", field: "8_0" },
+      { num: 9, dir: "A", r: 7, c: 0, w: "support", field: "9_0" },
+      { num: 11, dir: "A", r: 10, c: 2, w: "folk", field: "11_0" },
+      { num: 2, dir: "D", r: 0, c: 3, w: "member", field: "2_0" },
+      { num: 3, dir: "D", r: 0, c: 6, w: "opponent", field: "3_0" },
+      { num: 6, dir: "D", r: 3, c: 8, w: "cheat", field: "6_0" },
+      { num: 7, dir: "D", r: 4, c: 1, w: "group", field: "7_0" },
+      { num: 10, dir: "D", r: 7, c: 5, w: "risk", field: "10_0" },
+    ],
+    "unit-6::C": [
+      { num: 2, dir: "A", r: 1, c: 3, w: "revise", field: "2_0" },
+      { num: 4, dir: "A", r: 3, c: 0, w: "smart", field: "4_0" },
+      { num: 6, dir: "A", r: 5, c: 6, w: "subject", field: "6_0" },
+      { num: 8, dir: "A", r: 7, c: 0, w: "concentrated", field: "8_0" },
+      { num: 1, dir: "D", r: 0, c: 4, w: "mental", field: "1_0" },
+      { num: 3, dir: "D", r: 2, c: 2, w: "mark", field: "3_0" },
+      { num: 4, dir: "D", r: 3, c: 0, w: "search", field: "4d_0" },
+      { num: 5, dir: "D", r: 3, c: 6, w: "hesitated", field: "5_0" },
+      { num: 7, dir: "D", r: 5, c: 8, w: "brain", field: "7_0" },
+    ],
+    "unit-24::B": [
+      { num: 2, dir: "A", r: 1, c: 3, w: "criminal", field: "1_0" },
+      { num: 7, dir: "A", r: 4, c: 0, w: "government", field: "2_0" },
+      { num: 9, dir: "A", r: 6, c: 7, w: "resident", field: "3_0" },
+      { num: 10, dir: "A", r: 7, c: 0, w: "charity", field: "4_0" },
+      { num: 12, dir: "A", r: 10, c: 2, w: "community", field: "5_0" },
+      { num: 14, dir: "A", r: 12, c: 4, w: "population", field: "6_0" },
+      { num: 16, dir: "A", r: 16, c: 1, w: "tradition", field: "7_0" },
+      { num: 1, dir: "D", r: 0, c: 9, w: "habit", field: "8_0" },
+      { num: 3, dir: "D", r: 1, c: 5, w: "identity", field: "9_0" },
+      { num: 4, dir: "D", r: 1, c: 13, w: "routine", field: "10_0" },
+      { num: 5, dir: "D", r: 2, c: 11, w: "schedule", field: "11_0" },
+      { num: 6, dir: "D", r: 3, c: 1, w: "youth", field: "12_0" },
+      { num: 8, dir: "D", r: 6, c: 3, w: "prison", field: "13_0" },
+      { num: 10, dir: "D", r: 7, c: 0, w: "court", field: "14_0" },
+      { num: 11, dir: "D", r: 8, c: 9, w: "situation", field: "15_0" },
+      { num: 13, dir: "D", r: 11, c: 12, w: "society", field: "16_0" },
+      { num: 15, dir: "D", r: 12, c: 6, w: "politics", field: "17_0" },
+    ],
+    "unit-39::A": [
+      { num: 5, dir: "A", r: 1, c: 0, w: "naughty", field: "5_0" },
+      { num: 9, dir: "A", r: 5, c: 0, w: "senseofhumour", field: "9_0", breaks: [5, 7] },
+      { num: 11, dir: "A", r: 11, c: 0, w: "celebrate", field: "11_0" },
+      { num: 1, dir: "D", r: 0, c: 0, w: "enthusiastic", field: "1_0" },
+      { num: 2, dir: "D", r: 0, c: 4, w: "shy", field: "2_0" },
+      { num: 3, dir: "D", r: 0, c: 8, w: "ridiculous", field: "3_0" },
+      { num: 4, dir: "D", r: 0, c: 12, w: "embarrassing", field: "4_0" },
+      { num: 6, dir: "D", r: 3, c: 2, w: "annoy", field: "6_0" },
+      { num: 7, dir: "D", r: 4, c: 5, w: "noisy", field: "7_0" },
+      { num: 8, dir: "D", r: 4, c: 10, w: "romantic", field: "8_0" },
+      { num: 10, dir: "D", r: 8, c: 3, w: "rude", field: "10_0" },
+    ],
+  };
+
+  function cwStrip(s) {
+    return String(s || "").replace(/[^a-zA-Z]/g, "").toLowerCase();
+  }
+  function cwFormat(raw, breaks) {
+    if (!breaks || !breaks.length) return raw;
+    let out = "";
+    for (let i = 0; i < raw.length; i++) {
+      if (breaks.includes(i) && out.length) out += " ";
+      out += raw[i];
+    }
+    return out;
+  }
+  function renderCrossword(key, saved, page, ex) {
+    const words = CROSSWORDS[key];
+    if (!words) return "";
+    const autoEx = ex ? autoExampleIdx(ex) === 0 : false;
+    let maxR = 0, maxC = 0;
+    const map = {};
+    words.forEach((wd, wi) => {
+      const isExWord = autoEx && wi === 0;
+      const val = isExWord ? wd.w : cwStrip((saved.values && saved.values[wd.field]) || "");
+      for (let i = 0; i < wd.w.length; i++) {
+        const r = wd.r + (wd.dir === "D" ? i : 0);
+        const c = wd.c + (wd.dir === "A" ? i : 0);
+        maxR = Math.max(maxR, r);
+        maxC = Math.max(maxC, c);
+        const k = `${r},${c}`;
+        if (!map[k]) map[k] = { r, c, num: null, exp: wd.w[i], ch: "", words: [], ex: false };
+        if (i === 0 && map[k].num == null) map[k].num = wd.num;
+        map[k].words.push(wi);
+        if (isExWord) {
+          map[k].ex = true;
+          map[k].ch = wd.w[i];
+        } else if (!map[k].ch && val[i]) {
+          map[k].ch = val[i];
+        }
+      }
+    });
+    const rows = maxR + 1, cols = maxC + 1;
+    let cells = "";
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const cell = map[`${r},${c}`];
+        if (!cell) {
+          cells += `<div class="cw-void" aria-hidden="true"></div>`;
+          continue;
+        }
+        let st = cell.ex ? "cw-ex" : "";
+        if (!cell.ex && saved.checked) st = cell.ch && cell.ch === cell.exp ? "cw-ok" : "cw-bad";
+        cells += `<div class="cw-cell ${st}" data-r="${r}" data-c="${c}" data-words="${cell.words.join(",")}">
+          ${cell.num != null ? `<span class="cw-num">${cell.num}</span>` : ""}
+          <input type="text" class="cw-in" maxlength="1" value="${esc(cell.ch.toUpperCase())}" ${cell.ex ? "readonly" : ""} autocomplete="off" spellcheck="false" aria-label="Row ${r + 1}, Column ${c + 1}" />
+        </div>`;
+      }
+    }
+    return `<div class="cw-wrap" data-vis data-cw="${esc(key)}">
+      <div class="ex-visual-head">
+        <span class="ex-visual-lbl">${ic("grid", 14)} Interactive crossword · type in the grid or clues below</span>
+        <div class="ex-visual-tools">
+          ${page ? `<button type="button" class="btn btn-ghost btn-sm" data-zoom="${page}">${ic("eye", 14)} Full page</button>` : ""}
+          <button type="button" class="btn btn-ghost btn-sm" data-vis-toggle>Hide</button>
+        </div>
+      </div>
+      <div class="cw-body ex-visual-body">
+        <div class="cw-scroll">
+          <div class="cw-grid" style="--cw-cols:${cols}">${cells}</div>
+        </div>
+      </div>
+    </div>`;
+  }
+
+  function fbItemKey(ex, item, idx) {
+    return (ex.items || []).findIndex((x) => x.num === item.num) === idx ? String(item.num) : `${item.num}d`;
+  }
+
   function exerciseCard(u, ex, page) {
     const key = exKey(u.id, ex.letter);
     const saved = state.progress.exercises[key] || { values: {}, checked: false, score: 0 };
     const total = exItemCount(ex);
     const perfect = saved.checked && saved.score === total;
     const bank = ex.wordBank && ex.wordBank.length
-      ? `<div class="bank"><span class="bank-label">Word bank</span>${ex.wordBank.map((w) => `<button type="button" class="chip bank-chip" data-bank="${esc(w)}">${esc(w)}</button>`).join("")}</div>`
+      ? `<div class="bank"><span class="bank-label">Word bank${vi("ui", "Word bank", "vi-inline")}</span>${ex.wordBank.map((w) => `<button type="button" class="chip bank-chip" data-bank="${esc(w)}">${esc(w)}</button>`).join("")}</div>`
       : "";
+    const crossword = CROSSWORDS[key] ? renderCrossword(key, saved, page, ex) : "";
+    const visualSrc = !crossword && VISUAL_AIDS[key];
+    const visual = crossword || (visualSrc
+      ? `<div class="ex-visual" data-vis>
+          <div class="ex-visual-head">
+            <span class="ex-visual-lbl">${ic("image", 14)} Illustration / visual reference</span>
+            <div class="ex-visual-tools">
+              ${page ? `<button type="button" class="btn btn-ghost btn-sm" data-zoom="${page}">${ic("eye", 14)} Full page</button>` : ""}
+              <button type="button" class="btn btn-ghost btn-sm" data-vis-toggle>Hide</button>
+            </div>
+          </div>
+          <div class="ex-visual-body"><img src="${visualSrc}" alt="Visual reference for ${esc(unitLabel(u))} Exercise ${esc(ex.letter)}" loading="lazy" data-vis-zoom="${visualSrc}" /></div>
+        </div>`
+      : "");
     const body = BODIES[ex.type] ? BODIES[ex.type](ex, saved, key) : `<p class="muted">Unsupported exercise type “${esc(ex.type)}”.</p>`;
     const canHint = ["fill-blank", "rewrite", "passage-fill", "passage-error"].includes(ex.type) && !ex.openEnded;
     return `<section class="card ex-card ${perfect ? "is-perfect" : ""}" data-key="${esc(key)}" data-letter="${esc(ex.letter)}" data-page="${page || ""}">
       <header class="ex-head">
         <span class="ex-letter">${esc(ex.letter)}</span>
-        <div class="ex-title">${ex.section ? `<div class="eyebrow">${esc(ex.section)}</div>` : ""}<h3>${esc(ex.instruction)}${vi("instructions", ex.instruction)}</h3></div>
+        <div class="ex-title">${ex.section ? `<div class="eyebrow">${esc(ex.section)}${vi("labels", ex.section, "vi-inline")}</div>` : ""}<h3>${esc(ex.instruction)}${vi("instructions", ex.instruction)}</h3></div>
         <span class="pill ${perfect ? "pill-ok" : saved.checked ? "pill-warn" : ""}">${saved.checked ? `${saved.score} / ${total}` : `${total} items`}</span>
       </header>
+      ${visual}
       ${bank}
       <div class="ex-body">${body}</div>
       <footer class="ex-actions">
@@ -1345,33 +1567,34 @@
   const BODIES = {
     "fill-blank"(ex, saved, key) {
       const showTick = isTickEx(ex);
-      return `<div class="qs">${(ex.items || []).map((item) => {
+      return `<div class="qs">${(ex.items || []).map((item, idx) => {
         const ans = item.answers || [];
         const parts = esc(item.prompt).split("___");
         const hint = item.hint ? `<span class="tag-hint">${esc(item.hint)}</span>` : "";
-        if (item.example) {
+        if (isItemExample(ex, item, idx)) {
           let out = parts[0];
           for (let i = 1; i < parts.length; i++) out += `<span class="example-answer">${esc((ans[i - 1] && ans[i - 1][0]) || "")}</span>${parts[i]}`;
           return exampleRow(item.num, out + hint);
         }
+        const ik = fbItemKey(ex, item, idx);
         let out = parts[0];
         const clues = [];
         for (let i = 1; i < parts.length; i++) {
-          const f = `${item.num}_${i - 1}`;
+          const f = `${ik}_${i - 1}`;
           const v = (saved.values && saved.values[f]) || "";
           if (state.hints[`${key}::${f}`] && ans[i - 1] && ans[i - 1][0]) clues.push(hintPattern(ans[i - 1][0]));
           out += `<input type="text" class="blank ${inCls(saved, matches(v, ans[i - 1] || []))}" data-field="${f}" value="${esc(v)}" placeholder="…" autocomplete="off" spellcheck="false" />${showTick && parts.length === 2 ? tickBtn(f, v) : ""}${parts[i]}`;
         }
-        const ok = ans.length > 0 && ans.every((b, i) => matches((saved.values || {})[`${item.num}_${i}`] || "", b));
-        return `<div class="q ${rowCls(saved, ok)}"><span class="q-num">${item.num}</span><div class="q-body">${out}${hint}${!saved.revealed && clues.length ? `<span class="clue">${esc(clues.join(" / "))}</span>` : ""}${saved.revealed && !ok ? `<span class="reveal">→ ${esc(ans.map((b) => b[0]).join(" / "))}</span>` : ""}</div></div>`;
+        const ok = ans.length > 0 && ans.every((b, i) => matches((saved.values || {})[`${ik}_${i}`] || "", b));
+        return `<div class="q ${rowCls(saved, ok)}" data-q-field="${ik}_0"><span class="q-num">${item.num}</span><div class="q-body">${out}${hint}${!saved.revealed && clues.length ? `<span class="clue">${esc(clues.join(" / "))}</span>` : ""}${saved.revealed && !ok ? `<span class="reveal">→ ${esc(ans.map((b) => b[0]).join(" / "))}</span>` : ""}</div></div>`;
       }).join("")}</div>`;
     },
     choice(ex, saved) {
-      return `<div class="qs">${(ex.items || []).map((item) => {
+      return `<div class="qs">${(ex.items || []).map((item, idx) => {
         const kw = item.keyword ? `<span class="kw">${esc(item.keyword)}</span>` : "";
-        if (item.example) {
+        if (isItemExample(ex, item, idx)) {
           const s = (item.answers && item.answers[0]) || item.answer || "";
-          return exampleRow(item.num, `${md(item.prompt)}${kw}<div class="example-line">${esc(item.prefix ? `${item.prefix} ${s} ${item.suffix || ""}`.trim() : s)}</div>`);
+          return exampleRow(item.num, `${blanks(md(item.prompt))}${kw}<div class="example-line">${esc(item.prefix ? `${item.prefix} ${s} ${item.suffix || ""}`.trim() : s)}</div>`);
         }
         const f = `${item.num}`;
         const chosen = (saved.values && saved.values[f]) || "";
@@ -1391,9 +1614,9 @@
     rewrite(ex, saved, key) {
       const showTick = isTickEx(ex);
       const passage = ex.passage ? `<div class="passage">${ex.title ? `<h4>${esc(ex.title)}</h4>` : ""}${esc(ex.passage).replace(/\n/g, "<br><br>")}</div>` : "";
-      return passage + `<div class="qs">${(ex.items || []).map((item) => {
+      return passage + `<div class="qs">${(ex.items || []).map((item, idx) => {
         const kw = item.keyword ? `<span class="kw">${esc(item.keyword)}</span>` : "";
-        if (item.example) {
+        if (isItemExample(ex, item, idx)) {
           const s = (item.answers && item.answers[0]) || "";
           return exampleRow(item.num, `${md(item.prompt)}${kw}<div class="example-line">${esc(item.prefix ? `${item.prefix} ${s} ${item.suffix || ""}`.trim() : s)}</div>`);
         }
@@ -1411,9 +1634,14 @@
       }).join("")}</div>`;
     },
     "passage-fill"(ex, saved, key) {
-      const byNum = Object.fromEntries((ex.blanks || []).map((b) => [String(b.num), b]));
+      const blanksList = ex.blanks || [];
+      const exBlankNum = autoExampleIdx(ex) === 0 && blanksList[0] ? String(blanksList[0].num) : null;
+      const byNum = Object.fromEntries(blanksList.map((b) => [String(b.num), b]));
       const html = esc(ex.passage || "").replace(/\n/g, "<br><br>").replace(/\((\d+)\)\s*___/g, (_, n) => {
         const b = byNum[n];
+        if (n === exBlankNum && b) {
+          return `<strong>(${n})</strong> <span class="example-answer">${esc((b.answers || [])[0] || "")}</span> <span class="example-badge">Example</span>`;
+        }
         const v = (saved.values && saved.values[n]) || "";
         const ok = b && matches(v, b.answers || []);
         const hint = b && b.hint ? `<span class="tag-hint">${esc(b.hint)}</span>` : "";
@@ -1425,10 +1653,14 @@
     },
     match(ex, saved) {
       const right = ex.right || [];
-      const left = (ex.left || []).map((item) => {
+      const autoEx = autoExampleIdx(ex);
+      const left = (ex.left || []).map((item, idx) => {
         const f = String(item.num);
-        const v = (saved.values && saved.values[f]) || "";
         const exp = (ex.answers && ex.answers[f]) || "";
+        if (idx === autoEx) {
+          return `<div class="match-row is-example"><span><strong>${item.num}.</strong> ${esc(item.text)}</span><span style="display:flex;align-items:center;gap:6px"><span class="example-badge" style="margin:0">Example</span><span class="example-answer">${esc(exp)}</span></span></div>`;
+        }
+        const v = (saved.values && saved.values[f]) || "";
         const ok = v === exp;
         return `<div class="match-row ${rowCls(saved, ok)}"><span><strong>${item.num}.</strong> ${esc(item.text)}</span><span style="display:flex;align-items:center;gap:6px">
           <select class="select" data-match="${f}"><option value="">—</option>${right.map((r) => `<option value="${esc(r.key)}" ${v === r.key ? "selected" : ""}>${esc(r.key)}</option>`).join("")}</select>
@@ -1438,8 +1670,8 @@
     },
     "passage-error"(ex, saved, key) {
       const showTick = isTickEx(ex);
-      return `<div class="passage">${esc(ex.passage || "")}</div><div class="qs">${(ex.items || []).map((item) => {
-        if (item.example)
+      return `<div class="passage">${esc(ex.passage || "")}</div><div class="qs">${(ex.items || []).map((item, idx) => {
+        if (isItemExample(ex, item, idx))
           return exampleRow(item.num, `<span class="muted">${esc(item.wrong)}</span> → <span class="example-answer">${esc((item.answers && item.answers[0]) || "")}</span>`);
         const f = `${item.num}`;
         const v = (saved.values && saved.values[f]) || "";
@@ -1492,13 +1724,145 @@
       renderSidebar();
     };
 
+    const cwHighlight = (card, wordIdx) => {
+      const words = CROSSWORDS[card.dataset.key];
+      if (!words) return;
+      $$(".cw-cell.cw-hl", card).forEach((el) => el.classList.remove("cw-hl"));
+      $$(".q.cw-q-active", card).forEach((el) => el.classList.remove("cw-q-active"));
+      if (wordIdx == null || !words[wordIdx]) return;
+      const wd = words[wordIdx];
+      card._cwWord = wordIdx;
+      card._cwDir = wd.dir;
+      for (let i = 0; i < wd.w.length; i++) {
+        const r = wd.r + (wd.dir === "D" ? i : 0);
+        const c = wd.c + (wd.dir === "A" ? i : 0);
+        const cell = card.querySelector(`.cw-cell[data-r="${r}"][data-c="${c}"]`);
+        if (cell) cell.classList.add("cw-hl");
+      }
+      const qRow = card.querySelector(`.q[data-q-field="${CSS.escape(wd.field)}"]`);
+      if (qRow) qRow.classList.add("cw-q-active");
+      const clueInp = card.querySelector(`input[data-field="${CSS.escape(wd.field)}"]`);
+      if (clueInp) state.activeInput = clueInp;
+    };
+    const cwCellInput = (card, r, c) => card.querySelector(`.cw-cell[data-r="${r}"][data-c="${c}"] .cw-in`);
+    const cwSyncFromGrid = (card, wordIndices) => {
+      const key = card.dataset.key;
+      const words = CROSSWORDS[key];
+      if (!words) return;
+      const s = ensure(key);
+      wordIndices.forEach((wi) => {
+        const wd = words[wi];
+        let letters = "";
+        let any = false;
+        let all = true;
+        for (let i = 0; i < wd.w.length; i++) {
+          const r = wd.r + (wd.dir === "D" ? i : 0);
+          const c = wd.c + (wd.dir === "A" ? i : 0);
+          const ci = cwCellInput(card, r, c);
+          const ch = ci ? cwStrip(ci.value).slice(0, 1) : "";
+          if (ch) any = true;
+          else all = false;
+          letters += ch || " ";
+        }
+        const trimmed = letters.trimEnd();
+        const isActive = wi === card._cwWord;
+        const inp = card.querySelector(`input[data-field="${CSS.escape(wd.field)}"]`);
+        if (isActive || all || (inp && inp.value.trim().length > 0) || !any) {
+          const formatted = all || !trimmed.includes(" ") ? cwFormat(trimmed.replace(/\s+/g, ""), wd.breaks) : trimmed;
+          s.values[wd.field] = formatted;
+          if (inp) {
+            inp.value = formatted;
+            inp.classList.remove("ok", "bad");
+          }
+        }
+      });
+      s.checked = false;
+      s.revealed = false;
+      save();
+    };
+    const cwSyncFromClue = (card, field, value) => {
+      const words = CROSSWORDS[card.dataset.key];
+      if (!words) return;
+      const wd = words.find((w) => w.field === field);
+      if (!wd) return;
+      const letters = cwStrip(value);
+      for (let i = 0; i < wd.w.length; i++) {
+        const r = wd.r + (wd.dir === "D" ? i : 0);
+        const c = wd.c + (wd.dir === "A" ? i : 0);
+        const cell = card.querySelector(`.cw-cell[data-r="${r}"][data-c="${c}"]`);
+        if (!cell) continue;
+        const ci = cell.querySelector(".cw-in");
+        if (ci && !ci.readOnly) ci.value = (letters[i] || "").toUpperCase();
+        cell.classList.remove("cw-ok", "cw-bad");
+      }
+    };
+
     root.addEventListener("focusin", (e) => {
-      const inp = e.target.closest("input[data-field]");
-      if (inp) state.activeInput = inp;
       const card = e.target.closest(".ex-card");
       if (card && root._onCard) root._onCard(card);
+      const inp = e.target.closest("input[data-field]");
+      if (inp) {
+        state.activeInput = inp;
+        if (card && CROSSWORDS[card.dataset.key]) {
+          const wi = CROSSWORDS[card.dataset.key].findIndex((w) => w.field === inp.dataset.field);
+          if (wi >= 0) cwHighlight(card, wi);
+        }
+        return;
+      }
+      const cwIn = e.target.closest(".cw-in");
+      if (cwIn && card) {
+        const cell = cwIn.closest(".cw-cell");
+        const wids = cell.dataset.words.split(",").map(Number);
+        const words = CROSSWORDS[card.dataset.key] || [];
+        let pick = wids[0];
+        if (card._cwDir) {
+          const match = wids.find((i) => words[i] && words[i].dir === card._cwDir);
+          if (match != null) pick = match;
+        }
+        cwHighlight(card, pick);
+        cwIn.select();
+      }
+    });
+    root.addEventListener("mousedown", (e) => {
+      const cwIn = e.target.closest(".cw-in");
+      if (!cwIn || document.activeElement !== cwIn) return;
+      const cell = cwIn.closest(".cw-cell");
+      const card = cwIn.closest(".ex-card");
+      const wids = cell.dataset.words.split(",").map(Number);
+      if (wids.length > 1 && card) {
+        const next = wids.find((i) => i !== card._cwWord);
+        if (next != null) cwHighlight(card, next);
+      }
     });
     root.addEventListener("input", (e) => {
+      const cwIn = e.target.closest(".cw-in");
+      if (cwIn) {
+        const card = cwIn.closest(".ex-card");
+        const cell = cwIn.closest(".cw-cell");
+        const ch = cwStrip(cwIn.value).slice(-1);
+        cwIn.value = ch.toUpperCase();
+        cell.classList.remove("cw-ok", "cw-bad");
+        const wids = cell.dataset.words.split(",").map(Number);
+        cwSyncFromGrid(card, wids);
+        if (ch && card._cwWord != null) {
+          const wd = (CROSSWORDS[card.dataset.key] || [])[card._cwWord];
+          if (wd) {
+            const dr = wd.dir === "D" ? 1 : 0, dc = wd.dir === "A" ? 1 : 0;
+            let nr = +cell.dataset.r + dr, nc = +cell.dataset.c + dc;
+            let next = cwCellInput(card, nr, nc);
+            while (next && next.readOnly) {
+              nr += dr;
+              nc += dc;
+              next = cwCellInput(card, nr, nc);
+            }
+            if (next) {
+              next.focus();
+              next.select();
+            }
+          }
+        }
+        return;
+      }
       const inp = e.target.closest("input[data-field]");
       if (!inp) return;
       const card = inp.closest(".ex-card");
@@ -1507,6 +1871,7 @@
       s.checked = false;
       s.revealed = false;
       inp.classList.remove("ok", "bad");
+      if (CROSSWORDS[card.dataset.key]) cwSyncFromClue(card, inp.dataset.field, inp.value);
       save();
       updateBank(card);
     });
@@ -1519,6 +1884,58 @@
       save();
     });
     root.addEventListener("keydown", (e) => {
+      const cwIn = e.target.closest(".cw-in");
+      if (cwIn) {
+        const card = cwIn.closest(".ex-card");
+        const cell = cwIn.closest(".cw-cell");
+        const r = +cell.dataset.r, c = +cell.dataset.c;
+        const words = CROSSWORDS[card.dataset.key] || [];
+        const wd = card._cwWord != null ? words[card._cwWord] : null;
+        if (e.key === "Backspace") {
+          e.preventDefault();
+          const wids = cell.dataset.words.split(",").map(Number);
+          if (cwIn.value && !cwIn.readOnly) {
+            cwIn.value = "";
+            cell.classList.remove("cw-ok", "cw-bad");
+            cwSyncFromGrid(card, wids);
+          } else if (wd) {
+            const dr = wd.dir === "D" ? 1 : 0, dc = wd.dir === "A" ? 1 : 0;
+            let pr = r - dr, pc = c - dc;
+            let prev = cwCellInput(card, pr, pc);
+            while (prev && prev.readOnly) {
+              pr -= dr;
+              pc -= dc;
+              prev = cwCellInput(card, pr, pc);
+            }
+            if (prev) {
+              prev.value = "";
+              prev.closest(".cw-cell").classList.remove("cw-ok", "cw-bad");
+              prev.focus();
+              cwSyncFromGrid(card, prev.closest(".cw-cell").dataset.words.split(",").map(Number));
+            }
+          }
+          return;
+        }
+        const arrows = { ArrowRight: [0, 1, "A"], ArrowLeft: [0, -1, "A"], ArrowDown: [1, 0, "D"], ArrowUp: [-1, 0, "D"] };
+        if (arrows[e.key]) {
+          e.preventDefault();
+          const [dr, dc, dir] = arrows[e.key];
+          card._cwDir = dir;
+          const next = cwCellInput(card, r + dr, c + dc);
+          if (next) next.focus();
+          return;
+        }
+        if (e.key === "Enter" && words.length) {
+          e.preventDefault();
+          const nextWi = ((card._cwWord ?? -1) + 1) % words.length;
+          const nw = words[nextWi];
+          card._cwDir = nw.dir;
+          const first = cwCellInput(card, nw.r, nw.c);
+          if (first) first.focus();
+          return;
+        }
+        return;
+      }
       const inp = e.target.closest("input[data-field]");
       if (!inp || e.key !== "Enter") return;
       e.preventDefault();
@@ -1570,6 +1987,21 @@
         });
         return;
       }
+      const visToggle = e.target.closest("[data-vis-toggle]");
+      if (visToggle) {
+        const box = visToggle.closest("[data-vis]");
+        if (box) {
+          const collapsed = box.classList.toggle("collapsed");
+          visToggle.textContent = collapsed ? "Show" : "Hide";
+        }
+        return;
+      }
+      const visZoom = e.target.closest("[data-vis-zoom]");
+      if (visZoom) {
+        const pageNum = card.dataset.page;
+        if (pageNum) return openPage(pageNum, u.title);
+        return;
+      }
       const zoom = e.target.closest("[data-zoom]");
       if (zoom) return openPage(zoom.dataset.zoom, u.title);
 
@@ -1589,7 +2021,10 @@
         toast(`Exercise ${ex.letter} reset`);
       } else if (a === "hint") {
         const inputs = $$("input[data-field]", card);
-        const target = inputs.find((i) => !i.value.trim() && !state.hints[`${key}::${i.dataset.field}`]) || inputs.find((i) => !state.hints[`${key}::${i.dataset.field}`]);
+        const focused = state.activeInput && card.contains(state.activeInput) && !state.hints[`${key}::${state.activeInput.dataset.field}`]
+          ? state.activeInput
+          : null;
+        const target = focused || inputs.find((i) => !i.value.trim() && !state.hints[`${key}::${i.dataset.field}`]) || inputs.find((i) => !state.hints[`${key}::${i.dataset.field}`]);
         if (target) {
           state.hints[`${key}::${target.dataset.field}`] = true;
           s.revealed = false;
@@ -1628,24 +2063,26 @@
     const base = (item) => ({ unitId: u.id, unitLabel: `${label} · Ex ${ex.letter}`, instruction: ex.instruction });
     const mid = (item) => `${u.id}::${ex.letter}::${item.num}`;
     if (ex.type === "fill-blank") {
-      (ex.items || []).forEach((item) => {
-        if (item.example) return;
+      (ex.items || []).forEach((item, idx) => {
+        if (isItemExample(ex, item, idx)) return;
+        const ik = fbItemKey(ex, item, idx);
         const ans = item.answers || [];
-        const ok = ans.length > 0 && ans.every((b, i) => matches(values[`${item.num}_${i}`] || "", b));
-        if (ok) (score++, clearMistake(mid(item)));
+        const ok = ans.length > 0 && ans.every((b, i) => matches(values[`${ik}_${i}`] || "", b));
+        const itemMid = `${u.id}::${ex.letter}::${ik}`;
+        if (ok) (score++, clearMistake(itemMid));
         else if (ans.length === 1)
-          recordMistake(mid(item), { ...base(item), kind: "input", prompt: item.prompt, hint: item.hint || (ex.wordBank ? `Box: ${ex.wordBank.join(", ")}` : ""), answers: ans[0], lastWrong: values[`${item.num}_0`] || "" });
+          recordMistake(itemMid, { ...base(item), kind: "input", prompt: item.prompt, hint: item.hint || (ex.wordBank ? `Box: ${ex.wordBank.join(", ")}` : ""), answers: ans[0], lastWrong: values[`${ik}_0`] || "" });
       });
     } else if (ex.type === "choice") {
-      (ex.items || []).forEach((item) => {
-        if (item.example) return;
+      (ex.items || []).forEach((item, idx) => {
+        if (isItemExample(ex, item, idx)) return;
         const ok = normalize(values[`${item.num}`] || "") === normalize(item.answer);
         if (ok) (score++, clearMistake(mid(item)));
         else recordMistake(mid(item), { ...base(item), kind: "choice", prompt: item.prompt, options: item.options, answer: item.answer, lastWrong: values[`${item.num}`] || "" });
       });
     } else if (ex.type === "rewrite") {
-      (ex.items || []).forEach((item) => {
-        if (item.example) return;
+      (ex.items || []).forEach((item, idx) => {
+        if (isItemExample(ex, item, idx)) return;
         const v = values[`${item.num}`] || "";
         const ok = ex.openEnded ? v.trim().length > 0 : matches(v, item.answers || [], item);
         if (ok) (score++, clearMistake(mid(item)));
@@ -1655,12 +2092,14 @@
         }
       });
     } else if (ex.type === "passage-fill") {
-      (ex.blanks || []).forEach((b) => matches(values[String(b.num)] || "", b.answers || []) && score++);
+      const autoEx = autoExampleIdx(ex);
+      (ex.blanks || []).forEach((b, idx) => idx !== autoEx && matches(values[String(b.num)] || "", b.answers || []) && score++);
     } else if (ex.type === "match") {
-      (ex.left || []).forEach((item) => (values[String(item.num)] || "") === ((ex.answers && ex.answers[String(item.num)]) || "") && score++);
+      const autoEx = autoExampleIdx(ex);
+      (ex.left || []).forEach((item, idx) => idx !== autoEx && (values[String(item.num)] || "") === ((ex.answers && ex.answers[String(item.num)]) || "") && score++);
     } else if (ex.type === "passage-error") {
-      (ex.items || []).forEach((item) => {
-        if (item.example) return;
+      (ex.items || []).forEach((item, idx) => {
+        if (isItemExample(ex, item, idx)) return;
         const ok = matches(values[`${item.num}`] || "", item.answers || []);
         if (ok) (score++, clearMistake(mid(item)));
         else recordMistake(mid(item), { ...base(item), kind: "input", prompt: `Fix: "${item.wrong}"`, hint: "", answers: item.answers || [], lastWrong: values[`${item.num}`] || "" });
@@ -1668,9 +2107,60 @@
     }
     return score;
   }
+  function countCorrect(ex, values) {
+    let score = 0;
+    if (ex.type === "fill-blank") {
+      (ex.items || []).forEach((item, idx) => {
+        if (isItemExample(ex, item, idx)) return;
+        const ik = fbItemKey(ex, item, idx);
+        const ans = item.answers || [];
+        if (ans.length > 0 && ans.every((b, i) => matches(values[`${ik}_${i}`] || "", b))) score++;
+      });
+    } else if (ex.type === "choice") {
+      (ex.items || []).forEach((item, idx) => {
+        if (isItemExample(ex, item, idx)) return;
+        if (normalize(values[`${item.num}`] || "") === normalize(item.answer)) score++;
+      });
+    } else if (ex.type === "rewrite") {
+      (ex.items || []).forEach((item, idx) => {
+        if (isItemExample(ex, item, idx)) return;
+        const v = values[`${item.num}`] || "";
+        if (ex.openEnded ? v.trim().length > 0 : matches(v, item.answers || [], item)) score++;
+      });
+    } else if (ex.type === "passage-fill") {
+      const autoEx = autoExampleIdx(ex);
+      (ex.blanks || []).forEach((b, idx) => idx !== autoEx && matches(values[String(b.num)] || "", b.answers || []) && score++);
+    } else if (ex.type === "match") {
+      const autoEx = autoExampleIdx(ex);
+      (ex.left || []).forEach((item, idx) => idx !== autoEx && (values[String(item.num)] || "") === ((ex.answers && ex.answers[String(item.num)]) || "") && score++);
+    } else if (ex.type === "passage-error") {
+      (ex.items || []).forEach((item, idx) => {
+        if (isItemExample(ex, item, idx)) return;
+        if (matches(values[`${item.num}`] || "", item.answers || [])) score++;
+      });
+    }
+    return score;
+  }
+
+  function applyFixToModule(mistakeId, answerVal) {
+    const parts = String(mistakeId || "").split("::");
+    if (parts.length !== 3) return;
+    const [unitId, letter, itemKey] = parts;
+    const u = BY_ID[unitId];
+    const ex = u && (u.exercises || []).find((e) => e.letter === letter);
+    if (!ex) return;
+    const key = exKey(unitId, letter);
+    const s = state.progress.exercises[key];
+    if (!s) return;
+    s.values ||= {};
+    if (ex.type === "fill-blank") s.values[`${itemKey}_0`] = answerVal;
+    else s.values[itemKey] = answerVal;
+    if (s.checked) s.score = countCorrect(ex, s.values);
+  }
+
   function fillAnswers(ex, s) {
     s.values = {};
-    if (ex.type === "fill-blank") (ex.items || []).forEach((it) => (it.answers || []).forEach((b, i) => (s.values[`${it.num}_${i}`] = b[0] || "")));
+    if (ex.type === "fill-blank") (ex.items || []).forEach((it, idx) => { const ik = fbItemKey(ex, it, idx); (it.answers || []).forEach((b, i) => (s.values[`${ik}_${i}`] = b[0] || "")); });
     else if (ex.type === "choice") (ex.items || []).forEach((it) => (s.values[`${it.num}`] = it.answer || ""));
     else if (ex.type === "rewrite" || ex.type === "passage-error") (ex.items || []).forEach((it) => (s.values[`${it.num}`] = (it.answers || [])[0] || ""));
     else if (ex.type === "passage-fill") (ex.blanks || []).forEach((b) => (s.values[String(b.num)] = (b.answers || [])[0] || ""));
@@ -1835,7 +2325,7 @@
             exGroups.get(exKey).items.push(m);
           });
           groupBody = `<div class="m-group-body">${Array.from(exGroups.values()).map((eg) => `
-            <div class="m-ex-head"><strong>${esc(eg.label)}</strong>${eg.instruction ? ` · ${esc(eg.instruction)}` : ""}</div>
+            <div class="m-ex-head"><strong>${esc(eg.label)}</strong>${eg.instruction ? ` · ${esc(eg.instruction)}${vi("instructions", eg.instruction)}` : ""}</div>
             ${eg.items.map((m) => mistakeCardHtml(m, false)).join("")}
           `).join("")}</div>`;
         }
@@ -1885,10 +2375,12 @@
         const m = state.progress.mistakes[id];
         if (!m) return;
         const fb = $("[data-mfb]", card);
-        const fixed = () => {
+        const fixed = (val) => {
+          applyFixToModule(id, val);
           clearMistake(id);
           save();
-          toast("Fixed — removed from Mistakes ✓");
+          renderSidebar();
+          toast("Fixed — updated in unit & removed from Mistakes ✓");
           renderMistakes();
         };
         $("[data-dismiss]", card).addEventListener("click", () => {
@@ -1898,7 +2390,7 @@
         });
         $$("[data-mopt]", card).forEach((b) =>
           b.addEventListener("click", () => {
-            if (normalize(b.dataset.mopt) === normalize(m.answer)) return fixed();
+            if (normalize(b.dataset.mopt) === normalize(m.answer)) return fixed(b.dataset.mopt);
             b.classList.add("bad");
             fb.className = "feedback err";
             fb.textContent = "Not quite — try another option.";
@@ -1909,7 +2401,7 @@
           const hBtn = $("[data-mhint]", card);
           const rBtn = $("[data-mreveal]", card);
           const check = () => {
-            if (matches(inp.value, m.answers || [])) return fixed();
+            if (matches(inp.value, m.answers || [])) return fixed(inp.value.trim());
             inp.classList.add("bad");
             hBtn.classList.remove("active");
             rBtn.classList.remove("active");
@@ -2083,7 +2575,7 @@
         </section>
         <div class="card quiz-setup">
           <div><div class="step-head"><span class="step-num">1</span><h3>Focus</h3></div>
-            <div class="drills">${DRILLS.map((d) => `<button class="drill ${q.drill === d.id ? "active" : ""}" data-drill="${d.id}"><strong>${esc(d.label)}</strong><span>${esc(d.desc)}</span></button>`).join("")}</div></div>
+            <div class="drills">${DRILLS.map((d) => `<button class="drill ${q.drill === d.id ? "active" : ""}" data-drill="${d.id}"><strong>${esc(d.label)}${vi("ui", d.label, "vi-inline")}</strong><span>${esc(d.desc)}${vi("ui", d.desc)}</span></button>`).join("")}</div></div>
           <div><div class="step-head"><span class="step-num">2</span><h3>Units <span class="muted" style="font-weight:500">· ${q.selected.length} selected</span></h3>
               <button class="btn btn-ghost btn-sm" id="qAll">Select all</button><button class="btn btn-ghost btn-sm" id="qNone">Clear</button></div>
             <div class="quiz-mods">${MODULES.map((m) => {
@@ -2092,7 +2584,7 @@
               return `<div class="quiz-mod"><span class="quiz-mod-label">${esc(typeof m.num === "number" ? `Module ${m.num}` : m.num)}</span><div class="chips">${us.map((u) => `<button class="chip ${q.selected.includes(u.id) ? "active" : ""}" data-qu="${u.id}" title="${esc(u.title)}">${unitCode(u)} <span class="n">${esc(u.title.length > 26 ? u.title.slice(0, 24) + "…" : u.title)}</span></button>`).join("")}</div></div>`;
             }).join("")}</div></div>
           <div class="quiz-start">
-            <div class="step-head" style="margin:0"><span class="step-num">3</span><h3>Number of Questions</h3></div>
+            <div class="step-head" style="margin:0"><span class="step-num">3</span><h3>Number of Questions${vi("ui", "Number of Questions", "vi-inline")}</h3></div>
             <div class="segmented" id="qCountSeg">
               ${[10, 15, 20, 30, 50, 100].map((n) => `<button data-qc="${n}" class="${q.count === n ? "active" : ""}">${n}</button>`).join("")}
             </div>
@@ -2137,7 +2629,7 @@
         const rows = q.questions.map((it, i) => {
           const ua = q.answers[i] || "";
           const ok = it.kind === "choice" ? normalize(ua) === normalize(it.answer) : matches(ua, it.answers);
-          if (ok) (score++, it.id && clearMistake(it.id));
+          if (ok) (score++, it.id && (applyFixToModule(it.id, ua.trim()), clearMistake(it.id)));
           else if (it.id) (saved++, recordMistake(it.id, { ...it, lastWrong: ua }));
           return { it, ua, ok };
         });
@@ -2351,7 +2843,7 @@
     const rows = q ? IRREGULAR_VERBS.filter((r) => r.some((c) => c.toLowerCase().includes(q))) : IRREGULAR_VERBS;
     $("#verbsCount").textContent = `${rows.length} of ${IRREGULAR_VERBS.length}`;
     $("#verbsHost").innerHTML = rows.length
-      ? `<table class="table"><thead><tr><th>Base form</th><th>Past simple</th><th>Past participle</th><th style="width:48px"></th></tr></thead><tbody>${rows.map(([a, b, c]) => `<tr><td>${hl(a, q)}</td><td>${hl(b, q)}</td><td>${hl(c, q)}</td><td>${speakBtn(`${a}, ${b.split("/")[0].trim()}, ${c.split("/")[0].trim()}`, `Pronounce ${a} – ${b} – ${c}`)}</td></tr>`).join("")}</tbody></table>`
+      ? `<table class="table"><thead><tr><th>Base form</th><th>Past simple</th><th>Past participle</th><th style="width:48px"></th></tr></thead><tbody>${rows.map(([a, b, c]) => `<tr><td>${hl(a, q)}${vi("irregularVerbs", a)}</td><td>${hl(b, q)}</td><td>${hl(c, q)}</td><td>${speakBtn(`${a}, ${b.split("/")[0].trim()}, ${c.split("/")[0].trim()}`, `Pronounce ${a} – ${b} – ${c}`)}</td></tr>`).join("")}</tbody></table>`
       : `<div class="palette-empty">No irregular verbs match “${esc(query)}”.</div>`;
   }
 
@@ -2548,6 +3040,7 @@
       state.prefs.assistMode = e.target.checked;
       savePrefs();
       applyAppearance();
+      if (state.route.view === "unit") render();
       const uh = $(".unit-head");
       if (uh) $("#main").style.setProperty("--unit-head-h", `${uh.offsetHeight}px`);
       toast(state.prefs.assistMode ? "Assist mode on" : "Assist mode off");
@@ -2557,6 +3050,7 @@
         state.prefs.assistLevel = +b.dataset.assistOpt;
         savePrefs();
         applyAppearance();
+        if (state.route.view === "unit") render();
         const uh = $(".unit-head");
         if (uh) $("#main").style.setProperty("--unit-head-h", `${uh.offsetHeight}px`);
       })
