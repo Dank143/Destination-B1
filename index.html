@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400..700&family=DM+Sans:wght@400..700&family=EB+Garamond:wght@400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Literata:opsz,wght@7..72,400..700&family=Lora:wght@400..700&family=Merriweather:wght@300;400;700&family=Nunito:wght@400..700&family=Plus+Jakarta+Sans:wght@400..700&family=Roboto+Slab:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <div class="app">
@@ -169,6 +169,18 @@
             <span><span>Scan + practice</span><small>Pin the matching scanned book page beside exercises</small></span>
             <input type="checkbox" id="scanSwitch" class="switch" />
           </label>
+          <label class="set-row switch-row">
+            <span><span>Assist mode</span><small>Show Vietnamese hints for key terms &amp; explanations</small></span>
+            <input type="checkbox" id="assistSwitch" class="switch" />
+          </label>
+          <div class="set-row" id="assistLevelRow" hidden>
+            <span class="assist-lbl"><span>Assist level</span><small id="assistLevelDesc">Titles, instructions &amp; vocabulary</small></span>
+            <div class="segmented" id="assistLevelSeg">
+              <button data-assist-opt="1">Light</button>
+              <button data-assist-opt="2">Guided</button>
+              <button data-assist-opt="3">Full</button>
+            </div>
+          </div>
         </section>
         <section class="set-group">
           <h3>Account &amp; Sync</h3>
@@ -249,7 +261,8 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="data/units-data.js?v=4"></script>
-  <script src="app.js?v=8"></script>
+  <script src="data/i18n-vi.js?v=5"></script>
+  <script src="app.js?v=14"></script>
   <script type="module" src="firebase-sync.js?v=2"></script>
 </body>
 </html>

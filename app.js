@@ -153,6 +153,11 @@
   const md = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
   const blanks = (html) => html.replace(/_{3,}/g, '<span class="blank-mark">_____</span>');
   const pct = (a, b) => (b ? Math.round((a / b) * 100) : 0);
+  const VI = () => window.DB1_I18N_VI || {};
+  const vi = (bucket, key, cls = "") => {
+    const t = VI()[bucket] && VI()[bucket][key];
+    return t ? `<span class="vi${cls ? ` ${cls}` : ""}" data-vi="${esc(bucket)}">${md(t)}</span>` : "";
+  };
 
   function syncSegThumbs(root = document) {
     $$(".segmented", root).forEach((seg) => {
@@ -236,6 +241,8 @@
       collapsed: localStorage.getItem("destination_b1_sidebar_collapsed") === "1",
       showScan: false,
       shortcuts: false,
+      assistMode: false,
+      assistLevel: 1,
       lastUnit: null,
     };
     try {
@@ -486,6 +493,9 @@
     document.documentElement.style.setProperty("--font-read", fontStack);
     document.body.classList.toggle("touch", !!p.touch);
     document.body.classList.toggle("show-shortcuts", !!p.shortcuts);
+    document.body.classList.toggle("assist-mode", !!p.assistMode);
+    const al = String(p.assistLevel || 1);
+    document.body.dataset.assistLevel = al;
     document.body.classList.toggle("sb-collapsed", !!p.collapsed);
     $$("#themeSeg [data-theme-opt]").forEach((b) => b.classList.toggle("active", b.dataset.themeOpt === p.theme));
     $$("#sizeSeg [data-size-opt]").forEach((b) => b.classList.toggle("active", b.dataset.sizeOpt === p.size));
@@ -499,6 +509,20 @@
     if (sc) sc.checked = !!p.shortcuts;
     const scanSw = $("#scanSwitch");
     if (scanSw) scanSw.checked = !!p.showScan;
+    const assistSw = $("#assistSwitch");
+    if (assistSw) assistSw.checked = !!p.assistMode;
+    const alRow = $("#assistLevelRow");
+    if (alRow) alRow.hidden = !p.assistMode;
+    $$("#assistLevelSeg [data-assist-opt]").forEach((b) => b.classList.toggle("active", b.dataset.assistOpt === al));
+    const alDesc = $("#assistLevelDesc");
+    if (alDesc) {
+      const descs = {
+        "1": "Titles, instructions & vocabulary",
+        "2": "+ Uses, hints, warnings & word roots",
+        "3": "+ Examples, patterns, derived forms & labels",
+      };
+      alDesc.textContent = descs[al] || descs["1"];
+    }
     syncSegThumbs($("#settings"));
   }
 
@@ -808,7 +832,7 @@
             ${next ? `<a class="btn btn-secondary btn-sm unit-nav-btn" href="#/unit/${next.id}" title="Next: ${esc(next.title)}"><span>${esc(unitLabel(next))}</span>${ic("chevR", 15)}</a>` : ""}
           </div>
         </div>
-        <h1>${esc(u.title)}</h1>
+        <h1>${esc(u.title)}${vi("titles", u.title)}</h1>
         <div class="unit-head-bottom">
           <div class="unit-head-meta">
             <span>Book p. ${esc(u.bookPages || "—")}</span><span>·</span>
@@ -837,37 +861,37 @@
 
   /* ----- Grammar guide ----- */
   function hintBlock(h) {
-    if (typeof h === "string") return `<p>${md(h)}</p>`;
-    const intro = h.intro ? `<div class="hint-intro">${md(h.intro)}</div>` : "";
+    if (typeof h === "string") return `<p>${md(h)}${vi("helpfulHints", h)}</p>`;
+    const intro = h.intro ? `<div class="hint-intro">${md(h.intro)}${vi("helpfulHints", h.intro)}</div>` : "";
     if (h.type === "chips")
-      return `<div class="hint-block">${intro}${(h.groups || []).map((g) => `<div class="hint-group">${g.label ? `<span class="hint-group-label">${esc(g.label)}</span>` : ""}<div class="hint-pills">${(g.items || []).map((i) => `<span class="hint-pill">${esc(i)}</span>`).join("")}</div></div>`).join("")}</div>`;
+      return `<div class="hint-block">${intro}${(h.groups || []).map((g) => `<div class="hint-group">${g.label ? `<span class="hint-group-label">${esc(g.label)}${vi("labels", g.label)}</span>` : ""}<div class="hint-pills">${(g.items || []).map((i) => `<span class="hint-pill">${esc(i)}</span>`).join("")}</div></div>`).join("")}</div>`;
     if (h.type === "note")
-      return `<div class="hint-block"><div>${md(h.text || "")}</div>${h.examples && h.examples.length ? `<ul>${h.examples.map((e) => `<li>${md(e)}</li>`).join("")}</ul>` : ""}</div>`;
+      return `<div class="hint-block"><div>${md(h.text || "")}${vi("helpfulHints", h.text || "")}</div>${h.examples && h.examples.length ? `<ul>${h.examples.map((e) => `<li>${md(e)}</li>`).join("")}</ul>` : ""}</div>`;
     if (h.type === "pairs")
       return `<div class="hint-block">${intro}${(h.rows || []).map(([k, e]) => `<div class="hint-pair"><span class="hint-pill">${esc(k)}</span><span>${md(e)}</span></div>`).join("")}</div>`;
-    if (h.type === "steps") return `<div class="hint-block">${intro}<ol>${(h.items || []).map((s) => `<li>${md(s)}</li>`).join("")}</ol></div>`;
+    if (h.type === "steps") return `<div class="hint-block">${intro}<ol>${(h.items || []).map((s) => `<li>${md(s)}${vi("helpfulHints", s)}</li>`).join("")}</ol></div>`;
     return "";
   }
   function lessonCard(l) {
     const forms = l.forms && l.forms.length
-      ? `<div class="forms">${l.forms.map((f) => `<div class="form"><div class="form-label">${esc(f.label)}</div>${String(f.text || "").split(/\s*\|\s*/).map((x) => `<div class="form-line">${md(x)}</div>`).join("")}</div>`).join("")}</div>`
+      ? `<div class="forms">${l.forms.map((f) => `<div class="form"><div class="form-label">${esc(f.label)}${vi("labels", f.label, "vi-inline")}</div>${String(f.text || "").split(/\s*\|\s*/).map((x) => `<div class="form-line">${md(x)}</div>`).join("")}</div>`).join("")}</div>`
       : "";
     const uses = l.uses && l.uses.length
-      ? `<div class="table-wrap"><table class="table"><thead><tr><th style="width:36%">Use</th><th>Example</th></tr></thead><tbody>${l.uses.map((x) => `<tr><td>${esc(x.use)}</td><td>${md(x.example)}</td></tr>`).join("")}</tbody></table></div>`
+      ? `<div class="table-wrap"><table class="table"><thead><tr><th style="width:36%">Use${vi("labels", "Use", "vi-inline")}</th><th>Example${vi("labels", "Example", "vi-inline")}</th></tr></thead><tbody>${l.uses.map((x) => `<tr><td>${esc(x.use)}${vi("uses", x.use)}</td><td>${md(x.example)}${vi("examples", x.example)}</td></tr>`).join("")}</tbody></table></div>`
       : "";
     const extra = l.extraTable && l.extraTable.rows && l.extraTable.rows.length
       ? `<div class="table-wrap"><table class="table"><thead><tr>${l.extraTable.headers.map((h) => `<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${l.extraTable.rows.map((r) => `<tr>${r.map((c) => `<td>${md(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`
       : "";
     const words = l.wordList && l.wordList.length
-      ? `<div><div class="form-label">Common verbs / words</div><div class="word-chips">${l.wordList.map((w) => `<span class="word-chip">${esc(w)}</span>`).join("")}</div></div>`
+      ? `<div><div class="form-label">Common verbs / words${vi("labels", "Common verbs / words", "vi-inline")}</div><div class="word-chips">${l.wordList.map((w) => `<span class="word-chip">${esc(w)}</span>`).join("")}</div></div>`
       : "";
     const hints = l.helpfulHints && l.helpfulHints.length
-      ? `<div class="callout callout-hint"><div class="callout-title">${ic("bulb", 15)} Helpful hints</div>${l.helpfulHints.map(hintBlock).join("")}</div>`
+      ? `<div class="callout callout-hint"><div class="callout-title">${ic("bulb", 15)} Helpful hints${vi("labels", "Helpful hints", "vi-inline")}</div>${l.helpfulHints.map(hintBlock).join("")}</div>`
       : "";
     const watch = l.watchOut && l.watchOut.length
-      ? `<div class="callout callout-watch"><div class="callout-title">${ic("target", 15)} Watch out</div><ul>${l.watchOut.map((w) => `<li>${md(w).replace(/See page 182\.?/gi, '<a href="#" class="open-verbs-link" data-open-verbs>Open irregular verbs (p.182) →</a>')}</li>`).join("")}</ul></div>`
+      ? `<div class="callout callout-watch"><div class="callout-title">${ic("target", 15)} Watch out${vi("labels", "Watch out", "vi-inline")}</div><ul>${l.watchOut.map((w) => `<li>${md(w).replace(/See page 182\.?/gi, '<a href="#" class="open-verbs-link" data-open-verbs>Open irregular verbs (p.182) →</a>')}${vi("watchOut", w)}</li>`).join("")}</ul></div>`
       : "";
-    return `<section class="card lesson"><h2>${esc(l.heading)}</h2>${forms}${uses}${extra}${words}${hints}${watch}</section>`;
+    return `<section class="card lesson"><h2>${esc(l.heading)}${vi("headings", l.heading)}</h2>${forms}${uses}${extra}${words}${hints}${watch}</section>`;
   }
   function renderLesson(el, u, inSplit) {
     const lessons = u.lessons || [];
@@ -960,7 +984,7 @@
   function renderVocabRef(el, u, inSplit) {
     const v = u.vocabulary || {};
     const table = (title, head, rows) =>
-      `<section class="card vocab-section"><div class="vocab-section-head"><h2>${title}</h2><span class="muted">${rows.length}</span></div><div class="table-wrap"><table class="table"><thead><tr>${head.map((h, i) => `<th${i === 0 ? ' style="width:38%"' : ""}>${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div></section>`;
+      `<section class="card vocab-section"><div class="vocab-section-head"><h2>${title}${vi("labels", title, "vi-inline")}</h2><span class="muted">${rows.length}</span></div><div class="table-wrap"><table class="table"><thead><tr>${head.map((h, i) => `<th${i === 0 ? ' style="width:38%"' : ""}>${h}${vi("labels", h, "vi-inline")}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table></div></section>`;
     let html = "";
     const posAbbr = (pos) => {
       if (!pos) return "";
@@ -986,7 +1010,7 @@
     };
     if (v.topicVocabulary && v.topicVocabulary.length) {
       html += `<section class="card vocab-section">
-        <div class="vocab-section-head"><h2>Topic vocabulary</h2><span class="muted">${v.topicVocabulary.length} words · tap to reveal meaning</span><button class="btn btn-ghost btn-sm" data-expand-all>Expand all</button></div>
+        <div class="vocab-section-head"><h2>Topic vocabulary${vi("labels", "Topic vocabulary", "vi-inline")}</h2><span class="muted">${v.topicVocabulary.length} words · tap to reveal meaning</span><button class="btn btn-ghost btn-sm" data-expand-all>Expand all</button></div>
         <div class="vocab-grid">${v.topicVocabulary.map((w) => {
           const shortPos = posAbbr(w.pos);
           return `
@@ -999,6 +1023,7 @@
               ${w.pos ? `<div class="word-pos-full">${esc(w.pos)}</div>` : ""}
               ${w.ipa ? `<div class="word-ipa">${esc(w.ipa)}</div>` : ""}
               ${esc(w.definition || "")}
+              ${vi("vocab", w.word)}
             </div>
           </div>`;
         }).join("")}</div>
@@ -1006,15 +1031,15 @@
     }
     const cols = [];
     if (v.phrasalVerbs && v.phrasalVerbs.length)
-      cols.push(table("Phrasal verbs", ["Phrasal verb", "Meaning"], v.phrasalVerbs.map((p) => `<tr><td><span class="inline-term">${esc(p.verb)}${speakBtn(p.verb)}</span></td><td>${esc(p.meaning)}</td></tr>`)));
+      cols.push(table("Phrasal verbs", ["Phrasal verb", "Meaning"], v.phrasalVerbs.map((p) => `<tr><td><span class="inline-term">${esc(p.verb)}${speakBtn(p.verb)}</span></td><td>${esc(p.meaning)}${vi("phrasals", p.verb)}</td></tr>`)));
     if (v.prepositionalPhrases && v.prepositionalPhrases.length)
-      cols.push(table("Prepositional phrases", ["Phrase", "Example"], v.prepositionalPhrases.map((p) => `<tr><td><span class="inline-term">${esc(p.phrase)}${speakBtn(p.phrase)}</span></td><td>${esc(p.example || "")}</td></tr>`)));
+      cols.push(table("Prepositional phrases", ["Phrase", "Example"], v.prepositionalPhrases.map((p) => `<tr><td><span class="inline-term">${esc(p.phrase)}${speakBtn(p.phrase)}</span></td><td>${esc(p.example || "")}${vi("preps", p.phrase)}</td></tr>`)));
     if (v.wordFormation && v.wordFormation.length)
-      cols.push(table("Word formation", ["Root", "Derived forms"], v.wordFormation.map((w) => `<tr><td>${esc(w.root)}</td><td><div class="word-chips">${(w.forms || []).map((f) => `<span class="word-chip">${esc(f)}</span>`).join("")}</div></td></tr>`)));
+      cols.push(table("Word formation", ["Root", "Derived forms"], v.wordFormation.map((w) => `<tr><td>${esc(w.root)}${vi("wfRoots", w.root)}</td><td><div class="word-chips">${(w.forms || []).map((f) => `<span class="word-chip wp-chip">${esc(f)}${vi("wfForms", f, "vi-inline")}</span>`).join("")}</div></td></tr>`)));
     if (v.wordPatterns && v.wordPatterns.length) {
       const grouped = {};
       v.wordPatterns.forEach((p) => (grouped[p.category || "other"] ||= []).push(p.pattern));
-      cols.push(`<section class="card vocab-section"><div class="vocab-section-head"><h2>Word patterns</h2><span class="muted">${v.wordPatterns.length}</span></div><div class="forms">${Object.entries(grouped).map(([c, ps]) => `<div class="form"><div class="form-label">${esc(c)}</div><div class="word-chips">${ps.map((p) => `<span class="word-chip">${esc(p)}</span>`).join("")}</div></div>`).join("")}</div></section>`);
+      cols.push(`<section class="card vocab-section"><div class="vocab-section-head"><h2>Word patterns${vi("labels", "Word patterns", "vi-inline")}</h2><span class="muted">${v.wordPatterns.length}</span></div><div class="wp-forms">${Object.entries(grouped).map(([c, ps]) => `<div class="form"><div class="form-label">${esc(c)}${vi("labels", c, "vi-inline")}</div><div class="word-chips wp-chips">${ps.map((p) => `<span class="word-chip wp-chip">${esc(p)}${vi("wordPatterns", p, "vi-inline")}</span>`).join("")}</div></div>`).join("")}</div></section>`);
     }
     if (cols.length) html += inSplit ? cols.join("") : `<div class="vocab-cols">${cols.join("")}</div>`;
     if (!inSplit)
@@ -1294,7 +1319,7 @@
     return `<section class="card ex-card ${perfect ? "is-perfect" : ""}" data-key="${esc(key)}" data-letter="${esc(ex.letter)}" data-page="${page || ""}">
       <header class="ex-head">
         <span class="ex-letter">${esc(ex.letter)}</span>
-        <div class="ex-title">${ex.section ? `<div class="eyebrow">${esc(ex.section)}</div>` : ""}<h3>${esc(ex.instruction)}</h3></div>
+        <div class="ex-title">${ex.section ? `<div class="eyebrow">${esc(ex.section)}</div>` : ""}<h3>${esc(ex.instruction)}${vi("instructions", ex.instruction)}</h3></div>
         <span class="pill ${perfect ? "pill-ok" : saved.checked ? "pill-warn" : ""}">${saved.checked ? `${saved.score} / ${total}` : `${total} items`}</span>
       </header>
       ${bank}
@@ -2518,6 +2543,24 @@
       applyAppearance();
       toast(state.prefs.shortcuts ? "Keyboard shortcuts shown" : "Keyboard shortcuts hidden");
     });
+    const assistSw = $("#assistSwitch");
+    if (assistSw) assistSw.addEventListener("change", (e) => {
+      state.prefs.assistMode = e.target.checked;
+      savePrefs();
+      applyAppearance();
+      const uh = $(".unit-head");
+      if (uh) $("#main").style.setProperty("--unit-head-h", `${uh.offsetHeight}px`);
+      toast(state.prefs.assistMode ? "Assist mode on" : "Assist mode off");
+    });
+    $$("#assistLevelSeg [data-assist-opt]").forEach((b) =>
+      b.addEventListener("click", () => {
+        state.prefs.assistLevel = +b.dataset.assistOpt;
+        savePrefs();
+        applyAppearance();
+        const uh = $(".unit-head");
+        if (uh) $("#main").style.setProperty("--unit-head-h", `${uh.offsetHeight}px`);
+      })
+    );
     $("#scanSwitch").addEventListener("change", (e) => {
       state.prefs.showScan = e.target.checked;
       savePrefs();
