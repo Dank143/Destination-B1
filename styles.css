@@ -157,7 +157,7 @@ svg.ic { flex: none; display: block; }
 .app { display: flex; min-height: 100vh; }
 .main-col { flex: 1; min-width: 0; display: flex; flex-direction: column; max-width: 100%; overflow-x: clip; }
 .main { width: 100%; max-width: 1260px; margin: 0 auto; padding: 24px 36px 96px; outline: none; }
-.main.wide { max-width: 1551px; }
+.main.wide { max-width: 1500px; }
 
 /* ---------- Sidebar ---------- */
 .sidebar {
@@ -1039,80 +1039,148 @@ button.stat { text-align: left; }
   .sb-collapse { display: none; }
 }
 @media (max-width: 760px) {
-  .main { padding: 14px 14px 96px; }
-  .topbar { padding: 0 10px; gap: 6px; }
-  .search-trigger { width: 36px; padding: 0; justify-content: center; border: 0; background: none; }
+  :root { --fs: 14px; --top-h: 48px; }
+  [data-size="sm"] { --fs: 13px; }
+  [data-size="lg"] { --fs: 15.5px; }
+
+  .main { padding: 10px 10px 82px; }
+  .topbar { padding: 0 8px; gap: 4px; }
+  .crumbs { font-size: 13px; }
+  .search-trigger { width: 34px; height: 34px; padding: 0; justify-content: center; border: 0; background: none; }
   .search-trigger-label, .search-trigger kbd { display: none; }
   .crumbs > :not(.cur) { display: none; }
+  .icon-btn { width: 34px; height: 34px; }
 
-  .page-head { margin-bottom: 16px; }
+  .page-head { margin-bottom: 12px; }
+  .page-head h1 { font-size: 21px; }
+  .page-head .lead { font-size: 13px; margin-top: 4px; }
   .page-head-row > a, .page-head-row > div:last-child:not(:first-child) { margin-top: 0; }
-  .section-head { flex-direction: column; align-items: stretch; gap: 10px; }
+  .section-head { flex-direction: column; align-items: stretch; gap: 8px; margin: 16px 0 10px; }
+  .section-head h2 { font-size: 16px; }
+  .section-head p { font-size: 12.5px; }
 
-  .continue-card { padding: 18px 16px; }
-  .continue-actions { gap: 8px; }
-  .stat-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-  .stat { padding: 14px; gap: 6px; }
-  .stat-value { font-size: 22px; }
-  .stat-foot { font-size: 12px; }
+  .continue-card { padding: 14px; gap: 8px; }
+  .continue-card h2 { font-size: 17px; }
+  .continue-actions { gap: 6px; }
+  .continue-actions .btn { height: 34px; padding: 0 12px; font-size: 12.5px; }
+  .stat-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .stat { padding: 10px 12px; gap: 4px; }
+  .stat-label { font-size: 11.5px; }
+  .stat-value { font-size: 19px; }
+  .stat-foot { font-size: 11px; }
 
   .module-prog { display: none; }
-  .unit-row { padding: 12px 14px; gap: 10px; }
-  .module-head { padding: 14px; }
+  .module-head { padding: 11px 12px; }
+  .module-head h3 { font-size: 14px; }
+  .module-head p { font-size: 12px; }
+  .unit-row { padding: 9px 12px; gap: 8px; }
+  .unit-row-title { font-size: 13.5px; }
+  .unit-row-meta { font-size: 11.5px; }
+  .code { min-width: 32px; height: 24px; font-size: 11px; }
 
-  .unit-head { position: static; margin: 0 0 14px; padding: 0 0 14px; }
-  .unit-head-top { flex-wrap: wrap; gap: 8px; }
-  .unit-head-tags { flex: 1 1 100%; flex-wrap: wrap; gap: 6px 8px; font-size: 12.5px; }
+  .unit-head { position: static; margin: 0 0 10px; padding: 0 0 10px; }
+  .unit-head-top { flex-wrap: wrap; gap: 6px; }
+  .unit-head-tags { flex: 1 1 100%; flex-wrap: wrap; gap: 5px 8px; font-size: 12px; }
   .unit-nav { width: 100%; justify-content: space-between; }
-  .unit-head h1 { font-size: 22px; margin: 8px 0 8px; }
-  .unit-head-bottom { flex-direction: column; align-items: stretch; gap: 10px; }
-  .unit-head-meta { gap: 6px 10px; font-size: 12px; }
+  .unit-nav-btn { height: 30px; padding: 0 9px; font-size: 12px; }
+  .unit-head h1 { font-size: 19px; margin: 6px 0; line-height: 1.25; }
+  .unit-head-bottom { flex-direction: column; align-items: stretch; gap: 8px; }
+  .unit-head-meta { gap: 5px 8px; font-size: 11.5px; }
   .unit-head-meta .meta-sep { display: none; }
-  .unit-head-meta .bar { width: 84px; }
+  .unit-head-meta .bar { width: 76px; }
   #unitTabSeg { width: 100%; overflow-x: auto; scrollbar-width: none; }
   #unitTabSeg::-webkit-scrollbar { display: none; }
-  #unitTabSeg button { flex: 1 0 auto; justify-content: center; padding: 0 8px; font-size: 12px; }
+  #unitTabSeg button { flex: 1 0 auto; justify-content: center; padding: 0 7px; font-size: 11.5px; }
   #unitTabSeg [data-tab="split"] { display: none; }
   .ex-visual-lbl-sub { display: none; }
 
-  .segmented button { padding: 0 9px; font-size: 12.5px; gap: 4px; }
-  .topic-bar { min-height: 0; padding: 4px 0 10px; gap: 6px; }
-  .topic-chip { height: 32px; font-size: 12.5px; padding: 0 10px 0 5px; }
+  .segmented { padding: 2px; }
+  .segmented button { height: 30px; padding: 0 8px; font-size: 12px; gap: 4px; }
+  .topic-bar { min-height: 0; padding: 2px 0 8px; gap: 5px; margin-bottom: 10px; }
+  .topic-chip { height: 29px; font-size: 12px; padding: 0 9px 0 4px; gap: 5px; }
+  .topic-chip .num { width: 19px; height: 19px; font-size: 10.5px; }
 
-  .lesson { padding: 18px 14px; }
-  .lesson > h2 { font-size: 18px; margin-bottom: 14px; }
-  .forms { grid-template-columns: 1fr; }
-  .hint-pairs, .hint-groups { grid-template-columns: minmax(0, 1fr); gap: 4px; }
-  .hint-pairs .hint-pill, .hint-group-label { margin-top: 6px; }
+  .lessons { gap: 12px; }
+  .lesson { padding: 14px 12px; }
+  .lesson > h2 { font-size: 16.5px; margin-bottom: 10px; }
+  .lesson > * + * { margin-top: 12px; }
+  .forms { grid-template-columns: 1fr; gap: 8px; }
+  .form { padding: 10px 12px; }
+  .form-label { font-size: 10.5px; margin-bottom: 4px; }
+  .form-line { font-size: 13.5px; line-height: 1.5; }
+  .callout { padding: 12px; }
+  .callout-title { font-size: 11px; margin-bottom: 7px; }
+  .hint-pairs, .hint-groups { grid-template-columns: minmax(0, 1fr); gap: 3px; }
+  .hint-pairs .hint-pill, .hint-group-label { margin-top: 5px; }
   .hint-pairs .hint-pair:first-child .hint-pill, .hint-group:first-child .hint-group-label { margin-top: 0; }
-  .table th, .table td { padding: 9px 10px; font-size: 13.5px; }
+  .hint-pill, .word-chip { padding: 2px 8px; font-size: 12.5px; }
+  .table th { padding: 0 8px 6px; font-size: 10.5px; }
+  .table td { padding: 7px 8px; font-size: 13px; line-height: 1.45; }
+  .lesson-foot { margin-top: 14px; gap: 8px; }
+  .lesson-foot .btn { height: 34px; padding: 0 12px; font-size: 12.5px; }
 
-  .ex-jump { top: var(--top-h); min-height: 46px; padding: 6px 0 8px; }
-  .ex-card { padding: 16px 14px 12px; scroll-margin-top: calc(var(--top-h) + 58px); }
-  .ex-head { gap: 10px; margin-bottom: 12px; }
-  .ex-title h3 { font-size: 14.5px; line-height: 1.45; }
-  .passage { padding: 14px; font-size: 14.5px; line-height: 1.95; }
-  .blank { height: 30px; min-width: 92px; font-size: 14px; }
-  .q { gap: 8px; }
-  .q-num { width: 20px; }
-  .match { grid-template-columns: 1fr; }
+  .ex-list { gap: 12px; }
+  .ex-jump { top: var(--top-h); min-height: 40px; padding: 5px 0 6px; gap: 5px; }
+  .ex-jump .lbl { font-size: 11.5px; }
+  .jump { min-width: 30px; height: 30px; font-size: 12px; }
+  .ex-card { padding: 12px 12px 10px; scroll-margin-top: calc(var(--top-h) + 50px); }
+  .ex-head { gap: 8px; margin-bottom: 10px; }
+  .ex-letter { width: 24px; height: 24px; font-size: 12.5px; }
+  .ex-title h3 { font-size: 13.5px; line-height: 1.4; }
+  .pill { font-size: 11px; padding: 2px 7px; }
+  .bank { padding: 8px 10px; gap: 5px; margin-bottom: 10px; }
+  .bank-label { font-size: 10.5px; }
+  .bank-chip { height: 26px; font-size: 12px; padding: 0 8px; }
+  .passage { padding: 12px; font-size: 13.5px; line-height: 1.85; margin-bottom: 10px; }
+  .passage h4 { font-size: 14px; margin-bottom: 6px; }
+  .blank { height: 28px; min-width: 78px; padding: 0 8px; font-size: 13.5px; }
+  .field { height: 36px; padding: 0 10px; font-size: 13.5px; }
+  .opt { height: 32px; padding: 0 11px; font-size: 13px; }
+  .tick-btn { width: 28px; height: 28px; font-size: 13px; }
+  .field-row .tick-btn { width: 36px; height: 36px; }
+  .tag-hint { font-size: 11px; padding: 1px 6px; }
+  .q { padding: 8px 6px; gap: 7px; line-height: 1.75; font-size: 13.5px; }
+  .q-num { font-size: 12px; min-width: 18px; width: auto; line-height: 1.9; }
+  .match { grid-template-columns: 1fr; gap: 10px; }
+  .match-row { padding: 7px 6px; font-size: 13.5px; }
+  .match-right { padding: 10px 12px; font-size: 13px; gap: 6px; }
+  .ex-actions { margin-top: 10px; padding-top: 8px; gap: 4px; }
+  .ex-actions .btn-sm { height: 30px; padding: 0 9px; font-size: 12px; }
 
-  .vocab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .vocab-section { padding: 14px 12px; }
+  .vocab-section-head { margin-bottom: 10px; }
+  .vocab-section-head h2 { font-size: 15px; }
+  .vocab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
   .vocab-cols { grid-template-columns: 1fr; }
-  .flashcard { height: 280px; }
+  .word { padding: 8px 10px; }
+  .word-term { font-size: 13.5px; }
+  .word-detail { font-size: 12.5px; }
+  .flashcard { height: 240px; }
+  .fc-term { font-size: 22px; }
+  .fc-meaning { font-size: 15px; }
+  .fc-type { padding: 18px 14px; }
 
   .quiz-opts { grid-template-columns: 1fr; }
-  .quiz-card, .quiz-setup, .result-hero { padding: 18px 14px; }
-  .quiz-mod { flex-direction: column; gap: 6px; }
-  .quiz-mod-label { width: auto; padding-top: 0; }
-  .quiz-start { gap: 10px; }
-  .quiz-start .btn-lg { width: 100%; }
+  .quiz-card, .quiz-setup, .result-hero { padding: 14px 12px; }
+  .quiz-prompt { font-size: 16px; }
+  .drill { padding: 10px 12px; }
+  .drill strong { font-size: 13px; }
+  .drill span { font-size: 11.5px; }
+  .quiz-mod { flex-direction: column; gap: 5px; }
+  .quiz-mod-label { width: auto; padding-top: 0; font-size: 11.5px; }
+  .quiz-start { gap: 8px; }
+  .quiz-start .btn-lg { width: 100%; height: 40px; font-size: 14px; }
 
   .m-toolbar { gap: 8px; }
-  .m-group-head { padding: 6px 8px 6px 4px; }
-  .m-ex-head { padding: 10px 14px 6px; }
-  .mistake-item, .mistake-focus { padding: 14px; }
+  .m-group-head { padding: 5px 8px 5px 4px; }
+  .m-ex-head { padding: 8px 12px 5px; font-size: 12px; }
+  .mistake-item, .mistake-focus { padding: 11px 12px; }
+  .mistake-prompt { font-size: 13.5px; }
   .mistake-row .field { min-width: 0; }
+
+  .bottom-nav { padding: 4px 4px calc(4px + env(safe-area-inset-bottom)); }
+  .bottom-nav > * { padding: 4px 0; font-size: 10px; gap: 1px; }
+  .toast { bottom: 68px; font-size: 12.5px; padding: 8px 13px; }
 
   .set-actions { grid-template-columns: 1fr; }
 }
