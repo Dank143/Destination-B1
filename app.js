@@ -3035,7 +3035,9 @@
       const outSt = $("#cloudOutStatus");
       const st = $("#cloudStatus");
       if (!out || !inn) return;
+      const sbAcc = $("#sbAccountBtn");
       const sbAv = $("#sbCloudAv"), sbInit = $("#sbCloudInit"), sbName = $("#sbCloudName"), sbSub = $("#sbCloudSub"), sbDot = $("#sbCloudDot");
+      if (sbAcc) sbAcc.classList.toggle("signed-in", !!user);
       if (user) {
         out.hidden = true;
         inn.hidden = false;
@@ -3055,7 +3057,7 @@
         if (sbInit) { sbInit.classList.remove("sb-av-google"); sbInit.textContent = initials; sbInit.hidden = !!user.photoURL; }
         if (sbName) sbName.textContent = label;
         if (sbDot) sbDot.className = `cloud-dot ${status === "syncing" ? "syncing" : status === "error" ? "error" : "synced"}`;
-        if (sbSub) sbSub.textContent = status === "syncing" ? "Saving…" : status === "error" ? "Offline" : "Synced live";
+        if (sbSub) sbSub.textContent = status === "syncing" ? "Saving…" : status === "error" ? "Offline" : "Synced";
       } else {
         out.hidden = false;
         inn.hidden = true;
