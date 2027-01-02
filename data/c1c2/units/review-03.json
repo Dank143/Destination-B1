@@ -1,0 +1,404 @@
+{
+  "id": "review-3",
+  "number": 3,
+  "type": "review",
+  "title": "Review 3",
+  "subtitle": "Units 5 and 6",
+  "unitsCovered": [
+    5,
+    6
+  ],
+  "bookPages": "52-53",
+  "pdfPages": [
+    52,
+    53
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals to form a word that fits in the space. (1 mark per answer)",
+      "type": "passage-fill",
+      "passage": "(1) ___ (WORK) at Shepparton Carpets Ltd voted today to continue with their industrial action. Union leader Elaine Watkins issued a statement saying: 'Although we do not envisage an all-out strike at this stage, everyone at the plant will continue to refuse to work (2) ___ (TIME) until this dispute is settled. We urge (3) ___ (MANAGE) to reconsider their proposals.' The industrial action, which began three weeks ago, has affected (4) ___ (PRODUCE) at the factory. Joe Turner, Managing Director of Shepparton Carpets, has, however, refused to bow to union demands. 'If Shepparton Carpets wants to survive, it has to become more (5) ___ (COMPETE),' he said. 'It is my responsibility as an (6) ___ (EMPLOY) of over 500 (7) ___ (EMPLOY) to ensure this company continues to make a profit. (8) ___ (PERIOD), we have to make changes to improve efficiency. If we don't, we'll all be out of a job. It may not be pleasant, but it is essential. Some of the working practices at the factory are, frankly, (9) ___ (ANTIQUE) and totally (10) ___ (APPLY) to the modern world. I just wish the unions would work with me on this, rather than fighting me every step of the way.'",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "Workers"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "overtime"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "management",
+            "managers"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "productivity",
+            "production"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "competitive"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "employer"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "employees"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "Periodically"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "antiquated"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "inapplicable"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "That medicine was very effective and I started to feel better immediately. **magic**\nThat medicine ___ and I started to feel better immediately.",
+          "answers": [
+            "worked like magic"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The day started really well when we heard that Bob had been given his own TV series. **flying**\nThe day ___ when we heard that Bob had been given his own TV series.",
+          "answers": [
+            "got off to a flying start"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I do like this job, but I sometimes wonder if I've chosen the right career path. **again**\nI do like this job, but ___ I wonder if I've chosen the right career path.",
+          "answers": [
+            "now and again",
+            "every now and again"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "The headmaster was determined to stop all bullying at the school. **end**\nThe headmaster was determined to ___ to all bullying at the school.",
+          "answers": [
+            "put an end",
+            "bring an end"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "No one nowadays believes in witches, do they? **age**\nNo one ___ believes in witches, do they?",
+          "answers": [
+            "in this day and age"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "We were just about to leave for the airport when we heard all planes had been grounded. **point**\nWe were ___ for the airport when we heard all planes had been grounded.",
+          "answers": [
+            "on the point of leaving",
+            "just on the point of leaving"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "I'll just finish this e-mail and then I'll be with you. **second**\nIt ___ finish this e-mail and then I'll be with you.",
+          "answers": [
+            "will take me a second to",
+            "will only take me a second to",
+            "will just take me a second to",
+            "'ll take me a second to",
+            "'ll only take me a second to",
+            "'ll just take me a second to"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Ralph would hand in his resignation immediately if he could find a better job. **hat**\nRalph would hand in his resignation ___ if he could find a better job.",
+          "answers": [
+            "at the drop of a hat"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Are you really snowed ___ with work at the moment?",
+          "answers": [
+            [
+              "under"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Could you lend me five euros to tide me ___ until I get my pocket money?",
+          "answers": [
+            [
+              "over"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Something's cropped ___ so I'm afraid we'll have to postpone the meeting.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "We'd better not take ___ any more staff until sales increase.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I can easily while the whole afternoon ___ reading a good book.",
+          "answers": [
+            [
+              "away"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "What time does Jenny usually knock ___ from work?",
+          "answers": [
+            [
+              "off"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "The Prime Minister is determined to press ___ with the changes despite concerns from his own MPs.",
+          "answers": [
+            [
+              "ahead",
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Over 3,000 workers were laid ___ when the company moved its factory abroad.",
+          "answers": [
+            [
+              "off"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "If the word or phrase in bold is correct, put a tick. If it is incorrect, rewrite it correctly on the line. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "This time next week **I'll laze** around at home.",
+          "answers": [
+            "I'll be lazing",
+            "I will be lazing"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "Do you think **you'll have got** the computer set up by the time I arrive?",
+          "answers": [
+            "✓"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "**Will I** get something for dinner when I go to the shop, Angie?",
+          "answers": [
+            "Shall I",
+            "Should I"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "Sandy won't know which university she's going to until **she'll get** her exam results.",
+          "answers": [
+            "she gets",
+            "she's got",
+            "she has got"
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "Watch out! That **car's reversing**!",
+          "answers": [
+            "✓"
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "When I grow up, **I'm being** a pop star!",
+          "answers": [
+            "I'm going to be",
+            "I am going to be"
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "Once we get your blood test results, **we decide** on the best course of action.",
+          "answers": [
+            "we'll decide",
+            "we will decide"
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "We **do change** trains at Birmingham tomorrow, actually.",
+          "answers": [
+            "✓"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "At the end of the month, Sarah ___ in government for exactly 40 years.",
+          "options": [
+            "A is working",
+            "B will work",
+            "C will be working",
+            "D will have been working"
+          ],
+          "answer": "D will have been working"
+        },
+        {
+          "num": 36,
+          "prompt": "The film is ___ released at the end of next year.",
+          "options": [
+            "A on the verge of being",
+            "B on the point of being",
+            "C due to be",
+            "D about to be"
+          ],
+          "answer": "C due to be"
+        },
+        {
+          "num": 37,
+          "prompt": "We'd just been informed that Nick ___ the new Managing Director.",
+          "options": [
+            "A was to be",
+            "B was being",
+            "C is going to be",
+            "D will be"
+          ],
+          "answer": "A was to be"
+        },
+        {
+          "num": 38,
+          "prompt": "'Would you pick the kids up from school this afternoon?'\n'No, I'm afraid I ___.'",
+          "options": [
+            "A wouldn't",
+            "B can't",
+            "C shan't",
+            "D don't"
+          ],
+          "answer": "B can't"
+        },
+        {
+          "num": 39,
+          "prompt": "Toby's extremely ___; he turns up every day at nine o'clock on the dot.",
+          "options": [
+            "A temporary",
+            "B long-standing",
+            "C punctual",
+            "D subsequent"
+          ],
+          "answer": "C punctual"
+        },
+        {
+          "num": 40,
+          "prompt": "Have you considered applying for a job with the ___ service?",
+          "options": [
+            "A civil",
+            "B civic",
+            "C national",
+            "D governmental"
+          ],
+          "answer": "A civil"
+        },
+        {
+          "num": 41,
+          "prompt": "Too many people work in the public ___ in this country, in my opinion.",
+          "options": [
+            "A division",
+            "B zone",
+            "C area",
+            "D sector"
+          ],
+          "answer": "D sector"
+        },
+        {
+          "num": 42,
+          "prompt": "Most teenagers go through a rebellious ___ for a few years but they soon grow out of it.",
+          "options": [
+            "A stint",
+            "B span",
+            "C duration",
+            "D phase"
+          ],
+          "answer": "D phase"
+        }
+      ]
+    }
+  ]
+}

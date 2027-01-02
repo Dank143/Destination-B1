@@ -1,10 +1,17 @@
 {
-  "name": "Destination B1 — Grammar & Vocabulary",
-  "short_name": "Destination B1",
-  "description": "Interactive Destination B1 grammar guides, vocabulary flashcards with IPA, exercises, and quizzes.",
+  "name": "Destination — Grammar & Vocabulary",
+  "short_name": "Destination",
+  "description": "Interactive Destination B1, B2, and C1 & C2 grammar guides, vocabulary flashcards, crosswords, exercises, and quizzes.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0f131f",
-  "theme_color": "#3b4cca"
+  "theme_color": "#2c5f8a",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }
-

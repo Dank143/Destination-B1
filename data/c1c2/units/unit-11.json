@@ -1,0 +1,1083 @@
+{
+  "id": "unit-11",
+  "number": 11,
+  "type": "grammar",
+  "title": "Conditionals",
+  "bookPages": "86-91",
+  "pdfPages": [
+    86,
+    87,
+    88,
+    89,
+    90,
+    91
+  ],
+  "lessons": [
+    {
+      "heading": "Zero conditional (if/when/whenever + present tense, present tense)",
+      "uses": [
+        {
+          "use": "General or scientific facts and definitions",
+          "example": "If you burn fossil fuels, carbon dioxide is produced."
+        }
+      ]
+    },
+    {
+      "heading": "First conditional (if + present tense, will + bare infinitive / imperative)",
+      "uses": [
+        {
+          "use": "Real conditions in the present or future and their results in the present or future",
+          "example": "If we continue to pollute our planet, future generations will suffer."
+        },
+        {
+          "use": "To give conditional instructions",
+          "example": "If the people from Greenpeace call, tell them I'll call them back later."
+        }
+      ],
+      "watchOut": [
+        "Other modals and semi-modals can be used instead of will in the result clause in first conditionals. These include be going to, can, could, may, might, shall, should, have to and ought to.\n✓ We **might** prevent disaster if we change the way we live now."
+      ]
+    },
+    {
+      "heading": "Second conditional (if + past simple / past continuous, would + bare infinitive)",
+      "uses": [
+        {
+          "use": "Hypothetical conditions in the present or future and their hypothetical results in the present or future",
+          "example": "What would the local government do if there was an earthquake in the area?"
+        }
+      ],
+      "watchOut": [
+        "Other modals can be used instead of would in the result clause in second conditionals. These include might and could.\n✓ If the weather was better, we **could** have a picnic.",
+        "US vs UK Grammar: In British English, we can use both was and were after if with first and third person singular. Were is more common in a formal style. In American English, it is usual to use were.\nUK: If I **was/were** a gambler, I'd put money on Jim being late.\nUS: If I **were** a gambler, I'd put money on Jim being late.\nIn both British and American English, were is usually used in the phrase If I were you, ... ."
+      ]
+    },
+    {
+      "heading": "Third conditional (if + past perfect, would have + past participle)",
+      "uses": [
+        {
+          "use": "Hypothetical conditions in the past and their results in the past",
+          "example": "A lot more people would have been trapped by the flood if there hadn't been a warning."
+        }
+      ],
+      "watchOut": [
+        "Other modals can be used instead of would in the result clause in third conditionals. These include might, could and should.\n✓ If you hadn't had a lot of luck, you **could** have lost all your money."
+      ]
+    },
+    {
+      "heading": "Mixed conditionals",
+      "uses": [
+        {
+          "use": "Hypothetical conditions in the past and their results in the present",
+          "example": "You might not be in so much trouble if you hadn't started gambling."
+        },
+        {
+          "use": "Hypothetical conditions in the present and their results in the past",
+          "example": "If I were you, I would have made Paula buy her own lottery ticket."
+        }
+      ]
+    },
+    {
+      "heading": "Inverted conditionals",
+      "uses": [
+        {
+          "use": "More formal form of the first conditional (with should)",
+          "example": "Should the drought continue, many people will be forced to leave their villages. (= If the drought should continue ... / If the drought continues ... )"
+        },
+        {
+          "use": "More formal form of the second conditional",
+          "example": "Were we to stop using fossil fuels tomorrow, it would still take decades for the planet to recover. (= If we were to stop ... / If we stopped ... )"
+        },
+        {
+          "use": "More formal form of the third conditional",
+          "example": "Had Charles Darwin not visited the Galapagos Islands, he might never have developed his theory of evolution. (= If Charles Darwin hadn't visited ... )"
+        }
+      ],
+      "watchOut": [
+        "When the verb to be inverted is negative, we put not after the subject.\n✓ Had we **not** attended the meeting, we would have had no idea of the council's plans.",
+        "When the if clause comes before the result clause, we usually separate the two clauses with a comma. When the result clause comes first, we do not use a comma.\n✓ If you share a car to work, you can save on energy. ✓ You can save on energy if you share a car to work."
+      ]
+    },
+    {
+      "heading": "Other conditional structures",
+      "uses": [
+        {
+          "use": "As/so long as",
+          "example": "We'll go up to the mountains this weekend as long as the weather's okay."
+        },
+        {
+          "use": "Provided/Providing (that)",
+          "example": "You can have a pet provided that you promise to look after it properly."
+        },
+        {
+          "use": "On condition (that)",
+          "example": "Applications for membership are accepted on condition that applicants are over 18."
+        },
+        {
+          "use": "Suppose/Supposing",
+          "example": "Supposing the price of oil tripled tomorrow. What do you think would happen?"
+        },
+        {
+          "use": "If it wasn't/weren't for + noun",
+          "example": "I think I'd be quite lonely if it wasn't/weren't for my dog, Buster."
+        },
+        {
+          "use": "Were it not for + noun",
+          "example": "Were it not for my dog, Buster, I think I'd be quite lonely."
+        },
+        {
+          "use": "But for + noun",
+          "example": "But for your help, I wouldn't have been able to quit gambling."
+        },
+        {
+          "use": "If it hadn't been for + noun",
+          "example": "If it hadn't been for your help, I wouldn't have been able to quit gambling."
+        },
+        {
+          "use": "Had it not been for + noun",
+          "example": "Had it not been for your help, I wouldn't have been able to quit gambling."
+        },
+        {
+          "use": "If ... (should) happen to",
+          "example": "If you (should) happen to see Davina, ask her whether she would look after the cats this weekend."
+        },
+        {
+          "use": "If ... should",
+          "example": "If you should see Davina, ask her whether she would look after the cats this weekend."
+        },
+        {
+          "use": "If ... happened to",
+          "example": "If you happened to see someone drop litter in the street, what would you do?"
+        },
+        {
+          "use": "If ... were to",
+          "example": "Do you think it would reduce pollution if the government were to introduce a new tax on petrol?"
+        },
+        {
+          "use": "If so/not",
+          "example": "Are you concerned about the environment? If so, you might be interested in joining Greenpeace."
+        },
+        {
+          "use": "Otherwise",
+          "example": "You should have your air conditioner serviced, otherwise you'll waste a lot of energy."
+        },
+        {
+          "use": "Unless",
+          "example": "Unless governments act now, the environment is really going to suffer."
+        },
+        {
+          "use": "In case of + noun",
+          "example": "In case of fire, leave the building by the nearest emergency exit."
+        },
+        {
+          "use": "In case",
+          "example": "Take a coat with you in case the weather gets worse."
+        }
+      ]
+    },
+    {
+      "heading": "Other uses of if",
+      "uses": [
+        {
+          "use": "To mean 'if it is true that'",
+          "example": "If you were at the meeting, why didn't you raise the issue of recycling?"
+        },
+        {
+          "use": "To mean 'if you are willing to'",
+          "example": "If you'll follow me, I'll show you into the park manager's office."
+        },
+        {
+          "use": "To mean 'I'm saying this in case'",
+          "example": "If you like zoos, the one in Singapore is fantastic."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "If you stay with us for three days,"
+        },
+        {
+          "num": 2,
+          "text": "If you decide not to vote in the election,"
+        },
+        {
+          "num": 3,
+          "text": "If you didn't eat your lunch so fast,"
+        },
+        {
+          "num": 4,
+          "text": "If there were a few more people working,"
+        },
+        {
+          "num": 5,
+          "text": "If you forget to take your passport,"
+        },
+        {
+          "num": 6,
+          "text": "If the hire car isn't there when you arrive,"
+        },
+        {
+          "num": 7,
+          "text": "If the city continues to expand,"
+        },
+        {
+          "num": 8,
+          "text": "If the police didn't fine people,"
+        },
+        {
+          "num": 9,
+          "text": "If you did decide to leave the company,"
+        },
+        {
+          "num": 10,
+          "text": "If MPs wish to resign,"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "we might get served a bit more quickly."
+        },
+        {
+          "key": "B",
+          "text": "give us a call and we'll come to pick you up."
+        },
+        {
+          "key": "C",
+          "text": "very few people would obey the law."
+        },
+        {
+          "key": "D",
+          "text": "you wouldn't get hiccups, would you?"
+        },
+        {
+          "key": "E",
+          "text": "they have to go through a complicated procedure."
+        },
+        {
+          "key": "F",
+          "text": "we'd be happy to give you a good reference."
+        },
+        {
+          "key": "G",
+          "text": "I'm pretty sure they won't let you check in."
+        },
+        {
+          "key": "H",
+          "text": "more areas of natural beauty will be destroyed."
+        },
+        {
+          "key": "I",
+          "text": "we'll have enough time to see a few sights."
+        },
+        {
+          "key": "J",
+          "text": "you can't really complain about the government."
+        }
+      ],
+      "answers": {
+        "1": "I",
+        "2": "J",
+        "3": "D",
+        "4": "A",
+        "5": "G",
+        "6": "B",
+        "7": "H",
+        "8": "C",
+        "9": "F",
+        "10": "E"
+      }
+    },
+    {
+      "letter": "B",
+      "instruction": "Rewrite using an appropriate conditional form, starting with the words given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sue didn't get me a birthday present, which is why I didn't get her one.\nIf Sue ___ .",
+          "answers": [
+            "had got me a birthday present, I would have got her one"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We didn't pay them on time because they made a mistake with our order.\nIf they ___ .",
+          "answers": [
+            "hadn't made a mistake with our order, we would have paid them on time"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The climate is undergoing such radical changes that scientists are worried.\nIf ___ .",
+          "answers": [
+            "the climate wasn't undergoing such radical changes, scientists wouldn't be so worried",
+            "the climate weren't undergoing such radical changes, scientists wouldn't be so worried"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Did California become an important area because they found gold there?\nWould ___ ?",
+          "answers": [
+            "California have become an important area if they hadn't found gold there"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's the sunset that attracts tourists to that place.\nIf it ___ .",
+          "answers": [
+            "wasn't for the sunset, tourists wouldn't be attracted to that place",
+            "weren't for the sunset, tourists wouldn't be attracted to that place",
+            "wasn't for the sunset, tourists wouldn't go to that place",
+            "weren't for the sunset, tourists wouldn't go to that place"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "There was a traffic jam on the motorway so I was late for my interview.\nIf there ___ .",
+          "answers": [
+            "hadn't been a traffic jam on the motorway, I wouldn't have been late for my interview"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I suggest you use a sunblock, and then you won't go red.\nIf I were ___ .",
+          "answers": [
+            "you, I would use a sunblock and then you wouldn't go red"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The accident happened as a result of the driver's not paying attention to the road.\nIf the driver ___ .",
+          "answers": [
+            "had been paying attention to the road, the accident wouldn't have happened"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the correct form of the verbs in bold. Add any other words you need.",
+      "type": "passage-fill",
+      "title": "17th March",
+      "passage": "So, today marks one year since I became a Park Ranger. If I (1) ___ (do) that then, I never (2) ___ (have) so many fantastic experiences. If you (3) ___ (ask) me now, I would say that I knew nothing when I started, but I've learnt a huge amount. In a typical day, I'll deal with complaints, check on the running of the park and lead guided tours, if any (4) ___ (book). If it's low season, I (5) ___ (have) time to check on forest management and fire control measures. It can get stressful at times, especially if visitors to the park (6) ___ (get) lost or injured. We had a case last week, which wouldn't (7) ___ (happen) if the woman involved (8) ___ (be) a bit more careful. You see, if you (9) ___ (wander) around a large National Park like this without a map, you're bound to get lost. This particular case might (10) ___ (be) so bad if it (11) ___ (start) raining. She was only wearing light clothes, so she was wet through and freezing when we found her. I dread to think what might (12) ___ (happen) if we hadn't!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "hadn't done"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "would have had"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "asked"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "are booked",
+            "have been booked"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "have",
+            "will have"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "get",
+            "have got"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "have happened"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "had been"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "wander"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "not have been"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "hadn't started"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "have happened"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If we hadn't taken a wrong turning back there, we wouldn't ___ in this mess now.",
+          "options": [
+            "be",
+            "have been"
+          ],
+          "answer": "be"
+        },
+        {
+          "num": 2,
+          "prompt": "___ you need any further assistance, please don't hesitate to ask.",
+          "options": [
+            "Should",
+            "Would"
+          ],
+          "answer": "Should"
+        },
+        {
+          "num": 3,
+          "prompt": "___ warned people in time, a lot more lives could have been lost.",
+          "options": [
+            "Had they not",
+            "Hadn't they"
+          ],
+          "answer": "Had they not"
+        },
+        {
+          "num": 4,
+          "prompt": "If you ___ last weekend when the boss asked you, then you wouldn't have to work this weekend.",
+          "options": [
+            "worked",
+            "had worked"
+          ],
+          "answer": "had worked"
+        },
+        {
+          "num": 5,
+          "prompt": "Were all the members of staff to attend the conference, would the hotel ___ enough rooms for everyone?",
+          "options": [
+            "have",
+            "have had"
+          ],
+          "answer": "have"
+        },
+        {
+          "num": 6,
+          "prompt": "Had the government acted sooner, the general public wouldn't ___ so much about the current situation.",
+          "options": [
+            "be worrying",
+            "have worried"
+          ],
+          "answer": "be worrying"
+        },
+        {
+          "num": 7,
+          "prompt": "Tom Cruise wouldn't be the star he is today ___ made a good impression in his early films.",
+          "options": [
+            "had he not",
+            "should he not have"
+          ],
+          "answer": "had he not"
+        },
+        {
+          "num": 8,
+          "prompt": "___ to build more roads, the traffic system would collapse by 2020.",
+          "options": [
+            "Weren't we",
+            "Were we not"
+          ],
+          "answer": "Were we not"
+        },
+        {
+          "num": 9,
+          "prompt": "It would be hard enough to pass the exam tomorrow even if you ___ to all the lectures this year.",
+          "options": [
+            "went",
+            "had gone"
+          ],
+          "answer": "had gone"
+        },
+        {
+          "num": 10,
+          "prompt": "You can contact the hotel manager on extension 142 ___ you need to.",
+          "options": [
+            "should",
+            "could"
+          ],
+          "answer": "should"
+        },
+        {
+          "num": 11,
+          "prompt": "___ receive confirmation of your flight by e-mail, please click the link below.",
+          "options": [
+            "Shouldn't you",
+            "Should you not"
+          ],
+          "answer": "Should you not"
+        },
+        {
+          "num": 12,
+          "prompt": "I would have asked the person for ID before I let him in, if I ___ you.",
+          "options": [
+            "were",
+            "have been"
+          ],
+          "answer": "were"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "case",
+        "condition",
+        "long",
+        "otherwise",
+        "provided",
+        "so",
+        "suppose",
+        "unless"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Do you want a highly-paid career, and, if ___, are you prepared to retrain? Contact us.",
+          "answers": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm quite happy to lend you money, as ___ as you make sure I get it back.",
+          "answers": [
+            [
+              "long"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The village fair should be a great success, ___ we don't have the same problems with the weather as last year.",
+          "answers": [
+            [
+              "provided"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It'd be great to see you on Saturday evening, ___ you've already got other plans.",
+          "answers": [
+            [
+              "unless"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Could you go to the shop for me? I have to stay in in ___ the courier comes.",
+          "answers": [
+            [
+              "case"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Your idea sounds fine in theory, but just ___ something goes wrong. What then?",
+          "answers": [
+            [
+              "suppose"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Write your name at the top of your essay, ___ I won't know which one's yours.",
+          "answers": [
+            [
+              "otherwise"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The judge allowed the accused to stay at home on ___ she reported to the police every morning.",
+          "answers": [
+            [
+              "condition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I would never be able to afford a new house if ___ wasn't for all the overtime I've been doing.",
+          "answers": [
+            [
+              "it"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "If it hadn't ___ for the fact that his uncle was a partner in the business, Angus would never have got the job.",
+          "answers": [
+            [
+              "been"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "How do you think you'd feel if someone happened ___ damage your car like that?",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___ for the kindness of a complete stranger, I would never have found the hotel.",
+          "answers": [
+            [
+              "But"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I don't think I'd be surprised in the slightest ___ Paul were to suddenly announce that he was moving abroad.",
+          "answers": [
+            [
+              "if"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Don't forget to mention the new schedule to Veronica if you ___ happen to see her this evening.",
+          "answers": [
+            [
+              "should"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Football matches would be ideal family outings ___ it not for the danger of violence.",
+          "answers": [
+            [
+              "were"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "If it hadn't been ___ the children, I'm sure Trisha would have left Tom a long time ago.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I would have lost the game ___ it not been for some quick thinking.",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "If you ___ find the book I was asking you about, give me a call.",
+          "answers": [
+            [
+              "should",
+              "do"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Rewrite the sentences, starting with the words given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The only reason we won the contract was Debbie's fantastic presentation.\nWe wouldn't have ___ .",
+          "answers": [
+            "won the contract if it hadn't been for Debbie's fantastic presentation",
+            "won the contract had it not been for Debbie's fantastic presentation"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The eventual arrival of the ferry prevented a fight from breaking out amongst the passengers.\nIf it hadn't been for ___ .",
+          "answers": [
+            "the eventual arrival of the ferry, a fight would have broken out amongst the passengers"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "None of the passengers was injured because of the driver's quick reaction.\nBut ___ .",
+          "answers": [
+            "for the driver's quick reaction, some of the passengers would have been injured",
+            "for the driver's quick reaction, the passengers would have been injured"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We'll have to cancel the meeting if Wendy doesn't turn up soon.\nUnless ___ .",
+          "answers": [
+            "Wendy turns up soon, we'll have to cancel the meeting"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Mr Jones would be quite lonely if he didn't have his daughter's visits.\nWere it ___ .",
+          "answers": [
+            "not for his daughter's visits, Mr Jones would be quite lonely"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Here's my phone number, because you might need it.\nIn case ___ .",
+          "answers": [
+            "you need it, here's my phone number"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Agree to be back by midnight and you can go.\nProviding ___ .",
+          "answers": [
+            "you are back by midnight, you can go",
+            "you agree to be back by midnight, you can go"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Officer Hughes prevented the robbers from escaping.\nHad it ___ .",
+          "answers": [
+            "not been for Officer Hughes, the robbers would have escaped"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If you saw another student cheating in an exam, ___ somebody?",
+          "options": [
+            "did you tell",
+            "do you tell",
+            "would you tell",
+            "have you told"
+          ],
+          "answer": "would you tell"
+        },
+        {
+          "num": 2,
+          "prompt": "Make sure you mix the ingredients well, ___ you might get lumps in your cake.",
+          "options": [
+            "unless",
+            "otherwise",
+            "provided",
+            "supposing"
+          ],
+          "answer": "otherwise"
+        },
+        {
+          "num": 3,
+          "prompt": "Were ___ my dad, I would never have started playing tennis in the first place.",
+          "options": [
+            "it for",
+            "it hadn't been for",
+            "it to be for",
+            "it not for"
+          ],
+          "answer": "it not for"
+        },
+        {
+          "num": 4,
+          "prompt": "If I ___ hear from Nigel, I'll tell him you were asking after him.",
+          "options": [
+            "happened",
+            "should happen to",
+            "should to",
+            "will happen to"
+          ],
+          "answer": "should happen to"
+        },
+        {
+          "num": 5,
+          "prompt": "The book would have been perfect ___ the ending.",
+          "options": [
+            "had it not been for",
+            "it had not been for",
+            "it hadn't been for",
+            "hadn't it been for"
+          ],
+          "answer": "had it not been for"
+        },
+        {
+          "num": 6,
+          "prompt": "If you hadn't taken the money, you ___ in prison now.",
+          "options": [
+            "wouldn't have been",
+            "hadn't been",
+            "haven't been",
+            "wouldn't be"
+          ],
+          "answer": "wouldn't be"
+        },
+        {
+          "num": 7,
+          "prompt": "Do you think that if we ___ earlier we might not have missed the coach?",
+          "options": [
+            "have been leaving",
+            "left",
+            "had left",
+            "have left"
+          ],
+          "answer": "had left"
+        },
+        {
+          "num": 8,
+          "prompt": "Unless Ray ___ here soon, I'm going to leave because I'm getting bored.",
+          "options": [
+            "doesn't get",
+            "gets",
+            "won't get",
+            "will get"
+          ],
+          "answer": "gets"
+        },
+        {
+          "num": 9,
+          "prompt": "What if I ___ you that there's a good chance I can get tickets for the concert?",
+          "options": [
+            "were to tell",
+            "were telling",
+            "have told",
+            "would to tell"
+          ],
+          "answer": "were to tell"
+        },
+        {
+          "num": 10,
+          "prompt": "If there ___ happen to be any reason for late delivery, please inform our Accounts Department.",
+          "options": [
+            "might",
+            "could",
+            "would",
+            "should"
+          ],
+          "answer": "should"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "CFCs",
+      "passage": "Had (1) ___ not been for the invention of CFCs (chlorofluorocarbons) in the 1920s, at least one environmental problem might have been avoided. In fact, (2) ___ they to be invented today, they (3) ___ no doubt be immediately banned. For fifty years, though, if you bought an air conditioner or a spray, there (4) ___ a good chance that it contained CFCs – and those CFCs are still around in the atmosphere.\nIf you (5) ___ able to travel into the upper layers of the atmosphere, you (6) ___ see the chlorine and fluorine from CFCs breaking down the ozone (a form of oxygen). Ozone could damage your lungs (7) ___ you were to breathe it, but high in the atmosphere it performs the function of blocking ultraviolet rays from the sun, rays which can cause skin cancer if you (8) ___ exposed to them. We might (9) ___ have known about the process (10) ___ it not been for the work of two American scientists, Frank Rowland and Mario Molina. A number of industries fought against their conclusions, and might have won (11) ___ the evidence not been so clear. Rowland and Molina received the Nobel Prize for Chemistry in 1995 for their work on the ozone layer, but (12) ___ which we might today be facing an even greater problem.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "it"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "were"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "were"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "would",
+            "could"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "if"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "are",
+            "get"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "not",
+            "never"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Without this new diet, Henry would never have lost so much weight. **it**\nHad ___ this new diet, Henry would never have lost so much weight.",
+          "answers": [
+            "it not been for"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Unless the plans change, we'll see you on the 19th. **no**\nProvided ___ the plans, we'll see you on the 19th.",
+          "answers": [
+            "there are no changes to",
+            "that there are no changes to"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If you applied now, there's a good chance you would get the job. **apply**\nWere ___, there's a good chance you would get the job.",
+          "answers": [
+            "you to apply now"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I didn't know about your problem so I didn't offer to help. **have**\nIf I'd known about your problem, ___ to help.",
+          "answers": [
+            "I would have offered"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It could get cold at night, so take some warm clothes. **in**\nTake some warm clothes ___ cold at night.",
+          "answers": [
+            "in case it gets"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I'd love to travel the world if I didn't have to pay off my mortgage. **having**\nWere ___ to pay off my mortgage, I'd love to travel the world.",
+          "answers": [
+            "it not for having",
+            "I not having"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Ten years ago, people would have complained at seeing this film. **seen**\nHad ___, they would have complained.",
+          "answers": [
+            "people seen this film ten years ago"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Drivers are allowed to park here if they display a local resident permit. **condition**\nDrivers are allowed to park here ___ they display a local resident permit.",
+          "answers": [
+            "on condition that"
+          ]
+        }
+      ]
+    }
+  ]
+}

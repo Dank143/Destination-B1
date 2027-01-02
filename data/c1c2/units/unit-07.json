@@ -1,0 +1,1003 @@
+{
+  "id": "unit-7",
+  "number": 7,
+  "type": "grammar",
+  "title": "Passives and causatives",
+  "bookPages": "54-59",
+  "pdfPages": [
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "lessons": [
+    {
+      "heading": "The passive",
+      "uses": [
+        {
+          "use": "When we don't know who does/did something",
+          "example": "The car was stolen at approximately 1.30 am."
+        },
+        {
+          "use": "When it's obvious who does/did something",
+          "example": "Having been introduced in 1988, the Road Traffic Act regulates all vehicle use on UK roads."
+        },
+        {
+          "use": "When it's not important who does/did something",
+          "example": "The XL500 was designed with young families in mind, so there's plenty of room in the boot."
+        },
+        {
+          "use": "To emphasise new information (which appears at the end of the sentence)",
+          "example": "This type of submarine was developed during the Second World War by the Americans."
+        },
+        {
+          "use": "To avoid starting clauses with long expressions",
+          "example": "We were surprised by the number of people trying to leave the city for the long weekend. (More natural than The number of people trying to leave the city for the long weekend surprised us.)"
+        },
+        {
+          "use": "To produce a formal style",
+          "example": "All passengers are required to present their ticket to the inspector."
+        }
+      ]
+    },
+    {
+      "heading": "Impersonal passive",
+      "uses": [
+        {
+          "use": "noun + verb in passive form + infinitive / perfect infinitive (Common verbs: agree, assume, believe, claim, consider, estimate, expect, feel, find, guarantee, know, mean, presume, regard, report, say, suppose, think, understand)",
+          "example": "Tourism is expected to become a major part of the country's economy."
+        },
+        {
+          "use": "There + verb in passive form + infinitive / perfect infinitive (Common verbs: agree, assume, believe, claim, consider, estimate, expect, feel, find, guarantee, know, mean, presume, regard, report, say, suppose, think, understand)",
+          "example": "There are reported to have been a record number of accidents on the roads this year."
+        },
+        {
+          "use": "It + verb in passive form + that clause (Common verbs: accept, agree, argue, assume, believe, calculate, claim, consider, estimate, expect, feel, know, presume, report, say, suggest, suppose, think, understand)",
+          "example": "It is thought that the new railway will provide employment opportunities for local people."
+        }
+      ]
+    },
+    {
+      "heading": "Direct and indirect object",
+      "uses": [
+        {
+          "use": "With indirect object as subject of passive verb",
+          "example": "Jill was given the plane tickets (by Michael)."
+        },
+        {
+          "use": "With direct object as subject of passive verb",
+          "example": "The plane tickets were given to Jill (by Michael)."
+        }
+      ],
+      "helpfulHints": [
+        "Some verbs in active sentences can be followed by both a direct and an indirect object (usually a person). Common verbs include: bring, buy, get, give, leave, lend, make, offer, owe, pass, pay, promise, refuse, send, show, take, teach, tell, write, etc. There are two possible passive forms. Active sentence: Michael gave the plane tickets to Jill."
+      ],
+      "watchOut": [
+        "In the second structure in the table above, we sometimes omit the preposition before indirect object pronouns.\n✓ Sharon's Rolls-Royce was left **(to)** her by her grandfather.",
+        "With the verbs *explain* and *suggest*, the preposition before indirect object pronouns cannot be omitted. They cannot be used with the first structure in the table above.\n✗ I was explained how to drive the train.\n✗ How to drive the train was explained me.\n✓ How to drive the train **was explained to** me."
+      ]
+    },
+    {
+      "heading": "Avoiding the passive",
+      "uses": [
+        {
+          "use": "in progress",
+          "example": "✗ Preparations for the flight will be being made as the President arrives at the airport.\n✓ Preparations for the flight will be in progress as the President arrives at the airport."
+        },
+        {
+          "use": "in training",
+          "example": "✗ At the end of this year, I will have been being trained as a pilot for four years.\n✓ At the end of this year, I will have been in training as a pilot for four years."
+        },
+        {
+          "use": "on display",
+          "example": "✗ Vintage cars have been being displayed in the town centre all this week.\n✓ Vintage cars have been on display in the town centre all this week."
+        },
+        {
+          "use": "under consideration",
+          "example": "✗ By the time they came to a decision, the problem had been being considered for some time.\n✓ By the time they came to a decision, the problem had been under consideration for some time."
+        },
+        {
+          "use": "under construction",
+          "example": "✗ The new railway station has been being built for two years now.\n✓ The new railway station has been under construction for two years now."
+        }
+      ],
+      "helpfulHints": [
+        "The passive is not normally used with verbs in the present perfect continuous, past perfect continuous, future continuous or future perfect continuous tenses. Various prepositional phrases are used to avoid the passive in these tenses, including the following."
+      ],
+      "watchOut": [
+        "Some verbs are not usually used in the passive. They include intransitive verbs such as *appear*, *arrive*, *die*, etc.",
+        "Many verbs used statively are also not usually used in the passive. They include *consist*, *deserve*, *fit*, *have*, *lack*, *look*, *mind*, *realise*, *resemble*, *seem*, *suit*, etc.",
+        "The verb *let* is not used in the passive when it means 'allow', although phrasal verbs with *let* can be used in the passive.\n✓ Alice was clearly guilty, but she **was let off** with a warning.",
+        "Some verbs can be followed by the bare infinitive (without *to*) in active sentences. They are followed by the full infinitive in passive sentences. These verbs include *hear*, *help*, *make* and *see*.\n✓ We **heard** Jim **say** he was going to Albania. (active)\n✓ Jim **was heard to say** he was going to Albania. (passive)"
+      ]
+    },
+    {
+      "heading": "Causative: get/have sth done",
+      "uses": [
+        {
+          "use": "Actions we arrange for other people to do for us",
+          "example": "Did you finally get your bike fixed?"
+        },
+        {
+          "use": "Things we experience (usually negative and not intended)",
+          "example": "I heard that Susie had her motorbike stolen."
+        }
+      ],
+      "watchOut": [
+        "In general, *get* is more informal than *have* in causative structures.",
+        "We can use other verbs instead of *get* and *have* with a causative meaning. They include *need*, *want* and *would like*.\n✓ **I'd like those cars washed** by this evening, please.",
+        "The structure *get sth done* can also mean 'finish doing something'.\n✓ We'll set off as soon as I've **got the car fixed**."
+      ]
+    },
+    {
+      "heading": "Causative: get sb to do / have sb do",
+      "uses": [
+        {
+          "use": "Actions we make somebody/something do for us",
+          "example": "Did you get Alex to drive you all the way to London?"
+        }
+      ]
+    },
+    {
+      "heading": "Causative: get/have sb doing",
+      "uses": [
+        {
+          "use": "Actions we make somebody/something start doing",
+          "example": "Don't worry. We'll soon have your car running like new."
+        }
+      ],
+      "watchOut": [
+        "Most of the time, we do not show who does/did an action (the 'agent') in a passive or causative sentence. When we do want to refer to the agent, we use *by*.\n✓ We should get the car looked at **by** a professional.",
+        "When we want to refer to materials or instruments used in a passive or causative sentence, we use *with*.\n✓ The engine is started **with** a special electronic card instead of a key.",
+        "We use other prepositions after some past participles that are used like adjectives.\n✓ I am frightened **of** driving on motorways.\n✓ My car is covered **in** dirt."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If the verb in bold is correct, put a tick. If it is incorrect, rewrite it correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Could you tell me where your passport **was been issued**?",
+          "answers": [
+            "was issued"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "When the winning actor **was** finally **announced**, a big cheer went up.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "**Has** your business trip to Calcutta next week **confirmed** by the Indian office?",
+          "answers": [
+            "Has ... been confirmed",
+            "been confirmed"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Everyone who **was been invited** to the wedding came.",
+          "answers": [
+            "had been invited"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The wire coat hanger **invented** in 1903 by a Mr Parkhouse.",
+          "answers": [
+            "was invented"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The issue **has discussed** in Parliament yesterday, but no decisions were taken.",
+          "answers": [
+            "was discussed"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "By the time we get there, the problem **should have been sorted out**.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Britain **was be invaded** by the Romans under Emperor Claudius in 43 AD.",
+          "answers": [
+            "was invaded"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The party **had been planned** months in advance, but we still had problems.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "After **be treated**, I was allowed to leave the hospital.",
+          "answers": [
+            "being treated"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "We boarded the ship and **were showing** to our cabin by a steward.",
+          "answers": [
+            "were shown"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The new supermarket **is to be opened** by an actor from a soap opera.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write a verb from the box in the correct passive form in each gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "allow",
+        "ask",
+        "find",
+        "give",
+        "know",
+        "light",
+        "make",
+        "meet",
+        "show",
+        "write"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The stolen items ___ in the attic of an empty house last week.",
+          "answers": [
+            [
+              "were found"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "When the open-air cinema opens, the first film ___ will be *Vertigo*.",
+          "answers": [
+            [
+              "to be shown"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Questions ___ in Parliament about the Minister's business interests.",
+          "answers": [
+            [
+              "were asked"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We're looking forward to ___ a guided tour of the whole factory.",
+          "answers": [
+            [
+              "being given"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Just imagine that when these words ___, Europeans had not yet discovered America.",
+          "answers": [
+            [
+              "were written"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Once the barbecue ___, we'll be able to start cooking.",
+          "answers": [
+            [
+              "is lit",
+              "has been lit"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Before ___ to see the invention, I had to agree not to tell anyone.",
+          "answers": [
+            [
+              "being allowed"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I would really like ___ at the airport, if that's possible.",
+          "answers": [
+            [
+              "to be met"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "It ___ very clear to us that we weren't welcome.",
+          "answers": [
+            [
+              "was made"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Gareth says he's always wanted ___ as someone with a good sense of humour.",
+          "answers": [
+            [
+              "to be known"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Global warming is thought ___ by pollution.",
+          "options": [
+            "to be caused",
+            "is caused"
+          ],
+          "answer": "to be caused"
+        },
+        {
+          "num": 2,
+          "prompt": "There ___ to be about 5,400 different species of mammals.",
+          "options": [
+            "are to be estimated",
+            "are estimated"
+          ],
+          "answer": "are estimated"
+        },
+        {
+          "num": 3,
+          "prompt": "It ___ that gunshots have been heard in the city centre.",
+          "options": [
+            "is to be reported",
+            "has been reported"
+          ],
+          "answer": "has been reported"
+        },
+        {
+          "num": 4,
+          "prompt": "The escaped prisoner is believed ___ a rope to climb the wall.",
+          "options": [
+            "to use",
+            "to have used"
+          ],
+          "answer": "to have used"
+        },
+        {
+          "num": 5,
+          "prompt": "It ___ that about 60% of a man's body mass is water.",
+          "options": [
+            "is to be calculated",
+            "is calculated"
+          ],
+          "answer": "is calculated"
+        },
+        {
+          "num": 6,
+          "prompt": "Over 200 people ___ to have been injured in the explosion.",
+          "options": [
+            "are being understood",
+            "are understood"
+          ],
+          "answer": "are understood"
+        },
+        {
+          "num": 7,
+          "prompt": "It is considered impolite in some cultures ___ with your left hand.",
+          "options": [
+            "to be eaten",
+            "to eat"
+          ],
+          "answer": "to eat"
+        },
+        {
+          "num": 8,
+          "prompt": "There ___ to have been 60 crates of olives in the order, not 600!",
+          "options": [
+            "mean",
+            "were meant"
+          ],
+          "answer": "were meant"
+        },
+        {
+          "num": 9,
+          "prompt": "___ has been suggested that people who don't recycle should pay more tax.",
+          "options": [
+            "It",
+            "There"
+          ],
+          "answer": "It"
+        },
+        {
+          "num": 10,
+          "prompt": "Your order is guaranteed ___ within three working days.",
+          "options": [
+            "will be delivered",
+            "to be delivered"
+          ],
+          "answer": "to be delivered"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Each sentence contains one verb in the wrong form. Underline the incorrect word or phrase and rewrite it correctly.",
+      "type": "rewrite",
+      "title": "Heathrow",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Heathrow Airport, near London, has called the world's busiest international airport and the 68 million passengers who are processed each year would probably agree.",
+          "answers": [
+            "has been called"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The land on which the airport stands sold to Fairey Aviation by the local vicar and was used for test flights during the 1930s, under the name Great Western Aerodrome.",
+          "answers": [
+            "was sold"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "In 1944, the airport was handed over to the government and was developed for civilian use, was named after a small village that was removed to create space, Heath Row.",
+          "answers": [
+            "being named",
+            "having been named"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The first concrete slab of the modern runways was laid by Queen Elizabeth II in 1953, and the first terminal building, which has later renamed Terminal 2, was opened two years later.",
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The London Underground was extended to reach Heathrow in 1977, meaning that passengers could be transport from central London via the Piccadilly Line in just under an hour.",
+          "answers": [
+            "transported"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Four passenger terminals and a cargo terminal have been constructed and permission was been granted for a fifth passenger terminal in 2001.",
+          "answers": [
+            "was granted"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It has been suggested that a new airport, which would lead to Heathrow being retired over a period of 20 years, has been built on a floating island in the Thames, although no firm plans have been drawn up.",
+          "answers": [
+            "be built",
+            "should be built",
+            "could be built",
+            "ought to be built"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete the sentences describing each situation using the phrase given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I started training to be an accountant six months ago. I've got six more months to go, and then I have to take exams. (**in training**)\nBy the time I take my exams, ___.",
+          "answers": [
+            "I will have been in training as an accountant for a year",
+            "I will have been in training as an accountant for one year",
+            "I will have been in training to be an accountant for a year",
+            "I will have been in training to be an accountant for one year",
+            "I'll have been in training as an accountant for a year",
+            "I'll have been in training to be an accountant for a year"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The council have been thinking for some time of redeveloping the city centre. (**under consideration**)\nThe redevelopment of the city centre ___.",
+          "answers": [
+            "has been under consideration for some time",
+            "has been under consideration by the council for some time"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "They've been having discussions on the issue for over two weeks. (**in progress**)\nDiscussions on the issue ___.",
+          "answers": [
+            "have been in progress for over two weeks"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "This weekend, the local Art Society will be displaying their latest works at the library. (**on display**)\nThe local Art Society's latest works ___.",
+          "answers": [
+            "will be on display at the library this weekend"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "George seems to have been putting his website together for a long time. (**under construction**)\nGeorge's website ___.",
+          "answers": [
+            "seems to have been under construction for a long time"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "If the word or phrase in bold is correct, put a tick. If it is incorrect, rewrite it correctly.",
+      "type": "passage-fill",
+      "passage": "Hannah: ... and that was that, really. Anyway, what about your new car? Tell me about that.\nAlison: Oh, what a nightmare! We had to **have it repaired** twice! (1) ___\nHannah: Oh, no! What happened?\nAlison: Well, we got **delivered it** to our house on Monday morning. (2) ___\nHannah: Right.\nAlison: We decided to have it **check** straight away, because it had come all the way from America. (3) ___\nHannah: Oh, I didn't know you'd had them **do** that. (4) ___\nAlison: Yeah. Anyway, we **had** my dad to have a look at it. And he found that the engine wasn't running properly. (5) ___\nHannah: Did you have the company **to come** to fix it? (6) ___\nAlison: Well, not at first. We got my brother to **working** on it. (7) ___\nHannah: Oh, he's very good. I bet he soon had **running it** smoothly. (8) ___\nAlison: Yes, but we still had to get the company **come out** in the end, because the fuel pump stopped working. (9) ___\nHannah: Terrible! You should **get** them to give you some compensation. (10) ___\nAlison: Maybe. Oh, is that the time? Listen, give me a call ...",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "it delivered"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "checked"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "got"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "come"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "work"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "it running"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "to come out"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Complete each sentence using the noun in bold and an appropriate causative form of the verb in bold.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If you don't understand, ___ it to you again after the lesson. (**your teacher / explain**)",
+          "answers": [
+            [
+              "get your teacher to explain",
+              "have your teacher explain"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I was a bit depressed, but watching my kitten play with a ball of wool soon ___ much better. (**me / feel**)",
+          "answers": [
+            [
+              "got me feeling",
+              "had me feeling"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Don't bother redecorating yourself – ___ it. (**a professional / do**)",
+          "answers": [
+            [
+              "get a professional to do",
+              "have a professional do"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___ was so annoying because it meant I had to take the tube to work. (**our car / steal**)",
+          "answers": [
+            [
+              "Having our car stolen",
+              "Getting our car stolen"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You won't learn as much if you ___ you with your homework all the time. (**your parents / help**)",
+          "answers": [
+            [
+              "get your parents to help",
+              "have your parents help"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The concert started quietly, but the band soon ___ to their hit songs. (**us all / dance**)",
+          "answers": [
+            [
+              "got us all dancing",
+              "had us all dancing"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Tell Gordon yourself! Don't try ___ your dirty work for you! (**me / do**)",
+          "answers": [
+            [
+              "to get me to do",
+              "to have me do"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Have you thought about ___ as short as mine? (**your hair / cut**)",
+          "answers": [
+            [
+              "having your hair cut"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I ___ me how to juggle with five balls, but I still couldn't do it. (**Karen / show**)",
+          "answers": [
+            [
+              "got Karen to show",
+              "had Karen show"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Have you heard about the problems caused by students ___ by companies on the Internet? (**their essays / write**)",
+          "answers": [
+            [
+              "getting their essays written",
+              "having their essays written"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "They made me wait for over 20 minutes on the phone! **kept**\nI ___ for over 20 minutes on the phone!",
+          "answers": [
+            "was kept waiting"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Although people consider Ashley to be a star, she is always friendly towards everyone. **considered**\nDespite ___, Ashley's always friendly towards everyone.",
+          "answers": [
+            "being considered a star"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We have had reports that the Prime Minister is making a surprise visit to Syria. **be**\nThe Prime Minister ___ a surprise visit to Syria.",
+          "answers": [
+            "is reported to be making",
+            "is said to be making",
+            "has been reported to be making"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The manager provided the staff with extra training. **by**\nThe ___ the manager.",
+          "answers": [
+            "staff were provided with extra training by",
+            "staff was provided with extra training by"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I think someone needs to explain this computer program to me. **explaining**\nI think I need ___ me.",
+          "answers": [
+            "this computer program explaining to"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "They have been building the new stadium for much longer than they originally estimated. **under**\nThe new stadium ___ for much longer than they originally estimated.",
+          "answers": [
+            "has been under construction"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Do you know why they made Craig stay behind after the lesson? **to**\nDo you know why ___ behind after the lesson?",
+          "answers": [
+            "Craig was made to stay",
+            "they got Craig to stay"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Call Lionel and ask him to send the reports up to my office. **have**\nCall Lionel and ___ the reports up to my office.",
+          "answers": [
+            "have him send"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When Nadine arrived, she soon ___ at all her jokes.",
+          "options": [
+            "had everyone laughed",
+            "had laughing everyone",
+            "had everyone laughing",
+            "had laughed everyone"
+          ],
+          "answer": "had everyone laughing"
+        },
+        {
+          "num": 2,
+          "prompt": "The government must ___ strong measures against crime.",
+          "options": [
+            "be seen be taking",
+            "see to be taking",
+            "seen to take",
+            "be seen to be taking"
+          ],
+          "answer": "be seen to be taking"
+        },
+        {
+          "num": 3,
+          "prompt": "Mrs Davies asked me to tell you that she would like ___ by Friday at the latest.",
+          "options": [
+            "the orders sent",
+            "sending the orders",
+            "that you sent",
+            "sent the orders"
+          ],
+          "answer": "the orders sent"
+        },
+        {
+          "num": 4,
+          "prompt": "Joining a gym ___, but I didn't really fancy the idea.",
+          "options": [
+            "was suggested me",
+            "to me was suggested",
+            "was suggested to me",
+            "was suggesting me"
+          ],
+          "answer": "was suggested to me"
+        },
+        {
+          "num": 5,
+          "prompt": "There ___ between 4,000 and 6,000 languages in the world, depending on how you count them.",
+          "options": [
+            "say to be",
+            "are said that",
+            "are said to be",
+            "said being"
+          ],
+          "answer": "are said to be"
+        },
+        {
+          "num": 6,
+          "prompt": "I spoke to Victor last night and he says he ___ while he was on holiday.",
+          "options": [
+            "had stolen his phone",
+            "got stolen his phone",
+            "was got his phone stolen",
+            "had his phone stolen"
+          ],
+          "answer": "had his phone stolen"
+        },
+        {
+          "num": 7,
+          "prompt": "Why didn't you ___ you when you moved house?",
+          "options": [
+            "have Aaron help",
+            "have got Aaron help",
+            "have Aaron helped",
+            "get Aaron help"
+          ],
+          "answer": "have Aaron help"
+        },
+        {
+          "num": 8,
+          "prompt": "Profits ___ slightly next year, although we don't predict any job losses.",
+          "options": [
+            "expect to fall",
+            "are expecting to fall",
+            "are expected falling",
+            "are expected to fall"
+          ],
+          "answer": "are expected to fall"
+        },
+        {
+          "num": 9,
+          "prompt": "It's hard to believe that this film ___ completely by computer.",
+          "options": [
+            "was been generating",
+            "has generated",
+            "has been generated",
+            "was to generate"
+          ],
+          "answer": "has been generated"
+        },
+        {
+          "num": 10,
+          "prompt": "As soon as Dad ___, we can leave.",
+          "options": [
+            "has the car starting",
+            "has got the car started",
+            "got started the car",
+            "was got starting the car"
+          ],
+          "answer": "has got the car started"
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "The scramjet",
+      "passage": "Imagine (1) ___ transported around the globe in a matter of hours, rather than the 24 hours which (2) ___ currently required to get from London to Sydney. Such is the promise of the scramjet, a highly experimental type of engine which has been (3) ___ development over the past couple of decades. In a conventional jet engine, air (4) ___ sucked into the engine at speeds below the speed of sound, where it is mixed (5) ___ fuel, ignited, and the exhaust gases provide thrust. In a scramjet, which has to (6) ___ taken to supersonic speeds by conventional means before it will operate, the air enters at supersonic speeds.\n\nIt has (7) ___ estimated that a scramjet might be capable of travelling at 12-24 times the speed of sound. However, the technology (8) ___ been found to be extremely difficult to control. Although scientists (9) ___ had scramjets perform short flights, commercial aircraft are still a long way in the future, and indeed may never (10) ___ successfully developed.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "being"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "in",
+            "under"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "be"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "has"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "be"
+          ]
+        }
+      ]
+    }
+  ]
+}

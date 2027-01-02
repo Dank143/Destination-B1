@@ -1,0 +1,1185 @@
+{
+  "id": "unit-16",
+  "number": 16,
+  "type": "vocabulary",
+  "title": "Food and drink",
+  "bookPages": "100-103",
+  "pdfPages": [
+    102,
+    103,
+    104,
+    105
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "chop",
+        "pos": "verb",
+        "definition": "to cut something such as food or wood into pieces"
+      },
+      {
+        "word": "slice",
+        "pos": "verb",
+        "definition": "to cut something into flat pieces"
+      },
+      {
+        "word": "grate",
+        "pos": "verb",
+        "definition": "to rub food against a grater in order to cut it into small pieces"
+      },
+      {
+        "word": "bake",
+        "pos": "verb",
+        "definition": "to cook food such as bread and cakes in an oven"
+      },
+      {
+        "word": "grill",
+        "pos": "verb",
+        "definition": "to cook something by putting it close to great heat above or below it"
+      },
+      {
+        "word": "fry",
+        "pos": "verb",
+        "definition": "to cook food in hot oil or fat, or to be cooked in this way"
+      },
+      {
+        "word": "roast",
+        "pos": "verb",
+        "definition": "to cook meat or vegetables in an oven"
+      },
+      {
+        "word": "boil",
+        "pos": "verb",
+        "definition": "to cook something in boiling water, or to be cooked in this way"
+      },
+      {
+        "word": "cook",
+        "pos": "noun",
+        "definition": "someone who cooks food, either as their job or for pleasure"
+      },
+      {
+        "word": "cooker",
+        "pos": "noun",
+        "definition": "a large piece of kitchen equipment that you use for cooking food. It usually includes an oven and a hob"
+      },
+      {
+        "word": "chef",
+        "pos": "noun",
+        "definition": "someone whose job is to cook food in a restaurant"
+      },
+      {
+        "word": "oven",
+        "pos": "noun",
+        "definition": "a large piece of equipment in a kitchen that you cook food in"
+      },
+      {
+        "word": "grill",
+        "pos": "noun",
+        "definition": "the part of a cooker where food is cooked under great heat"
+      },
+      {
+        "word": "hob",
+        "pos": "noun",
+        "definition": "the top part of a cooker that you put pans on"
+      },
+      {
+        "word": "kitchen",
+        "pos": "noun",
+        "definition": "a room where you prepare and cook food, and wash dishes"
+      },
+      {
+        "word": "cuisine",
+        "pos": "noun",
+        "definition": "a particular style of cooking"
+      },
+      {
+        "word": "lunch",
+        "pos": "noun",
+        "definition": "a meal that you eat in the middle of the day"
+      },
+      {
+        "word": "dinner",
+        "pos": "noun",
+        "definition": "the main meal of the day, usually eaten in the evening"
+      },
+      {
+        "word": "plate",
+        "pos": "noun",
+        "definition": "a flat round dish that you put food on"
+      },
+      {
+        "word": "bowl",
+        "pos": "noun",
+        "definition": "a round container that you use for eating, serving or preparing food"
+      },
+      {
+        "word": "saucer",
+        "pos": "noun",
+        "definition": "a small round flat dish that you put a cup on"
+      },
+      {
+        "word": "dish",
+        "pos": "noun",
+        "definition": "food that has been prepared and cooked in a particular way"
+      },
+      {
+        "word": "vegetable",
+        "pos": "noun",
+        "definition": "a part of a plant used as food, for example a potato, bean or cabbage"
+      },
+      {
+        "word": "vegetarian",
+        "pos": "noun",
+        "definition": "someone who chooses not to eat meat or fish"
+      },
+      {
+        "word": "vegan",
+        "pos": "noun",
+        "definition": "someone who chooses not to eat anything made from animals or fish, including eggs, milk and cheese"
+      },
+      {
+        "word": "fast food",
+        "pos": "noun",
+        "definition": "food that is made and served very quickly, and that you can take away with you"
+      },
+      {
+        "word": "takeaway",
+        "pos": "noun",
+        "definition": "a meal that you buy in a restaurant and take home to eat"
+      },
+      {
+        "word": "kettle",
+        "pos": "noun",
+        "definition": "a container that is used for boiling water"
+      },
+      {
+        "word": "teapot",
+        "pos": "noun",
+        "definition": "a container with a handle and a spout (=small tube for pouring) that you use for making and pouring tea"
+      },
+      {
+        "word": "freezer",
+        "pos": "noun",
+        "definition": "a large piece of electrical equipment that is used for freezing food"
+      },
+      {
+        "word": "fridge",
+        "pos": "noun",
+        "definition": "a piece of equipment that is used for storing food at low temperatures"
+      },
+      {
+        "word": "frozen",
+        "pos": "adjective",
+        "definition": "preserved by being made extremely cold and stored at a very low temperature"
+      },
+      {
+        "word": "freezing",
+        "pos": "adjective",
+        "definition": "very cold"
+      },
+      {
+        "word": "mix",
+        "pos": "verb",
+        "definition": "to combine two or more substances so that they become a single substance"
+      },
+      {
+        "word": "stir",
+        "pos": "verb",
+        "definition": "to move food or a liquid around using a spoon or other object"
+      },
+      {
+        "word": "whisk",
+        "pos": "verb",
+        "definition": "to mix something such as eggs or cream using a whisk or a fork"
+      },
+      {
+        "word": "soft drink",
+        "pos": "noun",
+        "definition": "a cold drink that does not contain any alcohol"
+      },
+      {
+        "word": "fizzy drink",
+        "pos": "noun",
+        "definition": "a sweet drink without alcohol that has bubbles"
+      },
+      {
+        "word": "menu",
+        "pos": "noun",
+        "definition": "a list of the food that is available in a restaurant"
+      },
+      {
+        "word": "catalogue",
+        "pos": "noun",
+        "definition": "a book that contains pictures of things that you can buy"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "drop in (on)",
+        "meaning": "visit unexpectedly"
+      },
+      {
+        "verb": "get on for",
+        "meaning": "be almost a particular time, number, age, etc"
+      },
+      {
+        "verb": "go off",
+        "meaning": "be no longer fresh"
+      },
+      {
+        "verb": "go on",
+        "meaning": "continue happening or doing sth; do sth after doing sth else"
+      },
+      {
+        "verb": "go/come round",
+        "meaning": "go/come to sb's house to visit them"
+      },
+      {
+        "verb": "keep on",
+        "meaning": "continue doing sth"
+      },
+      {
+        "verb": "leave out",
+        "meaning": "not include"
+      },
+      {
+        "verb": "put off",
+        "meaning": "make sb not want to do or not like sth"
+      },
+      {
+        "verb": "run into",
+        "meaning": "meet by chance"
+      },
+      {
+        "verb": "run out of",
+        "meaning": "not have any left"
+      },
+      {
+        "verb": "take to",
+        "meaning": "begin to like; begin to do sth regularly"
+      },
+      {
+        "verb": "try out",
+        "meaning": "experiment with"
+      },
+      {
+        "verb": "turn out",
+        "meaning": "develop in a particular way or have a particular result"
+      },
+      {
+        "verb": "turn up",
+        "meaning": "appear unexpectedly or without making a firm arrangement"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "cook",
+        "example": "a good/great/etc cook; cook a meal/chicken/etc; do the cooking"
+      },
+      {
+        "phrase": "drink",
+        "example": "make (sb) a drink; have a drink (of sth); drink sth; drink to sb; drink to sb's health; drink a toast to sb"
+      },
+      {
+        "phrase": "feed",
+        "example": "feed an animal/etc; feed on sth"
+      },
+      {
+        "phrase": "fill",
+        "example": "fill sth (up); filled with sth; full of sth"
+      },
+      {
+        "phrase": "food",
+        "example": "make/prepare/cook/serve food; fast/junk food; pet food; health food"
+      },
+      {
+        "phrase": "meal",
+        "example": "make/cook/have a meal; go out for a meal"
+      },
+      {
+        "phrase": "note",
+        "example": "make/take/keep (a) note of sth; note sth (down)"
+      },
+      {
+        "phrase": "occasion",
+        "example": "on this/that occasion; on occasion; on the occasion of sth; special occasion"
+      },
+      {
+        "phrase": "recipe",
+        "example": "follow a recipe; recipe book; recipe for disaster"
+      },
+      {
+        "phrase": "table",
+        "example": "lay/set/clear the table; book/reserve a table"
+      },
+      {
+        "phrase": "wash",
+        "example": "wash the dishes; wash one's hands; do the washing-up; dishwasher; washing machine"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "anxious",
+        "forms": [
+          "anxiously",
+          "anxiety"
+        ]
+      },
+      {
+        "root": "appreciate",
+        "forms": [
+          "(un)appreciative(ly)",
+          "appreciation"
+        ]
+      },
+      {
+        "root": "contain",
+        "forms": [
+          "container",
+          "content(s)"
+        ]
+      },
+      {
+        "root": "create",
+        "forms": [
+          "creative(ly)",
+          "creation",
+          "creativity",
+          "creator"
+        ]
+      },
+      {
+        "root": "disgust",
+        "forms": [
+          "disgusting",
+          "disgusted"
+        ]
+      },
+      {
+        "root": "grow",
+        "forms": [
+          "growth",
+          "grown-up",
+          "growing",
+          "grown",
+          "home-grown",
+          "grower"
+        ]
+      },
+      {
+        "root": "mix",
+        "forms": [
+          "mixed",
+          "mixture",
+          "mixer"
+        ]
+      },
+      {
+        "root": "origin",
+        "forms": [
+          "(un)original(ly)",
+          "originate",
+          "originator"
+        ]
+      },
+      {
+        "root": "prepare",
+        "forms": [
+          "preparation",
+          "preparatory",
+          "(un)prepared"
+        ]
+      },
+      {
+        "root": "safe",
+        "forms": [
+          "unsafe",
+          "(un)safely",
+          "save",
+          "safety",
+          "saviour",
+          "saver"
+        ]
+      },
+      {
+        "root": "surprise",
+        "forms": [
+          "(un)surprising(ly)",
+          "surprised"
+        ]
+      },
+      {
+        "root": "sweet",
+        "forms": [
+          "sweetly",
+          "sweetener",
+          "sweetness"
+        ]
+      },
+      {
+        "root": "thorough",
+        "forms": [
+          "thoroughly",
+          "thoroughness"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "associate sth/sb with sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "careful with/about/of sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "choose between; choose to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "compliment sb on sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "full of sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "lack sth; lack of sth; lacking in sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "offer sb sth; offer sth (to sb); offer to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "regard sb as (being) sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "remember to do; remember sth/sb/doing; remember that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "suggest sth/doing (to sb); suggest that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "tend to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "wait for sth/sb; wait (for sth) to do; wait and see"
+      },
+      {
+        "category": "patterns",
+        "pattern": "willing to do"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write a verb from the box under each picture.",
+      "type": "fill-blank",
+      "wordBank": [
+        "bake",
+        "chop",
+        "fry",
+        "grate",
+        "boil",
+        "grill",
+        "mix",
+        "roast",
+        "slice",
+        "stir",
+        "whisk"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Picture 1: ___",
+          "answers": [
+            [
+              "fry"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Picture 2: ___",
+          "answers": [
+            [
+              "chop"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Picture 3: ___",
+          "answers": [
+            [
+              "bake"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Picture 4: ___",
+          "answers": [
+            [
+              "grate"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Picture 5: ___",
+          "answers": [
+            [
+              "whisk"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Picture 6: ___",
+          "answers": [
+            [
+              "slice"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Picture 7: ___",
+          "answers": [
+            [
+              "mix"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Picture 8: ___",
+          "answers": [
+            [
+              "roast"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Picture 9: ___",
+          "answers": [
+            [
+              "grill"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Picture 10: ___",
+          "answers": [
+            [
+              "stir"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Picture 11: ___",
+          "answers": [
+            [
+              "boil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I particularly like Mexican and Indian ___.",
+          "options": [
+            "kitchen",
+            "cuisine"
+          ],
+          "answer": "cuisine"
+        },
+        {
+          "num": 2,
+          "prompt": "___ fish is just as tasty as fresh fish.",
+          "options": [
+            "Frozen",
+            "Freezing"
+          ],
+          "answer": "Frozen"
+        },
+        {
+          "num": 3,
+          "prompt": "My mum's the best ___ in the world!",
+          "options": [
+            "cooker",
+            "cook"
+          ],
+          "answer": "cook"
+        },
+        {
+          "num": 4,
+          "prompt": "Once the ___ has boiled, pour the boiling water over the jelly cubes. They'll melt within seconds!",
+          "options": [
+            "kettle",
+            "teapot"
+          ],
+          "answer": "kettle"
+        },
+        {
+          "num": 5,
+          "prompt": "Excuse me. Could we have the ___, please? We'd like to see what you have for dessert.",
+          "options": [
+            "catalogue",
+            "menu"
+          ],
+          "answer": "menu"
+        },
+        {
+          "num": 6,
+          "prompt": "Boil the eggs for three minutes in a saucepan on the ___.",
+          "options": [
+            "grill",
+            "hob",
+            "oven"
+          ],
+          "answer": "hob"
+        },
+        {
+          "num": 7,
+          "prompt": "Any meat that's kept in the ___ should be defrosted thoroughly before cooking.",
+          "options": [
+            "fridge",
+            "freezer"
+          ],
+          "answer": "freezer"
+        },
+        {
+          "num": 8,
+          "prompt": "Grandma's having her new ___ delivered next week. It's gas, so it will make cooking much easier for her.",
+          "options": [
+            "chef",
+            "cooker"
+          ],
+          "answer": "cooker"
+        },
+        {
+          "num": 9,
+          "prompt": "Chilli con carne is one of my favourite ___. It's delicious!",
+          "options": [
+            "plates",
+            "bowls",
+            "saucers",
+            "dishes"
+          ],
+          "answer": "dishes"
+        },
+        {
+          "num": 10,
+          "prompt": "Are you going to get your suit dry-cleaned for the Carlton's ___ party tomorrow night?",
+          "options": [
+            "dinner",
+            "lunch"
+          ],
+          "answer": "dinner"
+        },
+        {
+          "num": 11,
+          "prompt": "My friend Sally's a true ___, so she doesn't eat meat, fish or even any milk products like cheese!",
+          "options": [
+            "vegetable",
+            "vegetarian",
+            "vegan"
+          ],
+          "answer": "vegan"
+        },
+        {
+          "num": 12,
+          "prompt": "Let's get a Chinese ___ tonight.",
+          "options": [
+            "takeaway",
+            "fast food"
+          ],
+          "answer": "takeaway"
+        },
+        {
+          "num": 13,
+          "prompt": "___ drinks are gassy because they've got carbon dioxide in them.",
+          "options": [
+            "Fizzy",
+            "Soft"
+          ],
+          "answer": "Fizzy"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Restaurant review: La Clara, Kensington (by Celia Clarke)",
+      "passage": "I've taken (1) ___ not booking a table in my real name for these restaurant reviews, as there's always the fear that I'll receive special attention if they know I'm a food critic. For Adam Carter's new restaurant, La Clara, on Kensington High Street, I took this one stage further by not booking a table at all.\nEarlier in the evening, some friends had come (2) ___ for a chat and mentioned La Clara. We decided just to drop (3) ___ to see if there was a free table. There wasn't – always a risk if you (4) ___ up without booking, of course – but we decided to wait. And wait we did. Having arrived at about 9.30, it was getting (5) ___ for eleven before we were finally seated. Incidentally, while we were having a drink at the bar, we ran (6) ___ the food critic of a rival newspaper. She said this was one of her favourite restaurants at the moment. I'd like to be able to report that I now agree, but unfortunately our meal turned (7) ___ to be far from wonderful.\nI ordered mushroom troubadour as a starter. The sauce tasted like the cream had (8) ___ off. It was practically inedible. My friend Jane ordered salmon sentinale. Fifteen minutes after my mushrooms had arrived, the waiter came over to say that they had (9) ___ out of salmon. He went (10) ___ to say that they would be closing at midnight. It was already 11.30. The head chef of La Clara likes to try (11) ___ one new dish every day. This is called the Chef's Special. I decided to have this – a not-particularly-exciting pasta dish – for the main course. It wasn't bad, but the waiter kept (12) ___ coming over to see if we had finished. We hadn't.\nI'll leave (13) ___ a description of the dessert. We had to eat it so quickly I can't even remember what it tasted like.\nI don't want to (14) ___ anyone off trying La Clara – all new restaurants have problems at the start – but I for one shan't be going back any time soon.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "round",
+            "over",
+            "by"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "in",
+            "by"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "turn"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "gone"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "run"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "put"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Read ten different ways of explaining things (what something is, how to do something, etc) and decide where these texts appear.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "Only heat-resistant ceramic and glass dishes should be used for oven baking/roasting."
+        },
+        {
+          "num": 2,
+          "text": "A homemade chunky and succulent beefburger, filled with mozzarella cheese and served with a side salad and baked potato."
+        },
+        {
+          "num": 3,
+          "text": "Wash the carrots and slice. Set to one side. Boil the potatoes for six minutes or until slightly soft to the touch."
+        },
+        {
+          "num": 4,
+          "text": "Open seven days a week. Ideal for wedding receptions, birthday parties and other special occasions."
+        },
+        {
+          "num": 5,
+          "text": "Large plates, dishes and bowls should be loaded into the bottom rack (1). Glasses should be placed upside down on the top rack (2). Cutlery should be placed in the cutlery container (3)."
+        },
+        {
+          "num": 6,
+          "text": "Are you fed up with trying to lose weight and failing? Doreen Brown asks top nutritionists how we can lose that fat, and not put it back on again."
+        },
+        {
+          "num": 7,
+          "text": "Make a note of all the things you have to do before your guests arrive (laying the table, getting changed, etc), and when you have to do them. If you're planning to cook the meal yourself (rather than having catering), make sure you choose a menu you know well. Do not experiment with new dishes on this kind of occasion!"
+        },
+        {
+          "num": 8,
+          "text": "Whites and delicate items should be washed separately."
+        },
+        {
+          "num": 9,
+          "text": "I ask you all to raise your glasses so we can drink to my wonderful great-grandfather, ninety-seven years young today!"
+        },
+        {
+          "num": 10,
+          "text": "Vegetarian and Vegan Products."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "in the instructions for a dishwasher"
+        },
+        {
+          "key": "B",
+          "text": "in the instructions for a washing machine"
+        },
+        {
+          "key": "C",
+          "text": "in the instructions for an electric cooker"
+        },
+        {
+          "key": "D",
+          "text": "in a recipe book"
+        },
+        {
+          "key": "E",
+          "text": "on a sign in a health food shop"
+        },
+        {
+          "key": "F",
+          "text": "on a menu"
+        },
+        {
+          "key": "G",
+          "text": "in an advertisement for a restaurant"
+        },
+        {
+          "key": "H",
+          "text": "in a toast at a celebration"
+        },
+        {
+          "key": "I",
+          "text": "in an article on dieting"
+        },
+        {
+          "key": "J",
+          "text": "in an article on organising a dinner party"
+        }
+      ],
+      "answers": {
+        "1": "C",
+        "2": "F",
+        "3": "D",
+        "4": "G",
+        "5": "A",
+        "6": "I",
+        "7": "J",
+        "8": "B",
+        "9": "H",
+        "10": "E"
+      }
+    },
+    {
+      "letter": "E",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Everyone complimented her ___ the wonderful buffet she'd laid on.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The problem with drinks like that is they're full ___ sugar.",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I can't choose ___ Death by Chocolate or fruit salad.",
+          "answers": [
+            [
+              "between"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm not going to tell you what's for supper. You'll just have to wait ___ see.",
+          "answers": [
+            [
+              "and"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "She's generally regarded ___ being the best cookery book writer of her generation.",
+          "answers": [
+            [
+              "as"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Most people associate English food ___ fish and chips and shepherd's pie.",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Karen's very careful ___ how much salt she has.",
+          "answers": [
+            [
+              "about",
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "There's a lack ___ good restaurants round here.",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The meat was well cooked, but the sauce was totally lacking ___ flavour.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using the correct form of the verb in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I tend not ___ (cook) very often during the week as I don't have time.",
+          "answers": [
+            [
+              "to cook"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Do you remember ___ (go) to that wonderful little taverna on Skiathos last summer?",
+          "answers": [
+            [
+              "going"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I must remember ___ (buy) some bread on the way home.",
+          "answers": [
+            [
+              "to buy"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Why don't you offer ___ (help) with the washing-up?",
+          "answers": [
+            [
+              "to help"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'd suggest ___ (get) a takeaway rather than cooking.",
+          "answers": [
+            [
+              "getting"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Would you be willing ___ (lend) me a hand with the pudding?",
+          "answers": [
+            [
+              "to lend"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "Creating your own dishes",
+      "passage": "Good cooking is always a strange (1) ___ of science and art and you certainly have to be fairly (2) ___ if you want to come up with your own recipes. All cooking also demands a fair amount of (3) ___, and this is doubly true when you're producing (4) ___ dishes. You also have to be thick-skinned. You'll be (5) ___ by how honest people can be when it comes to food. I've had people tell me my latest dish is (6) ___ and (7) ___ inedible! Sometimes, they were right! But don't get upset. Just smile (8) ___ and thank them for their valuable opinion. And never forget that when you're waiting (9) ___ to hear whether or not your 'masterpiece' is a success and they suddenly show their (10) ___, you'll realise it was all worth it. My tips: home-(11) ___ vegetables are always the tastiest. Every good cook needs a top-quality (12) ___. It's an essential piece of kitchen equipment, not a luxury. Make sure you've got lots of good-quality food storage (13) ___. And, finally, remember that designing a new dish is not about (14) ___. It's about taking risks, and learning from your mistakes. Have fun in the kitchen!",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "MIX",
+          "answers": [
+            "mixture"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "CREATE",
+          "answers": [
+            "creative"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "PREPARE",
+          "answers": [
+            "preparation"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "ORIGIN",
+          "answers": [
+            "original"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "SURPRISE",
+          "answers": [
+            "surprised"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "DISGUST",
+          "answers": [
+            "disgusting"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "THOROUGH",
+          "answers": [
+            "thoroughly"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "SWEET",
+          "answers": [
+            "sweetly"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "ANXIOUS",
+          "answers": [
+            "anxiously"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "APPRECIATE",
+          "answers": [
+            "appreciation"
+          ]
+        },
+        {
+          "num": 11,
+          "hint": "GROW",
+          "answers": [
+            "grown"
+          ]
+        },
+        {
+          "num": 12,
+          "hint": "MIX",
+          "answers": [
+            "mixer"
+          ]
+        },
+        {
+          "num": 13,
+          "hint": "CONTAIN",
+          "answers": [
+            "containers"
+          ]
+        },
+        {
+          "num": 14,
+          "hint": "SAFE",
+          "answers": [
+            "safety"
+          ]
+        }
+      ]
+    }
+  ]
+}

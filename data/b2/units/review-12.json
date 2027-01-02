@@ -1,0 +1,461 @@
+{
+  "id": "review-12",
+  "number": 12,
+  "type": "review",
+  "title": "Review 12",
+  "subtitle": "Units 23 and 24",
+  "unitsCovered": [
+    23,
+    24
+  ],
+  "bookPages": "152-153",
+  "pdfPages": [
+    154,
+    155
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "My life as a clown!",
+      "passage": "I've always wanted to be an (1) ___ but never did anything about it until I lost my job last year. After a (2) ___ with a friend about the (3) ___ of office life, I decided not to look for another job in management, but to earn my living from giving (4) ___ at events like kids' parties. So I became a clown! I'm (5) ___ doing four or five parties a week and I love it! I love seeing the (6) ___ on the kids' faces when I walk in the room. I try to have a lot of (7) ___ in my act, so I tell jokes – most of which the kids find (8) ___ – and bend balloons into funny animals, do impersonations of (9) ___ people and generally keep the kids (10) ___ involved for an hour or two. It's the perfect job for me!",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "ENTERTAIN",
+          "answers": [
+            "entertainer"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "CONVERSE",
+          "answers": [
+            "conversation"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "BORE",
+          "answers": [
+            "boredom"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "PERFORM",
+          "answers": [
+            "performances"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "CURRENT",
+          "answers": [
+            "currently"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "EXCITE",
+          "answers": [
+            "excitement"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "VARY",
+          "answers": [
+            "variety",
+            "variation"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "AMUSE",
+          "answers": [
+            "amusing"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "FAME",
+          "answers": [
+            "famous"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "ACT",
+          "answers": [
+            "actively"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "We didn't have a birthday party for Jake; we took him to the cinema instead.",
+          "keyword": "instead",
+          "prefix": "We took Jake to the cinema for his birthday",
+          "suffix": "a party.",
+          "answers": [
+            "instead of having"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "It doesn't surprise me that Sandra wants to live in Hollywood.",
+          "keyword": "just",
+          "prefix": "It",
+          "suffix": "want to live in Hollywood.",
+          "answers": [
+            "is just like Sandra to",
+            "just like Sandra to"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I'm sure the audience will go wild when you come on stage.",
+          "keyword": "bound",
+          "prefix": "The audience",
+          "suffix": "wild when you come on stage.",
+          "answers": [
+            "is bound to go",
+            "are bound to go"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "You shouldn't take food into the theatre.",
+          "keyword": "supposed",
+          "prefix": "You",
+          "suffix": "food into the theatre.",
+          "answers": [
+            "are not supposed to take",
+            "aren't supposed to take"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "At least he said he was sorry that he'd ruined my joke!",
+          "keyword": "apologised",
+          "prefix": "At least he",
+          "suffix": "my joke!",
+          "answers": [
+            "apologised for ruining",
+            "apologised to me for ruining"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "My parents don't mind you staying with us after the concert.",
+          "keyword": "happy",
+          "prefix": "My parents",
+          "suffix": "stay with us after the concert.",
+          "answers": [
+            "are happy for you to"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Don't tease Libby as she doesn't like it.",
+          "keyword": "fun",
+          "prefix": "Don't",
+          "suffix": "Libby as she doesn't like it.",
+          "answers": [
+            "make fun of"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "That play really affected me.",
+          "keyword": "impression",
+          "prefix": "That play really",
+          "suffix": "me.",
+          "answers": [
+            "made an impression on"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write a phrasal verb in the correct form to replace the words in bold. (2 marks per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "My dad ___ during the film, as usual! (fell asleep)",
+          "answers": [
+            [
+              "dropped off"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I felt so ___ when my parents didn't come to watch me in the school play. (disappointed)",
+          "answers": [
+            [
+              "let down"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Although they're partners in a comedy act, apparently they don't ___ with each other off stage. (have a good relationship)",
+          "answers": [
+            [
+              "get along",
+              "get on"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Let's ___ a play at the end of term! (perform)",
+          "answers": [
+            [
+              "put on"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Fiona ___ her mother; they both love playing board games! (resembles)",
+          "answers": [
+            [
+              "takes after"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I told Marcie that the word 'stupid' didn't appear in the dictionary and she ___ it! (believed)",
+          "answers": [
+            [
+              "fell for"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Laurel and Hardy will ___ as one of the greatest double acts in comedy history. (be remembered)",
+          "answers": [
+            [
+              "go down"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "You can always ___ Uncle Colin to cheer you up when you're feeling miserable. (trust)",
+          "answers": [
+            [
+              "count on",
+              "rely on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "___ an Oscar last year, she's now one of the most powerful movie stars in the industry.",
+          "options": [
+            "She won",
+            "To win",
+            "The winning of",
+            "Having won"
+          ],
+          "answer": "Having won"
+        },
+        {
+          "num": 28,
+          "prompt": "'Which cinema did you go to?' 'The one ___ they don't sell any popcorn!'",
+          "options": [
+            "which",
+            "where",
+            "whom",
+            "who"
+          ],
+          "answer": "where"
+        },
+        {
+          "num": 29,
+          "prompt": "That's the actor ___ autograph I got last year!",
+          "options": [
+            "whose",
+            "who",
+            "who's",
+            "whom"
+          ],
+          "answer": "whose"
+        },
+        {
+          "num": 30,
+          "prompt": "___ to change his name by his agent, John Smith became Marvo The Magnificent overnight.",
+          "options": [
+            "Made",
+            "Making",
+            "Having made",
+            "To make"
+          ],
+          "answer": "Made"
+        },
+        {
+          "num": 31,
+          "prompt": "The book ___ she's most famous is Dance of the Dinosaurs.",
+          "options": [
+            "in that",
+            "to whom",
+            "for which",
+            "that"
+          ],
+          "answer": "for which"
+        },
+        {
+          "num": 32,
+          "prompt": "Lyle Lovett, ___ I last saw perform over ten years ago, is on tour again.",
+          "options": [
+            "he who",
+            "to whom",
+            "who",
+            "that"
+          ],
+          "answer": "who"
+        },
+        {
+          "num": 33,
+          "prompt": "And the song ___ by our listeners as their favourite of the week is Goodbye Baby by The Tunesmiths.",
+          "options": [
+            "having chosen",
+            "chosen",
+            "was chosen",
+            "is chosen"
+          ],
+          "answer": "chosen"
+        },
+        {
+          "num": 34,
+          "prompt": "'You didn't get into Harvard, did you?' 'No, and that's the reason ___ I ended up going to drama college!'",
+          "options": [
+            "how",
+            "which",
+            "for that",
+            "why"
+          ],
+          "answer": "why"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Could you ___ in the paper and see what's on TV tonight?",
+          "options": [
+            "see",
+            "watch",
+            "look",
+            "examine"
+          ],
+          "answer": "look"
+        },
+        {
+          "num": 36,
+          "prompt": "I'm reading a ___ set in Greece during the Second World War.",
+          "options": [
+            "novel",
+            "fiction",
+            "literature",
+            "writing"
+          ],
+          "answer": "novel"
+        },
+        {
+          "num": 37,
+          "prompt": "Harry kept us ___ throughout the journey with his non-stop jokes.",
+          "options": [
+            "enjoyed",
+            "entertained",
+            "laughed",
+            "pleasured"
+          ],
+          "answer": "entertained"
+        },
+        {
+          "num": 38,
+          "prompt": "I never read ___ of films as I don't trust the critics' opinions.",
+          "options": [
+            "reviews",
+            "criticisms",
+            "articles",
+            "investigations"
+          ],
+          "answer": "reviews"
+        },
+        {
+          "num": 39,
+          "prompt": "How did your ___ go? Do you think you'll be offered the main part?",
+          "options": [
+            "audit",
+            "auditorium",
+            "audience",
+            "audition"
+          ],
+          "answer": "audition"
+        },
+        {
+          "num": 40,
+          "prompt": "I'd love to work in show ___. It's so glamorous!",
+          "options": [
+            "industry",
+            "business",
+            "commerce",
+            "trade"
+          ],
+          "answer": "business"
+        },
+        {
+          "num": 41,
+          "prompt": "Joe told me a joke today but I didn't ___ it at all.",
+          "options": [
+            "get",
+            "bring",
+            "fetch",
+            "collect"
+          ],
+          "answer": "get"
+        },
+        {
+          "num": 42,
+          "prompt": "I didn't like this album at first but it's really starting to ___ on me now.",
+          "options": [
+            "grow",
+            "raise",
+            "develop",
+            "increase"
+          ],
+          "answer": "grow"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1128 @@
+{
+  "id": "unit-24",
+  "number": 24,
+  "type": "vocabulary",
+  "title": "Entertainment",
+  "bookPages": "148-151",
+  "pdfPages": [
+    150,
+    151,
+    152,
+    153
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "enjoy",
+        "pos": "verb",
+        "definition": "to get pleasure from something"
+      },
+      {
+        "word": "entertain",
+        "pos": "verb",
+        "definition": "to give a performance that people enjoy"
+      },
+      {
+        "word": "play",
+        "pos": "verb",
+        "definition": "to have a particular part in a play or film"
+      },
+      {
+        "word": "act",
+        "pos": "verb",
+        "definition": "to perform in plays or films"
+      },
+      {
+        "word": "star",
+        "pos": "verb",
+        "definition": "if you star in a film, play, television programme, etc, or if it stars you, you are the main actor or performer in it"
+      },
+      {
+        "word": "audition",
+        "pos": "noun",
+        "definition": "an occasion when you sing, dance or act so that someone can decide if you are good enough to perform"
+      },
+      {
+        "word": "rehearsal",
+        "pos": "noun",
+        "definition": "an occasion when you practise for the performance of a play, concert, etc"
+      },
+      {
+        "word": "rehearse",
+        "pos": "verb",
+        "definition": "to practise a play, concert, etc before giving a performance"
+      },
+      {
+        "word": "practise",
+        "pos": "verb",
+        "definition": "to repeat an activity regularly so that you become better at it"
+      },
+      {
+        "word": "scene",
+        "pos": "noun",
+        "definition": "a part of a play, book, film, etc in which events happen in the same place or period of time"
+      },
+      {
+        "word": "scenery",
+        "pos": "noun",
+        "definition": "the furniture and painted background on a theatre stage"
+      },
+      {
+        "word": "stage",
+        "pos": "noun",
+        "definition": "the part of a theatre where the actors or musicians perform"
+      },
+      {
+        "word": "band",
+        "pos": "noun",
+        "definition": "a group of musicians who play popular music"
+      },
+      {
+        "word": "orchestra",
+        "pos": "noun",
+        "definition": "a large group of musicians who use many different instruments in order to play mostly classical music"
+      },
+      {
+        "word": "group",
+        "pos": "noun",
+        "definition": "a small set of musicians who play pop music"
+      },
+      {
+        "word": "review",
+        "pos": "noun",
+        "definition": "an article in which someone gives their opinion of a play, book, exhibition, etc"
+      },
+      {
+        "word": "criticism",
+        "pos": "noun",
+        "definition": "a comment or comments that show that you think something is wrong or bad"
+      },
+      {
+        "word": "ticket",
+        "pos": "noun",
+        "definition": "a piece of paper that shows that you have paid to do something such as go to a concert, visit a museum, or travel on a train, bus, plane, etc"
+      },
+      {
+        "word": "fee",
+        "pos": "noun",
+        "definition": "an amount of money that you pay to be allowed to do something such as join an organisation"
+      },
+      {
+        "word": "novel",
+        "pos": "noun",
+        "definition": "a long written story about imaginary characters and events"
+      },
+      {
+        "word": "fiction",
+        "pos": "noun",
+        "definition": "books and stories about imaginary events and people"
+      },
+      {
+        "word": "comic",
+        "pos": "noun",
+        "definition": "a magazine that contains stories told in a series of drawings"
+      },
+      {
+        "word": "cartoon",
+        "pos": "noun",
+        "definition": "a film or TV programme made by photographing a series of drawings so that things in them seem to move; a humorous drawing or series of drawings in a newspaper or magazine"
+      },
+      {
+        "word": "comedian",
+        "pos": "noun",
+        "definition": "someone whose job is to entertain people by making them laugh"
+      },
+      {
+        "word": "watch",
+        "pos": "verb",
+        "definition": "to look at someone or something for a period of time"
+      },
+      {
+        "word": "see",
+        "pos": "verb",
+        "definition": "to watch something such as a film or television programme"
+      },
+      {
+        "word": "look",
+        "pos": "verb",
+        "definition": "to direct your eyes towards someone or something so that you can see them"
+      },
+      {
+        "word": "listen",
+        "pos": "verb",
+        "definition": "to pay attention to a sound, or to try to hear a sound"
+      },
+      {
+        "word": "hear",
+        "pos": "verb",
+        "definition": "to realise that someone or something is making a sound"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "come (a)round",
+        "meaning": "happen again (for regular events)"
+      },
+      {
+        "verb": "count on",
+        "meaning": "rely on; trust"
+      },
+      {
+        "verb": "drop off",
+        "meaning": "fall asleep"
+      },
+      {
+        "verb": "drown out",
+        "meaning": "prevent a sound from being heard by making a louder noise"
+      },
+      {
+        "verb": "fall for",
+        "meaning": "believe that a trick or joke is true"
+      },
+      {
+        "verb": "get along (with)",
+        "meaning": "have a good relationship (with)"
+      },
+      {
+        "verb": "go down (as)",
+        "meaning": "be remembered for having done something"
+      },
+      {
+        "verb": "grow on",
+        "meaning": "if sth grows on you, you start to like it more"
+      },
+      {
+        "verb": "let down",
+        "meaning": "disappoint"
+      },
+      {
+        "verb": "name after",
+        "meaning": "give sb or sth the same name as sb or sth else"
+      },
+      {
+        "verb": "put on",
+        "meaning": "hold; perform (a show, play, etc)"
+      },
+      {
+        "verb": "show off",
+        "meaning": "try to attract people's attention and make them admire you (usually used negatively)"
+      },
+      {
+        "verb": "take after",
+        "meaning": "look or behave like an older relative"
+      },
+      {
+        "verb": "take off",
+        "meaning": "become successful or popular very fast"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "fun",
+        "example": "have/be fun; make fun of sb"
+      },
+      {
+        "phrase": "funny",
+        "example": "find sth funny"
+      },
+      {
+        "phrase": "home",
+        "example": "make yourself at home; be/stay at home; go/get/leave home; make your way home"
+      },
+      {
+        "phrase": "impression",
+        "example": "give sb the impression; do an impression of sb; have the impression; make an impression (on sb)"
+      },
+      {
+        "phrase": "joke",
+        "example": "joke about sth/doing; joke with sb; tell/make/hear/get/understand a joke"
+      },
+      {
+        "phrase": "laugh",
+        "example": "laugh at/about sth/sb; laugh out loud; roar with laughter; have a laugh"
+      },
+      {
+        "phrase": "part",
+        "example": "take part in sth/doing; be a part of sth; part with sth; have a part (in a play, etc)"
+      },
+      {
+        "phrase": "party",
+        "example": "have/throw a party (for sb); give sb a party; go to a party; dinner/birthday/etc party"
+      },
+      {
+        "phrase": "play",
+        "example": "play a part/role (in sth); play with sth/sb; play sth; have a part/role to play (in sth); be/act/star in a play; watch/see a play"
+      },
+      {
+        "phrase": "queue",
+        "example": "join a queue; in a queue; queue up; stand/wait in a queue"
+      },
+      {
+        "phrase": "show",
+        "example": "put on a show; show appreciation (for sth/sb); show sth to sb; show sb sth; on show; steal the show; TV/radio/quiz/game show; show business"
+      },
+      {
+        "phrase": "silence",
+        "example": "in silence"
+      },
+      {
+        "phrase": "voice",
+        "example": "in a low/deep/high/etc voice; have a good/bad voice; voice an opinion (about sth)"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "act",
+        "forms": [
+          "(in)active(ly)",
+          "acting",
+          "actor",
+          "actress",
+          "action",
+          "(in)activity"
+        ]
+      },
+      {
+        "root": "amuse",
+        "forms": [
+          "(un)amusing(ly)",
+          "amusement"
+        ]
+      },
+      {
+        "root": "bore",
+        "forms": [
+          "boring(ly)",
+          "bored",
+          "boredom"
+        ]
+      },
+      {
+        "root": "converse",
+        "forms": [
+          "conversation"
+        ]
+      },
+      {
+        "root": "current",
+        "forms": [
+          "currently"
+        ]
+      },
+      {
+        "root": "entertain",
+        "forms": [
+          "entertaining",
+          "entertainment",
+          "entertainer"
+        ]
+      },
+      {
+        "root": "excite",
+        "forms": [
+          "(un)exciting",
+          "excited(ly)",
+          "excitement"
+        ]
+      },
+      {
+        "root": "fame",
+        "forms": [
+          "(in)famous(ly)"
+        ]
+      },
+      {
+        "root": "involve",
+        "forms": [
+          "(un)involved",
+          "involvement"
+        ]
+      },
+      {
+        "root": "perform",
+        "forms": [
+          "performing",
+          "performance",
+          "performer"
+        ]
+      },
+      {
+        "root": "popular",
+        "forms": [
+          "unpopular",
+          "popularly",
+          "popularity"
+        ]
+      },
+      {
+        "root": "say",
+        "forms": [
+          "saying"
+        ]
+      },
+      {
+        "root": "suggest",
+        "forms": [
+          "suggested",
+          "suggestive(ly)",
+          "suggestion"
+        ]
+      },
+      {
+        "root": "vary",
+        "forms": [
+          "(in)variable",
+          "(in)variably",
+          "varying",
+          "varied",
+          "various(ly)",
+          "variation",
+          "variety"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "apologise (to sb) for sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "avoid sth/sb/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "bound to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "deserve sth/to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "enjoy yourself; enjoy sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "happy to do sth; happy for sb (to do sth); happy about sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "instead of sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "like sth/doing; like to do; be like sth/doing; be like sb (to do)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "promise to do; promise sb (sth); promise that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "prove to do; prove sth (to sb)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "say sth (to sb); say that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "supposed to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "talented at sth/doing"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I've got a/an ___ for the school play tomorrow. I really hope I get a main part!",
+          "options": [
+            "rehearsal",
+            "practice",
+            "audition",
+            "performance"
+          ],
+          "answer": "audition"
+        },
+        {
+          "num": 2,
+          "prompt": "Did you read that ___ of the new Lloyd-Rice musical? It said it was awful!",
+          "options": [
+            "review",
+            "criticism",
+            "report",
+            "summary"
+          ],
+          "answer": "review"
+        },
+        {
+          "num": 3,
+          "prompt": "I'm going to stay in and ___ TV tonight.",
+          "options": [
+            "see",
+            "watch",
+            "look at",
+            "view"
+          ],
+          "answer": "watch"
+        },
+        {
+          "num": 4,
+          "prompt": "We really ___ ourselves at the party! Thanks so much for inviting us!",
+          "options": [
+            "entertained",
+            "had fun",
+            "enjoyed",
+            "occupied"
+          ],
+          "answer": "enjoyed"
+        },
+        {
+          "num": 5,
+          "prompt": "Ellie does a/an ___ each week for the local newspaper. It's usually quite funny.",
+          "options": [
+            "comic",
+            "comedian",
+            "animation",
+            "cartoon"
+          ],
+          "answer": "cartoon"
+        },
+        {
+          "num": 6,
+          "prompt": "The water park we went to yesterday was fantastic, but the entrance ___ was a bit expensive.",
+          "options": [
+            "ticket",
+            "fee",
+            "charge",
+            "cost"
+          ],
+          "answer": "fee"
+        },
+        {
+          "num": 7,
+          "prompt": "Vanilla Sky ___ Tom Cruise, Pénelope Cruz and Cameron Diaz.",
+          "options": [
+            "acts",
+            "plays",
+            "stars",
+            "contains"
+          ],
+          "answer": "stars"
+        },
+        {
+          "num": 8,
+          "prompt": "When you're learning to play a musical instrument, it's important to ___ for an hour or two every day.",
+          "options": [
+            "rehearse",
+            "practise",
+            "perform",
+            "train"
+          ],
+          "answer": "practise"
+        },
+        {
+          "num": 9,
+          "prompt": "The play wasn't supposed to be a comedy, but everyone started laughing when some of the ___ fell over and hit one of the actors.",
+          "options": [
+            "scenery",
+            "scenes",
+            "stages",
+            "acts"
+          ],
+          "answer": "scenery"
+        },
+        {
+          "num": 10,
+          "prompt": "Louis de Bernières' ___ Captain Corelli's Mandolin, which is set on the Greek island of Cephallonia during the Second World War, was an international bestseller.",
+          "options": [
+            "fiction",
+            "account",
+            "anecdote",
+            "novel"
+          ],
+          "answer": "novel"
+        },
+        {
+          "num": 11,
+          "prompt": "Have you ___ the joke about the guy who fell off a 20-metre-high ladder? He was fine – he fell off the bottom rung!",
+          "options": [
+            "listened to",
+            "overheard",
+            "heard",
+            "paid attention to"
+          ],
+          "answer": "heard"
+        },
+        {
+          "num": 12,
+          "prompt": "Being the conductor of a large ___ is an extremely demanding job. You have to make sure about a hundred musicians are playing in time.",
+          "options": [
+            "group",
+            "band",
+            "company",
+            "orchestra"
+          ],
+          "answer": "orchestra"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "A future pop star?",
+      "passage": "My little brother, Carl, takes (1) ___ our dad in that they both like to sing. The difference is that Dad's got quite a good voice. Carl can't sing at all! This doesn't stop him, though. He's always singing. He starts as soon as he wakes up, and doesn't stop until he drops (2) ___ at night. I usually get along very well (3) ___ Carl, but he can be a bit annoying when he starts showing (4) ___. You can count (5) ___ him to do this whenever we have guests. My mum and dad will be talking to some friends, and then suddenly the conversation will be completely drowned (6) ___ by Carl singing at the top of his lungs. The other day, I told him he should be on the radio. For a second he fell (7) ___ it, until I told him that if he was on the radio, we could turn it off!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "after"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "off"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "off"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the correct form of the phrasal verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "come (a)round",
+        "go down",
+        "grow on",
+        "let down",
+        "name after",
+        "put on",
+        "take off"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Marlon Brando will ___ in history as one of the greatest actors of all time.",
+          "answers": [
+            [
+              "go down"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Our class is going to ___ a play at the end of term.",
+          "answers": [
+            [
+              "put on"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I didn't really like Madonna's new single when it came out, but it's starting to ___ me now.",
+          "answers": [
+            [
+              "grow on"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Did you know that the sandwich is ___ the Earl of Sandwich?",
+          "answers": [
+            [
+              "named after"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The band have really ___ since appearing on the Video Music Awards show last month.",
+          "answers": [
+            [
+              "taken off"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The Eurovision Song Contest is ___ again soon. Shall we organise a Eurovision party?",
+          "answers": [
+            [
+              "coming round",
+              "coming around"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I felt completely ___ when he refused to give me his autograph. I'm never going to buy another one of his CDs!",
+          "answers": [
+            [
+              "let down"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I hope you're joking ___ quitting your job!",
+          "options": [
+            "with",
+            "about"
+          ],
+          "answer": "about"
+        },
+        {
+          "num": 2,
+          "prompt": "Come in! ___ yourself at home.",
+          "options": [
+            "Make",
+            "Have"
+          ],
+          "answer": "Make"
+        },
+        {
+          "num": 3,
+          "prompt": "Having taken part ___ several amateur karaoke competitions, Daniel was determined to get himself a recording contract.",
+          "options": [
+            "in",
+            "of"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 4,
+          "prompt": "Have ___ at the concert tonight, won't you?",
+          "options": [
+            "fun",
+            "funny"
+          ],
+          "answer": "fun"
+        },
+        {
+          "num": 5,
+          "prompt": "What's wrong with boys playing ___ dolls?",
+          "options": [
+            "with",
+            "in"
+          ],
+          "answer": "with"
+        },
+        {
+          "num": 6,
+          "prompt": "The audience ___ their appreciation for the cast by giving them a standing ovation.",
+          "options": [
+            "gave",
+            "showed"
+          ],
+          "answer": "showed"
+        },
+        {
+          "num": 7,
+          "prompt": "We're thinking of ___ Dad a surprise 40th birthday party.",
+          "options": [
+            "having",
+            "giving"
+          ],
+          "answer": "giving"
+        },
+        {
+          "num": 8,
+          "prompt": "___ your opinion on a live TV or radio discussion programme is not as easy as it sounds.",
+          "options": [
+            "Voicing",
+            "Speaking"
+          ],
+          "answer": "Voicing"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Circle the extra word in each sentence.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "What time did you get to home last night? → ___",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "You shouldn't make the fun of Tim just because he's smaller than you. → ___",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "A number of contemporary art installations are on the show at the moment at the Zwyborg Gallery. → ___",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Didn't you find out that joke funny? → ___",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I guess we'll have to join up the queue. → ___",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Everyone sat there in the silence as the comedian stumbled through his routine. → ___",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It's not often I laugh out loud during a movie, but There's Something About Mary had me roaring out with laughter the whole time. → ___",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I'm never going to be part with this first edition of Dickens's Great Expectations. → ___",
+          "answers": [
+            [
+              "be"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I have the impression of Sasha's thinking about giving up ballet classes. → ___",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Was the concert fun?",
+          "keyword": "yourself",
+          "prefix": "Did",
+          "suffix": "the concert?",
+          "answers": [
+            "you enjoy yourself at"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm sure Kelly will do well in the talent contest.",
+          "keyword": "bound",
+          "prefix": "Kelly",
+          "suffix": "well in the talent contest.",
+          "answers": [
+            "is bound to do"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Don't worry about your costume; concentrate on learning your lines!",
+          "keyword": "instead",
+          "prefix": "Concentrate on learning your lines",
+          "suffix": "about your costume!",
+          "answers": [
+            "instead of worrying"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We got there early and so we didn't have to queue.",
+          "keyword": "avoid",
+          "prefix": "We managed to",
+          "suffix": "there early.",
+          "answers": [
+            "avoid queuing by getting",
+            "avoid queueing by getting",
+            "avoid the queue by getting"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Jason said he was sorry that he hadn't invited us to his party.",
+          "keyword": "apologised",
+          "prefix": "Jason",
+          "suffix": "us to his party.",
+          "answers": [
+            "apologised for not inviting",
+            "apologised for not having invited"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I don't mind if you give me the money for the tickets later.",
+          "keyword": "happy",
+          "prefix": "I",
+          "suffix": "give me the money for the tickets later.",
+          "answers": [
+            "am happy for you to"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Doug isn't usually late.",
+          "keyword": "like",
+          "prefix": "It",
+          "suffix": "be late.",
+          "answers": [
+            "isn't like Doug to"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Sean plays the guitar very well.",
+          "keyword": "talented",
+          "prefix": "Sean",
+          "suffix": "the guitar.",
+          "answers": [
+            "is talented at playing",
+            "is very talented at playing"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "You shouldn't go backstage without a pass.",
+          "keyword": "supposed",
+          "prefix": "You",
+          "suffix": "backstage without a pass.",
+          "answers": [
+            "are not supposed to go",
+            "aren't supposed to go"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "'I'll meet you outside the theatre at eight whatever happens,' said Dan to Kyle.",
+          "keyword": "promised",
+          "prefix": "Dan",
+          "suffix": "outside the theatre at eight.",
+          "answers": [
+            "promised to meet Kyle"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I can't understand why he won the award for best video.",
+          "keyword": "deserved",
+          "prefix": "I don't think",
+          "suffix": "the award for best video.",
+          "answers": [
+            "he deserved to win"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "In the end, it was a thoroughly enjoyable evening.",
+          "keyword": "proved",
+          "prefix": "In the end, it",
+          "suffix": "a thoroughly enjoyable evening.",
+          "answers": [
+            "proved to be"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I can't remember who you said had won.",
+          "keyword": "say",
+          "prefix": "Who",
+          "suffix": "the winner?",
+          "answers": [
+            "did you say was"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Complete the text by changing the form of the word in capitals.",
+      "type": "passage-fill",
+      "title": "Reality shows",
+      "passage": "Despite the (1) ___ by many critics that reality TV would be a very short-lived phenomenon, it is still increasing in (2) ___. Several reality shows are (3) ___ watched by millions of viewers each night, and it's clearly a form of (4) ___ that's here to stay. Indeed, a number of people have become (5) ___ because of their (6) ___ in reality TV shows, and have gone on to have successful careers as singers, (7) ___ or TV presenters. We can watch with (8) ___ each night the 'goings-on' in the house (or jungle, or bar, or school of arts). The (9) ___ between the contestants are interesting so we don't get (10) ___, and there are frequently (11) ___ conflicts, which provide further (12) ___. If the contestants have to give some kind of (13) ___ at the end of the week, that's even more appealing. But there's a (14) ___ in the TV industry: 'it's all in the editing' and this is especially true of reality shows.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "SUGGEST",
+          "answers": [
+            "suggestion",
+            "suggestions"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "POPULAR",
+          "answers": [
+            "popularity"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "CURRENT",
+          "answers": [
+            "currently"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "ENTERTAIN",
+          "answers": [
+            "entertainment"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "FAME",
+          "answers": [
+            "famous"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "INVOLVE",
+          "answers": [
+            "involvement"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "ACT",
+          "answers": [
+            "actors"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "EXCITE",
+          "answers": [
+            "excitement"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "CONVERSE",
+          "answers": [
+            "conversations"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "BORE",
+          "answers": [
+            "bored"
+          ]
+        },
+        {
+          "num": 11,
+          "hint": "VARY",
+          "answers": [
+            "various"
+          ]
+        },
+        {
+          "num": 12,
+          "hint": "AMUSE",
+          "answers": [
+            "amusement"
+          ]
+        },
+        {
+          "num": 13,
+          "hint": "PERFORM",
+          "answers": [
+            "performance"
+          ]
+        },
+        {
+          "num": 14,
+          "hint": "SAY",
+          "answers": [
+            "saying"
+          ]
+        }
+      ]
+    }
+  ]
+}

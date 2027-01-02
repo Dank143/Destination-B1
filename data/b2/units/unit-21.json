@@ -1,0 +1,1159 @@
+{
+  "id": "unit-21",
+  "number": 21,
+  "type": "grammar",
+  "title": "Reported speech / reported questions / reporting verbs",
+  "bookPages": "130-135",
+  "pdfPages": [
+    132,
+    133,
+    134,
+    135,
+    136,
+    137
+  ],
+  "lessons": [
+    {
+      "heading": "Reported speech: tense and modal changes",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "We use reported speech when we want to say what someone else said. eg Jason said he was going to buy a new pair of trainers."
+        },
+        {
+          "type": "note",
+          "text": "If the reporting verb is in the past (eg said), we usually have to change the tense of what the person actually said."
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Direct speech",
+          "Reported speech",
+          "Example"
+        ],
+        "rows": [
+          [
+            "present simple",
+            "past simple",
+            "'I need a credit card,' said Tim. → Tim said he needed a credit card."
+          ],
+          [
+            "present continuous",
+            "past continuous",
+            "'I'm taking Lizzie shopping,' said Tim. → Tim said he was taking Lizzie shopping."
+          ],
+          [
+            "present perfect simple",
+            "past perfect simple",
+            "'I've bought Tom a present,' said Tim. → Tim said he'd bought Tom a present."
+          ],
+          [
+            "present perfect continuous",
+            "past perfect continuous",
+            "'I've been thinking about buying a car,' said Tim. → Tim said he'd been thinking about buying a car."
+          ],
+          [
+            "past simple",
+            "past perfect simple",
+            "'I spent six euros,' said Tim. → Tim said he'd spent six euros."
+          ],
+          [
+            "past continuous",
+            "past perfect continuous",
+            "'I was hoping to find a new top,' said Tim. → Tim said he'd been hoping to find a new top."
+          ],
+          [
+            "past perfect simple",
+            "past perfect simple (no tense change)",
+            "'I'd looked everywhere for my credit card before I found it,' said Tim. → Tim said he'd looked everywhere for his credit card before he found it."
+          ],
+          [
+            "past perfect continuous",
+            "past perfect continuous (no tense change)",
+            "'I'd been looking for that book for weeks before I found it,' said Tim. → Tim said he'd been looking for that book for weeks before he found it."
+          ],
+          [
+            "am/is/are going to",
+            "was/were going to",
+            "'I'm going to go shopping,' said Tim. → Tim said he was going to go shopping."
+          ],
+          [
+            "will",
+            "would",
+            "'I'll need a credit card,' said Tim. → Tim said he would need a credit card."
+          ],
+          [
+            "can",
+            "could",
+            "'I can take Lizzie shopping,' said Tim. → Tim said he could take Lizzie shopping."
+          ],
+          [
+            "must / have to",
+            "had to",
+            "'I must go to the supermarket,' said Tim. → Tim said he had to go to the supermarket."
+          ],
+          [
+            "may",
+            "might",
+            "'I may go shopping later,' said Tim. → Tim said he might go shopping later."
+          ]
+        ]
+      },
+      "watchOut": [
+        "We do not need to make any changes to the verb tense or modal when we are reporting a scientific fact or when something is still true. ✓ 'Most banks charge interest,' said Tim. → Tim said most banks charge interest."
+      ]
+    },
+    {
+      "heading": "Reported speech: pronoun and determiner changes",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "With reported speech, we also usually have to change some pronouns and determiners. These changes include:"
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Direct speech",
+          "Reported speech",
+          "Example"
+        ],
+        "rows": [
+          [
+            "my",
+            "his / her",
+            "'I've lost my credit card,' said Tim. → Tim said he had lost his credit card."
+          ],
+          [
+            "this / that + noun",
+            "the / that",
+            "'I love this sweater,' said Tim. → Tim said he loved the / that sweater."
+          ],
+          [
+            "this / that + verb",
+            "it",
+            "'This is a lovely sweater,' said Tim. → Tim said it was a lovely sweater."
+          ],
+          [
+            "these / those + noun",
+            "the / those",
+            "'I love those sweaters,' said Tim. → Tim said he loved the / those sweaters."
+          ],
+          [
+            "these / those + verb",
+            "they",
+            "'These are lovely sweaters,' said Tim. → Tim said they were lovely sweaters."
+          ],
+          [
+            "verb + these / those",
+            "them",
+            "'I'm going to buy these,' said Tim. → Tim said he was going to buy them."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Reported speech: time and place changes",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "With reported speech, we also usually have to change words and phrases connected to time and place. These changes include:"
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Direct speech",
+          "Reported speech",
+          "Example"
+        ],
+        "rows": [
+          [
+            "here",
+            "there",
+            "'I usually shop here,' said Tim. → Tim said he usually shopped there."
+          ],
+          [
+            "now / at the moment",
+            "then / at that moment",
+            "'I'm shopping at the moment,' said Tim. → Tim said he was shopping then / at that moment."
+          ],
+          [
+            "tomorrow",
+            "the next/following day",
+            "'I'm going shopping tomorrow,' said Tim. → Tim said he was going shopping the next/following day."
+          ],
+          [
+            "tonight",
+            "that night",
+            "'I'm going shopping tonight,' said Tim. → Tim said he was going shopping that night."
+          ],
+          [
+            "next week/month/year",
+            "the following week/month/year",
+            "'I'm going shopping next week,' said Tim. → Tim said he was going shopping the following week."
+          ],
+          [
+            "yesterday",
+            "the day before / the previous day",
+            "'I went shopping yesterday,' said Tim. → Tim said he'd been shopping the day before / the previous day."
+          ],
+          [
+            "last week/month/year",
+            "the week/month/year before / the previous week/month/year",
+            "'I went shopping last week,' said Tim. → Tim said he'd been shopping the week before / the previous week."
+          ],
+          [
+            "ago",
+            "before / previously",
+            "'I went shopping two days ago,' said Tim. → Tim said he'd been shopping two days before / previously."
+          ]
+        ]
+      },
+      "watchOut": [
+        "We do not need to make any changes to time words/phrases when the information is still true at the moment of speaking/writing. ✓ 'I'm going shopping tomorrow,' said Tim to Ben. → Ben immediately called Lizzie and said, 'Tim said he's going shopping tomorrow.'"
+      ]
+    },
+    {
+      "heading": "Reported questions",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "We use reported questions when we want to say what someone else asked. eg Tim asked Tom if he wanted to go shopping with him."
+        },
+        {
+          "type": "note",
+          "text": "We use the same rules regarding tense, pronoun and time and place word/phrase changes with reported questions as we do with reported speech."
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Direct speech",
+          "Reported speech",
+          "Example"
+        ],
+        "rows": [
+          [
+            "have, do, be or modal (ie yes/no questions)",
+            "use if or whether",
+            "'Can you get me an ice cream, Tom?' asked Tim. → Tim asked Tom if / whether he could get him an ice cream."
+          ],
+          [
+            "what, who, which, when, where, why and how",
+            "what, who, which, when, where, why and how",
+            "'Why did you buy these shoes?' asked Tim. → Tim asked me why I had bought those shoes."
+          ]
+        ]
+      },
+      "watchOut": [
+        "In direct questions we use the question form and question marks (Can you ... ?). In reported questions we don't use the question form or question marks (asked if he could ...)."
+      ]
+    },
+    {
+      "heading": "Reporting verbs",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "Different reporting verbs take different grammatical patterns. Some verbs can take more than one pattern. See page 197 for a full list of verbs and patterns."
+        }
+      ],
+      "uses": [
+        {
+          "use": "deny (verb + noun)",
+          "example": "Katie denied the accusation."
+        },
+        {
+          "use": "deny (verb + that clause)",
+          "example": "Katie denied (that) she was a shoplifter."
+        },
+        {
+          "use": "deny (verb + -ing)",
+          "example": "Katie denied stealing the chocolate biscuits."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct form of the verb in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Stewart said he ___ (not / want) any dessert as he was full.",
+          "answers": [
+            [
+              "didn't want",
+              "did not want"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Derek said that he and Belinda ___ (see) Adam recently.",
+          "answers": [
+            [
+              "had seen",
+              "'d seen"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "When I called, Susie said she ___ (give) the dog a bath so she asked me to phone back in half an hour.",
+          "answers": [
+            [
+              "was giving"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Marcus said he ___ (try) to find a flat for ages before he finally found one he liked.",
+          "answers": [
+            [
+              "had been trying",
+              "had tried",
+              "'d been trying",
+              "'d tried"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Debbie says she ___ (decide) to quit her job but I don't believe her.",
+          "answers": [
+            [
+              "has decided",
+              "'s decided"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Our English teacher said that Shakespeare ___ (be) probably the greatest writer in the English language ever.",
+          "answers": [
+            [
+              "is",
+              "was"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Richard said he and Patricia ___ (be going to) invite her parents for the weekend, but I don't know if they went or not.",
+          "answers": [
+            [
+              "were going to"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Charlotte said last night that she really ___ (love) me, even if she doesn't always show it.",
+          "answers": [
+            [
+              "loves",
+              "loved",
+              "does love"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Ollie said to Linda that he ___ (ask) me to be his best man on Monday but in fact he asked Grant.",
+          "answers": [
+            [
+              "had asked",
+              "was going to ask",
+              "would ask"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Pete told Francis he ___ (bring up) by his grandparents but in fact he hadn't at all.",
+          "answers": [
+            [
+              "had been brought up",
+              "'d been brought up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "If a word or phrase in bold is correct, put a tick (✓). If it is incorrect, rewrite it correctly.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "On Monday, my boss said I **can** take Wednesday off, but he changed his mind today for some reason. → ___",
+          "answers": [
+            [
+              "could"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The receptionist said that if I wanted to have breakfast, I **will** have to pay extra. → ___",
+          "answers": [
+            [
+              "would"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "A lot of people at school have said that Andrew **may** get the lead in the school play. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Colin said **he'd been planning** to ask Rich to move in with him for ages. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Lucy says she **would** let us know as soon as she gets the tickets. → ___",
+          "answers": [
+            [
+              "will"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Jordan said that she **has to** get up at five thirty every morning. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Before he got his results, Philip said that he **may** have to retake some exams, but now he knows he doesn't have to. → ___",
+          "answers": [
+            [
+              "might"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Did Mrs Morgan say why **she'd called**? → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Paul said he **should** be here tomorrow night at about nine. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Dan said he **must** drive to Liverpool that night, but apparently he didn't go in the end. → ___",
+          "answers": [
+            [
+              "had to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Tonya said ___ TV was broken and asked if she could come around to watch the football with us.",
+          "answers": [
+            [
+              "her"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Your father said that ___ old newspapers in the garage might be collector's items.",
+          "answers": [
+            [
+              "the",
+              "those"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Dana told the kids she had no option but to punish ___.",
+          "answers": [
+            [
+              "them"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Wendy said to thank you for the tomatoes and that ___ were the tastiest ones she'd ever eaten.",
+          "answers": [
+            [
+              "they"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Before he left, Carsen told his hosts that ___ had been a lovely evening.",
+          "answers": [
+            [
+              "it"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "As soon as he saw the jeans, Bob told us that he had to have ___.",
+          "answers": [
+            [
+              "them"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The Pattersons said that ___ eldest daughter has just got a job working at the White House.",
+          "answers": [
+            [
+              "their"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Grandpa said that ___ picture over there was painted by his great-grandfather.",
+          "answers": [
+            [
+              "the",
+              "that"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'We'll be travelling round Europe next month,' said Jerry.",
+          "keyword": "following",
+          "prefix": "Jerry said that",
+          "suffix": "be travelling round Europe.",
+          "answers": [
+            "the following month they would"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'I had Evan and Christie over for dinner last night,' said Liz.",
+          "keyword": "before",
+          "prefix": "Liz said that",
+          "suffix": "had Evan and Christie over for dinner.",
+          "answers": [
+            "the night before she had"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'Daz came here two days ago and then suddenly left,' said Barry.",
+          "keyword": "gone",
+          "prefix": "Barry said that Daz had",
+          "suffix": "and then suddenly left.",
+          "answers": [
+            "gone there two days before",
+            "gone there two days previously"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'We're going on our yearly diet tomorrow,' said Jessie and Sandy together.",
+          "keyword": "starting",
+          "prefix": "Jessie and Sandy said together that",
+          "suffix": "yearly diet the next day.",
+          "answers": [
+            "they were starting their"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'I can pick you two boys up from school this afternoon,' said their father to George and Kevin.",
+          "keyword": "that",
+          "prefix": "George and Kevin's father told his sons",
+          "suffix": "up from school that afternoon.",
+          "answers": [
+            "that he could pick them"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'I'll buy these as they're so cheap!' said Toby.",
+          "keyword": "going",
+          "prefix": "Toby said he",
+          "suffix": "as they were so cheap.",
+          "answers": [
+            "was going to buy them"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "'You must study harder, Dave,' said Dave's mum.",
+          "keyword": "him",
+          "prefix": "Dave's mum",
+          "suffix": "study harder.",
+          "answers": [
+            "told him he had to"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'I think you may be coming down with flu,' Greg said to me.",
+          "keyword": "thought",
+          "prefix": "Greg said that",
+          "suffix": "be coming down with flu.",
+          "answers": [
+            "he thought I might"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "'I don't know why they haven't contacted me recently,' said Tine.",
+          "keyword": "been",
+          "prefix": "Tine said she didn't know why",
+          "suffix": "recently.",
+          "answers": [
+            "she hadn't been contacted",
+            "she hasn't been contacted"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "'Everything was different yesterday,' said Ben.",
+          "keyword": "been",
+          "prefix": "Ben said everything",
+          "suffix": "before.",
+          "answers": [
+            "had been different the day"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "The Excuses",
+      "passage": "The office was silent. 'So, let me get this right,' (1) ___ Alison calmly. 'Not one of you is willing to donate some money towards Mr Bartlett's leaving present.' There was silence again for a moment, then Deidre (2) ___ up, saying that she (3) ___ love to give a donation, but unfortunately her house (4) ___ being painted that week and she (5) ___ not have any spare cash at all. Alec was next. He was very apologetic and said that he (6) ___ meant to bring some money to work (7) ___ morning, but had forgotten. Perhaps tomorrow? Betty said she (8) ___ completely broke at (9) ___ moment in time, and said she (10) ___ not give anything until she (11) ___ her pay cheque at the end of the week. Alison stared at them all. She (12) ___ them how disappointed she (13) ___ with all of them, and that she (14) ___ remember their excuses when it was time for (15) ___ to retire. She slammed the door behind her as she left the room.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "said"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "stood",
+            "spoke"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "did"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "could",
+            "would"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "got",
+            "received"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "told"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "them"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Rewrite as reported questions, beginning with the words given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'Have you had your ear pierced?'",
+          "prefix": "My mum asked me if",
+          "answers": [
+            "I had had my ear pierced.",
+            "I'd had my ear pierced."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'Can I meet you there at six o'clock tonight, Doug?'",
+          "prefix": "Julian wanted to know whether",
+          "answers": [
+            "he could meet Doug there at six o'clock that night."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'Are you still moving to Blackpool next week?'",
+          "prefix": "Fiona asked Rod and Jenny whether",
+          "answers": [
+            "they were still moving to Blackpool the following week.",
+            "they were still moving to Blackpool next week."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'Does Graham have to wear a suit to work?'",
+          "prefix": "I asked Mrs Daley if Graham",
+          "answers": [
+            "has to wear a suit to work.",
+            "had to wear a suit to work."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'Do you want someone to feed your cat while you're away?'",
+          "prefix": "Jan asked me if",
+          "answers": [
+            "I wanted someone to feed my cat while I was away.",
+            "I wanted someone to feed my cat while I am away."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'Can you guess what I've given Lindsay for her birthday?'",
+          "prefix": "Daisy asked Wendy if",
+          "answers": [
+            "she could guess what she'd given Lindsay for her birthday.",
+            "she could guess what she's given Lindsay for her birthday.",
+            "she could guess what she had given Lindsay for her birthday.",
+            "she could guess what she has given Lindsay for her birthday."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "'Do you love me or not, Gloria?'",
+          "prefix": "Fred asked Gloria whether",
+          "answers": [
+            "she loves him or not.",
+            "she loved him or not."
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'Will Simon be coming to the party tomorrow night?'",
+          "prefix": "Adrian wondered whether",
+          "answers": [
+            "Simon would be coming to the party the following night.",
+            "Simon would be coming to the party next night."
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "'Tell me if you were anywhere near 34 Aylesford Street last night!'",
+          "prefix": "The police officer demanded to know whether Sykes",
+          "answers": [
+            "had been anywhere near 34 Aylesford Street the previous night.",
+            "had been anywhere near 34 Aylesford Street the night before."
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Rewrite as direct questions.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "She asked me why I was thinking of quitting the gym.",
+          "answers": [
+            "Why are you thinking of quitting the gym?"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "He asked her what the difference was between a refugee and an asylum seeker.",
+          "answers": [
+            "What's the difference between a refugee and an asylum seeker?",
+            "What is the difference between a refugee and an asylum seeker?"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "They asked us how we had got on with Peter three days before.",
+          "answers": [
+            "How did you get on with Peter three days ago?"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I asked them when they had last been on holiday.",
+          "answers": [
+            "When did you last go on holiday?"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "She asked him which of them he preferred.",
+          "answers": [
+            "Which of them do you prefer?",
+            "Which of these do you prefer?"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I asked you how you were going to get to Manchester tomorrow.",
+          "answers": [
+            "How are you going to get to Manchester tomorrow?"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Carl asked Megan who she had been out with the weekend before.",
+          "answers": [
+            "Who did you go out with last weekend?"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Megan asked Carl what gave him the right to ask questions like that.",
+          "answers": [
+            "What gives you the right to ask questions like that?",
+            "What gives you the right to ask questions like this?"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "agree",
+        "apologise",
+        "ask",
+        "claim",
+        "deny",
+        "order",
+        "refuse",
+        "state",
+        "suggest",
+        "tell"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If you want ___ me a question, put your hand up.",
+          "answers": [
+            [
+              "to ask"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I ___ very clearly several times already that this government is not going to be blackmailed by terrorists.",
+          "answers": [
+            [
+              "have stated",
+              "'ve stated"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The general ___ the soldiers to retreat, which they did as quickly as they could!",
+          "answers": [
+            [
+              "ordered"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Isabelle, ___ that story about the giraffe. I love that story!",
+          "answers": [
+            [
+              "tell"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Glenda still ___ to me for losing my CD player.",
+          "answers": [
+            [
+              "hasn't apologised",
+              "has not apologised"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "If you ___ to cooperate with the police, you would have been in big trouble!",
+          "answers": [
+            [
+              "had refused"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'd like ___ waiting a few more days before we make a final decision.",
+          "answers": [
+            [
+              "to suggest"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The politician ___ having done anything wrong, despite the evidence against him.",
+          "answers": [
+            [
+              "denied",
+              "denies"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I ___ to help you with your homework, not do it all for you!",
+          "answers": [
+            [
+              "agreed"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Some thieves ___ to be electricity meter readers so they can gain access to people's houses.",
+          "answers": [
+            [
+              "claim"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Circle the extra word in each line.",
+      "type": "passage-error",
+      "passage": "Getting a mortgage\n1 Someone told to me a few months ago that getting a mortgage would be easy. How\n2 wrong they were! When I first went into the bank, I asked if them how much I could\n3 borrow. They refused that to answer even such a simple question, saying that I had to\n4 actually find a house before they could tell me whether they would have lend me the\n5 money or not. I thought this was ridiculous and so told it a white lie, saying that\n6 I had been already found a house. They finally said they would lend me the money, so\n7 that was great. Then the problems started. A few weeks later a friend told me that about\n8 a wonderful flat that was for sale. He suggested to our buying it together because it was\n9 so large and I agreed. When I went back to the bank and said so I was planning to\n10 buy a flat with a friend, the bank manager denied doing that he had ever said the bank\n11 would give me a mortgage and claimed that he has had looked at my finances and knew\n12 I wasn't earning enough to borrow money. I begged with him to have another look at my\n13 records as I knew he was wrong. Finally, he agreed me to reconsider my case and\n14 eventually sent me a letter which stated that the bank would was quite happy to give me\n15 a mortgage. By then, though, it was said too late as someone else had bought the flat!",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "Someone told to me a few months ago that getting a mortgage would be easy. How",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "wrong they were! When I first went into the bank, I asked if them how much I could",
+          "answers": [
+            "if"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "borrow. They refused that to answer even such a simple question, saying that I had to",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "actually find a house before they could tell me whether they would have lend me the",
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "money or not. I thought this was ridiculous and so told it a white lie, saying that",
+          "answers": [
+            "it"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "I had been already found a house. They finally said they would lend me the money, so",
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "that was great. Then the problems started. A few weeks later a friend told me that about",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "a wonderful flat that was for sale. He suggested to our buying it together because it was",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "so large and I agreed. When I went back to the bank and said so I was planning to",
+          "answers": [
+            "so"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "buy a flat with a friend, the bank manager denied doing that he had ever said the bank",
+          "answers": [
+            "doing"
+          ]
+        },
+        {
+          "num": 11,
+          "wrong": "would give me a mortgage and claimed that he has had looked at my finances and knew",
+          "answers": [
+            "has"
+          ]
+        },
+        {
+          "num": 12,
+          "wrong": "I wasn't earning enough to borrow money. I begged with him to have another look at my",
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 13,
+          "wrong": "records as I knew he was wrong. Finally, he agreed me to reconsider my case and",
+          "answers": [
+            "me"
+          ]
+        },
+        {
+          "num": 14,
+          "wrong": "eventually sent me a letter which stated that the bank would was quite happy to give me",
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 15,
+          "wrong": "a mortgage. By then, though, it was said too late as someone else had bought the flat!",
+          "answers": [
+            "said"
+          ]
+        }
+      ]
+    }
+  ]
+}

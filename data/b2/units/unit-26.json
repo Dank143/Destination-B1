@@ -1,0 +1,1212 @@
+{
+  "id": "unit-26",
+  "number": 26,
+  "type": "vocabulary",
+  "title": "Fashion and design",
+  "bookPages": "160-163",
+  "pdfPages": [
+    162,
+    163,
+    164,
+    165
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "put on",
+        "pos": "phrasal verb",
+        "definition": "to cover a part of your body with a piece of clothing or jewellery so that you are wearing it"
+      },
+      {
+        "word": "wear",
+        "pos": "verb",
+        "definition": "to have something on your body as clothing, decoration or protection"
+      },
+      {
+        "word": "costume",
+        "pos": "noun",
+        "definition": "clothes that the actors wear in a play or film"
+      },
+      {
+        "word": "suit",
+        "pos": "noun",
+        "definition": "a set of clothes made from the same cloth, usually a jacket with trousers or a skirt"
+      },
+      {
+        "word": "dye",
+        "pos": "verb",
+        "definition": "to change the colour of something such as cloth or hair using dye"
+      },
+      {
+        "word": "paint",
+        "pos": "verb",
+        "definition": "to put paint onto something in order to change its colour"
+      },
+      {
+        "word": "fit",
+        "pos": "verb",
+        "definition": "if clothes fit, they are the right size for you"
+      },
+      {
+        "word": "suit",
+        "pos": "verb",
+        "definition": "if a style or something you wear suits you, it makes you look good"
+      },
+      {
+        "word": "match",
+        "pos": "verb",
+        "definition": "if one thing matches another, or they match, they form an attractive combination"
+      },
+      {
+        "word": "cloth",
+        "pos": "noun",
+        "definition": "material used for making things such as clothes and curtains"
+      },
+      {
+        "word": "clothing",
+        "pos": "noun",
+        "definition": "clothes"
+      },
+      {
+        "word": "blouse",
+        "pos": "noun",
+        "definition": "a shirt for women"
+      },
+      {
+        "word": "top",
+        "pos": "noun",
+        "definition": "a piece of clothing that covers the upper part of your body"
+      },
+      {
+        "word": "design",
+        "pos": "verb",
+        "definition": "to decide how something will be made, how it will work, or what it will look like, and often to make drawings of it"
+      },
+      {
+        "word": "manufacture",
+        "pos": "verb",
+        "definition": "to make goods in large quantities in a factory"
+      },
+      {
+        "word": "current",
+        "pos": "adjective",
+        "definition": "happening or existing now"
+      },
+      {
+        "word": "new",
+        "pos": "adjective",
+        "definition": "recently made, invented or developed"
+      },
+      {
+        "word": "modern",
+        "pos": "adjective",
+        "definition": "relating to or belonging to the present time"
+      },
+      {
+        "word": "look",
+        "pos": "noun",
+        "definition": "the appearance that someone or something has"
+      },
+      {
+        "word": "appearance",
+        "pos": "noun",
+        "definition": "the way that someone or something looks"
+      },
+      {
+        "word": "supply",
+        "pos": "verb",
+        "definition": "to provide someone or something with something that they need or want"
+      },
+      {
+        "word": "produce",
+        "pos": "verb",
+        "definition": "to make or grow something"
+      },
+      {
+        "word": "glimpse",
+        "pos": "verb",
+        "definition": "to see someone or something for a moment or not completely"
+      },
+      {
+        "word": "glance",
+        "pos": "verb",
+        "definition": "to look somewhere quickly and then look away"
+      },
+      {
+        "word": "average",
+        "pos": "adjective",
+        "definition": "the typical amount or level"
+      },
+      {
+        "word": "everyday",
+        "pos": "adjective",
+        "definition": "very common or completely normal"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "catch on",
+        "meaning": "become popular or fashionable"
+      },
+      {
+        "verb": "do away with",
+        "meaning": "get rid of"
+      },
+      {
+        "verb": "draw up",
+        "meaning": "create (plans, etc)"
+      },
+      {
+        "verb": "dress up",
+        "meaning": "put on fancy or unusual clothes"
+      },
+      {
+        "verb": "go over",
+        "meaning": "repeat or think about again in order to understand completely"
+      },
+      {
+        "verb": "grow out of",
+        "meaning": "develop from; become too big for"
+      },
+      {
+        "verb": "hand down",
+        "meaning": "give something valuable to your children or grandchildren, usually when you die"
+      },
+      {
+        "verb": "line up",
+        "meaning": "get/put into lines"
+      },
+      {
+        "verb": "pop in(to)",
+        "meaning": "visit quickly or for a short time"
+      },
+      {
+        "verb": "show (a)round",
+        "meaning": "take sb on a tour of a place"
+      },
+      {
+        "verb": "take off",
+        "meaning": "remove (a piece of clothing)"
+      },
+      {
+        "verb": "tear up",
+        "meaning": "rip into pieces"
+      },
+      {
+        "verb": "try on",
+        "meaning": "put on (a piece of clothing) to see how it looks and whether it fits"
+      },
+      {
+        "verb": "wear out",
+        "meaning": "become old and unusable"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "art",
+        "example": "work of art; modern art; art gallery; art exhibition"
+      },
+      {
+        "phrase": "clothes",
+        "example": "put on/try on/wear/take off clothes; clothes line; clothes peg; best clothes"
+      },
+      {
+        "phrase": "combination",
+        "example": "in combination with; combination of"
+      },
+      {
+        "phrase": "compliment",
+        "example": "pay sb a compliment; compliment sb on sth"
+      },
+      {
+        "phrase": "example",
+        "example": "be/set an example; an example of; for example; follow an/sb's example"
+      },
+      {
+        "phrase": "fashion",
+        "example": "in fashion; be/go out of fashion; follow fashion; fashion model/show"
+      },
+      {
+        "phrase": "hair",
+        "example": "cut/brush sb's hair; have/get a new hairdo/hairstyle; have a haircut; let your hair down"
+      },
+      {
+        "phrase": "make-up",
+        "example": "put on/apply/wear/take off make-up"
+      },
+      {
+        "phrase": "pattern",
+        "example": "follow a pattern; a checked/striped/plain pattern"
+      },
+      {
+        "phrase": "style",
+        "example": "in style; be/go out of style; do sth/go somewhere in style; have style"
+      },
+      {
+        "phrase": "taste",
+        "example": "have/show good/bad taste (in sth); in good/bad taste"
+      },
+      {
+        "phrase": "tendency",
+        "example": "have a tendency to do"
+      },
+      {
+        "phrase": "trend",
+        "example": "a trend in sth; follow/set a trend"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "advertise",
+        "forms": [
+          "advertisement",
+          "ad(vert)",
+          "advertising",
+          "advertiser"
+        ]
+      },
+      {
+        "root": "attract",
+        "forms": [
+          "(un)attractive(ly)",
+          "attraction"
+        ]
+      },
+      {
+        "root": "beauty",
+        "forms": [
+          "beautiful(ly)"
+        ]
+      },
+      {
+        "root": "decide",
+        "forms": [
+          "decision",
+          "(in)decisive(ly)",
+          "undecided"
+        ]
+      },
+      {
+        "root": "desire",
+        "forms": [
+          "(un)desirable"
+        ]
+      },
+      {
+        "root": "enthuse",
+        "forms": [
+          "(un)enthusiastic(ally)",
+          "enthusiasm",
+          "enthusiast"
+        ]
+      },
+      {
+        "root": "expect",
+        "forms": [
+          "(un)expected(ly)",
+          "expectation",
+          "expectancy"
+        ]
+      },
+      {
+        "root": "fashion",
+        "forms": [
+          "(un)fashionable",
+          "(un)fashionably"
+        ]
+      },
+      {
+        "root": "like",
+        "forms": [
+          "alike",
+          "dislike",
+          "unlike",
+          "likeness",
+          "(un)likeable",
+          "liking"
+        ]
+      },
+      {
+        "root": "produce",
+        "forms": [
+          "product",
+          "producer",
+          "production",
+          "(un)productive(ly)"
+        ]
+      },
+      {
+        "root": "similar",
+        "forms": [
+          "dissimilar(ly)",
+          "similarity"
+        ]
+      },
+      {
+        "root": "style",
+        "forms": [
+          "(un)stylish(ly)",
+          "stylist",
+          "stylishness"
+        ]
+      },
+      {
+        "root": "succeed",
+        "forms": [
+          "success",
+          "(un)successful(ly)"
+        ]
+      },
+      {
+        "root": "use",
+        "forms": [
+          "usage",
+          "useful(ly)",
+          "useless(ly)",
+          "user",
+          "(un)usable"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "advise sb to do; advise sb that; advise sb on/about sth; advise (sb) against sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "anxious about sth/doing; anxious to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "criticise sb (for sth/doing)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "insist on sth/doing; insist that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "plenty of sth; plenty more sth; plenty to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "prepare (sb) for sth; prepare to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "proud of sth/sb/doing; proud to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "refer to sth; refer sb to sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "seem to be; it seems that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "stare at sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "use sth (for sth/doing); use sth to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "useful for sth/doing; useful to sb"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "current",
+        "glimpse",
+        "fit",
+        "clothing",
+        "match",
+        "look",
+        "glance",
+        "modern",
+        "suit",
+        "new",
+        "appearance",
+        "cloth"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If you care about your ___ too much, people might start to think you're vain.",
+          "answers": [
+            [
+              "appearance"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's quite a nice skirt, but I don't think it really ___ my shoes.",
+          "answers": [
+            [
+              "matches"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My mum always looks quite ___ and tries to keep up with the latest fashions.",
+          "answers": [
+            [
+              "modern"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The ancient Romans wore items of ___ quite different from today's fashions.",
+          "answers": [
+            [
+              "clothing"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "As I went into the designer's office, I caught a ___ of her drawings before she hurriedly put them away.",
+          "answers": [
+            [
+              "glimpse"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I know long skirts were in last year, but the ___ fashion is to wear them quite short.",
+          "answers": [
+            [
+              "current"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I've got to buy some ___ shoes for the wedding on Saturday.",
+          "answers": [
+            [
+              "new"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I didn't get the coat in the end because it didn't ___ me under the arms.",
+          "answers": [
+            [
+              "fit"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The shirt is so expensive because it's made out of a special ___ that has gold in it.",
+          "answers": [
+            [
+              "cloth"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I don't think this jumper ___ you because you've got blue eyes and pale skin.",
+          "answers": [
+            [
+              "suits"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "The designer ___ at my designs and told me that they needed more work.",
+          "answers": [
+            [
+              "glanced"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Long dresses and high heels is quite a good ___ for you.",
+          "answers": [
+            [
+              "look"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Do you think the ___ person is interested in fashion?",
+          "options": [
+            "average",
+            "everyday"
+          ],
+          "answer": "average"
+        },
+        {
+          "num": 2,
+          "prompt": "I wish Dad would get a new ___ to wear for his job interview.",
+          "options": [
+            "costume",
+            "suit"
+          ],
+          "answer": "suit"
+        },
+        {
+          "num": 3,
+          "prompt": "I've got red hair, so I never ___ red clothes or I'd look silly.",
+          "options": [
+            "put on",
+            "wear"
+          ],
+          "answer": "wear"
+        },
+        {
+          "num": 4,
+          "prompt": "John got a really cool ___ in town yesterday with Eminem on it.",
+          "options": [
+            "blouse",
+            "top"
+          ],
+          "answer": "top"
+        },
+        {
+          "num": 5,
+          "prompt": "India ___ the world with cheap clothes.",
+          "options": [
+            "supplies",
+            "produces"
+          ],
+          "answer": "supplies"
+        },
+        {
+          "num": 6,
+          "prompt": "I'm going to get my nails ___ tomorrow.",
+          "options": [
+            "dyed",
+            "painted"
+          ],
+          "answer": "painted"
+        },
+        {
+          "num": 7,
+          "prompt": "During the ___ of the clothes, lasers are used to cut the material accurately.",
+          "options": [
+            "design",
+            "manufacture"
+          ],
+          "answer": "manufacture"
+        },
+        {
+          "num": 8,
+          "prompt": "Which ___ do you think I should wear to the fancy-dress party – the cowboy or the vampire?",
+          "options": [
+            "costume",
+            "suit"
+          ],
+          "answer": "costume"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Anti-fashion by Lisa Wilkinson",
+      "passage": "If you ask me, it's high time they (1) ___ away with fashion. I've had enough of it. Just when I think I've finally got it right, I pop (2) ___ a clothes shop to find that they've changed all the rules! One minute it's cool to wear brand new expensive stuff, and the next you have to take all that (3) ___ and wear clothes that look as if they've been handed (4) ___ by your grandma. You can't win! Well, I've torn (5) ___ my fashion magazines and adopted anti-fashion. It's an idea that has grown (6) ___ of frustration and, to be honest, a lack of money to spend on yet another dress that I only wear once.\nI started by drawing (7) ___ a plan. I decided to line all my clothes (8) ___ together, try them all (9) ___ and give to charity anything that either didn't fit or suit me. Then, I wouldn't buy any more new clothes until something wore (10) ___. I went (11) ___ my plan again, and knew that I would have to be tough with myself. After all, I'd spent a lot of money on some of that stuff. Finally, I plucked up the courage to do it. It felt a little bit like being a child again, dressing (12) ___ in your mum's clothes, but I also felt a great sense of freedom.\nThat was a year ago and, although I occasionally see something and think, 'Oh, that's gorgeous!', I haven't bought any clothes. If you ever come over to my house and I (13) ___ you around my bedroom, you might see last season's fashions, but you'll also see a woman who feels free. And that's anti-fashion. Do you think it'll catch (14) ___?",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "did"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "off"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "over"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "show"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't like ___ on clothes in shops because I don't want people to see me in something that doesn't suit me.",
+          "options": [
+            "putting",
+            "trying",
+            "wearing",
+            "handing"
+          ],
+          "answer": "trying"
+        },
+        {
+          "num": 2,
+          "prompt": "I'm not sure a green skirt ___ combination with a blue top is such a good idea.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "for"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 3,
+          "prompt": "Everyone complimented Kitty ___ her new outfit.",
+          "options": [
+            "on",
+            "to",
+            "in",
+            "from"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 4,
+          "prompt": "I think some modern designs are more like ___ of art.",
+          "options": [
+            "makes",
+            "works",
+            "objects",
+            "jobs"
+          ],
+          "answer": "works"
+        },
+        {
+          "num": 5,
+          "prompt": "I wish people didn't ___ a tendency to follow fashion without thinking about what suits them personally.",
+          "options": [
+            "do",
+            "make",
+            "get",
+            "have"
+          ],
+          "answer": "have"
+        },
+        {
+          "num": 6,
+          "prompt": "I don't think T-shirts and jeans will ever go ___ of style, do you?",
+          "options": [
+            "away",
+            "out",
+            "off",
+            "down"
+          ],
+          "answer": "out"
+        },
+        {
+          "num": 7,
+          "prompt": "Make sure you ___ your make-up with a soft brush, like this one.",
+          "options": [
+            "apply",
+            "construct",
+            "decorate",
+            "dress"
+          ],
+          "answer": "apply"
+        },
+        {
+          "num": 8,
+          "prompt": "If you wear that shirt with the ___ pattern, you'll look like a chessboard!",
+          "options": [
+            "plain",
+            "striped",
+            "shiny",
+            "checked"
+          ],
+          "answer": "checked"
+        },
+        {
+          "num": 9,
+          "prompt": "You always seem to look so formal. If only you would ___ your hair down!",
+          "options": [
+            "get",
+            "set",
+            "put",
+            "let"
+          ],
+          "answer": "let"
+        },
+        {
+          "num": 10,
+          "prompt": "The latest trend ___ footwear is to wear very simple, traditional shoes.",
+          "options": [
+            "of",
+            "on",
+            "in",
+            "from"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 11,
+          "prompt": "My sister and I share the same taste ___ clothes and we wear each other's things all the time.",
+          "options": [
+            "in",
+            "of",
+            "for",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 12,
+          "prompt": "Why can't you ___ Edgar's example and wear a tie to work?",
+          "options": [
+            "set",
+            "make",
+            "follow",
+            "do"
+          ],
+          "answer": "follow"
+        },
+        {
+          "num": 13,
+          "prompt": "My dad asked me whether his clothes were ___ fashion and I said they were – about twenty years ago!",
+          "options": [
+            "in",
+            "from",
+            "on",
+            "of"
+          ],
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It was Lia's first job as a model and she was quite anxious ___ it.",
+          "answers": [
+            [
+              "about"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Bill seems ___ have had his hair done differently.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I couldn't help staring ___ the man in the restaurant who was wearing a kilt.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Before starting my design, I referred ___ some books of past designs to give me inspiration.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Plenty ___ fashion designers have been successful in spite of not having any formal training in fashion.",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I asked the shop assistant to advise me ___ my choice of shoe.",
+          "answers": [
+            [
+              "on",
+              "about"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Many fashion journalists criticised the actress ___ arriving at the Oscars in a second-hand dress.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The supermodel insisted ___ having a star on her dressing room door.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "These days, most designers use a computer ___ visualise their designs before they make any clothes.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Visiting fashion shows can be quite useful ___ picking up new ideas.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using the correct form of the verb in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I was very proud ___ (see) my designs up there on the catwalk.",
+          "answers": [
+            [
+              "to see"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My teacher advised me ___ (study) fashion at university, despite my parents' objections.",
+          "answers": [
+            [
+              "to study"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "To be a model, you have to be prepared ___ (work) very long hours.",
+          "answers": [
+            [
+              "to work"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Mario knew that there was still plenty ___ (do) before his first fashion show.",
+          "answers": [
+            [
+              "to do"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I managed to chat to Charlie and she advised me against ___ (become) a model.",
+          "answers": [
+            [
+              "becoming"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Westwood's designs didn't seem ___ (be) as interesting as the ones she produced last year.",
+          "answers": [
+            [
+              "to be"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "When I first started as a fashion photographer, I was anxious ___ (please) everyone.",
+          "answers": [
+            [
+              "to please"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "My teacher advised me ___ (forget) about becoming a fashion model and concentrate on my studies instead.",
+          "answers": [
+            [
+              "to forget"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "VISIT TO A FASHION SHOW",
+      "passage": "I was really (1) ___ about my first visit to a fashion show. I had always loved fashion but had only ever seen models in (2) ___ on TV. Finally, I was going to see a real show! I got out my most (3) ___ clothes. I wanted to look as (4) ___ as the models. I don't know if I was completely (5) ___, but I never had much money to spend on clothes and I felt (6) ___, which is the main thing. When we got there, it was fantastic! There were so many (7) ___ women! The show started and imagine my surprise when, completely (8) ___, the first model was wearing clothes just like I was! Everyone saw the (9) ___ and a couple of people asked me who my (10) ___ was! Amazing!",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "ENTHUSE",
+          "answers": [
+            "enthusiastic"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "ADVERTISE",
+          "answers": [
+            "advertisements",
+            "ads",
+            "adverts"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "FASHION",
+          "answers": [
+            "fashionable"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "STYLE",
+          "answers": [
+            "stylish"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "SUCCESS",
+          "answers": [
+            "successful"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "ATTRACT",
+          "answers": [
+            "attractive"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "BEAUTY",
+          "answers": [
+            "beautiful"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "EXPECT",
+          "answers": [
+            "unexpectedly"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "SIMILAR",
+          "answers": [
+            "similarity"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "STYLE",
+          "answers": [
+            "stylist"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "This designer's clothes are really quite ___ (LIKE) anything I've ever seen before.",
+          "answers": [
+            [
+              "unlike"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "His clothes are very ___ (DESIRE) and they sell for thousands of dollars.",
+          "answers": [
+            [
+              "desirable"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I couldn't decide which hat to get, but then again I've always been quite ___ (DECIDE).",
+          "answers": [
+            [
+              "indecisive"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We went on a school trip to a clothes factory and saw some of the ___ (PRODUCE) process.",
+          "answers": [
+            [
+              "production"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'm afraid I'm completely ___ (USE) when it comes to making my own clothes.",
+          "answers": [
+            [
+              "useless"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I don't ___ (LIKE) this season's fashion – I just don't think it suits me personally, that's all.",
+          "answers": [
+            [
+              "dislike"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "These dresses are ___ (BEAUTY) made – just feel the quality!",
+          "answers": [
+            [
+              "beautifully"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I'm still ___ (DECIDE) about whether to go to the fashion show next week or not.",
+          "answers": [
+            [
+              "undecided"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

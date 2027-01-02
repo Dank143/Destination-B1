@@ -1,0 +1,447 @@
+{
+  "id": "revision-test-4",
+  "number": 4,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 4",
+  "subtitle": "Units 13–16",
+  "unitsCovered": [
+    13,
+    14,
+    15,
+    16
+  ],
+  "bookPages": "219-220",
+  "pdfPages": [
+    221,
+    222
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "In the operating theatre",
+      "passage": "Have you ever been to hospital to have an (1) ___? It's an interesting experience. While the patient in the ward is waiting (2) ___ to be taken into the operating theatre, the (3) ___ and nurses are getting the theatre, and themselves, ready. This (4) ___ involves making sure they, the theatre and the equipment are (5) ___ clean. Hygiene and (6) ___ are the most important things. The patient arrives and is usually given an (7) ___ of an anaesthetic, so he or she is (8) ___ of what happens next. Sometimes this involves cutting their body open. If you think that's (9) ___ just remember it can be hugely (10) ___ to the patient – sometimes the difference between life and death!",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "OPERATE",
+          "answers": [
+            "operation"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "ANXIOUS",
+          "answers": [
+            "anxiously"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "SURGERY",
+          "answers": [
+            "surgeons",
+            "surgeon"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "PREPARE",
+          "answers": [
+            "preparation"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "THOROUGH",
+          "answers": [
+            "thoroughly"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "SAFE",
+          "answers": [
+            "safety"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "INJECT",
+          "answers": [
+            "injection"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "AWARE",
+          "answers": [
+            "unaware"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "DISGUST",
+          "answers": [
+            "disgusting"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "BENEFIT",
+          "answers": [
+            "beneficial"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the words in the box. There is one word you won't need and one that you may use twice. (1 mark per answer)",
+      "type": "passage-fill",
+      "wordBank": [
+        "going",
+        "must",
+        "ought",
+        "should",
+        "have",
+        "had",
+        "wouldn't",
+        "might"
+      ],
+      "passage": "Hi Sally!\nThanks for your e-mail two weeks ago. I know I (11) ___ have replied sooner, but I've been so busy!\nAbout three weeks ago, I (12) ___ to go to London for a job interview. It went well, and the next day they called me up and offered me the job! I'm (13) ___ to be working for a national newspaper!!! It's not certain yet, but I (14) ___ have to go on a short training course before I start. What I do know is that I'll (15) ___ to move to London to live, and that's (16) ___ to mean selling my house here in Manchester. I've already started packing up all my stuff. You (17) ___ believe how many boxes I've already filled. There (18) ___ be at least twenty!\nAnyway, I'd better go now as I've still got lots to do.\nHope to hear from you soon,\nAll the best,\nAdrian",
+      "blanks": [
+        {
+          "num": 11,
+          "answers": [
+            "should"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "going"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "might"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 16,
+          "answers": [
+            "going"
+          ]
+        },
+        {
+          "num": 17,
+          "answers": [
+            "wouldn't"
+          ]
+        },
+        {
+          "num": 18,
+          "answers": [
+            "must"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "I'm afraid we haven't got any soda water left.",
+          "keyword": "out",
+          "prefix": "I'm afraid we've",
+          "suffix": "soda water.",
+          "answers": [
+            "run out of"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Unfortunately Alan is usually late.",
+          "keyword": "tends",
+          "prefix": "Unfortunately Alan",
+          "suffix": "late.",
+          "answers": [
+            "tends to be"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Sophie wouldn't help me with my homework.",
+          "keyword": "willing",
+          "prefix": "Sophie",
+          "suffix": "me with my homework.",
+          "answers": [
+            "wasn't willing to help",
+            "was not willing to help"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Do you think you should reduce the amount of fatty food you eat?",
+          "keyword": "down",
+          "prefix": "Do you think you should",
+          "suffix": "the amount of fatty food you eat?",
+          "answers": [
+            "cut down on"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "The office is closed because we haven't got enough staff.",
+          "keyword": "lack",
+          "prefix": "The office is closed due to",
+          "suffix": "staff.",
+          "answers": [
+            "a lack of",
+            "the lack of"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "'I'll take Tony to school,' said Ben.",
+          "keyword": "offered",
+          "prefix": "Ben",
+          "suffix": "Tony to school.",
+          "answers": [
+            "offered to take"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "The business needs more clients.",
+          "keyword": "need",
+          "prefix": "The business is",
+          "suffix": "more clients.",
+          "answers": [
+            "in need of"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I always think of Spain when I think of lemons.",
+          "keyword": "associate",
+          "prefix": "I always",
+          "suffix": "Spain.",
+          "answers": [
+            "associate lemons with"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Scientists haven't found a ___ for that disease yet.",
+          "options": [
+            "healing",
+            "therapy",
+            "remedy",
+            "cure"
+          ],
+          "answer": "cure"
+        },
+        {
+          "num": 28,
+          "prompt": "I really like Lebanese ___.",
+          "options": [
+            "cuisine",
+            "kitchen",
+            "plate",
+            "dish"
+          ],
+          "answer": "cuisine"
+        },
+        {
+          "num": 29,
+          "prompt": "I'm not sure Brian ___ up to going on a long walk yet.",
+          "options": [
+            "touches",
+            "feels",
+            "senses",
+            "experiences"
+          ],
+          "answer": "feels"
+        },
+        {
+          "num": 30,
+          "prompt": "You may experience some side ___ when you take this medicine.",
+          "options": [
+            "results",
+            "consequences",
+            "effects",
+            "products"
+          ],
+          "answer": "effects"
+        },
+        {
+          "num": 31,
+          "prompt": "I'll ask the waiter to bring us the ___.",
+          "options": [
+            "menu",
+            "catalogue",
+            "brochure",
+            "leaflet"
+          ],
+          "answer": "menu"
+        },
+        {
+          "num": 32,
+          "prompt": "Three people were ___ in the accident.",
+          "options": [
+            "damaged",
+            "injured",
+            "spoilt",
+            "broken"
+          ],
+          "answer": "injured"
+        },
+        {
+          "num": 33,
+          "prompt": "First, ___ the onions in a little vegetable oil until crispy brown.",
+          "options": [
+            "fry",
+            "bake",
+            "grill",
+            "boil"
+          ],
+          "answer": "fry"
+        },
+        {
+          "num": 34,
+          "prompt": "Inviting both Doug and Shirley to the party is a ___ for disaster!",
+          "options": [
+            "prescription",
+            "receipt",
+            "recipe",
+            "bill"
+          ],
+          "answer": "recipe"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "'Why did you get the bus to work?' 'I'm having my car ___ at the moment.'",
+          "options": [
+            "servicing",
+            "serviced",
+            "to service",
+            "to be serviced"
+          ],
+          "answer": "serviced"
+        },
+        {
+          "num": 36,
+          "prompt": "I got my little brother ___ my bedroom for me!",
+          "options": [
+            "tidied",
+            "having tidied",
+            "to tidy",
+            "tidy"
+          ],
+          "answer": "to tidy"
+        },
+        {
+          "num": 37,
+          "prompt": "Most fast food ___ to be unhealthy but I'm not sure that's true.",
+          "options": [
+            "said",
+            "it is said",
+            "has said",
+            "is said"
+          ],
+          "answer": "is said"
+        },
+        {
+          "num": 38,
+          "prompt": "'Maybe that's Stan at the door.' 'No, it ___ be. He's gone to Trevor's for the weekend.'",
+          "options": [
+            "can't",
+            "mustn't",
+            "shouldn't",
+            "wouldn't"
+          ],
+          "answer": "can't"
+        },
+        {
+          "num": 39,
+          "prompt": "Shona could ___ before she learnt to talk properly!",
+          "options": [
+            "have sung",
+            "sing",
+            "be singing",
+            "have to sing"
+          ],
+          "answer": "sing"
+        },
+        {
+          "num": 40,
+          "prompt": "Those books I ordered should ___ by now.",
+          "options": [
+            "be delivering",
+            "have delivered",
+            "have been delivered",
+            "have been delivering"
+          ],
+          "answer": "have been delivered"
+        },
+        {
+          "num": 41,
+          "prompt": "It's very kind of you to bring some cakes with you but you really ___ to.",
+          "options": [
+            "didn't need",
+            "needn't have",
+            "needn't",
+            "not need"
+          ],
+          "answer": "didn't need"
+        },
+        {
+          "num": 42,
+          "prompt": "Eating so much chocolate really isn't good ___ you.",
+          "options": [
+            "to",
+            "at",
+            "for",
+            "with"
+          ],
+          "answer": "for"
+        }
+      ]
+    }
+  ]
+}

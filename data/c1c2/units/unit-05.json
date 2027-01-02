@@ -1,0 +1,1432 @@
+{
+  "id": "unit-5",
+  "number": 5,
+  "type": "grammar",
+  "title": "Future time",
+  "bookPages": "38-43",
+  "pdfPages": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "lessons": [
+    {
+      "heading": "Choosing a future form",
+      "uses": [
+        {
+          "use": "Same future event described in different ways",
+          "example": "✓ The shop closes at 3 pm tomorrow. / ✓ The shop is closing at 3 pm tomorrow. / ✓ The shop will close at 3 pm tomorrow. / ✓ The shop is going to close at 3 pm tomorrow."
+        },
+        {
+          "use": "Function",
+          "example": "For example do you want to express a request, a promise or an offer?"
+        },
+        {
+          "use": "How you see the future event/situation",
+          "example": "For example, if you see a future event as a fixed event that cannot be changed, the present simple may be appropriate."
+        },
+        {
+          "use": "Level of formality",
+          "example": "will is usually more formal than be going to."
+        }
+      ]
+    },
+    {
+      "heading": "will",
+      "uses": [
+        {
+          "use": "Predictions",
+          "example": "It looks as if Jake will lose his job."
+        },
+        {
+          "use": "Future facts",
+          "example": "The factory will open in July."
+        },
+        {
+          "use": "Decisions made at the moment of speaking",
+          "example": "I know! I'll ask for a pay rise tomorrow."
+        },
+        {
+          "use": "Offers",
+          "example": "I'll help you with the advertising campaign."
+        },
+        {
+          "use": "Promises",
+          "example": "I promise you you won't lose your job."
+        },
+        {
+          "use": "Requests",
+          "example": "Will you give a presentation on the sales figures?"
+        },
+        {
+          "use": "Refusals (won't)",
+          "example": "No, I won't give a presentation on the sales figures."
+        }
+      ],
+      "watchOut": [
+        "For offers and suggestions in the question form, with *I* and *we*, we use *shall* not *will*.\n✓ **Shall** I **help** you with the advertising campaign? (offer)\n✓ **Shall** we **discuss** this in the morning? (suggestion)",
+        "For requests, we can also use *would*, *could* or *can*. *Would* and *could* are more polite than *will* and *can*.\n✓ **Would/Could/Can** you **give** a presentation on the sales figures?",
+        "For refusals, we can also use *couldn't* or *can't*. *Couldn't* is more polite than *won't* and *can't*.\n✓ No, I **couldn't/can't give** a presentation on the sales figures."
+      ],
+      "helpfulHints": [
+        "US vs UK Grammar: In British English, *shall* is sometimes used with *I* and *we* in place of *will*.\n✓ I **shall** be in touch again soon. / ✓ I **will** be in touch again soon."
+      ]
+    },
+    {
+      "heading": "be going to",
+      "uses": [
+        {
+          "use": "Predictions based on present evidence",
+          "example": "Look at that wall. It looks as if it's going to fall down."
+        },
+        {
+          "use": "Intentions",
+          "example": "I'm going to get my degree, then get a well-paid job."
+        }
+      ]
+    },
+    {
+      "heading": "Present continuous",
+      "uses": [
+        {
+          "use": "Arrangements",
+          "example": "I'm meeting Fiona on Friday to discuss the advertising campaign."
+        },
+        {
+          "use": "Intentions",
+          "example": "I'm asking for a pay rise tomorrow."
+        }
+      ],
+      "watchOut": [
+        "Both *be going to* and present continuous can be used for intentions. However, present continuous is **not** usually used for intentions in the distant future.\n✓ **I'm going to work** for a really successful company one day.\n✗ ~~I'm working for a huge multinational one day.~~"
+      ]
+    },
+    {
+      "heading": "Present simple",
+      "uses": [
+        {
+          "use": "Fixed future events (eg timetables and schedules)",
+          "example": "The shop closes at 3 pm next Saturday."
+        }
+      ]
+    },
+    {
+      "heading": "Future perfect simple",
+      "uses": [
+        {
+          "use": "Completed situations before a certain time",
+          "example": "It looks as if Jake will have lost his job by the end of the week."
+        },
+        {
+          "use": "Continuing situations up to a certain time",
+          "example": "This time next month, I'll have worked at the company for exactly 25 years."
+        }
+      ]
+    },
+    {
+      "heading": "Future perfect continuous",
+      "uses": [
+        {
+          "use": "Continuing situations up to a certain time (emphasises duration)",
+          "example": "This time next month, I'll have been working at the company for exactly 25 years."
+        }
+      ]
+    },
+    {
+      "heading": "Future continuous",
+      "uses": [
+        {
+          "use": "Situations in progress at a certain time in the future",
+          "example": "This time next week I'll be travelling round Russia on business."
+        },
+        {
+          "use": "Situations which will happen in the normal course of events",
+          "example": "The company Chairperson will be arriving on Thursday."
+        },
+        {
+          "use": "Habits or repeated actions at a point in the future",
+          "example": "I think that, in the future, more and more people will be commuting to work by plane."
+        }
+      ]
+    },
+    {
+      "heading": "Time clauses",
+      "uses": [
+        {
+          "use": "present simple",
+          "example": "I'll give you a pay rise when you start working harder!"
+        },
+        {
+          "use": "present continuous",
+          "example": "I'll give you a pay rise once you're bringing in three new customers a week."
+        },
+        {
+          "use": "present perfect simple",
+          "example": "I'll give you a pay rise as soon as you've proved you're a hard worker."
+        },
+        {
+          "use": "present perfect continuous",
+          "example": "I won't give you a pay rise until you've been working here for three years."
+        }
+      ],
+      "helpfulHints": [
+        "After many time words and phrases, such as *when*, *while*, *once*, *as soon as*, etc, we do **not** use *will* or *be going to*."
+      ]
+    },
+    {
+      "heading": "Other ways to express the future",
+      "uses": [
+        {
+          "use": "be (just) about to — for the (very) near future",
+          "example": "I'm just about to ask for my pay rise."
+        },
+        {
+          "use": "be (just) on the point/verge of — for the (very) near future",
+          "example": "I'm just on the point/verge of asking for my pay rise."
+        },
+        {
+          "use": "be due to — for formal arrangements",
+          "example": "I'm due to meet my boss at eleven o'clock."
+        },
+        {
+          "use": "be to do — for obligations / for formal announcements",
+          "example": "You're to get those reports written before Friday! / The factory is to open in July."
+        },
+        {
+          "use": "other modals (see Unit 9 for more information) — to express certainty, possibility, etc",
+          "example": "I might ask for a pay rise tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "Future in the past",
+      "uses": [
+        {
+          "use": "will → would",
+          "example": "Then: I think the factory will open in September. / Now: I thought the factory would open in September."
+        },
+        {
+          "use": "present simple → past simple",
+          "example": "Then: I'm in a rush because the train leaves at 4. / Now: I was in a rush because the train left at 4."
+        }
+      ],
+      "helpfulHints": [
+        "When we look back at what was the future once, we usually make the future verb forms past. *Will* becomes *would*, *is going to* becomes *was going to*, etc. Tenses such as present simple also change, by going back one tense."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct word or phrase. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sonia looks like she's ___ asleep any minute!",
+          "options": [
+            "falling",
+            "going to fall",
+            "both"
+          ],
+          "answer": "going to fall"
+        },
+        {
+          "num": 2,
+          "prompt": "When I leave school, I'm ___ a journalist.",
+          "options": [
+            "being",
+            "going to be",
+            "both"
+          ],
+          "answer": "going to be"
+        },
+        {
+          "num": 3,
+          "prompt": "When Jake's got his degree, he's ___ to drama school for a year.",
+          "options": [
+            "going",
+            "going to go",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 4,
+          "prompt": "Watch out or you're ___ into trouble!",
+          "options": [
+            "getting",
+            "going to get",
+            "both"
+          ],
+          "answer": "going to get"
+        },
+        {
+          "num": 5,
+          "prompt": "When are they ___ that they have to improve their customer service?",
+          "options": [
+            "realising",
+            "going to realise",
+            "both"
+          ],
+          "answer": "going to realise"
+        },
+        {
+          "num": 6,
+          "prompt": "When are you ___ a branch in Littlehampton?",
+          "options": [
+            "opening",
+            "going to open",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 7,
+          "prompt": "It sounds like we're not ___ a sales conference this year.",
+          "options": [
+            "having",
+            "going to have",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 8,
+          "prompt": "I think house prices are ___ in about six months.",
+          "options": [
+            "falling",
+            "going to fall",
+            "both"
+          ],
+          "answer": "going to fall"
+        },
+        {
+          "num": 9,
+          "prompt": "Why is Tony ___ for that position? He's not qualified at all.",
+          "options": [
+            "applying",
+            "going to apply",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 10,
+          "prompt": "We're ___ this in detail in the next meeting.",
+          "options": [
+            "discussing",
+            "going to discuss",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 11,
+          "prompt": "I'm pretty sure that building's ___ knocked down next week.",
+          "options": [
+            "being",
+            "going to be",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 12,
+          "prompt": "There's no doubt the events of the last few days are ___ written about by future historians.",
+          "options": [
+            "being",
+            "going to be",
+            "both"
+          ],
+          "answer": "going to be"
+        },
+        {
+          "num": 13,
+          "prompt": "You're not ___ in your resignation tomorrow, are you?",
+          "options": [
+            "handing",
+            "going to hand",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 14,
+          "prompt": "Fiona and Jerry aren't ___ arrogant when they release their CD, are they?",
+          "options": [
+            "becoming",
+            "going to become",
+            "both"
+          ],
+          "answer": "going to become"
+        },
+        {
+          "num": 15,
+          "prompt": "The airline industry's ___ to cut costs in the near future.",
+          "options": [
+            "having",
+            "going to have",
+            "both"
+          ],
+          "answer": "going to have"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word or phrase. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I can't come to the beach this weekend, I'm afraid, as ___ my grandparents.",
+          "options": [
+            "we'll visit",
+            "we're visiting",
+            "both"
+          ],
+          "answer": "we're visiting"
+        },
+        {
+          "num": 2,
+          "prompt": "The Prime Minister ___ all of your questions in due course.",
+          "options": [
+            "will answer",
+            "is answering",
+            "both"
+          ],
+          "answer": "will answer"
+        },
+        {
+          "num": 3,
+          "prompt": "What time ___?",
+          "options": [
+            "does your plane arrive",
+            "is your plane arriving",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 4,
+          "prompt": "___ after the neighbours' kids tomorrow evening so I can't come bowling.",
+          "options": [
+            "I'll look",
+            "I'm looking",
+            "both"
+          ],
+          "answer": "I'm looking"
+        },
+        {
+          "num": 5,
+          "prompt": "___ we move on to the next item on the agenda now?",
+          "options": [
+            "Shall",
+            "Will",
+            "both"
+          ],
+          "answer": "Shall"
+        },
+        {
+          "num": 6,
+          "prompt": "'I don't feel well at all.'\n'___ be sick?'",
+          "options": [
+            "Are you going to",
+            "Will you",
+            "both"
+          ],
+          "answer": "Are you going to"
+        },
+        {
+          "num": 7,
+          "prompt": "The last bus ___ at midnight.",
+          "options": [
+            "leaves",
+            "is leaving",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 8,
+          "prompt": "Karen, ___ I give you a hand with that report?",
+          "options": [
+            "shall",
+            "will",
+            "both"
+          ],
+          "answer": "shall"
+        },
+        {
+          "num": 9,
+          "prompt": "I'm afraid ___ time to finish all this work today.",
+          "options": [
+            "I'm not having",
+            "I won't have",
+            "both"
+          ],
+          "answer": "I won't have"
+        },
+        {
+          "num": 10,
+          "prompt": "When ___ get round to having new business cards printed?",
+          "options": [
+            "does she",
+            "is she going to",
+            "both"
+          ],
+          "answer": "is she going to"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write a short phrase using *will*, *be going to*, present simple or present continuous on the line to complete each sentence. If more than one form is correct, write all possibilities.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ (I / come) into the office on Saturday morning if you like, Pete.",
+          "answers": [
+            [
+              "I'll come",
+              "I will come"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Carol, ___ (you / show) Harry how to use the photocopier, please?",
+          "answers": [
+            [
+              "will you show"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "From the look of things, ___ (it / snow) later today.",
+          "answers": [
+            [
+              "it's going to snow",
+              "it is going to snow",
+              "it'll snow",
+              "it will snow"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Hurry up! ___ (We / miss) the ferry!",
+          "answers": [
+            [
+              "We're going to miss",
+              "We are going to miss",
+              "We'll miss",
+              "We will miss"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ (The winner / announce) on 14th January.",
+          "answers": [
+            [
+              "The winner will be announced",
+              "The winner is going to be announced",
+              "The winner's going to be announced",
+              "The winner is being announced",
+              "The winner is announced"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I can't come in to work this morning because ___ (I / go) to the doctor's.",
+          "answers": [
+            [
+              "I'm going",
+              "I am going",
+              "I'm going to go",
+              "I am going to go"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Don't worry! ___ (They / sack) anyone for at least six months.",
+          "answers": [
+            [
+              "They won't sack",
+              "They will not sack",
+              "They're not going to sack",
+              "They aren't going to sack",
+              "They aren't sacking",
+              "They're not sacking",
+              "They won't be sacking"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ (Jenny / find) a job easily when she graduates?",
+          "answers": [
+            [
+              "Is Jenny going to find",
+              "Isn't Jenny going to find",
+              "Will Jenny find",
+              "Won't Jenny find"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "No, I'm afraid ___ (I / be) at the meeting tomorrow.",
+          "answers": [
+            [
+              "I won't be",
+              "I will not be",
+              "I'm not going to be",
+              "I am not going to be"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "___ (The new version / launch) in the spring.",
+          "answers": [
+            [
+              "The new version will be launched",
+              "The new version is going to be launched",
+              "The new version is being launched",
+              "The new version is launched"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "___ (I / order) a pizza, shall I?",
+          "answers": [
+            [
+              "I'll order",
+              "I will order"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "It looks like ___ (some people / make) redundant quite soon.",
+          "answers": [
+            [
+              "some people will be made",
+              "some people are going to be made",
+              "some people are being made"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "What time ___ (the train / leave) on Saturday?",
+          "answers": [
+            [
+              "does the train leave",
+              "will the train leave",
+              "is the train leaving",
+              "is the train going to leave"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "If the phrase in bold is correct, put a tick. If it is incorrect, write the correct form on the line so that the sentence is in the future perfect.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think **we'll have sold out** of these by the end of the day.",
+          "answers": [
+            "✓"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "On Tuesday, Toby **will have been being** with the company for exactly 35 years.",
+          "answers": [
+            "will have been"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "**We'll have been becoming** the market leader by the end of the summer.",
+          "answers": [
+            "We'll have become",
+            "We will have become"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "At the end of the summer, **I'll have taking** the same train to work every morning for 15 years.",
+          "answers": [
+            "I'll have been taking",
+            "I will have been taking",
+            "I'll have taken",
+            "I will have taken"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When we meet tomorrow afternoon, **will you already have** a chance to look at the sales figures?",
+          "answers": [
+            "will you already have had"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "**You'll have driven** for hours without a break when we get there, so you'll need a rest before we go out.",
+          "answers": [
+            "You'll have been driving",
+            "You will have been driving"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "A Managing Director **will have appointed** by the end of the month.",
+          "answers": [
+            "will have been appointed"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Sandra **won't have been finished** the reports by then, but she should at least have started.",
+          "answers": [
+            "won't have finished",
+            "will not have finished"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Ron's going to be very surprised when he hears the news. He definitely **will have been expecting** it.",
+          "answers": [
+            "won't have been expecting",
+            "will not have been expecting",
+            "won't have expected",
+            "will not have expected"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "**Will you have managed** to put something down in writing by the end of the day?",
+          "answers": [
+            "✓"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Why **will they have been waiting** for hours? I thought you'd told them we were going to leave later.",
+          "answers": [
+            "✓"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "It sounds like the invitations **won't all have delivering** by next Friday.",
+          "answers": [
+            "won't all have been delivered",
+            "will not all have been delivered"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Write the verb in brackets in the correct form (future perfect simple, future perfect continuous or future continuous) in each gap. If more than one form is correct, write all the possibilities.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "By the end of today ___ (Ed / apply) for over 17 jobs!",
+          "answers": [
+            [
+              "Ed will have applied",
+              "Ed'll have applied"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This time next year ___ (I / hopefully / run) my own business.",
+          "answers": [
+            [
+              "I'll hopefully be running",
+              "I will hopefully be running"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "In three days' time ___ (we / live) here for exactly two years.",
+          "answers": [
+            [
+              "we'll have lived",
+              "we will have lived",
+              "we'll have been living",
+              "we will have been living"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___ (Gemma / already / arrive) by the time we get there?",
+          "answers": [
+            [
+              "Will Gemma already have arrived"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ (you / travel) all day, will you? Surely ___ (you / have) several stops on the way, won't you?",
+          "answers": [
+            [
+              "You won't have been travelling",
+              "You will not have been travelling",
+              "You won't be travelling",
+              "You will not be travelling"
+            ],
+            [
+              "you'll have had",
+              "you will have had",
+              "you'll be having",
+              "you will be having"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ (we / wait) for you at reception when you arrive.",
+          "answers": [
+            [
+              "We'll be waiting",
+              "We will be waiting"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "At the end of this sponsored jumpathon, ___ (1,000 people / jump) up and down on the spot non-stop for 48 hours!",
+          "answers": [
+            [
+              "1,000 people will have been jumping",
+              "1,000 people will have jumped"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ (the boys / sign) autographs all morning, so they'll need a couple of hours' break before the recording session.",
+          "answers": [
+            [
+              "The boys will be signing",
+              "The boys will have been signing"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "How many people ___ (you / interview) for the position tomorrow?",
+          "answers": [
+            [
+              "will you be interviewing"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "___ (Terry / see) the e-mail as he's only just got here so we'd better discuss that first.",
+          "answers": [
+            [
+              "Terry won't have seen",
+              "Terry will not have seen"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "What ___ (you / do) this time next week?",
+          "answers": [
+            [
+              "will you be doing"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "___ (we / see) Ken and Tricia when we go to the States as they'll be away at the time, unfortunately.",
+          "answers": [
+            [
+              "We won't be seeing",
+              "We will not be seeing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete each second sentence so that it has a similar meaning to the first sentence.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The bell will ring and then you can all go home.\nYou can all go home when ___.",
+          "answers": [
+            "the bell rings",
+            "the bell has rung",
+            "the bell's rung"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Ahmed will ask the questions and I'll take notes.\nI'll take notes while ___.",
+          "answers": [
+            "Ahmed asks the questions",
+            "Ahmed is asking the questions",
+            "Ahmed's asking the questions"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You're a trainee for three months and then you become a junior employee.\nYou become a junior employee once ___.",
+          "answers": [
+            "you've been a trainee for three months",
+            "you have been a trainee for three months"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Miss Jones will be interviewing the candidates and Mr Dawkins will be recording the interviews.\nMiss Jones will be interviewing the candidates while ___.",
+          "answers": [
+            "Mr Dawkins is recording the interviews",
+            "Mr Dawkins records the interviews"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The sales figures will come in and then we'll assess the situation again.\nWe'll assess the situation again as ___.",
+          "answers": [
+            "soon as the sales figures come in",
+            "the sales figures come in"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Work for us for over a year and we'll consider promoting you.\nWe'll only consider promoting you once ___.",
+          "answers": [
+            "you've worked for us for over a year",
+            "you have worked for us for over a year",
+            "you've been working for us for over a year",
+            "you have been working for us for over a year"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "They'll start selling in much larger quantities and then they'll make a profit.\nThey won't make a profit until ___.",
+          "answers": [
+            "they start selling in much larger quantities"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The publishing company will offer me a contract and then I'll know for sure that they're going to publish the book.\nI'll know for sure that the book is going to be published when I ___.",
+          "answers": [
+            "am offered a contract",
+            "am offered a contract by the publishing company",
+            "have been offered a contract",
+            "have been offered a contract by the publishing company",
+            "'ve been offered a contract",
+            "'ve been offered a contract by the publishing company"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Write a verb from the box in the correct form in each gap.",
+      "type": "passage-fill",
+      "wordBank": [
+        "arrive",
+        "be",
+        "call",
+        "destroy",
+        "draw up",
+        "give",
+        "last",
+        "notify",
+        "record",
+        "show",
+        "take",
+        "wait"
+      ],
+      "passage": "**Information for job applicants**\n• When you (1) ___ at the main gates, hand over the attached invitation letter to the security guard. You (2) ___ where to park, and how to get to reception.\n• As soon as you (3) ___ your name to the receptionist, you (4) ___ to Meeting Room 7.\n• While you (5) ___ in Meeting Room 7, please fill in one of the Personal Information forms which will be in the room.\n• When you (6) ___ for interview, please bring this form with you.\n• Your interview (7) ___ for approximately 45 minutes. Please note that all interviews (8) ___. This is to help us with the selection process. Once the selection process (9) ___ over, all recordings (10) ___.\n• You (11) ___ as soon as a shortlist of candidates (12) ___.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "arrive"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "will be shown",
+            "'ll be shown"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "have given",
+            "'ve given",
+            "give"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "will be taken",
+            "'ll be taken",
+            "will be shown",
+            "'ll be shown"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "are waiting",
+            "'re waiting",
+            "wait"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "are called",
+            "'re called"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "will last",
+            "'ll last"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "will be recorded",
+            "are recorded"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "will be destroyed",
+            "are destroyed"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "will be notified",
+            "'ll be notified"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "is drawn up",
+            "has been drawn up"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Shona will find out if she has been promoted very soon. **just**\nShona ___ find out if she has been promoted.",
+          "answers": [
+            "is just about to",
+            "'s just about to"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "They will decide very soon whether to close the Paris office. **point**\nThey ___ whether to close the Paris office.",
+          "answers": [
+            "are on the point of deciding",
+            "'re on the point of deciding",
+            "are just on the point of deciding",
+            "'re just on the point of deciding"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The plan is that I will give a presentation to the board on Friday morning. **due**\nI ___ a presentation to the board on Friday morning.",
+          "answers": [
+            "am due to give",
+            "'m due to give"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Are you going home in a minute? **about**\nAre you ___ home?",
+          "answers": [
+            "about to go",
+            "just about to go"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Actually, there won't be a general election for a while. **verge**\nActually, we ___ a general election.",
+          "answers": [
+            "aren't on the verge of having",
+            "are not on the verge of having",
+            "aren't on the verge of",
+            "are not on the verge of"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "What time do the inspectors arrive tomorrow? **due**\nWhat time ___ tomorrow?",
+          "answers": [
+            "are the inspectors due",
+            "are the inspectors due to arrive"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Keep this a secret. **to**\nYou are ___ anyone about this.",
+          "answers": [
+            "not to tell"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The company ___ going to expand, but the economic downturn has put a stop to that.",
+          "answers": [
+            [
+              "was"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "No one had any idea that Dave ___ resign the next day.",
+          "answers": [
+            [
+              "would"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We were all standing around in front of the TV, knowing that the Minister ___ to make a statement on the emergency in the next few minutes.",
+          "answers": [
+            [
+              "was"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Ann ___ to find the documents soon, or her boss would find out she'd mislaid them.",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ you going to apply for the post before you heard it had already been filled?",
+          "answers": [
+            [
+              "Were"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ Bill ___ on a business trip the next day anyway, or did he have to pack a suitcase and get a plane ticket at the last minute?",
+          "answers": [
+            [
+              "Was"
+            ],
+            [
+              "going"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "You're lucky you caught me. I ___ just on the point of leaving.",
+          "answers": [
+            [
+              "was"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We ___ due to arrive at six, so I left a message saying we ___ be there at nine.",
+          "answers": [
+            [
+              "were"
+            ],
+            [
+              "would",
+              "should",
+              "might"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I think they ___ about to fire me when I quit!",
+          "answers": [
+            [
+              "were"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Thompson understood the cryptic message. He was ___ get to Berlin on the first flight.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "passage": "**The office of the future**\nWhat (1) ___ the office of 2020 be like? By then, it's highly likely that most of the western world will (2) ___ been connected to a WiFi network. As (3) ___ as that (4) ___, the physical restriction of phone lines (5) ___ disappear. Some people will (6) ___ have to commute to the office each day, but for many others their office will (7) ___ wherever they are. More and more people will be (8) ___ from home several days a week. It's no exaggeration to say that many businessmen and women will (9) ___ sending e-mails and (10) ___ business with clients (11) ___ they (12) ___ lying on a beach or flying across the Atlantic.\nIn terms of technology, mobile phones and laptops will have (13) ___ even more lightweight and portable than they are now, and many new pieces of communication technology will have (14) ___ introduced to make our working lives easier. Indeed, (15) ___ 2020, it's quite possible that your mobile, camera, laptop and MP3 player will have been combined into one very small, but extremely powerful, business communications unit.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "will"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "soon",
+            "long"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "happens"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "will"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "still"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "be"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "working"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "be"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "doing"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "while"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "become"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "by"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We are pleased to announce that Keith Danish ___ replace Susan Williams as Operations Manager from 24th September.",
+          "options": [
+            "A does",
+            "B is about to",
+            "C is to",
+            "D is due"
+          ],
+          "answer": "C is to"
+        },
+        {
+          "num": 2,
+          "prompt": "I ___ Penny for her advice, but I'm not so sure that's such a good idea now.",
+          "options": [
+            "A am going to ask",
+            "B was going to ask",
+            "C was asking",
+            "D will ask"
+          ],
+          "answer": "B was going to ask"
+        },
+        {
+          "num": 3,
+          "prompt": "Once ___ broadband, you won't want to go back to a dial-up connection.",
+          "options": [
+            "A you'll be using",
+            "B you'll have used",
+            "C you've been used",
+            "D you've used"
+          ],
+          "answer": "D you've used"
+        },
+        {
+          "num": 4,
+          "prompt": "___ find out more about the costs before we make a final decision?",
+          "options": [
+            "A Do I",
+            "B Will I",
+            "C Shall I",
+            "D Am I due to"
+          ],
+          "answer": "C Shall I"
+        },
+        {
+          "num": 5,
+          "prompt": "___ to the Finance Manager or the Accounts Manager?",
+          "options": [
+            "A Will you be reporting",
+            "B Will you have been reporting",
+            "C Shall you be reporting",
+            "D Are you on the verge of reporting"
+          ],
+          "answer": "A Will you be reporting"
+        },
+        {
+          "num": 6,
+          "prompt": "This time tomorrow, Barry will ___ across the Pacific for exactly three months.",
+          "options": [
+            "A be rowing",
+            "B have rowed",
+            "C be rowing",
+            "D have been rowing"
+          ],
+          "answer": "D have been rowing"
+        },
+        {
+          "num": 7,
+          "prompt": "When ___ treating me with some respect at work?",
+          "options": [
+            "A will they have started",
+            "B are they going to start",
+            "C are they starting",
+            "D will they be starting"
+          ],
+          "answer": "B are they going to start"
+        },
+        {
+          "num": 8,
+          "prompt": "Were you really just on the point ___?",
+          "options": [
+            "A of resigning",
+            "B to resign",
+            "C with resignation",
+            "D of having resigned"
+          ],
+          "answer": "A of resigning"
+        }
+      ]
+    }
+  ]
+}

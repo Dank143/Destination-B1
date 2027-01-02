@@ -1,0 +1,454 @@
+{
+  "id": "revision-test-1",
+  "number": 1,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 1",
+  "subtitle": "Units 1–4",
+  "unitsCovered": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "bookPages": "265-266",
+  "pdfPages": [
+    265,
+    266
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Say anything with enough ___ and people will believe you.",
+          "hint": "CONVINCE",
+          "answers": [
+            [
+              "conviction"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Good eyesight has proved to be a major ___ advantage.",
+          "hint": "EVOLVE",
+          "answers": [
+            [
+              "evolutionary"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Dominic's decided to get a tattoo for some ___ reason.",
+          "hint": "EXPLAIN",
+          "answers": [
+            [
+              "inexplicable"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Many of the car parts are virtually ___ now as the factory has closed.",
+          "hint": "PLACE",
+          "answers": [
+            [
+              "irreplaceable"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'm going to quit my job, move abroad and start completely ___.",
+          "hint": "NEW",
+          "answers": [
+            [
+              "anew"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ comes through experience.",
+          "hint": "WISE",
+          "answers": [
+            [
+              "Wisdom"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Lucy has to work every ___ Saturday.",
+          "hint": "ALTER",
+          "answers": [
+            [
+              "alternate"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The 'soul' is a fascinating ___.",
+          "hint": "CONCEIVE",
+          "answers": [
+            [
+              "concept"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 9,
+          "prompt": "We would always take great care when flying at night.",
+          "keyword": "wits",
+          "prefix": "We always used",
+          "suffix": "when flying at night.",
+          "answers": [
+            "to have our wits about us",
+            "to keep our wits about us"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "There's no way you're getting a new computer for your birthday, Michael.",
+          "keyword": "question",
+          "prefix": "Your getting a new computer for your birthday",
+          "suffix": ", Michael.",
+          "answers": [
+            "is out of the question"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I couldn't stop thinking about the exam despite playing backgammon with Paul.",
+          "keyword": "mind",
+          "prefix": "Playing backgammon with Paul",
+          "suffix": "the exam.",
+          "answers": [
+            "failed to take my mind off",
+            "didn't take my mind off",
+            "did not take my mind off"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Elaine's very bright so she won't have been taken in, whatever they said.",
+          "keyword": "uptake",
+          "prefix": "Elaine's very",
+          "suffix": "so she won't have been taken in, whatever they said.",
+          "answers": [
+            "quick on the uptake"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Don't let her give in however hard they try to persuade her.",
+          "keyword": "guns",
+          "prefix": "Make sure she",
+          "suffix": "however hard they try to persuade her.",
+          "answers": [
+            "sticks to her guns"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I used to believe in capital punishment but I don't anymore.",
+          "keyword": "mind",
+          "prefix": "I used to believe in capital punishment but I",
+          "suffix": "now.",
+          "answers": [
+            "have changed my mind",
+            "'ve changed my mind"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Bill changed his ways when he came out of prison.",
+          "keyword": "leaf",
+          "prefix": "Bill",
+          "suffix": "since he came out of prison.",
+          "answers": [
+            "has turned over a new leaf",
+            "'s turned over a new leaf"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Hardip has been to Edinburgh lots of times so he'll tell you where you should go.",
+          "keyword": "inside",
+          "prefix": "Hardip",
+          "suffix": "so he'll tell you where you should go.",
+          "answers": [
+            "knows Edinburgh inside out"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "For each question, write one word which can be used in all three sentences. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 17,
+          "prompt": "Katie was in good ___ last night at the dinner party, wasn't she?\nThe character reappears later in the play in the ___ of a ghost.\nCould you just fill out this ___ for me, please?",
+          "answers": [
+            "form"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Please don't get up on my ___.\nI haven't heard a detailed ___ of the court proceedings yet.\nThe council will take the views of residents into ___ before making a final decision.",
+          "answers": [
+            "account"
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "The hostage-takers have only made one ___ so far.\nBicycles are always more in ___ in the summer months.\nWe only order specialist books like that on ___.",
+          "answers": [
+            "demand"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "It is, without a ___, one of the best films I've ever seen.\nWhether the government will fulfil its manifesto commitments is open to ___.\nThe jury felt there was reasonable ___ as to his guilt, and so he was acquitted.",
+          "answers": [
+            "doubt"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Ronald does a very good ___ of Charlie Chaplin.\nYou really made an ___ on Sheryl last night.\nI was under the ___ that coach tickets were more expensive than train tickets.",
+          "answers": [
+            "impression"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I feel a ___ deal better now I've eaten something!\nIt's no ___ complaining to me – I'm nothing to do with this.\nThere were a ___ many people we knew at the ceremony.",
+          "answers": [
+            "good"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "There's no ___ for believing the Queen's going to abdicate.\nShe's only working here on a temporary ___.\nWe chose Turkey on the ___ that it's much cheaper than Greece.",
+          "answers": [
+            "basis"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "The attitude of some teenagers today is beyond ___.\nI told him in the ___ that he would treat it confidentially.\nThat UFOs exist is a very widely held ___.",
+          "answers": [
+            "belief"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "A majority in the south-east commute by train to their ___ of work.\nI can't go with Ellie to the concert so do you want to take my ___?\nThat red sofa looks completely out of ___ amongst all that period furniture.",
+          "answers": [
+            "place"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "What's the ___ of putting milk in tea and coffee?\nI hope you don't think I broke your glasses on ___!\nNational service would give many youngsters a sense of ___ in life.",
+          "answers": [
+            "purpose"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Let's mull this ___ tonight and make a final decision in the morning.",
+          "answers": [
+            [
+              "over"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "We're thinking of doing ___ the spare bedroom to make it a bit nicer.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "Mark's hit ___ a brilliant idea for a website.",
+          "answers": [
+            [
+              "on",
+              "upon"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "Don't use ___ all the bacon now – we'll need some in the morning too.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "I can't come up ___ a single reason why I should believe you!",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "Have you changed the living room ___? It looks different.",
+          "answers": [
+            [
+              "around",
+              "round"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "We've been trying to puzzle ___ which TV series she used to be in.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "The soles of these shoes have worn ___ so I'm not sure I can wear them.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Aid agencies are still ___ the situation.",
+          "options": [
+            "estimating",
+            "deducing",
+            "assessing",
+            "assuming"
+          ],
+          "answer": "assessing"
+        },
+        {
+          "num": 36,
+          "prompt": "We still ___ to the idea.",
+          "options": [
+            "don't use",
+            "didn't use",
+            "don't get used",
+            "haven't got used"
+          ],
+          "answer": "haven't got used"
+        },
+        {
+          "num": 37,
+          "prompt": "Not voting in elections preserves the ___ quo.",
+          "options": [
+            "status",
+            "state",
+            "statue",
+            "statute"
+          ],
+          "answer": "status"
+        },
+        {
+          "num": 38,
+          "prompt": "Jake's completely round the ___, isn't he?",
+          "options": [
+            "edge",
+            "side",
+            "corner",
+            "bend"
+          ],
+          "answer": "bend"
+        },
+        {
+          "num": 39,
+          "prompt": "That's the last time ___ here.",
+          "options": [
+            "I've ever come",
+            "I'm ever coming",
+            "I ever came",
+            "I'd ever come"
+          ],
+          "answer": "I'm ever coming"
+        },
+        {
+          "num": 40,
+          "prompt": "How many flats ___ at so far?",
+          "options": [
+            "do you look",
+            "are you looking",
+            "have you looked",
+            "have you been looking"
+          ],
+          "answer": "have you looked"
+        },
+        {
+          "num": 41,
+          "prompt": "Relations between the two islands have ___ further recently.",
+          "options": [
+            "decayed",
+            "deteriorated",
+            "spoiled",
+            "distorted"
+          ],
+          "answer": "deteriorated"
+        },
+        {
+          "num": 42,
+          "prompt": "When we landed, ___ on the plane for 18 hours!",
+          "options": [
+            "we are",
+            "we were",
+            "we've been",
+            "we'd been"
+          ],
+          "answer": "we'd been"
+        }
+      ]
+    }
+  ]
+}

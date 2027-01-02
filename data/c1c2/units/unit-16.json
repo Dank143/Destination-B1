@@ -1,0 +1,2254 @@
+{
+  "id": "unit-16",
+  "number": 16,
+  "type": "vocabulary",
+  "title": "Materials and the built environment",
+  "bookPages": "128-135",
+  "pdfPages": [
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "block",
+        "pos": "v, n",
+        "definition": "(v) to stop something from moving through or along something else; (n) a solid piece of wood, stone, ice, etc with straight sides"
+      },
+      {
+        "word": "brittle",
+        "pos": "adj",
+        "definition": "a brittle substance or object is hard and can easily break into pieces"
+      },
+      {
+        "word": "chip",
+        "pos": "v, n",
+        "definition": "(v) if something hard chips, or you chip it, a small piece of it breaks off; (n) a small piece of something such as wood or glass, especially when it has broken off something"
+      },
+      {
+        "word": "compact",
+        "pos": "v, adj",
+        "definition": "(v) to make something smaller or firmer by pressing it, or to become smaller or firmer like this; (adj) smaller than most things of the same kind"
+      },
+      {
+        "word": "concentrate",
+        "pos": "v",
+        "definition": "make a solution of something in water stronger"
+      },
+      {
+        "word": "crack",
+        "pos": "v, n",
+        "definition": "(v) to damage something so that a line or long narrow hole appears on its surface, but it does not break into pieces; (n) a line on a surface where something is beginning to break apart"
+      },
+      {
+        "word": "crumb",
+        "pos": "n",
+        "definition": "a very small piece that falls off a dry food such as bread or cake"
+      },
+      {
+        "word": "crush",
+        "pos": "v, n",
+        "definition": "(v) to hit or press something so hard that you damage it severely or destroy it, especially by making its shape flatter; (n) a crowd of people all extremely close together in an area that is too small for them"
+      },
+      {
+        "word": "dense",
+        "pos": "adj",
+        "definition": "a dense substance is very heavy in relation to its size"
+      },
+      {
+        "word": "dilute",
+        "pos": "v, adj",
+        "definition": "(v) to make a liquid less strong by adding water or another liquid; (adj) a dilute liquid has been mixed with another liquid to make it less strong"
+      },
+      {
+        "word": "dissolve",
+        "pos": "v",
+        "definition": "if a solid substance dissolves in a liquid, it is mixed into the liquid so that it becomes included in it"
+      },
+      {
+        "word": "fabric",
+        "pos": "n",
+        "definition": "cloth, especially when it is used for making things such as clothes or curtains"
+      },
+      {
+        "word": "firm",
+        "pos": "adj",
+        "definition": "solid but not hard"
+      },
+      {
+        "word": "flake",
+        "pos": "v, n",
+        "definition": "(v) to come off a surface in small flat pieces; (n) a small flat piece of something"
+      },
+      {
+        "word": "fragile",
+        "pos": "adj",
+        "definition": "easy to break or damage"
+      },
+      {
+        "word": "friction",
+        "pos": "n",
+        "definition": "the physical force that makes it difficult for one surface to move over another"
+      },
+      {
+        "word": "grain",
+        "pos": "n",
+        "definition": "a very small individual piece of a substance such as sand, salt or sugar"
+      },
+      {
+        "word": "gravity",
+        "pos": "n",
+        "definition": "the force that makes something fall to the ground"
+      },
+      {
+        "word": "grind",
+        "pos": "v",
+        "definition": "to break something into very small pieces or powder, by using a machine or by crushing it between two hard surfaces"
+      },
+      {
+        "word": "hollow",
+        "pos": "adj",
+        "definition": "empty inside"
+      },
+      {
+        "word": "liquid",
+        "pos": "n, adj",
+        "definition": "(n) a substance that can flow, has no fixed shape, and is not a solid or gas; (adj) in the form of a liquid"
+      },
+      {
+        "word": "lump",
+        "pos": "v, n",
+        "definition": "(v) to put people or things into the same group, although they do not really belong together; (n) a solid piece of something that does not have a regular shape"
+      },
+      {
+        "word": "mineral",
+        "pos": "n",
+        "definition": "a natural substance in the earth, for example coal, salt, gold or diamonds"
+      },
+      {
+        "word": "mould",
+        "pos": "v, n",
+        "definition": "(v) to give something a particular shape or form; (n) a shaped container into which you pour a liquid that then becomes solid in the shape of the container"
+      },
+      {
+        "word": "opaque",
+        "pos": "adj",
+        "definition": "opaque glass, liquid, etc is difficult to see through"
+      },
+      {
+        "word": "pat",
+        "pos": "v, n",
+        "definition": "(v) to touch someone gently several times with a flat hand to show that you care about them or want to make them feel better; (n) the action of gently touching someone or something several times with a flat hand"
+      },
+      {
+        "word": "pile",
+        "pos": "v, n",
+        "definition": "(v) to put a large number of things on top of each other; (n) a number of things put on top of each other"
+      },
+      {
+        "word": "polish",
+        "pos": "v, n",
+        "definition": "(v) to rub the surface of something in order to make it shine; (n) a chemical substance that you rub onto an object to make it shine"
+      },
+      {
+        "word": "scratch",
+        "pos": "v, n",
+        "definition": "(v) to pull your nails along your skin, especially because you have an itch that makes you want to do this; to damage a surface by marking it with something sharp or rough; (n) a thin mark on a surface"
+      },
+      {
+        "word": "scrub",
+        "pos": "v, n",
+        "definition": "(v) to wash or clean something by rubbing it hard, especially with a brush; (n) a thorough wash or clean"
+      },
+      {
+        "word": "smash",
+        "pos": "v",
+        "definition": "to break something noisily into many pieces by dropping or hitting it with a lot of force"
+      },
+      {
+        "word": "solid",
+        "pos": "n, adj",
+        "definition": "(n) a substance that is not a liquid or a gas; (adj) a solid substance is firm and hard and is not a liquid or a gas"
+      },
+      {
+        "word": "speck",
+        "pos": "n",
+        "definition": "a very small spot or mark"
+      },
+      {
+        "word": "squash",
+        "pos": "v, n",
+        "definition": "(v) to damage something by pressing or crushing it and making it lose its normal shape; (n) a situation in which there are too many people in a small space"
+      },
+      {
+        "word": "squeeze",
+        "pos": "v, n",
+        "definition": "(v) to press something firmly, especially with your hands; (n) the action of squeezing something"
+      },
+      {
+        "word": "stack",
+        "pos": "v, n",
+        "definition": "(v) to arrange things so that they stand one on top of another; (n) a pile of things placed one on top of another"
+      },
+      {
+        "word": "stiff",
+        "pos": "adj",
+        "definition": "firm and difficult to bend"
+      },
+      {
+        "word": "stroke",
+        "pos": "v, n",
+        "definition": "(v) to gently move your hand over skin, hair or fur; (n) a gentle movement of your hand across skin, hair or fur"
+      },
+      {
+        "word": "stuff",
+        "pos": "v, n",
+        "definition": "(v) to push something soft into a space or container; (n) a variety of objects or things"
+      },
+      {
+        "word": "substance",
+        "pos": "n",
+        "definition": "a particular type of liquid, solid or gas"
+      },
+      {
+        "word": "synthetic",
+        "pos": "adj",
+        "definition": "made from artificial materials or substances, not from natural ones"
+      },
+      {
+        "word": "tear",
+        "pos": "v, n",
+        "definition": "(v) to pull something so that it separates into pieces or gets a hole in it, or to become damaged in this way; (n) a hole in a piece of paper, cloth, etc where it has been torn"
+      },
+      {
+        "word": "texture",
+        "pos": "n",
+        "definition": "the way something feels when you touch it"
+      },
+      {
+        "word": "transparent",
+        "pos": "adj",
+        "definition": "a transparent object or substance is clear or thin enough for you to see things through"
+      },
+      {
+        "word": "built-up",
+        "pos": "adj",
+        "definition": "a built-up area has a lot of buildings in it"
+      },
+      {
+        "word": "bypass",
+        "pos": "v, n",
+        "definition": "(v) to avoid the centre of a town or city by using a road that goes round it; (n) a road that goes round a town or city so that you can avoid going through its centre"
+      },
+      {
+        "word": "construct",
+        "pos": "v",
+        "definition": "to build something large or complicated, such as a bridge or road"
+      },
+      {
+        "word": "demolish",
+        "pos": "v",
+        "definition": "to deliberately destroy a building"
+      },
+      {
+        "word": "district",
+        "pos": "n",
+        "definition": "an area of a town or country"
+      },
+      {
+        "word": "dwell",
+        "pos": "v",
+        "definition": "to live somewhere"
+      },
+      {
+        "word": "estate",
+        "pos": "n",
+        "definition": "an area where there are many houses, usually built at the same time by the same company"
+      },
+      {
+        "word": "evict",
+        "pos": "v",
+        "definition": "to legally force someone to leave the house they are living in, usually because they have not paid their rent"
+      },
+      {
+        "word": "high-rise",
+        "pos": "adj",
+        "definition": "a high-rise building is very tall with many floors or levels"
+      },
+      {
+        "word": "housing",
+        "pos": "n",
+        "definition": "buildings for people to live in"
+      },
+      {
+        "word": "infrastructure",
+        "pos": "n",
+        "definition": "the set of systems within a place or organisation that affect how well it operates, for example the telephone and transport systems in a country"
+      },
+      {
+        "word": "inner city",
+        "pos": "n phr",
+        "definition": "an area near the centre of a large city where a lot of poverty and other social problems exist"
+      },
+      {
+        "word": "occupy",
+        "pos": "v",
+        "definition": "if someone occupies a room, building, area of land, seat, bed or other place during a period of time, they use it"
+      },
+      {
+        "word": "populated",
+        "pos": "adj",
+        "definition": "a populated area has people living there"
+      },
+      {
+        "word": "skyline",
+        "pos": "n",
+        "definition": "the shapes made by buildings or mountains when you see them against the sky"
+      },
+      {
+        "word": "skyscraper",
+        "pos": "n",
+        "definition": "a very tall building containing offices or flats"
+      },
+      {
+        "word": "structure",
+        "pos": "n",
+        "definition": "something large such as a building or a bridge that is built from different parts"
+      },
+      {
+        "word": "suburban",
+        "pos": "adj",
+        "definition": "relating to an area or town near a large city but away from its centre, where there are many houses, especially for middle-class people"
+      },
+      {
+        "word": "surroundings",
+        "pos": "n pl",
+        "definition": "all the things that are present in a place and that form the experience of being there"
+      },
+      {
+        "word": "urban",
+        "pos": "adj",
+        "definition": "relating to towns and cities, or happening there"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "board up",
+        "meaning": "cover a window or door with wooden boards"
+      },
+      {
+        "verb": "close up",
+        "meaning": "lock the doors of a building or business"
+      },
+      {
+        "verb": "come out",
+        "meaning": "be removed from something such as clothing or cloth by washing or rubbing; have a particular result or end in a particular way"
+      },
+      {
+        "verb": "cut out",
+        "meaning": "remove something from a larger piece by cutting; stop eating something or doing something, especially because it is bad for your health"
+      },
+      {
+        "verb": "fix up",
+        "meaning": "clean, repair or decorate something"
+      },
+      {
+        "verb": "knock/pull/tear down",
+        "meaning": "destroy a building or wall"
+      },
+      {
+        "verb": "pile up",
+        "meaning": "if something piles up or someone piles it up, the amount of it increases a lot"
+      },
+      {
+        "verb": "prop up",
+        "meaning": "stop something from falling by putting something under it or against it; help a government, system, organisation, etc continue to exist, especially by providing financial or military support"
+      },
+      {
+        "verb": "put in",
+        "meaning": "fix something such as equipment in the place where it will be used and make it ready to use; make an official request, claim, offer, etc"
+      },
+      {
+        "verb": "put together",
+        "meaning": "make something by joining all its parts; produce or organize something using many different things; choose people or things to form a team or group"
+      },
+      {
+        "verb": "put up",
+        "meaning": "build something such as a wall, fence or house; let someone stay in your house"
+      },
+      {
+        "verb": "set up",
+        "meaning": "build a structure or put it in a particular place; make a piece of equipment ready for use"
+      },
+      {
+        "verb": "spread out",
+        "meaning": "if people in a group spread out, they move away from one another so that they cover a large area"
+      },
+      {
+        "verb": "take down",
+        "meaning": "separate a large structure into pieces; write down information or a statement"
+      },
+      {
+        "verb": "water down",
+        "meaning": "add water to a drink or liquid in order to make it less strong, dilute; make something such as a statement or newspaper article less offensive, powerful or detailed"
+      },
+      {
+        "verb": "wear down",
+        "meaning": "make something gradually disappear or become thinner by using or rubbing it; make someone gradually lose their energy or confidence"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "bend",
+        "example": "bend sth into (shape/a circle/etc), (go) round the bend, sharp/tight bend"
+      },
+      {
+        "phrase": "block",
+        "example": "block sb's way, block of flats, apartment block, high-rise block, mental/writer's block"
+      },
+      {
+        "phrase": "brick",
+        "example": "bricks and mortar, brick wall, bricklayer"
+      },
+      {
+        "phrase": "erect",
+        "example": "erect (a statue/monument/etc) to sb, stand erect, erect posture"
+      },
+      {
+        "phrase": "floor",
+        "example": "take/have the floor, ground/first/etc floor, floor show, floor plan, floorboard"
+      },
+      {
+        "phrase": "fold",
+        "example": "fold sth in half/two, fold sth neatly/carefully, fold flat, fold your arms"
+      },
+      {
+        "phrase": "foundation",
+        "example": "lay the foundations of, have no foundation, without foundation, foundation course, foundation stone"
+      },
+      {
+        "phrase": "house",
+        "example": "move house, on the house, housework, housekeeping, housekeeper, housewife, houseproud"
+      },
+      {
+        "phrase": "mark",
+        "example": "mark sth with/on, leave a mark on, burn/scratch/etc mark, the halfway mark, be quick/slow off the mark, hit/miss the mark"
+      },
+      {
+        "phrase": "material",
+        "example": "material goods/possessions, material rewards, material resources, raw material(s)"
+      },
+      {
+        "phrase": "matter",
+        "example": "a matter of, in a matter of (days, etc), no matter how, no matter what, to make matters worse, as a matter of fact/course/urgency, a matter of opinion, subject matter"
+      },
+      {
+        "phrase": "metal",
+        "example": "precious metal, metal detector"
+      },
+      {
+        "phrase": "shape",
+        "example": "shape sth into, take the shape of, take shape, in / out of shape, all shapes and sizes"
+      },
+      {
+        "phrase": "sharp",
+        "example": "keep a sharp eye on, sharp rise/increase/drop/fall, sharp criticism, have a sharp tongue"
+      },
+      {
+        "phrase": "smooth",
+        "example": "smooth the way for, smooth-talking, smooth sailing, smooth operator"
+      },
+      {
+        "phrase": "surface",
+        "example": "on the surface, beneath/under the surface, surface area, kitchen surface"
+      },
+      {
+        "phrase": "table",
+        "example": "set/clear/lay the table, table a proposal/etc, on the table, table manners, timetable"
+      },
+      {
+        "phrase": "tough",
+        "example": "get tough with, tough on, tough luck, tough love, tough guy"
+      },
+      {
+        "phrase": "town",
+        "example": "town planning, the town of, the outskirts/edge of town, town centre"
+      },
+      {
+        "phrase": "window",
+        "example": "window-shopping, window dressing, out (of) the window, a window on/onto/into"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "a home from home",
+        "meaning": "a place where you feel as relaxed as you do in your own home"
+      },
+      {
+        "idiom": "blot on the landscape",
+        "meaning": "something that makes a place look less attractive, for example an ugly building"
+      },
+      {
+        "idiom": "commuter belt",
+        "meaning": "area surrounding a large city where many people who work in that city live"
+      },
+      {
+        "idiom": "concrete jungle",
+        "meaning": "unpleasant part of a city where there are a lot of ugly buildings close together"
+      },
+      {
+        "idiom": "home sweet home",
+        "meaning": "used for saying that you are happy to be back in your own home"
+      },
+      {
+        "idiom": "in the sticks",
+        "meaning": "in an area far from the town or city"
+      },
+      {
+        "idiom": "make yourself at home",
+        "meaning": "feel relaxed and behave in the same way as you do in your own home"
+      },
+      {
+        "idiom": "on the street",
+        "meaning": "with no place to live"
+      },
+      {
+        "idiom": "on the town",
+        "meaning": "spending the evening enjoying yourself in bars, clubs, theatres, etc"
+      },
+      {
+        "idiom": "satellite town",
+        "meaning": "town or city that is close to and depends on a larger city"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "analyse",
+        "forms": [
+          "analysis",
+          "analyst",
+          "analytic(al)",
+          "analytically"
+        ]
+      },
+      {
+        "root": "architect",
+        "forms": [
+          "architecture",
+          "architectural(ly)"
+        ]
+      },
+      {
+        "root": "dense",
+        "forms": [
+          "density",
+          "densely"
+        ]
+      },
+      {
+        "root": "house",
+        "forms": [
+          "housing",
+          "household(er)",
+          "houseful"
+        ]
+      },
+      {
+        "root": "inhabit",
+        "forms": [
+          "inhabitant",
+          "habitat",
+          "habitation",
+          "habitable",
+          "(un)inhabitable",
+          "(un)inhabited"
+        ]
+      },
+      {
+        "root": "manufacture",
+        "forms": [
+          "manufacturer",
+          "manufacturing"
+        ]
+      },
+      {
+        "root": "material",
+        "forms": [
+          "materialise",
+          "materialism",
+          "materialistic",
+          "immaterial",
+          "materially"
+        ]
+      },
+      {
+        "root": "metal",
+        "forms": [
+          "metallic",
+          "metallurgy"
+        ]
+      },
+      {
+        "root": "object",
+        "forms": [
+          "objective",
+          "objection",
+          "objectivity",
+          "objector",
+          "(un)objectionable",
+          "objectively"
+        ]
+      },
+      {
+        "root": "repair",
+        "forms": [
+          "repairman/men",
+          "repairer",
+          "reparation",
+          "repairable",
+          "irreparable",
+          "irreparably"
+        ]
+      },
+      {
+        "root": "reside",
+        "forms": [
+          "residence",
+          "residency",
+          "resident",
+          "residing",
+          "residential(ly)"
+        ]
+      },
+      {
+        "root": "rigid",
+        "forms": [
+          "rigidity",
+          "rigidly"
+        ]
+      },
+      {
+        "root": "round",
+        "forms": [
+          "surround",
+          "surroundings",
+          "roundness",
+          "roundabout",
+          "surrounding",
+          "roundly"
+        ]
+      },
+      {
+        "root": "shelf",
+        "forms": [
+          "shelve",
+          "shelves",
+          "shelving"
+        ]
+      },
+      {
+        "root": "slip",
+        "forms": [
+          "slippage",
+          "slippery"
+        ]
+      },
+      {
+        "root": "soft",
+        "forms": [
+          "soften",
+          "softener",
+          "softly"
+        ]
+      },
+      {
+        "root": "solid",
+        "forms": [
+          "solidify",
+          "solidity"
+        ]
+      },
+      {
+        "root": "space",
+        "forms": [
+          "spacing",
+          "spaciousness",
+          "spacious(ly)"
+        ]
+      },
+      {
+        "root": "structure",
+        "forms": [
+          "infrastructure",
+          "structural(ly)",
+          "(un)structured"
+        ]
+      },
+      {
+        "root": "substance",
+        "forms": [
+          "substantiate",
+          "substantiation",
+          "unsubstantiated",
+          "(in)substantial(ly)"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Materials",
+      "instruction": "Complete using the correct form of the words in the boxes.",
+      "type": "fill-blank",
+      "wordBank": [
+        "block",
+        "chip",
+        "crumb",
+        "flake",
+        "grain",
+        "lump",
+        "pile",
+        "speck",
+        "pat",
+        "polish",
+        "scratch",
+        "scrub",
+        "stroke",
+        "crack",
+        "crush",
+        "grind",
+        "smash",
+        "squash",
+        "squeeze",
+        "tear",
+        "brittle",
+        "dense",
+        "fragile",
+        "hollow",
+        "opaque",
+        "stiff",
+        "transparent",
+        "mould",
+        "stack",
+        "stuff"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When are you going to move that ___ of clothes in your bedroom?",
+          "answers": [
+            [
+              "pile"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The old man slowly put a few more ___ of coal on the dying fire.",
+          "answers": [
+            [
+              "lumps"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We need to redecorate. Look – there are ___ of paint coming off the walls.",
+          "answers": [
+            [
+              "flakes"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The building is composed of ___ of concrete held together by metal poles.",
+          "answers": [
+            [
+              "blocks"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When I come back, I don't want to find a single ___ of dust in here.",
+          "answers": [
+            [
+              "speck"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "How many ___ of sand do you think there are on this beach?",
+          "answers": [
+            [
+              "grains"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Eat your sandwich in the kitchen, because I don't want ___ on my new sofa.",
+          "answers": [
+            [
+              "crumbs"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Be careful! I dropped something and there are ___ of glass all over the floor.",
+          "answers": [
+            [
+              "chips"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Don't ___ your mosquito bites or you'll make them worse.",
+          "answers": [
+            [
+              "scratch"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I felt great when the coach ___ me on the back and said, 'Well done'.",
+          "answers": [
+            [
+              "patted"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Martin quickly ___ his shoes and walked out the door.",
+          "answers": [
+            [
+              "polished"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Don't ___ the dog's fur the wrong way. She doesn't like it.",
+          "answers": [
+            [
+              "stroke"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I had to really ___ that wall to get the graffiti off it.",
+          "answers": [
+            [
+              "scrub"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "You'll have to ___ your T-shirt to get all the water out of it.",
+          "answers": [
+            [
+              "squeeze"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "You get the orange juice, and I'll ___ some ice.",
+          "answers": [
+            [
+              "crush"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I like to ___ my own coffee because it tastes so much better.",
+          "answers": [
+            [
+              "grind"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Don't ___ that spider! Just put it outside on the grass.",
+          "answers": [
+            [
+              "squash"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "___ the paper in half and give half to the student next to you.",
+          "answers": [
+            [
+              "Tear"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "You haven't broken the window, but you have ___ it.",
+          "answers": [
+            [
+              "cracked"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Eva was so angry she ___ a glass against the wall.",
+          "answers": [
+            [
+              "smashed"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Be careful with that old wedding dress – it's very ___.",
+          "answers": [
+            [
+              "fragile"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Why can you see through glass, whereas concrete isn't ___ at all?",
+          "answers": [
+            [
+              "transparent"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "This paper isn't ___ enough to make a birthday card out of.",
+          "answers": [
+            [
+              "stiff"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "The windows of the limousine were ___, so I couldn't see who was inside.",
+          "answers": [
+            [
+              "opaque"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "After being out in the sun for a month, the plastic container became ___.",
+          "answers": [
+            [
+              "brittle"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Rocks sink in water because they are ___.",
+          "answers": [
+            [
+              "dense"
+            ]
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "This wall appears solid, but when you knock on it, it sounds ___.",
+          "answers": [
+            [
+              "hollow"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "Alice quickly ___ a few clothes into a suitcase and ran out of the house.",
+          "answers": [
+            [
+              "stuffed"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "You could help by ___ those boxes over there.",
+          "answers": [
+            [
+              "stacking"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "Try to ___ the clay into the basic shape of a vase.",
+          "answers": [
+            [
+              "mould"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Materials",
+      "instruction": "Complete using the words in bold in the correct form.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Why do we slip on ice, but not on wood? The answer is ___, the force that stops one object moving against another. When two ___ are in contact, tiny bumps on each surface prevent them from moving easily. The surface of ice is actually covered in ___, so your shoes slide over it. Once you slip, the force of ___ takes over, and you fall down! (**friction, gravity, liquid, solid**)",
+          "answers": [
+            [
+              "friction"
+            ],
+            [
+              "solids"
+            ],
+            [
+              "liquid"
+            ],
+            [
+              "gravity"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Nylon was the first ___ material to be produced using coal, water and air. Since its invention in 1935, it has been used to make many products and long thin strands of it can be made into ___ for clothing. Although cheap, many people dislike the plastic ___ of nylon and prefer natural fibres, such as cotton. (**fabric, synthetic, texture**)",
+          "answers": [
+            [
+              "synthetic"
+            ],
+            [
+              "fabric"
+            ],
+            [
+              "texture"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Rocks are formed in different ways. One type, metamorphic rocks, are produced by high pressure beneath the Earth's surface, which ___ the rocks and makes them ___. Most rocks are a mixture of different chemicals. When a ___ occurs in rock form but is not mixed with other chemicals, it is known as a ___. (**compact, firm, mineral, substance**)",
+          "answers": [
+            [
+              "compacts"
+            ],
+            [
+              "firm"
+            ],
+            [
+              "substance"
+            ],
+            [
+              "mineral"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "If you take a glass of water and ___ salt in it, you produce what's called a solution. If you add more water, the solution becomes more ___. You can ___ the solution by adding more salt. (**concentrate, dilute, dissolve**)",
+          "answers": [
+            [
+              "dissolve"
+            ],
+            [
+              "dilute",
+              "diluted"
+            ],
+            [
+              "concentrate"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: The built environment",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "passage-fill",
+      "title": "Row over new road intensifies",
+      "wordBank": [
+        "bypass",
+        "construct",
+        "district",
+        "dwell",
+        "inner city",
+        "occupy",
+        "populated",
+        "suburban",
+        "surroundings",
+        "urban"
+      ],
+      "passage": "The proposed (1) ___ around the city of Rushton has run into more controversy. The local council have been attempting to (2) ___ the road for five years now in order to ease traffic in the (3) ___, which is amongst the most densely (4) ___ areas in the country. However, residents in (5) ___ areas, on the outskirts of the city, are up in arms about the plan, which they claim would spoil the (6) ___.\n'We live in beautiful (7) ___ here,' commented Ada Fowler, one of those whose house (8) ___ a position next to the proposed route of the new road. 'The council have no real concept of (9) ___ planning.'\nMany of those who (10) ___ in the area agree. The council were unavailable for comment.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "bypass"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "construct"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "inner city"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "populated"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "suburban"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "district"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "surroundings"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "occupies"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "urban"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "dwell"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: The built environment",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'd hate to live in such a ___ area as this.",
+          "options": [
+            "built-up",
+            "high-rise"
+          ],
+          "answer": "built-up"
+        },
+        {
+          "num": 2,
+          "prompt": "My grandparents have just moved into a ___ block and they seem to like it.",
+          "options": [
+            "built-up",
+            "high-rise"
+          ],
+          "answer": "high-rise"
+        },
+        {
+          "num": 3,
+          "prompt": "The first ___ was made possible by advances in the use of metal and glass as building materials.",
+          "options": [
+            "skyline",
+            "skyscraper"
+          ],
+          "answer": "skyscraper"
+        },
+        {
+          "num": 4,
+          "prompt": "I love to look at the ___ of London at night, don't you?",
+          "options": [
+            "skyline",
+            "skyscraper"
+          ],
+          "answer": "skyline"
+        },
+        {
+          "num": 5,
+          "prompt": "The government is planning to provide low-cost ___ for people on low incomes.",
+          "options": [
+            "estate",
+            "housing"
+          ],
+          "answer": "housing"
+        },
+        {
+          "num": 6,
+          "prompt": "I grew up on a local ___, so I know the area quite well.",
+          "options": [
+            "estate",
+            "housing"
+          ],
+          "answer": "estate"
+        },
+        {
+          "num": 7,
+          "prompt": "They're going to ___ the old Town Hall today.",
+          "options": [
+            "demolish",
+            "evict"
+          ],
+          "answer": "demolish"
+        },
+        {
+          "num": 8,
+          "prompt": "You can't ___ a poor old woman like that and just leave her homeless!",
+          "options": [
+            "demolish",
+            "evict"
+          ],
+          "answer": "evict"
+        },
+        {
+          "num": 9,
+          "prompt": "St Paul's Cathedral is a really impressive ___.",
+          "options": [
+            "structure",
+            "infrastructure"
+          ],
+          "answer": "structure"
+        },
+        {
+          "num": 10,
+          "prompt": "This country just doesn't have the ___ to host the Olympic Games.",
+          "options": [
+            "structure",
+            "infrastructure"
+          ],
+          "answer": "infrastructure"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Britain's Inner Cities",
+      "passage": "After decades of neglect, it's not unusual to see buildings which have been boarded (1) ___ in Britain's inner cities. After businesses have closed (2) ___ for the day, many city centres are depressing, no-go areas. The problems of decay have been piling (3) ___ for years and will not be solved easily. However, some councils are finally deciding to fix inner city areas (4) ___ to attract residents and investors back. The process begins by knocking (5) ___ old, ugly buildings and putting (6) ___ attractive office and apartment blocks. Advertising hoardings are taken (7) ___ and facilities to attract families, such as play areas, are put (8) ___. Urban regeneration can be a long, expensive process, but for many towns and cities it has paid off.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "in"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using a phrasal verb with a word from box A in the right form and a word from box B. You need to use some words from box B more than once.",
+      "type": "fill-blank",
+      "wordBank": [
+        "come",
+        "cut",
+        "prop",
+        "put",
+        "set",
+        "spread",
+        "water",
+        "wear",
+        "down",
+        "out",
+        "together",
+        "up"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The fair must be happening in town because they've ___ tents.",
+          "answers": [
+            [
+              "set up",
+              "put up"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "___ a circle ___ of the first piece of card and stick it on the second piece.",
+          "answers": [
+            [
+              "Cut"
+            ],
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If the juice is too strong for you, why don't you ___ it ___?",
+          "answers": [
+            [
+              "water"
+            ],
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "That wall would fall over if it wasn't ___ with planks of wood.",
+          "answers": [
+            [
+              "propped up"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You've got blood on your collar. It won't ___, you know.",
+          "answers": [
+            [
+              "come out"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I've got a large family, but they've all ___ across the whole country.",
+          "answers": [
+            [
+              "spread out"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I hate buying furniture from that place because you have to ___ it ___ yourself.",
+          "answers": [
+            [
+              "put"
+            ],
+            [
+              "together"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The steps were ___ after many years of use.",
+          "answers": [
+            [
+              "worn down"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "The phrasal verb pile up has a meaning connected to 'increase'. Tick the sentences where the phrasal verb means something like 'increase'.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I see the supermarket has **put** its prices **up** again.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 2,
+          "prompt": "**Speed up**, or we're never going to get there!",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 3,
+          "prompt": "Pass me a cloth and I'll just **wipe up** that water on the table.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 4,
+          "prompt": "Work is really beginning to **mount up**, so I'll have to go into the office this weekend.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 5,
+          "prompt": "Marianne had something stuck in her throat, but she finally **coughed** it **up**.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 6,
+          "prompt": "You'll have to **speak up** because I'm a little deaf, you know.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 7,
+          "prompt": "You need to **build up** your strength if you're going to take part in the marathon.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 8,
+          "prompt": "Oh, I wanted to watch this programme. **Turn** the TV **up**.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 9,
+          "prompt": "Jill and I had a terrible row, but we soon **made up**.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 10,
+          "prompt": "Honestly, I couldn't eat another thing! What are you trying to do – **fatten** me **up**?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Complete using the phrases in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "bricks and mortar",
+        "on the house",
+        "on the table",
+        "out of shape",
+        "precious metal",
+        "raw materials",
+        "smooth sailing",
+        "the town of"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We had a few difficulties at first, but it was pretty ___ after that.",
+          "answers": [
+            [
+              "smooth sailing"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Don't worry – these drinks are ___.",
+          "answers": [
+            [
+              "on the house"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Lance built a log cabin in a Canadian forest, using ___ that were all around him.",
+          "answers": [
+            [
+              "raw materials"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Isambard Kingdom Brunel, the great engineer, was born in ___ Portsmouth in 1806.",
+          "answers": [
+            [
+              "the town of"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The offer ___ is far too low and I'm going to ask them to increase it.",
+          "answers": [
+            [
+              "on the table"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I would invest in ___, because property is usually a safe investment.",
+          "answers": [
+            [
+              "bricks and mortar"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Charles was so ___ that he was exhausted after just half a day on the building site.",
+          "answers": [
+            [
+              "out of shape"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "A ___ such as silver is valuable because of its rarity.",
+          "answers": [
+            [
+              "precious metal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Building the home of the future",
+      "passage": "I've always kept a sharp eye (1) ___ developments in building, so when it was time to plan my own home, I was determined to build the home of the future. It wasn't easy. There are rules and regulations everywhere that seem to block (2) ___ way and, to (3) ___ matters worse, not everyone agrees on the best way to go about it. It certainly gave me a window (4) ___ the world of architecture to hear my architect explain the problems he knew we were going to face. Perhaps I was crazy (that's a (5) ___ of opinion!), but I knew what I wanted. It had to look great, but (6) ___ the surface I wanted it to be high-tech and environmentally friendly. I did a lot of research, and that certainly smoothed the (7) ___ for what was to come. I did some of the physical work myself, putting up walls and bending things (8) ___ shape, and I'd like to erect a monument (9) ___ the person who invented solar-powered heating. In the end, my architect's predictions of doom (10) ___ no foundation and it all took just eight months.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "your",
+            "the"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "make"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "on",
+            "into",
+            "onto"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "matter"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "under",
+            "underneath",
+            "beneath"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "way"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "had"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "These accusations are completely without ___.\nThe ___ stone for the new hospital was laid by the Mayor.\nYou have to do a ___ course before you can start your degree.",
+          "answers": [
+            "foundation"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Joshua looks aggressive, but he's not such a ___ guy once you get to know him.\nIt's time this government got ___ with people exceeding the speed limit.\nThe last few years have been quite ___ on Amanda and I'm glad things seem to be getting better.",
+          "answers": [
+            "tough"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The building collapsed only a ___ of months after construction was completed.\nMy parents said that I have to find a flat of my own this month, no ___ what.\nWe need to install traffic lights at this junction as a ___ of some urgency.",
+          "answers": [
+            "matter"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "There was a hush in Parliament as the Minister took the ___.\nI'd be afraid of burglars if I lived in a ground ___ flat.\nI quite enjoyed the club, but I thought the ___ show was terrible.",
+          "answers": [
+            "floor"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The Smiths were pretty quick off the ___ to sell when they heard house prices were falling.\nI think that what you said to Rita about her taste in furniture really hit the ___.\nPoverty and unemployment have certainly left a ___ on this area.",
+          "answers": [
+            "mark"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "A record number of businesses are predicted to ___ in the next 12 months.\nNow carefully ___ the paper in two, and you can begin to see the shape of the paper plane.\nDon't ___ your arms and talk to me in that tone of voice!",
+          "answers": [
+            "fold"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Idioms",
+      "instruction": "Complete using the words in the box. You have to use some words more than once.",
+      "type": "fill-blank",
+      "wordBank": [
+        "belt",
+        "home",
+        "jungle",
+        "landscape",
+        "sticks",
+        "street",
+        "town"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "That awful new office block is a real blot on the ___.",
+          "answers": [
+            [
+              "landscape"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The crime rate is soaring! It's becoming a real concrete ___ out there.",
+          "answers": [
+            [
+              "jungle"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Make yourself at ___ while I just put the kettle on and make us a nice cup of tea.",
+          "answers": [
+            [
+              "home"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It's my birthday, so I'm planning to go out on the ___ with my friends this evening.",
+          "answers": [
+            [
+              "town"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Living in the commuter ___ is okay, but I'd love to move back into the city.",
+          "answers": [
+            [
+              "belt"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I don't know how Nicole survives, living all the way out in the ___.",
+          "answers": [
+            [
+              "sticks"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We couldn't afford to live in London, so we ended up living in a satellite ___ about half an hour away.",
+          "answers": [
+            [
+              "town"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I love this hotel, and it's always been a kind of ___ from home for me.",
+          "answers": [
+            [
+              "home"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "After losing his job and getting divorced, it seemed only a matter of time before Anthony was out on the ___.",
+          "answers": [
+            [
+              "street"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "It's fine to travel, but there's nothing better than ___ sweet home.",
+          "answers": [
+            [
+              "home"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Word formation",
+      "instruction": "Each of the words in bold is in the wrong form. Rewrite them correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The **manufacturer** industries are a major employer in this area.",
+          "answers": [
+            "manufacturing"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Dunscar and the **roundness** areas have seen a sharp increase in house prices.",
+          "answers": [
+            "surrounding"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "When the mixture starts to **solidity**, put it in the freezer.",
+          "answers": [
+            "solidify"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Each **housing** is responsible for maintaining the area in front of their house.",
+          "answers": [
+            "householder"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'I'll always be here for you,' Brittany said **soften**.",
+          "answers": [
+            "softly"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Be careful – the floor's wet and it's a bit **slippage**.",
+          "answers": [
+            "slippery",
+            "slippy"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I dropped a spanner and it made a loud, **metallurgy** sound.",
+          "answers": [
+            "metallic"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "There have been **substance** improvements to the local area.",
+          "answers": [
+            "substantial"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The council apply the rules on building quite **rigidity**.",
+          "answers": [
+            "rigidly"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "After the earthquake, all the buildings were checked for **structure** damage.",
+          "answers": [
+            "structural"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of the line to form a word that fits in the space in the same line.",
+      "type": "passage-fill",
+      "title": "Rebuilding Coventry",
+      "passage": "In the late 30s, (1) ___ (ANALYSE) knew that the centre of the historic town of Coventry in the West Midlands needed to be redeveloped. Plans had to be (2) ___ (SHELF) when the Second World War started in 1939. However, the architects' opportunity (3) ___ (MATERIAL) when the city centre was practically destroyed during the war. Many buildings were (4) ___ (REPAIR) damaged and demolition work began. Aiming to create a much more (5) ___ (SPACE) area for (6) ___ (RESIDE) to work and shop in, town planners came up with a radical idea. They would make the city more (7) ___ (INHABIT) by pedestrianising the centre, preventing cars entering. There were (8) ___ (OBJECT) from local shopkeepers, who thought that it would have an impact on trade, but the planners went ahead. What was once a (9) ___ (DENSE) populated area became a pleasant, attractive place to visit. It was a real (10) ___ (ARCHITECT) achievement, one that many British towns have emulated since.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "analysts"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "shelved"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "materialised"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "irreparably"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "spacious"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "residents"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "habitable",
+            "inhabitable"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "objections"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "densely"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "architectural"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "The suffix -en, as in soften, can be added to nouns or adjectives to form verbs and means 'cause to become' or 'become'. Tick the nouns and adjectives below which can take -en to form verbs. You may have to double a final letter or remove a final -e.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "black",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 2,
+          "prompt": "bright",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 3,
+          "prompt": "broad",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 4,
+          "prompt": "brown",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 5,
+          "prompt": "damp",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 6,
+          "prompt": "deep",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 7,
+          "prompt": "fright",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 8,
+          "prompt": "hard",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 9,
+          "prompt": "length",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 10,
+          "prompt": "loose",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 11,
+          "prompt": "narrow",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 12,
+          "prompt": "red",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 13,
+          "prompt": "short",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 14,
+          "prompt": "strength",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 15,
+          "prompt": "tall",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 16,
+          "prompt": "tight",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 17,
+          "prompt": "weak",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 18,
+          "prompt": "wide",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "section": "Word formation",
+      "instruction": "Complete the sentences using words formed in exercise N in the correct form.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Apparently, they're going to ___ the road here so that it can cope with the heavy traffic.",
+          "answers": [
+            [
+              "widen"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This decision by the authorities only ___ our determination to fight on.",
+          "answers": [
+            [
+              "strengthens",
+              "strengthened"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Ryan's face ___ as he realised what a terrible mistake he'd made.",
+          "answers": [
+            [
+              "reddened"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The dress suits you, but it's a bit long. You can always ___ it.",
+          "answers": [
+            [
+              "shorten"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Could you help me ___ my seat belt? It's a bit loose.",
+          "answers": [
+            [
+              "tighten"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Some flowers in here would certainly ___ the place up, wouldn't they?",
+          "answers": [
+            [
+              "brighten"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "They leave the clay in the sun to ___ and use the bricks to build houses.",
+          "answers": [
+            [
+              "harden"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We must remain strong and not ___ if we're going to stop this bypass being built.",
+          "answers": [
+            [
+              "weaken"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

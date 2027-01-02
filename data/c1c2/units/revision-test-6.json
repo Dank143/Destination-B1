@@ -1,0 +1,460 @@
+{
+  "id": "revision-test-6",
+  "number": 6,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 6",
+  "subtitle": "Units 21–24",
+  "unitsCovered": [
+    21,
+    22,
+    23,
+    24
+  ],
+  "bookPages": "275-276",
+  "pdfPages": [
+    275,
+    276
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Did you know that I went to the same school as David Beckham, ___ footballer?",
+          "answers": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The team I support has just gone from bad to ___ this season.",
+          "answers": [
+            [
+              "worse"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Bradley seemed to take ___ skiing the very first time he tried it.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "There's a ___ line between helping someone with a problem and interfering.",
+          "answers": [
+            [
+              "fine"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You have to ___ people with respect if you want them to respect you.",
+          "answers": [
+            [
+              "treat"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Things were really getting on ___ of me at work so I took a holiday.",
+          "answers": [
+            [
+              "top"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The meal we had at the restaurant you recommended was ___ of this world!",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "To the ___ of my knowledge, no one has touched anything on your desk.",
+          "answers": [
+            [
+              "best"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "You should smarten yourself ___ if you want to make a good impression.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I'm sure you'll do well at university if you're ___ in your mind about what you want to achieve.",
+          "answers": [
+            [
+              "clear"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "For each question, write one word which can be used in all three sentences. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "Try to keep your room ___ and tidy for when your friends come round.\nAfter examining me, the doctor gave me a ___ bill of health.\nYou should make a ___ break and tell Joel you don't want to see him again.",
+          "answers": [
+            "clean"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "We hope it won't be too long before we start a ___.\nMy dad thought that the whole thing reflected badly on the ___ name.\nOur dog's got a great personality and we all treat her like one of the ___.",
+          "answers": [
+            "family"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I moved to Birmingham, determined to make a ___ start.\nI'm afraid we're ___ out of bananas.\nThe new manager is ___ from university and doesn't have much experience, in my opinion.",
+          "answers": [
+            "fresh"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "There's a crack in the ___ of my glass.\nI had all my money invested in gold when the ___ dropped out of the market.\nThe police officer was determined to get to the ___ of things and asked a lot of questions.",
+          "answers": [
+            "bottom"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "You rarely see such ___ at such a low price.\nWhat's the most important ___ you look for in someone applying for a job here?\nAsk yourself whether you spend enough ___ time with your children.",
+          "answers": [
+            "quality"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "The youth club should be opening in the ___ future.\nPeople came from ___ and far to attend the festival.\nThe car didn't hit me, but it was a very ___ thing.",
+          "answers": [
+            "near"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 17,
+          "prompt": "Astronomers at the ___ have announced that they have discovered a new comet.",
+          "hint": "OBSERVE",
+          "answers": [
+            [
+              "observatory"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "The man was later charged with ___ a police officer.",
+          "hint": "PERSON",
+          "answers": [
+            [
+              "impersonating"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "I think that having a baby is an ___ responsibility.",
+          "hint": "AWE",
+          "answers": [
+            [
+              "awesome"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "We were all absolutely ___ when we heard the gunshot.",
+          "hint": "TERROR",
+          "answers": [
+            [
+              "terrified"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "The model was wearing a blue dress with ___ shoes.",
+          "hint": "MATCH",
+          "answers": [
+            [
+              "matching"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Passengers are requested to ___ themselves with the safety features of the aircraft.",
+          "hint": "FAMILIAR",
+          "answers": [
+            [
+              "familiarise",
+              "familiarize"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I don't wish to appear ___, but you are at least partly to blame for the situation, you know.",
+          "hint": "SYMPATHY",
+          "answers": [
+            [
+              "unsympathetic"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Your concern for animals is very ___, but are you sure you aren't accidentally making the problem worse?",
+          "hint": "ADMIRE",
+          "answers": [
+            [
+              "admirable"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Brendan's ___ rudeness is really just insecurity.",
+          "hint": "APPEAR",
+          "answers": [
+            [
+              "apparent"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Many people are rather ___ when they first get involved in politics, but they often change.",
+          "hint": "IDEAL",
+          "answers": [
+            [
+              "idealistic"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I don't have enough money to spend on luxury items.",
+          "keyword": "afford",
+          "prefix": "I",
+          "suffix": "on luxury items.",
+          "answers": [
+            "can't afford to spend money",
+            "cannot afford to spend money"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "You can see that they made a big effort with the school play.",
+          "keyword": "deal",
+          "prefix": "You can see that",
+          "suffix": "went into the school play.",
+          "answers": [
+            "a great deal of effort"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "I wonder why Grant quit his job.",
+          "keyword": "prompted",
+          "prefix": "I wonder",
+          "suffix": "his job.",
+          "answers": [
+            "what prompted Grant to quit"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "I passed the exam, but only just!",
+          "keyword": "scrape",
+          "prefix": "I managed",
+          "suffix": "the exam.",
+          "answers": [
+            "to scrape through"
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "There was a burning smell coming from the kitchen so I went to check on dinner.",
+          "keyword": "smelt",
+          "prefix": "I",
+          "suffix": "in the kitchen so I went to check on dinner.",
+          "answers": [
+            "smelt something burning"
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "We need business to improve soon or we won't survive the year.",
+          "keyword": "pick",
+          "prefix": "If",
+          "suffix": ", we won't survive the year.",
+          "answers": [
+            "business doesn't pick up soon",
+            "business does not pick up soon"
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "My parents made me redo my homework.",
+          "keyword": "made",
+          "prefix": "I",
+          "suffix": "my homework by my parents.",
+          "answers": [
+            "was made to redo"
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "Bob and Sheila came home in my car in the end.",
+          "keyword": "ended",
+          "prefix": "I",
+          "suffix": "home.",
+          "answers": [
+            "ended up driving Bob and Sheila"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "The sky suddenly went dark as a huge ___ of birds passed overhead.",
+          "options": [
+            "herd",
+            "flock",
+            "pack",
+            "tribe"
+          ],
+          "answer": "flock"
+        },
+        {
+          "num": 36,
+          "prompt": "The salesman neglected ___ that the price didn't include delivery.",
+          "options": [
+            "in mentioning",
+            "mentioning",
+            "mention",
+            "to mention"
+          ],
+          "answer": "to mention"
+        },
+        {
+          "num": 37,
+          "prompt": "___ of the students did well in the test.",
+          "options": [
+            "Only a few",
+            "Much",
+            "Little",
+            "Only a little"
+          ],
+          "answer": "Only a few"
+        },
+        {
+          "num": 38,
+          "prompt": "What kind of world do you want to leave behind for your ___?",
+          "options": [
+            "ancestors",
+            "predecessors",
+            "descendants",
+            "siblings"
+          ],
+          "answer": "descendants"
+        },
+        {
+          "num": 39,
+          "prompt": "My relationship with Isaac is one of ___ respect.",
+          "options": [
+            "mutual",
+            "compatible",
+            "relative",
+            "integral"
+          ],
+          "answer": "mutual"
+        },
+        {
+          "num": 40,
+          "prompt": "A sudden ___ of wind blew the letter out of my hand.",
+          "options": [
+            "speck",
+            "grain",
+            "flake",
+            "gust"
+          ],
+          "answer": "gust"
+        },
+        {
+          "num": 41,
+          "prompt": "My younger sister's in ___.",
+          "options": [
+            "the year 7 at school",
+            "a year 7 at the school",
+            "year 7 at school",
+            "the year 7 at the school"
+          ],
+          "answer": "year 7 at school"
+        },
+        {
+          "num": 42,
+          "prompt": "My old home was a sight for ___ eyes after I'd been away for so long.",
+          "options": [
+            "injured",
+            "hurting",
+            "painful",
+            "sore"
+          ],
+          "answer": "sore"
+        }
+      ]
+    }
+  ]
+}

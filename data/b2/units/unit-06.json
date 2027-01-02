@@ -1,0 +1,1200 @@
+{
+  "id": "unit-6",
+  "number": 6,
+  "type": "vocabulary",
+  "title": "Science and technology",
+  "bookPages": "36-39",
+  "pdfPages": [
+    38,
+    39,
+    40,
+    41
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "artificial",
+        "pos": "adj",
+        "definition": "not natural or real, but made by people: The growers use both natural and artificial light."
+      },
+      {
+        "word": "false",
+        "pos": "adj",
+        "definition": "made to look like something real: I realised that the man was wearing a false beard."
+      },
+      {
+        "word": "natural",
+        "pos": "adj",
+        "definition": "existing in nature, and not produced by people: This cloth is made from natural fibres."
+      },
+      {
+        "word": "physical",
+        "pos": "adj",
+        "definition": "real and able to be seen, touched or felt: There was no physical evidence to connect Whitman with the crime."
+      },
+      {
+        "word": "true",
+        "pos": "adj",
+        "definition": "based on facts or on things that really happened: The film is based on a true story."
+      },
+      {
+        "word": "accurate",
+        "pos": "adj",
+        "definition": "correct in every detail and without any mistakes: We need to get an accurate estimate of what the new building will cost."
+      },
+      {
+        "word": "method",
+        "pos": "n",
+        "definition": "a way of doing something, especially a planned or established way: We developed new methods of pollution control."
+      },
+      {
+        "word": "way",
+        "pos": "n",
+        "definition": "a method for doing something: There are so many delicious ways you can prepare chicken."
+      },
+      {
+        "word": "engine",
+        "pos": "n",
+        "definition": "the part of a vehicle that makes it move: There was a problem with the engine, so we took the car to the garage."
+      },
+      {
+        "word": "machine",
+        "pos": "n",
+        "definition": "a piece of equipment with moving parts that does a particular job: Sue showed him how to operate the washing machine."
+      },
+      {
+        "word": "motor",
+        "pos": "n",
+        "definition": "the part of a machine or vehicle that makes it work: The pump is powered by an electric motor."
+      },
+      {
+        "word": "aim",
+        "pos": "n",
+        "definition": "the thing that you hope to achieve by doing something: My main aim on this course is to gain confidence."
+      },
+      {
+        "word": "cause",
+        "pos": "n",
+        "definition": "an event, thing or person that makes something happen: The cause of death was found to be a heart attack."
+      },
+      {
+        "word": "reason",
+        "pos": "n",
+        "definition": "a fact, situation or intention that explains why something happened, why someone did something or why something is true: The police asked her the reason for her visit."
+      },
+      {
+        "word": "estimate",
+        "pos": "v",
+        "definition": "to guess or calculate an amount or value by using available information: It is impossible to estimate how many of the residents were affected."
+      },
+      {
+        "word": "calculate",
+        "pos": "v",
+        "definition": "to discover a number or amount by using mathematics: He calculates that the proposal would cost 4 million."
+      },
+      {
+        "word": "electric",
+        "pos": "adj",
+        "definition": "using or relating to electricity: I've just got a new electric toothbrush."
+      },
+      {
+        "word": "electronic",
+        "pos": "adj",
+        "definition": "using electricity and extremely small electrical parts, such as microchips: Our maths teacher said that we're allowed to use electronic calculators in the exam."
+      },
+      {
+        "word": "invent",
+        "pos": "v",
+        "definition": "to design or create something that did not exist before: Alfred Nobel invented dynamite."
+      },
+      {
+        "word": "discover",
+        "pos": "v",
+        "definition": "to find something that was hidden or that no one knew about before: William Herschel discovered Uranus in 1781."
+      },
+      {
+        "word": "research",
+        "pos": "n",
+        "definition": "the detailed study of something in order to discover new facts: He did some research into the causes of lung cancer."
+      },
+      {
+        "word": "experiment",
+        "pos": "n",
+        "definition": "a scientific test to find out what happens to someone or something in particular conditions: Researchers now need to conduct further experiments."
+      },
+      {
+        "word": "progress",
+        "pos": "n",
+        "definition": "the process of developing or improving: Keep me informed about the progress of the project."
+      },
+      {
+        "word": "development",
+        "pos": "n",
+        "definition": "change, growth or improvement over a period of time: The development in the country's economy means that more people are able to buy their own homes."
+      },
+      {
+        "word": "modern",
+        "pos": "adj",
+        "definition": "relating to or belonging to the present time: Modern offices are usually full of computers."
+      },
+      {
+        "word": "new",
+        "pos": "adj",
+        "definition": "recently made, invented or developed: They are going to build a new office block here."
+      },
+      {
+        "word": "industry",
+        "pos": "n",
+        "definition": "all the businesses involved in producing a particular type of goods or services: The new tax will affect everyone in the fishing industry."
+      },
+      {
+        "word": "factory",
+        "pos": "n",
+        "definition": "a building where large quantities of goods are produced using machines: She works in a factory."
+      },
+      {
+        "word": "award",
+        "pos": "n",
+        "definition": "a prize that is given to someone who has achieved something: She won the Player of the Year award."
+      },
+      {
+        "word": "reward",
+        "pos": "n",
+        "definition": "something good that happens or that you receive because of something that you have done: You deserve a day off as a reward for working so hard."
+      },
+      {
+        "word": "take place",
+        "pos": "phr",
+        "definition": "to happen: The Olympics take place every four years."
+      },
+      {
+        "word": "occur",
+        "pos": "v",
+        "definition": "to happen: The police said that the accident occurred at about 4.30 pm."
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "break down",
+        "meaning": "stop working (for a machine, etc)"
+      },
+      {
+        "verb": "carry out",
+        "meaning": "perform an experiment, etc"
+      },
+      {
+        "verb": "come off",
+        "meaning": "succeed"
+      },
+      {
+        "verb": "come on",
+        "meaning": "develop or make progress"
+      },
+      {
+        "verb": "come up with",
+        "meaning": "think of (an idea, a plan, etc)"
+      },
+      {
+        "verb": "cut off",
+        "meaning": "stop the supply of sth"
+      },
+      {
+        "verb": "find out",
+        "meaning": "discover information, etc"
+      },
+      {
+        "verb": "give off",
+        "meaning": "produce sth such as heat or a smell"
+      },
+      {
+        "verb": "narrow down",
+        "meaning": "reduce the number of possibilities"
+      },
+      {
+        "verb": "plug in",
+        "meaning": "connect to the electricity supply"
+      },
+      {
+        "verb": "put through",
+        "meaning": "connect by phone"
+      },
+      {
+        "verb": "turn into",
+        "meaning": "change into sth different"
+      },
+      {
+        "verb": "turn off",
+        "meaning": "stop a machine working"
+      },
+      {
+        "verb": "work out",
+        "meaning": "find the solution to a problem, etc"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "attempt",
+        "example": "make an attempt (at sth/doing / to do); attempt to do; in an attempt to do"
+      },
+      {
+        "phrase": "average",
+        "example": "on average"
+      },
+      {
+        "phrase": "beginning",
+        "example": "in the beginning; at the beginning (of sth); beginning with"
+      },
+      {
+        "phrase": "bottom",
+        "example": "at/on the bottom (of sth)"
+      },
+      {
+        "phrase": "cause",
+        "example": "(be/find/look for/etc) the cause of sth"
+      },
+      {
+        "phrase": "conclusion",
+        "example": "come to/reach the conclusion (that); in conclusion"
+      },
+      {
+        "phrase": "experiment",
+        "example": "do/perform/carry out an experiment (on sth); experiment with sth/doing"
+      },
+      {
+        "phrase": "fact",
+        "example": "in fact; as a matter of fact; the fact (of the matter) is (that); face the facts"
+      },
+      {
+        "phrase": "introduction",
+        "example": "with the introduction of sth; an introduction to sth/sb"
+      },
+      {
+        "phrase": "phone call",
+        "example": "make/receive/get a phone call"
+      },
+      {
+        "phrase": "photo(graph)",
+        "example": "take a photo (of sth/sb)"
+      },
+      {
+        "phrase": "research",
+        "example": "carry out / do research (on/into sth)"
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "cause sth (to do)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "consider sth/doing; consider if/whether; consider sb for sth; consider it strange, etc (for sb to do)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "discuss sth/doing (with sb)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "explain that; explain sth (to sb)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "intend to do/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "know (about) sth/doing; know of sb; be known as sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "look at/for sth/sb; look forward to sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "manage to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "plan sth; plan to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "possible (for sb) to do; find sth possible; find it impossible to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "result of sth/doing; result in sth; result in (your) doing; result from sth/doing; as a result of sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "wonder about sth/doing; wonder if/whether/why"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "appear",
+        "forms": [
+          "appearance",
+          "apparently"
+        ]
+      },
+      {
+        "root": "build",
+        "forms": [
+          "builder",
+          "building"
+        ]
+      },
+      {
+        "root": "discover",
+        "forms": [
+          "discovery"
+        ]
+      },
+      {
+        "root": "explain",
+        "forms": [
+          "explanation"
+        ]
+      },
+      {
+        "root": "important",
+        "forms": [
+          "unimportant",
+          "importance",
+          "importantly"
+        ]
+      },
+      {
+        "root": "introduce",
+        "forms": [
+          "introduction",
+          "introductory"
+        ]
+      },
+      {
+        "root": "invent",
+        "forms": [
+          "inventor",
+          "invention"
+        ]
+      },
+      {
+        "root": "observe",
+        "forms": [
+          "observer",
+          "observation"
+        ]
+      },
+      {
+        "root": "possible",
+        "forms": [
+          "impossible",
+          "(im)possibility",
+          "(im)possibly"
+        ]
+      },
+      {
+        "root": "psychology",
+        "forms": [
+          "psychologist",
+          "psychological(ly)"
+        ]
+      },
+      {
+        "root": "research",
+        "forms": [
+          "researcher"
+        ]
+      },
+      {
+        "root": "revolution",
+        "forms": [
+          "revolutionary"
+        ]
+      },
+      {
+        "root": "science",
+        "forms": [
+          "scientist",
+          "(un)scientific(ally)"
+        ]
+      },
+      {
+        "root": "technology",
+        "forms": [
+          "technological(ly)",
+          "technical(ly)",
+          "technician",
+          "technique"
+        ]
+      },
+      {
+        "root": "wood",
+        "forms": [
+          "wooden"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary in contrast",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "title": "Modern science",
+      "passage": "It seems entirely (1) ___ to us that there are teams of scientists in universities and other institutions around the world, attempting to (2) ___ the way the world works. However, it hasn't always been that (3) ___. Although the scientific method is now four or five hundred years old, the ancient Greeks, for example, believed that they could work out the (4) ___ of natural events just by the power of thought.\n\nDuring the 17th century, more and more people began to realise that they could (5) ___ their scientific ideas by designing a relevant (6) ___ and seeing what happened. A lot of (7) ___ was made in this way by individual scientists. These men and women often worked alone, carrying out (8) ___ into many different areas of science, and they often received very little (9) ___ for their hard work. At the start of the 20th century, though, it became (10) ___ that science was becoming more complicated and more expensive. The individual scientist disappeared, to be replaced by highly qualified teams of experts. Modern science was born.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "(1)",
+          "options": [
+            "physical",
+            "natural",
+            "typical",
+            "real"
+          ],
+          "answer": "natural"
+        },
+        {
+          "num": 2,
+          "prompt": "(2)",
+          "options": [
+            "create",
+            "invent",
+            "construct",
+            "discover"
+          ],
+          "answer": "discover"
+        },
+        {
+          "num": 3,
+          "prompt": "(3)",
+          "options": [
+            "route",
+            "method",
+            "way",
+            "technique"
+          ],
+          "answer": "way"
+        },
+        {
+          "num": 4,
+          "prompt": "(4)",
+          "options": [
+            "aims",
+            "reasons",
+            "causes",
+            "impulses"
+          ],
+          "answer": "causes"
+        },
+        {
+          "num": 5,
+          "prompt": "(5)",
+          "options": [
+            "calculate",
+            "estimate",
+            "measure",
+            "test"
+          ],
+          "answer": "test"
+        },
+        {
+          "num": 6,
+          "prompt": "(6)",
+          "options": [
+            "experiment",
+            "research",
+            "attempt",
+            "analysis"
+          ],
+          "answer": "experiment"
+        },
+        {
+          "num": 7,
+          "prompt": "(7)",
+          "options": [
+            "development",
+            "movement",
+            "progress",
+            "evolution"
+          ],
+          "answer": "progress"
+        },
+        {
+          "num": 8,
+          "prompt": "(8)",
+          "options": [
+            "research",
+            "experiment",
+            "discovery",
+            "education"
+          ],
+          "answer": "research"
+        },
+        {
+          "num": 9,
+          "prompt": "(9)",
+          "options": [
+            "award",
+            "prize",
+            "gift",
+            "reward"
+          ],
+          "answer": "reward"
+        },
+        {
+          "num": 10,
+          "prompt": "(10)",
+          "options": [
+            "clear",
+            "true",
+            "accurate",
+            "actual"
+          ],
+          "answer": "clear"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary in contrast",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Many materials have been used for ___ teeth, including wood.",
+          "options": [
+            "artificial",
+            "false"
+          ],
+          "answer": "false"
+        },
+        {
+          "num": 2,
+          "prompt": "Be careful! You might give yourself an ___ shock!",
+          "options": [
+            "electric",
+            "electronic"
+          ],
+          "answer": "electric"
+        },
+        {
+          "num": 3,
+          "prompt": "I'm afraid the problem with your washing machine is the ___.",
+          "options": [
+            "engine",
+            "motor"
+          ],
+          "answer": "motor"
+        },
+        {
+          "num": 4,
+          "prompt": "Many employers in the chemicals ___ object to the new law.",
+          "options": [
+            "industry",
+            "factory"
+          ],
+          "answer": "industry"
+        },
+        {
+          "num": 5,
+          "prompt": "My computing exam is ___ next week.",
+          "options": [
+            "taking place",
+            "occurring"
+          ],
+          "answer": "taking place"
+        },
+        {
+          "num": 6,
+          "prompt": "Technology is a fundamental part of ___ life.",
+          "options": [
+            "new",
+            "modern"
+          ],
+          "answer": "modern"
+        },
+        {
+          "num": 7,
+          "prompt": "We had our car serviced and it seems there's a problem with the ___.",
+          "options": [
+            "engine",
+            "machine"
+          ],
+          "answer": "engine"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "plug",
+        "turn",
+        "carry",
+        "narrow",
+        "put",
+        "work",
+        "come",
+        "break"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "A lorry had ___ down on the motorway and we had to wait for over an hour.",
+          "answers": [
+            [
+              "broken"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I have ___ it down to two computer games, but I still can't make up my mind.",
+          "answers": [
+            [
+              "narrowed"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I wish you would ___ the TV off and go outside and get some exercise.",
+          "answers": [
+            [
+              "turn"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Scientists are trying to ___ out ways to reduce pollution from aircraft.",
+          "answers": [
+            [
+              "work"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Tomorrow, we will be ___ out an experiment to test this theory.",
+          "answers": [
+            [
+              "carrying"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Who ___ up with the idea of the ball-point pen?",
+          "answers": [
+            [
+              "came"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'll just ___ you through to our research department. Please hold on.",
+          "answers": [
+            [
+              "put"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "No wonder the vacuum cleaner isn't working. You haven't ___ it in!",
+          "answers": [
+            [
+              "plugged"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "Alex's electricity was cut ..."
+        },
+        {
+          "num": 2,
+          "text": "Wear a mask because these chemicals give ..."
+        },
+        {
+          "num": 3,
+          "text": "I'm writing an essay and I need to find ..."
+        },
+        {
+          "num": 4,
+          "text": "I was pleased that our gamble came ..."
+        },
+        {
+          "num": 5,
+          "text": "Alchemists spent years trying to turn ..."
+        },
+        {
+          "num": 6,
+          "text": "Your teacher says you've really come ..."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "off because she forgot to pay the bill."
+        },
+        {
+          "key": "B",
+          "text": "metals such as lead into gold."
+        },
+        {
+          "key": "C",
+          "text": "out who discovered penicillin."
+        },
+        {
+          "key": "D",
+          "text": "on in physics over the last year."
+        },
+        {
+          "key": "E",
+          "text": "off fumes that can be harmful."
+        },
+        {
+          "key": "F",
+          "text": "off and the experiment was a success."
+        }
+      ],
+      "answers": {
+        "1": "A",
+        "2": "E",
+        "3": "C",
+        "4": "F",
+        "5": "B",
+        "6": "D"
+      }
+    },
+    {
+      "letter": "E",
+      "section": "Phrases and collocations",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't think people should be allowed to perform experiments ___ animals.",
+          "options": [
+            "for",
+            "over",
+            "on",
+            "to"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 2,
+          "prompt": "There was an explosion in technology ___ the beginning of the 20th century.",
+          "options": [
+            "in",
+            "at",
+            "through",
+            "on"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 3,
+          "prompt": "Let's face ___ – we are destroying the environment and we need to do something now.",
+          "options": [
+            "truth",
+            "facts",
+            "things",
+            "information"
+          ],
+          "answer": "facts"
+        },
+        {
+          "num": 4,
+          "prompt": "The distance from the Earth to the Sun is, ___ average, about 149 million kilometres.",
+          "options": [
+            "by",
+            "on",
+            "from",
+            "in"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 5,
+          "prompt": "It's amazing that creatures survive ___ the bottom of the ocean.",
+          "options": [
+            "in",
+            "by",
+            "at",
+            "to"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 6,
+          "prompt": "Fox Talbot ___ the first photograph in 1835.",
+          "options": [
+            "gave",
+            "did",
+            "drew",
+            "took"
+          ],
+          "answer": "took"
+        },
+        {
+          "num": 7,
+          "prompt": "Researchers have ___ to the conclusion that your personality is affected by your genes.",
+          "options": [
+            "come",
+            "got",
+            "reached",
+            "arrived"
+          ],
+          "answer": "come"
+        },
+        {
+          "num": 8,
+          "prompt": "Do you mind if I just ___ a quick phone call from here?",
+          "options": [
+            "do",
+            "take",
+            "have",
+            "make"
+          ],
+          "answer": "make"
+        },
+        {
+          "num": 9,
+          "prompt": "Many lives were saved ___ the introduction of antibiotics.",
+          "options": [
+            "into",
+            "at",
+            "with",
+            "in"
+          ],
+          "answer": "with"
+        },
+        {
+          "num": 10,
+          "prompt": "The ___ of the nuclear accident is still unknown.",
+          "options": [
+            "reason",
+            "cause",
+            "base",
+            "motive"
+          ],
+          "answer": "cause"
+        },
+        {
+          "num": 11,
+          "prompt": "My father works at the university, doing research ___ weather control.",
+          "options": [
+            "on",
+            "to",
+            "of",
+            "from"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 12,
+          "prompt": "The telescope will photograph distant galaxies, ___ an attempt to understand their past.",
+          "options": [
+            "on",
+            "for",
+            "with",
+            "in"
+          ],
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word patterns",
+      "instruction": "Find the extra word in each line.",
+      "type": "passage-error",
+      "passage": "The future\n1 We were discussing about the future in class today. Some people were\n2 wondering it whether we would have to live in space when we destroy\n3 our own planet. I explained them that the answer lies in technology because\n4 scientists are intend to develop forms of energy that will not damage the\n5 environment. The problems caused as being a result of technology will be\n6 solved by technology. I am look forward to our next discussion.",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "We were discussing about the future in class today. Some people were",
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "wondering it whether we would have to live in space when we destroy",
+          "answers": [
+            "it"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "our own planet. I explained them that the answer lies in technology because",
+          "answers": [
+            "them"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "scientists are intend to develop forms of energy that will not damage the",
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "environment. The problems caused as being a result of technology will be",
+          "answers": [
+            "being"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "solved by technology. I am look forward to our next discussion.",
+          "answers": [
+            "am"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The mistake by scientists caused a massive explosion.",
+          "keyword": "in",
+          "prefix": "The mistake by scientists",
+          "suffix": "a massive explosion.",
+          "answers": [
+            "resulted in"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Dr Atherton finally succeeded in discovering the secret formula.",
+          "keyword": "managed",
+          "prefix": "Dr Atherton finally",
+          "suffix": "the secret formula.",
+          "answers": [
+            "managed to discover"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Another name for iron oxide is 'fool's gold'.",
+          "keyword": "as",
+          "prefix": "Iron oxide",
+          "suffix": "'fool's gold'.",
+          "answers": [
+            "is also known as"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Many local residents intend to protest about the nuclear power plant.",
+          "keyword": "plan",
+          "prefix": "Many local residents",
+          "suffix": "about the nuclear power plant.",
+          "answers": [
+            "plan to protest"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We are thinking of appointing Dr Knight to the position of Professor.",
+          "keyword": "considering",
+          "prefix": "We",
+          "suffix": "the position of Professor.",
+          "answers": [
+            "are considering Dr Knight for",
+            "'re considering Dr Knight for"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We cannot live in outer space without special equipment.",
+          "keyword": "us",
+          "prefix": "It",
+          "suffix": "to live in outer space without special equipment.",
+          "answers": [
+            "is impossible for us",
+            "'s impossible for us",
+            "is not possible for us",
+            "isn't possible for us"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "Qualcomp Powertop",
+      "passage": "Qualcomp have just brought out their (1) ___ new handheld computer, the Powertop. It's (2) ___ not to love it, with its smooth, shiny (3) ___ and its bright screen. It might not be the best (4) ___ to handheld computing because it is quite advanced, but you'll find an (5) ___ of all the features in the detailed manual. The Powertop has been (6) ___ designed to fit a lot of computing power in your palm. The (7) ___ of a unique wireless Internet connection means there's a world of (8) ___ just waiting for you. We give the Powertop nine out of ten.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "REVOLUTION",
+          "answers": [
+            "revolutionary"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "POSSIBLE",
+          "answers": [
+            "impossible"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "APPEAR",
+          "answers": [
+            "appearance"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "INTRODUCE",
+          "answers": [
+            "introduction"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "EXPLAIN",
+          "answers": [
+            "explanation"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "SCIENCE",
+          "answers": [
+            "scientifically"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "INVENT",
+          "answers": [
+            "invention"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "DISCOVER",
+          "answers": [
+            "discovery"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Word formation",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Did you know that George Washington had ___ (WOOD) teeth?",
+          "answers": [
+            [
+              "wooden"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The old astronomer patiently made his ___ (OBSERVE) and wrote down what he saw.",
+          "answers": [
+            [
+              "observation",
+              "observations"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ (RESEARCH) have announced that a major breakthrough has been made.",
+          "answers": [
+            [
+              "Researchers"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm planning to train as a ___ (PSYCHOLOGY) when I grow up.",
+          "answers": [
+            [
+              "psychologist"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "That red ___ (BUILD) over there is the Science Department.",
+          "answers": [
+            [
+              "building"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The scientist said she had an announcement of international ___ (IMPORTANT).",
+          "answers": [
+            [
+              "importance"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Science Weekly has a special ___ (INTRODUCE) offer – the first issue is free!",
+          "answers": [
+            [
+              "introductory"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "If there are aliens out there, do you think they are much more ___ (TECHNOLOGY) advanced than we are?",
+          "answers": [
+            [
+              "technologically"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

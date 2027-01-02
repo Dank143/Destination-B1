@@ -1,0 +1,407 @@
+{
+  "id": "review-12",
+  "number": 12,
+  "type": "review",
+  "title": "Review 12",
+  "subtitle": "Units 23 and 24",
+  "unitsCovered": [
+    23,
+    24
+  ],
+  "bookPages": "200-201",
+  "pdfPages": [
+    200,
+    201
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals to form a word that fits in the space. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Culture clashes",
+      "passage": "One (1) ___ (CHARACTER) of the modern world is that people increasingly find themselves living side by side with people from other cultures. While in the past people with different cultures were able to live quite (2) ___ (SEPARATE), high mobility and freedom of movement mean that we are more likely today to be confronted with people whose way of life is (3) ___ (FAMILIAR) to us. In such circumstances, (4) ___ (RACE) is a real danger.\nPeople feel a tremendous (5) ___ (LOYAL) to their own culture, and are often unwilling to develop an (6) ___ (APPRECIATE) of the positive aspects of other cultures. They may feel that another culture presents a threat to their own (7) ___ (INHERIT), one that could even lead to the (8) ___ (APPEAR) of certain aspects of their way of life. Often, however, this threat is more a matter of (9) ___ (PERCEIVE) than reality and different groups live in (10) ___ (RELATE) harmony in many parts of the world.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "characteristic"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "separately"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "unfamiliar"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "racism"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "loyalty"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "appreciation"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "heritage"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "disappearance"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "perception"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "relative"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word or phrase. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "We've arranged ___ Michael at the restaurant at nine.",
+          "options": [
+            "to meet",
+            "meeting"
+          ],
+          "answer": "to meet"
+        },
+        {
+          "num": 12,
+          "prompt": "Would you mind ___ a little so I can see the TV?",
+          "options": [
+            "to move",
+            "moving"
+          ],
+          "answer": "moving"
+        },
+        {
+          "num": 13,
+          "prompt": "I'm sorry, but nothing justifies ___ like that.",
+          "options": [
+            "to behave",
+            "behaving"
+          ],
+          "answer": "behaving"
+        },
+        {
+          "num": 14,
+          "prompt": "Mum didn't like the idea of our neighbour giving me such an expensive present and I was made ___ it back.",
+          "options": [
+            "give",
+            "to give"
+          ],
+          "answer": "to give"
+        },
+        {
+          "num": 15,
+          "prompt": "I'll always remember ___ Elvis Presley perform live.",
+          "options": [
+            "to see",
+            "seeing"
+          ],
+          "answer": "seeing"
+        },
+        {
+          "num": 16,
+          "prompt": "Please don't hesitate ___ us if you require further information.",
+          "options": [
+            "to contact",
+            "contacting"
+          ],
+          "answer": "to contact"
+        },
+        {
+          "num": 17,
+          "prompt": "I hope we don't end up ___ the boat because of the traffic.",
+          "options": [
+            "to miss",
+            "missing"
+          ],
+          "answer": "missing"
+        },
+        {
+          "num": 18,
+          "prompt": "I didn't dare ___ Angus about his argument with Kate.",
+          "options": [
+            "to ask",
+            "asking"
+          ],
+          "answer": "to ask"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Austin and his father are very similar, aren't they? **after**\nAustin ___, doesn't he?",
+          "answers": [
+            "takes after his father"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I realised that I was standing outside the house I was looking for. **myself**\nI ___ outside the house I was looking for.",
+          "answers": [
+            "found myself standing"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "I was surprised Sarah couldn't do the maths problem because it was very easy. **play**\nThe maths problem ___, and I was surprised Sarah couldn't do it.",
+          "answers": [
+            "was child's play"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Chris's interests are completely different from mine. **common**\nI don't ___ Chris.",
+          "answers": [
+            "have anything in common with",
+            "have much in common with",
+            "have any interests in common with"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I can spend more time with my grandchildren when I retire. **free**\nRetirement ___ more time with my grandchildren.",
+          "answers": [
+            "will free me up to spend",
+            "will free me to spend"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "When I met my cousin from America for the first time, we really liked each other straight away. **house**\nMy cousin and I ___ when we first met.",
+          "answers": [
+            "got on like a house on fire"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Do you want to go to the cinema this evening? **like**\nDo you ___ to the cinema this evening?",
+          "answers": [
+            "feel like going"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I left my last job because I didn't really agree with my manager's approach. **eye**\nI left my last job because I ___ with my manager.",
+          "answers": [
+            "didn't really see eye to eye"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Nathan was lucky enough to be born ___ a very wealthy family.",
+          "answers": [
+            [
+              "into"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "The cathedral features ___ a documentary about important buildings.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "I think the state pension should be equal ___ half the average salary.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "The new law is unworkable ___ this respect: it doesn't define the offence well enough.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "The Prime Minister claimed that it wouldn't be ___ the national interest to join the new organisation.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "This rare species of bird is native ___ Tasmania and isn't found anywhere else.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "The Queen wasn't at the event ___ person, but she did send someone to represent her.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "Some say that hang-gliding is the nearest thing ___ being able to fly like a bird.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "What you're saying now ___ what you said earlier.",
+          "options": [
+            "disputes",
+            "contradicts",
+            "comprises",
+            "interferes"
+          ],
+          "answer": "contradicts"
+        },
+        {
+          "num": 36,
+          "prompt": "The speaker stopped ___ his notes before continuing.",
+          "options": [
+            "checking",
+            "check",
+            "to check",
+            "to checking"
+          ],
+          "answer": "to check"
+        },
+        {
+          "num": 37,
+          "prompt": "I read somewhere that the youngest ___ in a family is often the funniest.",
+          "options": [
+            "sibling",
+            "spouse",
+            "guardian",
+            "citizen"
+          ],
+          "answer": "sibling"
+        },
+        {
+          "num": 38,
+          "prompt": "Many people consider Davies ___ the finest artist of his generation.",
+          "options": [
+            "be",
+            "being",
+            "to be",
+            "to being"
+          ],
+          "answer": "to be"
+        },
+        {
+          "num": 39,
+          "prompt": "After the investigation, the accident was put down to human ___.",
+          "options": [
+            "mistake",
+            "wrong",
+            "error",
+            "slip"
+          ],
+          "answer": "error"
+        },
+        {
+          "num": 40,
+          "prompt": "Do you think the generation ___ between parents and teenagers is getting wider?",
+          "options": [
+            "split",
+            "divide",
+            "crack",
+            "gap"
+          ],
+          "answer": "gap"
+        },
+        {
+          "num": 41,
+          "prompt": "Everyone started to ___ around the old woman on the floor, but no one offered her any help.",
+          "options": [
+            "crowd",
+            "spread",
+            "put",
+            "hang"
+          ],
+          "answer": "crowd"
+        },
+        {
+          "num": 42,
+          "prompt": "Rebecca didn't deserve ___ punished quite so severely, if you ask me.",
+          "options": [
+            "be",
+            "being",
+            "to be",
+            "to being"
+          ],
+          "answer": "to be"
+        }
+      ]
+    }
+  ]
+}

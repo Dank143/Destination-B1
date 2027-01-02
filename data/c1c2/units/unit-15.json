@@ -1,0 +1,1167 @@
+{
+  "id": "unit-15",
+  "number": 15,
+  "type": "grammar",
+  "title": "Adjectives and adverbs",
+  "bookPages": "122-127",
+  "pdfPages": [
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "lessons": [
+    {
+      "heading": "Position of adjectives",
+      "uses": [
+        {
+          "use": "Before a noun",
+          "example": "I love your new house."
+        },
+        {
+          "use": "After verbs such as appear, be, become, feel, get, grow, look, seem, smell, sound, taste and turn",
+          "example": "The material this dress is made out of feels rough."
+        }
+      ],
+      "watchOut": [
+        "The verbs in the table above are not normally followed by adverbs. However, some of them can be followed by adverbs when the verb refers to an action.\n✓ She **looked angrily** at the man behind the counter.",
+        "After as, how, so, this (= so), that (= so) and too, adjectives come before the article.\n✓ I could never live in **as crowded a city** as Tokyo.\n✓ Tokyo's **so/that crowded a city** that I'd hate to live there.\n✓ **How crowded a city** is Tokyo?\n✓ I could never live in Tokyo – it's **too crowded a city**.",
+        "Some adjectives only appear after a verb and not before a noun. These include adjectives beginning with a-, such as afraid, aghast, alike, alive, alone, asleep, awake, etc.\n✓ A boy was **asleep** in the street. (✗ There was an asleep boy in the street.)"
+      ]
+    },
+    {
+      "heading": "Position of multiple adjectives",
+      "uses": [
+        {
+          "use": "When more than one adjective is used before a noun, they usually appear in the following order, sometimes separated by commas: judgement, size, shape, colour, origin, material, purpose",
+          "example": "We've got a lovely little wooden cabin in the mountains. / I love your long, red, Chinese, silk curtains. / What you need for your living room is a large oak dining table."
+        }
+      ]
+    },
+    {
+      "heading": "Adjectives used as nouns",
+      "uses": [
+        {
+          "use": "To refer to members of a general social group",
+          "example": "We need to provide better housing for the poor."
+        },
+        {
+          "use": "To refer to members of a specific group",
+          "example": "When the building collapsed, the injured were rushed to hospital."
+        },
+        {
+          "use": "To refer to some nationalities",
+          "example": "The French have introduced new housing regulations in Paris."
+        }
+      ]
+    },
+    {
+      "heading": "Position of adverbs",
+      "uses": [
+        {
+          "use": "Adverbs do not normally appear between a verb and its direct object.",
+          "example": "✓ They built the house very quickly. (✗ They built very quickly the house.)"
+        },
+        {
+          "use": "With verbs formed using auxiliary verbs, the adverb normally follows the (first) auxiliary.",
+          "example": "✓ The town has always been popular with tourists. / ✓ Our house will probably have been decorated by the time you get there."
+        },
+        {
+          "use": "Adverbs of frequency (always, often, etc) follow auxiliary verbs and be and come before other verbs.",
+          "example": "✓ I'm rarely in the city centre. / ✓ I rarely go to the city centre."
+        },
+        {
+          "use": "Connecting adverbs usually go at the beginning of a clause.",
+          "example": "✓ We bought it as an investment; then, all the property prices in the area fell."
+        }
+      ],
+      "helpfulHints": [
+        "There are three places in a clause where an adverb (or adverbial phrase) might appear: at the beginning, at the end and with the verb. Different kinds of adverb go in different positions, and some may go in more than one position."
+      ]
+    },
+    {
+      "heading": "Comparisons",
+      "uses": [
+        {
+          "use": "Comparative: to compare things or people that are different",
+          "example": "Your flat is much bigger and more comfortable than ours."
+        },
+        {
+          "use": "Superlative: to compare one member of a group of people or things with the whole group",
+          "example": "Mexico City is probably my least favourite city. / I think my home town is the best place in the world."
+        }
+      ]
+    },
+    {
+      "heading": "Comparative and superlative modifiers",
+      "uses": [
+        {
+          "use": "Modifiers with comparatives: (quite) a bit, a great deal, a good deal, a little, (quite) a lot, any, considerably, even, far, just, little, much, no, slightly, somewhat",
+          "example": "This area has become considerably more crowded and far noisier in the last ten years."
+        },
+        {
+          "use": "Modifiers with superlatives: by far, far and away, easily, far from, much, quite",
+          "example": "If you ask me, Ladybridge is easily the nicest area of town to live in."
+        }
+      ]
+    },
+    {
+      "heading": "Structures used to make comparisons",
+      "uses": [
+        {
+          "use": "(nearly/almost/just/half/twice/easily/etc) as ... as",
+          "example": "Platinum is about twice as expensive as gold."
+        },
+        {
+          "use": "not (nearly/quite) as/so ... as",
+          "example": "Iron isn't nearly as hard as diamond."
+        },
+        {
+          "use": "nothing like as ... as / nowhere near as ... as",
+          "example": "Iron is nothing like as / nowhere near as hard as diamond."
+        },
+        {
+          "use": "the ... , the ...",
+          "example": "The taller the building, the greater the fire risk."
+        }
+      ],
+      "watchOut": [
+        "✓ Paper **is not nearly as strong as** plastic. (large difference between the things being referred to)",
+        "✓ Gold **is not quite as valuable as** it was last month. (small difference between the things being referred to)"
+      ]
+    },
+    {
+      "heading": "Gradable and ungradable adjectives",
+      "uses": [
+        {
+          "use": "Modifiers with ungradable adjectives: absolutely, completely, quite, totally, utterly, etc",
+          "example": "After working on the building site all day, Tim was absolutely exhausted."
+        },
+        {
+          "use": "Modifiers with gradable adjectives: a bit, a little, fairly, quite, really, too, very, etc",
+          "example": "Pete was a bit tired after working on the building site all day, but it wasn't too bad."
+        }
+      ],
+      "helpfulHints": [
+        "Ungradable adjectives describe qualities which are extreme and which cannot be 'more' or 'less', eg amazing, dead, exhausted, fantastic, helpless, impossible, incredible, necessary, perfect, pointless, right, splendid, unacceptable, wonderful, wrong, etc. Other adjectives are gradable."
+      ],
+      "watchOut": [
+        "When quite is used with gradable adjectives, it means 'rather, fairly'. When quite is used with ungradable adjectives, it means 'absolutely, completely'.\n✓ Our flat's **quite** nice, but not perfect.\n✓ I love your flat! The balconies are **quite** splendid!"
+      ]
+    },
+    {
+      "heading": "Confusing cases",
+      "uses": [
+        {
+          "use": "Some words have the same form as an adjective and as an adverb and some also form adverbs with -ly. The different forms can have different meanings: fair / fairly, free / freely, late / lately, short / shortly, fast, hard / hardly, near / nearly, straight, fine / finely, high / highly, right / rightly, well, wide / widely",
+          "example": "✓ Sandstone is not a very hard material. / ✓ Hit it too hard and you'll break it. / ✓ I could hardly hear the music. (✗ Hit it too hardly and you'll break it.)"
+        }
+      ],
+      "watchOut": [
+        "Some adjectives end in -ly, eg costly, deadly, friendly, likely, lively, lonely, lovely. They do not form adverbs, but we often use a phrase such as in a ... way to describe how something is done.\n✓ She looked at me **in a very friendly way**."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If the word in bold is correct, put a tick. If it is incorrect, rewrite it correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Whenever she gets home from work, Mum always seems **unhappily** about something.",
+          "answers": [
+            "unhappy"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I don't know what's in it, but it smells **strongly** of cinnamon.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "When Terry finally became **calmly**, I asked him what had happened.",
+          "answers": [
+            "calm"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm glad I didn't go on holiday with Efy and Graham because it sounded **dreadfully**.",
+          "answers": [
+            "dreadful"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's hard to believe that the seeds you planted have grown so **quickly**.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The car sped past me and turned **sharply** into the next street.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The actors could tell that the audience were growing **restlessly**.",
+          "answers": [
+            "restless"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Why are you looking so **accusingly** at me?",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Add some chilli to the curry because it doesn't taste **spicily** enough.",
+          "answers": [
+            "spicy"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I don't think I get **angrily** very often, but one or two people do really annoy me.",
+          "answers": [
+            "angry"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "In the darkness, I felt **nervously** for the light switch and finally found it.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Tim appeared **tiredly** after his tennis match.",
+          "answers": [
+            "tired"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences using the words in bold. Add any other words you need.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I haven't had this ___ at work for a long time. (**day, hard**)",
+          "answers": [
+            [
+              "hard a day"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "So ___ was it that I never went back to that country again. (**experience, frightening**)",
+          "answers": [
+            [
+              "frightening an experience"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If we'd known how ___ it was going to be, we wouldn't have agreed to do it. (**difficult, task**)",
+          "answers": [
+            [
+              "difficult a task"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It was as ___ as I'd seen in a long time. (**moving, performance**)",
+          "answers": [
+            [
+              "moving a performance"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Alex has got that ___ he never seems to have to work hard at school. (**good, memory**)",
+          "answers": [
+            [
+              "good a memory"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It was too ___ to turn down. (**offer, tempting**)",
+          "answers": [
+            [
+              "tempting an offer"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "No matter how ___ you have, there's always the risk of failure. (**career, successful**)",
+          "answers": [
+            [
+              "successful a career"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I don't think I'll ever be as ___ as my brother. (**good, pianist**)",
+          "answers": [
+            [
+              "good a pianist"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the sentences using the words in bold in the correct order.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Oh, what a/an ___ sculpture! Did you buy it when you were there? (**African, gorgeous, little**)",
+          "answers": [
+            [
+              "gorgeous little African",
+              "a gorgeous little African"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Have you seen my ___ boots anywhere? I'm sure I left them here. (**black, climbing, leather**)",
+          "answers": [
+            [
+              "black leather climbing"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "They've got some ___ shoes in the sale at Derbyshire's. (**ballet, fantastic, pink, Russian, silk**)",
+          "answers": [
+            [
+              "fantastic pink Russian silk ballet"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Didn't the bride look lovely in that ___ dress? (**beautiful, cotton, cream, wedding**)",
+          "answers": [
+            [
+              "beautiful cream cotton wedding"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Does Spencer still drive that ___ car of his? (**blue, foreign, ugly**)",
+          "answers": [
+            [
+              "ugly blue foreign"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It's hard to imagine that such a ___ frog is so important to the local environment. (**Amazonian, green, tiny**)",
+          "answers": [
+            [
+              "tiny green Amazonian"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Andrea has a ___ rug on the floor in her bedroom. (**long, lovely, sheepskin, white**)",
+          "answers": [
+            [
+              "lovely long white sheepskin"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The clown was wearing a ___ wig and a red nose. (**funny, plastic, red**)",
+          "answers": [
+            [
+              "funny red plastic"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I couldn't believe it when Sylvia turned up in the same ___ hat that she wore last time. (**horrible, wide, yellow**)",
+          "answers": [
+            [
+              "horrible wide yellow"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "When are you going to get rid of those ___ trousers? (**dreadful, French, nylon, short**)",
+          "answers": [
+            [
+              "dreadful short French nylon"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the best position for each adverb in bold. There may be more than one answer.",
+      "type": "rewrite",
+      "title": "The Millennium Dome",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The Millennium Dome, or the O2 as (A) it (B) is (C) called (D) now that the mobile company of that name owns the naming rights, has become a distinctive part of the London skyline. (**correctly**)",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It was built for the millennium celebrations of 2000, and (A) a number of people (B) criticised (C) the high cost of construction (D). (**strongly**)",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Costing £789 million to build and operate for a year, (A) it (B) failed (C) to reach (D) its target of 12 million visitors. (**completely**)",
+          "answers": [
+            "B",
+            "C",
+            "B, C"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Even Michael Heseltine, the politician who was originally in charge of the Dome, later admitted that (A) it (B) would (C) have been (D) better to build something else. (**probably**)",
+          "answers": [
+            "B",
+            "C",
+            "B, C"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Although the press were critical, (A) people who visited the Dome (B) had (C) a positive experience (D). (**often**)",
+          "answers": [
+            "B"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Even with low visitor numbers, (A) it (B) was (C) the most popular attraction in Britain in 2000 (D). (**easily**)",
+          "answers": [
+            "C"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Although (A) it (B) is (C) closed (D), the Dome has a bright future as a venue for pop concerts and other events. (**currently**)",
+          "answers": [
+            "C",
+            "D",
+            "C, D"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete with an appropriate comparative or superlative form of the words in the box. Add any other words you need.",
+      "type": "fill-blank",
+      "wordBank": [
+        "demanding",
+        "few",
+        "funny",
+        "hard",
+        "long",
+        "observant",
+        "reliable",
+        "slight",
+        "ugly",
+        "valuable"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I thought this week's programme was far ___ last week's, so it's definitely improving.",
+          "answers": [
+            [
+              "funnier than"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My new laptop is ___ my old one, but I suppose it was quite cheap so I shouldn't be surprised.",
+          "answers": [
+            [
+              "less reliable than"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Jim Carter knows what he wants from employees, and I don't think I've ever worked for ___ manager.",
+          "answers": [
+            [
+              "a more demanding"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Because of its internal structure, diamond is ___ substance known.",
+          "answers": [
+            [
+              "the hardest"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Beside the house, there stood ___ tower block I had ever seen.",
+          "answers": [
+            [
+              "the ugliest"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "If the conflict goes on any ___, more people are going to lose their lives.",
+          "answers": [
+            [
+              "longer"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ his Portrait of Dr. Gachet, van Gogh's Irises still sold for $49 million.",
+          "answers": [
+            [
+              "Less valuable than"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Even ___ amongst us soon realise when a friend has changed their appearance in some way.",
+          "answers": [
+            [
+              "the least observant"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I'm afraid that what you're saying doesn't make ___ difference to how I feel.",
+          "answers": [
+            [
+              "the slightest"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Frankly, I think ___ people who know about this, the better.",
+          "answers": [
+            [
+              "the fewer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's good to see that Rebecca has become a great ___ more independent than she used to be.",
+          "options": [
+            "lot",
+            "deal"
+          ],
+          "answer": "deal"
+        },
+        {
+          "num": 2,
+          "prompt": "The hotel was ___ from the most luxurious I've stayed in.",
+          "options": [
+            "away",
+            "far"
+          ],
+          "answer": "far"
+        },
+        {
+          "num": 3,
+          "prompt": "The new law is ___ than an attempt to divert attention from the real problems.",
+          "options": [
+            "less",
+            "little more"
+          ],
+          "answer": "little more"
+        },
+        {
+          "num": 4,
+          "prompt": "This is ___ far the worst public transport system I've ever been on.",
+          "options": [
+            "by",
+            "from"
+          ],
+          "answer": "by"
+        },
+        {
+          "num": 5,
+          "prompt": "Have you noticed that the neighbours' trees have grown ___ bigger?",
+          "options": [
+            "easily",
+            "considerably"
+          ],
+          "answer": "considerably"
+        },
+        {
+          "num": 6,
+          "prompt": "My mum's getting ___ older now, so she needs someone to look after her.",
+          "options": [
+            "a little",
+            "little"
+          ],
+          "answer": "a little"
+        },
+        {
+          "num": 7,
+          "prompt": "It was ___ the most delightful little puppy I had ever seen!",
+          "options": [
+            "quite",
+            "somewhat"
+          ],
+          "answer": "quite"
+        },
+        {
+          "num": 8,
+          "prompt": "If you have ___ further problems with your computer, don't hesitate to call me.",
+          "options": [
+            "any",
+            "even"
+          ],
+          "answer": "any"
+        },
+        {
+          "num": 9,
+          "prompt": "I'd say that the woman I saw running away from the bank was ___ taller than I am.",
+          "options": [
+            "any",
+            "no"
+          ],
+          "answer": "no"
+        },
+        {
+          "num": 10,
+          "prompt": "Imogen was told that she would have to work a ___ deal harder than she had been doing.",
+          "options": [
+            "better",
+            "good"
+          ],
+          "answer": "good"
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The red shoes are slightly more expensive than the green ones. **quite**\nThe green shoes ___ the red ones.",
+          "answers": [
+            "are not quite as expensive as",
+            "aren't quite as expensive as"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Richard is much more committed to the project than Grant seems to be. **like**\nGrant seems to be ___ to the project.",
+          "answers": [
+            "nothing like as committed as Richard",
+            "nothing like as committed as Richard is"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If you argue about it more, we'll get to Denver later. **the**\nThe ___ we'll get to Denver.",
+          "answers": [
+            "more you argue about it, the later"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "My new MP3 player was twice the price of yours. **expensive**\nYour MP3 player was ___ mine.",
+          "answers": [
+            "half as expensive as"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "England is much bigger than Wales. **nowhere**\nWales ___ England.",
+          "answers": [
+            "is nowhere near as big as"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Derek is quite a bit more adventurous than his sister, Annabelle. **nearly**\nAnnabelle ___ her brother, Derek.",
+          "answers": [
+            "isn't nearly as adventurous as",
+            "is not nearly as adventurous as",
+            "isn't nearly so adventurous as",
+            "is not nearly so adventurous as"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Bigger cities have higher crime rates. **the**\nThe ___ the crime rate.",
+          "answers": [
+            "bigger the city, the higher"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Their first album was considerably more successful than their second. **near**\nTheir second album ___ their first.",
+          "answers": [
+            "was nowhere near as successful as"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Underline the word or phrase which cannot complete the sentence.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Jackie didn't like the show so much, but I thought it was ___ perfect.",
+          "options": [
+            "absolutely",
+            "quite",
+            "very"
+          ],
+          "answer": "very"
+        },
+        {
+          "num": 2,
+          "prompt": "You were ___ right about Laura – she is from Manchester.",
+          "options": [
+            "completely",
+            "fairly",
+            "totally"
+          ],
+          "answer": "fairly"
+        },
+        {
+          "num": 3,
+          "prompt": "We've been ___ busy at work, so I'm looking forward to a break.",
+          "options": [
+            "absolutely",
+            "a little",
+            "quite"
+          ],
+          "answer": "absolutely"
+        },
+        {
+          "num": 4,
+          "prompt": "It's ___ pointless trying to persuade Michael to lend you his new car.",
+          "options": [
+            "completely",
+            "totally",
+            "very"
+          ],
+          "answer": "very"
+        },
+        {
+          "num": 5,
+          "prompt": "Anthony seems to be ___ worried about the situation.",
+          "options": [
+            "a little",
+            "really",
+            "utterly"
+          ],
+          "answer": "utterly"
+        },
+        {
+          "num": 6,
+          "prompt": "Jackson's shot from the halfway line was ___ incredible.",
+          "options": [
+            "absolutely",
+            "quite",
+            "too"
+          ],
+          "answer": "too"
+        },
+        {
+          "num": 7,
+          "prompt": "If you think I'm going to help you after what you did, you're ___ wrong.",
+          "options": [
+            "a bit",
+            "completely",
+            "quite"
+          ],
+          "answer": "a bit"
+        },
+        {
+          "num": 8,
+          "prompt": "In the end, the documents that the tax office sent us were ___ useless.",
+          "options": [
+            "completely",
+            "totally",
+            "very"
+          ],
+          "answer": "very"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Complete using the words in the boxes. You need to use one word in each box twice.",
+      "type": "fill-blank",
+      "wordBank": [
+        "hard",
+        "hardly",
+        "fair",
+        "fairly",
+        "free",
+        "freely",
+        "high",
+        "highly"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Don't press the keys so ___ or you'll break the keyboard.",
+          "answers": [
+            [
+              "hard"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This is ___ the most attractive part of the city, is it?",
+          "answers": [
+            [
+              "hardly"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It's ___ to understand why Isabelle reacted in the way she did.",
+          "answers": [
+            [
+              "hard"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It's not ___! You never let me go to parties!",
+          "answers": [
+            [
+              "fair"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Divide the money between you ___.",
+          "answers": [
+            [
+              "fairly"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I'm ___ satisfied with your progress.",
+          "answers": [
+            [
+              "fairly"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "They're giving away ___ tickets to the concert!",
+          "answers": [
+            [
+              "free"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "This tool moves ___ in any direction.",
+          "answers": [
+            [
+              "freely"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Can we get in ___ if we're members of the club?",
+          "answers": [
+            [
+              "free"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I'm always uncomfortable in ___ places.",
+          "answers": [
+            [
+              "high"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "This request is ___ unusual.",
+          "answers": [
+            [
+              "highly"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The dog jumped ___ and cleared the fence.",
+          "answers": [
+            [
+              "high"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Vertical living",
+      "passage": "In the 1950s and 60s, the tower block seemed to offer a solution to two problems. Firstly, houses built (1) ___ earlier in the century, or even in the nineteenth century, were (2) ___ longer suitable for people to live in. Secondly, an increasing population placed a great (3) ___ more strain on available space. New, vertical tower blocks, able to house more people in a relatively small space (4) ___ a horizontal street, started to appear. The more people got used to living in these structures, (5) ___ more they would form the heart of communities, or so the thinking went.\nInitially, these blocks were (6) ___ popular than the old housing they replaced. They were (7) ___ and away the (8) ___ affordable alternative for many people, and they also offered excellent views.\nHowever, these buildings soon became (9) ___ attractive to residents as crime rose. It also became clear that a tower block was (10) ___ like as friendly a place to live in (11) ___ a traditional street. More often (12) ___ not, residents in a tower block didn't interact with each other on a regular basis. Although modern tower blocks are making something of a comeback amongst young professionals, they still have a poor reputation in the minds of many people.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "much"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "no"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "deal"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "than"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "more"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "far"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "most"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "less"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "nothing"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "than"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ when Colin asked me to make him a cup of tea.",
+          "options": [
+            "had sat hard down",
+            "had sat down hardly",
+            "had hardly sat down",
+            "had hard sat down"
+          ],
+          "answer": "had hardly sat down"
+        },
+        {
+          "num": 2,
+          "prompt": "Where's that ___ dress that your grandma gave you?",
+          "options": [
+            "lovely, long, pink, silk",
+            "pink, long, lovely, silk",
+            "lovely, pink, long, silk",
+            "long, pink, silk, lovely"
+          ],
+          "answer": "lovely, long, pink, silk"
+        },
+        {
+          "num": 3,
+          "prompt": "Although he ___ to Ernest Hemingway, I think his books are unique.",
+          "options": [
+            "often has been compared",
+            "has often been compared",
+            "has often compared",
+            "has been comparing often"
+          ],
+          "answer": "has often been compared"
+        },
+        {
+          "num": 4,
+          "prompt": "Don't you think ___ in society have a responsibility to help those less fortunate?",
+          "options": [
+            "wealthy",
+            "wealthier",
+            "wealthiest",
+            "the wealthy"
+          ],
+          "answer": "the wealthy"
+        },
+        {
+          "num": 5,
+          "prompt": "The rents in this area are ___ the highest in the city.",
+          "options": [
+            "far from away",
+            "away by far",
+            "far and away",
+            "far to away"
+          ],
+          "answer": "far and away"
+        },
+        {
+          "num": 6,
+          "prompt": "The coastguard boarded the ship and found ___.",
+          "options": [
+            "four injured alive men",
+            "alive four men injured",
+            "four injured men alive",
+            "injured four alive men"
+          ],
+          "answer": "four injured men alive"
+        },
+        {
+          "num": 7,
+          "prompt": "To be honest, Harry has ___ than you have.",
+          "options": [
+            "been more helpful considerably",
+            "been considerably more helpful",
+            "been more considerably helpful",
+            "considerably been more helpful"
+          ],
+          "answer": "been considerably more helpful"
+        },
+        {
+          "num": 8,
+          "prompt": "I'm ___ my brother is.",
+          "options": [
+            "nowhere like so ambitious",
+            "nothing near as ambitious as",
+            "nothing as ambitious than",
+            "nowhere near as ambitious as"
+          ],
+          "answer": "nowhere near as ambitious as"
+        }
+      ]
+    }
+  ]
+}

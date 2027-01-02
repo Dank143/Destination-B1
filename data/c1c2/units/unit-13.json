@@ -1,0 +1,1230 @@
+{
+  "id": "unit-13",
+  "number": 13,
+  "type": "grammar",
+  "title": "Unreal time",
+  "bookPages": "106-111",
+  "pdfPages": [
+    106,
+    107,
+    108,
+    109,
+    110,
+    111
+  ],
+  "lessons": [
+    {
+      "heading": "Unreal time (overview)",
+      "uses": [
+        {
+          "use": "Present, future or general hypothetical situations",
+          "example": "Sometimes we use the past simple and continuous to refer to the present, the future or a general situation."
+        },
+        {
+          "use": "Hypothetical past situations",
+          "example": "Sometimes we use the past perfect simple and continuous to refer to a hypothetical past that didn't actually happen."
+        }
+      ],
+      "watchOut": [
+        "For all of the situations below with the past simple and past continuous, with the verb *to be* after *I* and *he/she/it*, there is a choice of *was* or *were*.\n✓ I wish I **was** rich. ✓ I wish I **were** rich.",
+        "Both *was* and *were* are common in informal English but *were* is sometimes more appropriate in formal, written English and is always used in the phrase *If I were you ...*"
+      ]
+    },
+    {
+      "heading": "Conditionals",
+      "uses": [
+        {
+          "use": "For hypothetical and unlikely current, future or general conditions (see Unit 11 for more information)",
+          "example": "I wouldn't accept a job unless I was absolutely sure what the salary was.\nIf you were travelling to Russia, would you get roubles before you left or when you arrived?"
+        },
+        {
+          "use": "For hypothetical past conditions (see Unit 11 for more information)",
+          "example": "If I had known, I would have taken some dollars with me.\nIf I had been running the bank, I would have given you an overdraft!"
+        }
+      ]
+    },
+    {
+      "heading": "imagine / what if / suppose / supposing",
+      "uses": [
+        {
+          "use": "To consider hypothetical or unlikely current, future or general situations",
+          "example": "Supposing you were given ten million euros, what would you spend it on?\nWhat if you were walking down the street and you suddenly found a wallet? Would you hand it in?"
+        },
+        {
+          "use": "To consider hypothetical or unlikely past situations",
+          "example": "Suppose you had won the lottery last night. What would you have done?\nImagine you'd been working there for 40 years. What kind of pension would you have got?"
+        }
+      ],
+      "watchOut": [
+        "We can also use a present tense instead of past simple or past continuous after these words and phrases. This indicates that the situation is more likely to happen.\n✓ Supposing you **become** a millionaire, how will it change your life? (more likely)\n✓ Supposing you **became** a millionaire, how would it change your life? (less likely)"
+      ]
+    },
+    {
+      "heading": "as if / as though",
+      "uses": [
+        {
+          "use": "For current, future or general untrue, hypothetical comparisons",
+          "example": "She acts as if/though she was a millionaire.\nColin acts as if/though he were making a million pounds a month."
+        },
+        {
+          "use": "For past untrue, hypothetical comparisons",
+          "example": "Tony looks as if/though someone had just handed him a million euros.\nIt's almost as if/though they'd been working for free."
+        }
+      ],
+      "watchOut": [
+        "When the verb before *as if/though* is in a present or present perfect tense, we only use a past tense for comparisons that we know aren't true.\n✓ She behaves as if she **were** really wealthy. (= She's not really wealthy.)",
+        "When the verb before *as if/though* is in a present or present perfect tense, for comparisons that are possible, we use a present or present perfect tense after *as if/though*.\n✓ She looks as if **she's** really wealthy. (= It's very possible that she is wealthy.)",
+        "When the verb before *as if/though* is in a past tense, we use a past tense after *as if/though* for comparisons that are either true or hypothetical.\n✓ She **looked** as if she **was** really wealthy but I knew she wasn't / so maybe she was."
+      ]
+    },
+    {
+      "heading": "Questions and requests",
+      "uses": [
+        {
+          "use": "To make questions and requests more polite",
+          "example": "How much money did you want to spend, madam?\nI was wondering whether you might be able to give me some advice."
+        }
+      ]
+    },
+    {
+      "heading": "it's (high/about) time",
+      "uses": [
+        {
+          "use": "To suggest that something should be done now or in the immediate future",
+          "example": "It's (high/about) time I got a mortgage.\nIt's (high/about) time we were leaving."
+        }
+      ],
+      "watchOut": [
+        "With *It's (high/about) time*, there is often no real difference in meaning between past simple and past continuous.\n✓ It's time I **went** home. ✓ It's time I **was going** home.",
+        "We can also use a full infinitive after *It's time*, but not after *It's high/about time*.\n✓ **It's time to think** about getting a loan."
+      ]
+    },
+    {
+      "heading": "would rather/sooner",
+      "uses": [
+        {
+          "use": "For current, general or future preference",
+          "example": "Jan would rather/sooner we bought a house than carried on renting.\nWould you rather/sooner I was begging in the streets?"
+        },
+        {
+          "use": "For past preference",
+          "example": "We'd rather/sooner you hadn't lent Kurdip the money."
+        }
+      ],
+      "watchOut": [
+        "*Would rather/sooner* + past simple/continuous is only used to talk about preference regarding someone else. When there is no change of subject, we use *would rather/sooner* + bare infinitive, or *would prefer* + full infinitive.\n✓ **She'd rather** not **borrow** any money from you. ✓ **She'd prefer** not **to borrow** any money from you."
+      ]
+    },
+    {
+      "heading": "wish / if only",
+      "uses": [
+        {
+          "use": "Wishes about now, the future or generally",
+          "example": "Do you wish you had a bigger house?\nIf only I was earning a reasonable salary."
+        },
+        {
+          "use": "Wishes about the past",
+          "example": "If only I'd bought a lottery ticket this morning.\nCarla wished she'd been keeping a much closer eye on her investments."
+        }
+      ],
+      "watchOut": [
+        "When *wish* is in the past simple, it is still followed by the past simple or past continuous for current, future or general wishes.\n✓ Simon dearly **wished** that he **had** a bigger house. ✓ I sat there and **wished** I **was earning** a reasonable salary."
+      ]
+    },
+    {
+      "heading": "Other structures with wish / if only",
+      "uses": [
+        {
+          "use": "To criticise other people or wish for a situation to be different (Wish / If only + would)",
+          "example": "I wish they would offer me a pay rise."
+        },
+        {
+          "use": "Wishes about ability or permission (Wish / If only + could)",
+          "example": "I wish I could find a job that pays well."
+        },
+        {
+          "use": "Wishes about past ability or permission (Wish / If only + could + perfect infinitive)",
+          "example": "I wish I could have got a mortgage with a fixed interest rate."
+        },
+        {
+          "use": "To express desires in a very formal way (Wish + full infinitive)",
+          "example": "I wish to speak to the bank manager."
+        },
+        {
+          "use": "To wish someone luck/happiness/success/etc (Wish + noun)",
+          "example": "I wish him every success."
+        }
+      ],
+      "watchOut": [
+        "We do not usually use *would* when the subject of *wish* is the same as the subject of *would*.\n✗ ~~Pete wishes he would earn more.~~ ✓ Pete wishes he earnt / could earn more.",
+        "We do not use *wish* to express desires about a real, possible future. We can use *hope* instead.\n✗ ~~I wish the cheque arrives tomorrow.~~ ✓ I **hope** the cheque arrives tomorrow."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write the verbs in brackets in the correct form in each gap.",
+      "type": "passage-fill",
+      "title": "The importance of nothing",
+      "passage": "There is a lateral thinking question which asks: 'If the Romans (1) ___ (have) all the technology we have today, why would they not have been able to get to the moon?' (2) ___ (we / be) to think about this logically, we would probably be unable to come up with a satisfactory reason. However, with lateral thinking, there is a perfectly reasonable explanation. (3) ___ (the Romans / be) as technologically advanced as we are, they would indeed be stuck here on Earth. Why? Because if, 2,000 years ago, they (4) ___ (employ) a Roman centurion to count down their Roman space rocket, he would have started at ten (in Latin, of course), got down to one and then stopped. The Romans had no word for 'zero', so there would have been no 'Lift-off!'\n\nOf course, the truth is that if these hypothetical Romans (5) ___ (have) the number 'zero', it would be impossible for them to have all our technology. If the concept of zero (6) ___ (develop), we would not have computers today. Modern maths and physics relies absolutely on there being a numeral to represent nothingness. It may seem obvious to us now that zero should exist, but many philosophers in the past were very uncomfortable with the idea. The ancient Greeks tied themselves in logical knots by stating: 'If nothing (7) ___ (be) a number, then it would be something. And if it (8) ___ (do) become something, then it would no longer be nothing.' If it (9) ___ (be) for an Indian mathematician called Brahmagupta, who knows what would have happened? He wrote the earliest known text stating that zero was a number. If he (10) ___ (do), we might not have set foot on the moon either.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "had had"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "Were we"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "Had the Romans been"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "had employed"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "did not have",
+            "didn't have"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "hadn't been developed",
+            "had not been developed",
+            "hadn't developed",
+            "had not developed"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "were",
+            "was"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "did"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "hadn't been",
+            "had not been",
+            "wasn't",
+            "was not",
+            "weren't",
+            "were not"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "hadn't done",
+            "had not done"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write the verbs in brackets in the correct form in each gap to make hypothetical situations.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Supposing you ___ (have) the chance to spend a year in space, would you take it?",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "What if we ___ (decide) to run away right now and never come back?",
+          "answers": [
+            [
+              "decided"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Suppose all your friends ___ (say) bad things about you behind your back and you found out. What would you do?",
+          "answers": [
+            [
+              "were saying",
+              "had been saying",
+              "said"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Imagine you ___ (have) any money or any means of getting any. What on earth could you do?",
+          "answers": [
+            [
+              "didn't have",
+              "did not have"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "What if the Internet ___ (invent)? Wouldn't that be weird?",
+          "answers": [
+            [
+              "hadn't been invented",
+              "had not been invented"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Supposing the sun ___ (stop) shining right now, how long would it take for us to realise?",
+          "answers": [
+            [
+              "stopped"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Imagine we ___ (just / tell) that a huge meteor was on its way to Earth. What would be the best thing to do?",
+          "answers": [
+            [
+              "had just been told",
+              "'d just been told"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Suppose you ___ (can) travel back in time. Where would you go?",
+          "answers": [
+            [
+              "could"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "What if everyone in the world ___ (speak) the same language?",
+          "answers": [
+            [
+              "spoke"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Suppose it ___ (prove) that aliens existed and were living among us!",
+          "answers": [
+            [
+              "was proved",
+              "were proved",
+              "had been proved",
+              "was proven",
+              "were proven",
+              "had been proven"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I do realise it'll probably never happen but imagine her song ___ (become) really popular!",
+          "answers": [
+            [
+              "became"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "What if you ___ (give) three wishes by a genie in a bottle? What would you wish for?",
+          "answers": [
+            [
+              "were given",
+              "had been given"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Supposing you ___ (wake) up one morning and found you'd gone back in time, how would you feel?",
+          "answers": [
+            [
+              "woke"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I know we can't travel faster than the speed of light but suppose for a moment that we ___ (be) able to.",
+          "answers": [
+            [
+              "were"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Imagine that humans ___ (can) speak. How do you think we'd communicate?",
+          "answers": [
+            [
+              "couldn't",
+              "could not"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Look at the questions that follow each sentence and circle the answer, A, B or C which is not correct.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Why do you always act as if you were better than everyone else, John?\nIs John better than everyone else?",
+          "options": [
+            "Yes, he is.",
+            "No, he isn't.",
+            "He might think he is."
+          ],
+          "answer": "Yes, he is."
+        },
+        {
+          "num": 2,
+          "prompt": "Rod often acts as if he had lots of brothers and sisters.\nDoes Rod have lots of brothers and sisters?",
+          "options": [
+            "Yes, he does.",
+            "No, he doesn't.",
+            "He could have but we don't know."
+          ],
+          "answer": "Yes, he does."
+        },
+        {
+          "num": 3,
+          "prompt": "They look as if they've been running fast.\nHave they been running fast?",
+          "options": [
+            "Yes, they're probably sweating.",
+            "No, they haven't.",
+            "They could well have been."
+          ],
+          "answer": "No, they haven't."
+        },
+        {
+          "num": 4,
+          "prompt": "There's no need to be frightened of him. Just treat him as if you didn't know he'd spent some time in prison.\nDo you know about the time he spent in prison?",
+          "options": [
+            "Yes, you do.",
+            "No, you know nothing about it.",
+            "You probably do."
+          ],
+          "answer": "No, you know nothing about it."
+        },
+        {
+          "num": 5,
+          "prompt": "It was scary! At one point, it felt like we weren't ever going to get out of that jungle alive.\nHow did you feel in the jungle?",
+          "options": [
+            "You would get out of it easily.",
+            "You would possibly die in the jungle.",
+            "You didn't know if you would survive the jungle or not."
+          ],
+          "answer": "You would get out of it easily."
+        },
+        {
+          "num": 6,
+          "prompt": "Sara looked as if she had just woken up.\nHow did Sara look?",
+          "options": [
+            "She looked tired and she wasn't wearing her make-up.",
+            "She certainly hadn't just woken up then.",
+            "She could possibly just have looked tired but got up a lot earlier."
+          ],
+          "answer": "She certainly hadn't just woken up then."
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write the verbs in brackets in the correct form in each gap. When a situation is hypothetical or unlikely, use unreal tenses.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Dave talks as though he ___ (grow up) in the UK, but he actually only moved here three months ago.",
+          "answers": [
+            [
+              "had grown up",
+              "'d grown up"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I was such a mess when I got home I looked as if I ___ (drag) through a hedge backwards!",
+          "answers": [
+            [
+              "had been dragged",
+              "'d been dragged"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It was such a bad case of flu that I honestly felt as if I ___ (go) to die.",
+          "answers": [
+            [
+              "was going",
+              "were going"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "When I saw Corin on TV last night, it felt as if he ___ (do) chat shows for ages. I can't believe this was his first one!",
+          "answers": [
+            [
+              "had been doing",
+              "'d been doing"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Hardip looked as if he ___ (have) the worst possible news. In fact, he'd failed his finals.",
+          "answers": [
+            [
+              "had had",
+              "'d had"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Don't you think Maria sometimes looks as though she ___ (wish) she'd been born in another century?",
+          "answers": [
+            [
+              "wishes"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Rupert often dresses as though he ___ (roll) in money but he's actually on the dole.",
+          "answers": [
+            [
+              "was rolling",
+              "were rolling"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You kids are behaving as if it ___ (be) a school night. It is, you know!",
+          "answers": [
+            [
+              "wasn't",
+              "weren't",
+              "was not",
+              "were not"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "How can you sit there as if nothing ___ (happen)?",
+          "answers": [
+            [
+              "had happened",
+              "'d happened"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Make each of these statements or questions as polite as possible by using past tenses.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "What time ___ (you, want) to be woken tomorrow morning?",
+          "answers": [
+            [
+              "did you want"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I ___ (look) for an engagement present for a young couple.",
+          "answers": [
+            [
+              "was looking"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We ___ (wonder) whether you ___ (want) to go out this evening.",
+          "answers": [
+            [
+              "were wondering",
+              "wondered"
+            ],
+            [
+              "wanted"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Excuse me, sir. ___ (you, plan) to park there for long?",
+          "answers": [
+            [
+              "Were you planning",
+              "Did you plan"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ (you, wish) to see me about something, Mr Patel?",
+          "answers": [
+            [
+              "Did you wish",
+              "Were you wishing"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ (you, look) for anything in particular?",
+          "answers": [
+            [
+              "Were you looking"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ (you, want) milk and sugar in your tea?",
+          "answers": [
+            [
+              "Did you want"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I ___ (hope) you ___ (give) me a hand tomorrow.",
+          "answers": [
+            [
+              "was hoping",
+              "hoped",
+              "had hoped"
+            ],
+            [
+              "'d give",
+              "would give"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "How long ___ (you, intend) to stay here?",
+          "answers": [
+            [
+              "did you intend",
+              "were you intending"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I ___ (wonder) if you ___ (pay) by credit card, madam.",
+          "answers": [
+            [
+              "was wondering",
+              "wondered"
+            ],
+            [
+              "would be paying",
+              "would pay",
+              "'d be paying",
+              "'d pay"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Write a verb from the box in the correct form in each gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "allow",
+        "buy",
+        "call",
+        "do",
+        "get up",
+        "give",
+        "go",
+        "learn",
+        "look",
+        "make",
+        "start",
+        "stop"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's high time you ___ smoking. It's a disgusting habit!",
+          "answers": [
+            [
+              "stopped"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's time you ___ for a job, young man!",
+          "answers": [
+            [
+              "looked",
+              "were looking"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I think it's time we ___ a new carpet. This one's got holes in it!",
+          "answers": [
+            [
+              "bought"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It's time for you kids ___ your homework.",
+          "answers": [
+            [
+              "to do"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's about time the government ___ listening to the views of ordinary people.",
+          "answers": [
+            [
+              "started"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Wake up, Bonnie. It's time ___ now.",
+          "answers": [
+            [
+              "to get up"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Don't you think it's time you ___ a pay rise?",
+          "answers": [
+            [
+              "were given"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It's time for you ___ a partner in the firm; you've been with them for over eight years, after all.",
+          "answers": [
+            [
+              "to be made"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "It's definitely time I ___ to stay out after ten o'clock at night.",
+          "answers": [
+            [
+              "was allowed",
+              "were allowed"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "It's time for us ___ now, Sammy. Are you ready?",
+          "answers": [
+            [
+              "to go"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Isn't it about time you ___ to drive?",
+          "answers": [
+            [
+              "learnt",
+              "learned",
+              "were learning"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Is it a good time ___ Aunty Audrey? What time is it in Australia?",
+          "answers": [
+            [
+              "to call"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Write a word or short phrase in each gap so that each second sentence has a similar meaning to the first sentence.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We'd prefer the successful candidate to have previous experience in the field.\nWe'd rather the successful candidate ___ previous experience in the field.",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Would you prefer me to come back later?\nWould you rather ___ later?",
+          "answers": [
+            [
+              "I came back"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "To be honest, I'd prefer you not to tell anyone about this.\nTo be honest, I'd rather ___ anyone about this.",
+          "answers": [
+            [
+              "you didn't tell",
+              "you did not tell"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'd prefer us to get a new kitchen rather than go on an expensive holiday.\nI'd sooner ___ a new kitchen than ___ on an expensive holiday.",
+          "answers": [
+            [
+              "we got"
+            ],
+            [
+              "went"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Dad said he'd prefer Brian to be living nearer home and I agree with him.\nDad said he'd rather Brian ___ nearer home and I agree with him.",
+          "answers": [
+            [
+              "was living",
+              "lived",
+              "were living"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I would prefer her to be sent on a training course rather than sacked.\nI would rather ___ on a training course than sacked.",
+          "answers": [
+            [
+              "she was sent",
+              "she were sent"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'd prefer us not to talk about this right now, if you don't mind.\nI'd sooner ___ about this right now, if you don't mind.",
+          "answers": [
+            [
+              "we didn't talk",
+              "we did not talk",
+              "not talk"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Of course I would have preferred you to tell me the truth!\nOf course I would rather ___ me the truth!",
+          "answers": [
+            [
+              "you'd told",
+              "you had told"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I think Jeanne would definitely prefer to have a traditional wedding.\nI think Jeanne would definitely rather ___ a traditional wedding.",
+          "answers": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We would have preferred them not to have stayed so long, that's true.\nWe would sooner ___ so long, that's true.",
+          "answers": [
+            [
+              "they hadn't stayed",
+              "they had not stayed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Circle the correct word or phrase. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "All of my friends have got mobiles. I wish I ___ one too!",
+          "options": [
+            "have",
+            "had",
+            "both"
+          ],
+          "answer": "had"
+        },
+        {
+          "num": 2,
+          "prompt": "Don't you sometimes wish you ___ this company?",
+          "options": [
+            "ran",
+            "were running",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 3,
+          "prompt": "If only we ___ the map at home!",
+          "options": [
+            "didn't leave",
+            "hadn't left",
+            "both"
+          ],
+          "answer": "hadn't left"
+        },
+        {
+          "num": 4,
+          "prompt": "If only we ___ have to go to school tomorrow!",
+          "options": [
+            "don't",
+            "didn't",
+            "both"
+          ],
+          "answer": "didn't"
+        },
+        {
+          "num": 5,
+          "prompt": "I do wish the bus ___. I'm going to be late.",
+          "options": [
+            "came",
+            "would come",
+            "both"
+          ],
+          "answer": "would come"
+        },
+        {
+          "num": 6,
+          "prompt": "Do you ever wish that you ___ really well?",
+          "options": [
+            "sang",
+            "could sing",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 7,
+          "prompt": "There's only really one thing I regret. I wish I could ___ to university but of course, in those days, it just wasn't possible.",
+          "options": [
+            "go",
+            "have gone",
+            "both"
+          ],
+          "answer": "have gone"
+        },
+        {
+          "num": 8,
+          "prompt": "Excuse me, I wish ___ to the person in charge.",
+          "options": [
+            "I spoke",
+            "to speak",
+            "both"
+          ],
+          "answer": "to speak"
+        },
+        {
+          "num": 9,
+          "prompt": "I ___ it snows tomorrow!",
+          "options": [
+            "wish",
+            "hope",
+            "both"
+          ],
+          "answer": "hope"
+        },
+        {
+          "num": 10,
+          "prompt": "Why on earth does Geoffrey wish ___ a knighthood?",
+          "options": [
+            "he would be given",
+            "they would give him",
+            "both"
+          ],
+          "answer": "they would give him"
+        },
+        {
+          "num": 11,
+          "prompt": "Well, I don't think it's a very sensible business venture, but I do wish you ___.",
+          "options": [
+            "luck",
+            "lucky",
+            "both"
+          ],
+          "answer": "luck"
+        },
+        {
+          "num": 12,
+          "prompt": "My grandfather always wished that he ___ taller.",
+          "options": [
+            "was",
+            "had been",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 13,
+          "prompt": "If only ___ watching Thomas instead of checking your e-mail. He wouldn't have fallen off the slide then.",
+          "options": [
+            "you were",
+            "you'd been",
+            "both"
+          ],
+          "answer": "you'd been"
+        },
+        {
+          "num": 14,
+          "prompt": "I do wish the taxi driver ___ so slowly. We're never going to get there!",
+          "options": [
+            "didn't go",
+            "wasn't going",
+            "both"
+          ],
+          "answer": "wasn't going"
+        },
+        {
+          "num": 15,
+          "prompt": "If only Peggy ___ sent off. I'm sure we'd have won the match.",
+          "options": [
+            "wasn't",
+            "hadn't been",
+            "both"
+          ],
+          "answer": "hadn't been"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Imagine ___ when the ancient Egyptians built the pyramids. How would your life have been different?",
+          "options": [
+            "you'd been living",
+            "you're living",
+            "you live",
+            "you've been living"
+          ],
+          "answer": "you'd been living"
+        },
+        {
+          "num": 2,
+          "prompt": "What if your cat suddenly ___ to you right now? How would you react?",
+          "options": [
+            "had started talking",
+            "is starting to talk",
+            "starts talking",
+            "started talking"
+          ],
+          "answer": "started talking"
+        },
+        {
+          "num": 3,
+          "prompt": "Would Rubik have become rich if he ___ the Rubik's Cube?",
+          "options": [
+            "hadn't invented",
+            "hadn't been inventing",
+            "didn't invent",
+            "wasn't inventing"
+          ],
+          "answer": "hadn't invented"
+        },
+        {
+          "num": 4,
+          "prompt": "It's high time ___ rid of this old sofa.",
+          "options": [
+            "we got",
+            "we get",
+            "for us to get",
+            "to get"
+          ],
+          "answer": "we got"
+        },
+        {
+          "num": 5,
+          "prompt": "It's amazing how Jenny acts as though she and Darren ___ serious problems at the moment.",
+          "options": [
+            "aren't having",
+            "weren't having",
+            "hadn't had",
+            "hadn't been having"
+          ],
+          "answer": "weren't having"
+        },
+        {
+          "num": 6,
+          "prompt": "___ either of you want some more dessert?",
+          "options": [
+            "Had",
+            "Would",
+            "Did",
+            "Were"
+          ],
+          "answer": "Did"
+        },
+        {
+          "num": 7,
+          "prompt": "If you ___ to attend the wedding, would you still have to reply to the invitation?",
+          "options": [
+            "aren't planning",
+            "don't plan",
+            "weren't planning",
+            "hadn't been planning"
+          ],
+          "answer": "weren't planning"
+        },
+        {
+          "num": 8,
+          "prompt": "Apparently, Lewis would rather we ___ anything special for his 18th birthday next month.",
+          "options": [
+            "don't organise",
+            "didn't organise",
+            "haven't organised",
+            "aren't going to organise"
+          ],
+          "answer": "didn't organise"
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Pauline doesn't want to be given a main part in the school play. **rather**\nPauline ___ a main part in the school play.",
+          "answers": [
+            "would rather not be given",
+            "'d rather not be given"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We didn't get to meet the Minister and that was a great shame. **only**\nIf ___ to meet the Minister!",
+          "answers": [
+            "only we had got",
+            "we had only got",
+            "only we'd got",
+            "we'd only got"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Why don't they stop making so much noise downstairs? **wish**\nI ___ making so much noise downstairs!",
+          "answers": [
+            "wish they'd stop",
+            "wish they would stop"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "What a shame I didn't see his face when you told him the news. **could**\nI wish ___ his face when you told him the news.",
+          "answers": [
+            "I could have seen"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Don't you think they should bring out a new version of *MatchPlayer*? **about**\nDon't you think it's ___ out a new version of *MatchPlayer*?",
+          "answers": [
+            "about time they brought"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I only knew about the meeting because Cynthia rang me. **if**\nI wouldn't have known about the meeting ___ me.",
+          "answers": [
+            "if Cynthia hadn't rung",
+            "if Cynthia had not rung"
+          ]
+        }
+      ]
+    }
+  ]
+}

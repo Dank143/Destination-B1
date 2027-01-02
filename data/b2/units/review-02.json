@@ -1,0 +1,454 @@
+{
+  "id": "review-2",
+  "number": 2,
+  "type": "review",
+  "title": "Review 2",
+  "subtitle": "Units 3 and 4",
+  "unitsCovered": [
+    3,
+    4
+  ],
+  "bookPages": "28-29",
+  "pdfPages": [
+    30,
+    31
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "A new hobby",
+      "passage": "I saw some badminton on TV and found it quite (1) ___, so I thought I'd see if there was a club or (2) ___ in my area. I looked everywhere but, (3) ___, the nearest club was 80 kilometres away. So, without any (4) ___, I decided to form my own club. It was very hard in the beginning – I didn't have any (5) ___ and I had to convince a few people that it was an (6) ___ way to keep fit. I organised a small (7) ___, which was a lot of fun, and things started to grow from there. Now we've got a full-time (8) ___ and our (9) ___ come from all over the country. One of our members was even a bronze (10) ___ in the national championship!",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "INTEREST",
+          "answers": [
+            "interesting"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "ASSOCIATE",
+          "answers": [
+            "association"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "FORTUNE",
+          "answers": [
+            "unfortunately"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "KNOW",
+          "answers": [
+            "knowledge"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "EQUIP",
+          "answers": [
+            "equipment"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "ENJOY",
+          "answers": [
+            "enjoyable"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "COMPETE",
+          "answers": [
+            "competition"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "TRAIN",
+          "answers": [
+            "trainer"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "OPPOSE",
+          "answers": [
+            "opponents"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "MEDAL",
+          "answers": [
+            "medallist"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 11,
+          "text": "I refuse to put ..."
+        },
+        {
+          "num": 12,
+          "text": "The current champion was knocked ..."
+        },
+        {
+          "num": 13,
+          "text": "I used to love basketball, but I've gone ..."
+        },
+        {
+          "num": 14,
+          "text": "The trainer asked us to carry ..."
+        },
+        {
+          "num": 15,
+          "text": "The organisers had to bring ..."
+        },
+        {
+          "num": 16,
+          "text": "You should think about taking ..."
+        },
+        {
+          "num": 17,
+          "text": "Although she was very young, Olivia took ..."
+        },
+        {
+          "num": 18,
+          "text": "Rob had to pull ..."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "up a martial art, to defend yourself."
+        },
+        {
+          "key": "B",
+          "text": "to swimming as soon as she tried it."
+        },
+        {
+          "key": "C",
+          "text": "out in the second round of the competition."
+        },
+        {
+          "key": "D",
+          "text": "out of the race because of a last minute injury."
+        },
+        {
+          "key": "E",
+          "text": "on with the activity while he answered the phone."
+        },
+        {
+          "key": "F",
+          "text": "off team sports lately."
+        },
+        {
+          "key": "G",
+          "text": "the race forward by a week."
+        },
+        {
+          "key": "H",
+          "text": "up with people who cheat at games."
+        }
+      ],
+      "answers": {
+        "11": "H",
+        "12": "C",
+        "13": "F",
+        "14": "E",
+        "15": "G",
+        "16": "A",
+        "17": "B",
+        "18": "D"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Our tennis match started at one o'clock and we were still playing at four.",
+          "keyword": "been",
+          "prefix": "At four o'clock, we",
+          "suffix": "three hours.",
+          "answers": [
+            "had been playing tennis for",
+            "'d been playing tennis for"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Terry never used to spend so much time playing on his computer.",
+          "keyword": "use",
+          "prefix": "Terry",
+          "suffix": "spend so much time playing on his computer.",
+          "answers": [
+            "did not use to",
+            "didn't use to"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Before we play, check all the cards are there.",
+          "keyword": "certain",
+          "prefix": "Before we play,",
+          "suffix": "all the cards are there.",
+          "answers": [
+            "make certain",
+            "make certain that"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Hang-gliding can be dangerous, but after a while you don't mind it.",
+          "keyword": "used",
+          "prefix": "Hang-gliding can be dangerous, but after a while you",
+          "suffix": "it.",
+          "answers": [
+            "get used to"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I ran fifteen miles, and then my trainer told me to do fifty push-ups!",
+          "keyword": "already",
+          "prefix": "When my trainer told me to do fifty push-ups, I",
+          "suffix": "fifteen miles!",
+          "answers": [
+            "had already run",
+            "'d already run"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "We wouldn't spend so much time indoors when I was young.",
+          "keyword": "used",
+          "prefix": "We",
+          "suffix": "so much time indoors when I was young.",
+          "answers": [
+            "never used to spend",
+            "used not to spend"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I spend a lot of my time on my hobbies.",
+          "keyword": "up",
+          "prefix": "My hobbies",
+          "suffix": "a lot of my time.",
+          "answers": [
+            "take up"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I would rather play ludo than snakes and ladders.",
+          "keyword": "prefer",
+          "prefix": "I",
+          "suffix": "ludo rather than snakes and ladders.",
+          "answers": [
+            "would prefer to play",
+            "'d prefer to play"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "I don't think it's likely that you'll win the competition.",
+          "keyword": "chance",
+          "prefix": "I think there's",
+          "suffix": "the competition.",
+          "answers": [
+            "little chance of your winning",
+            "little chance you will win",
+            "little chance you'll win"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 28,
+          "prompt": "'Why were you so tired yesterday?' 'Because I ___ all morning.'",
+          "options": [
+            "jog",
+            "was jogged",
+            "had been jogging",
+            "had been jogged"
+          ],
+          "answer": "had been jogging"
+        },
+        {
+          "num": 29,
+          "prompt": "It was the first time I ___ a live match.",
+          "options": [
+            "was ever seeing",
+            "had ever been seeing",
+            "had ever seen",
+            "was ever seen"
+          ],
+          "answer": "had ever seen"
+        },
+        {
+          "num": 30,
+          "prompt": "'You live in a huge house, don't you?' 'Yes, but we ___!'",
+          "options": [
+            "didn't use to",
+            "wouldn't",
+            "use not",
+            "weren't used to"
+          ],
+          "answer": "didn't use to"
+        },
+        {
+          "num": 31,
+          "prompt": "I ___ the whole of War and Peace by the time I was seven years old.",
+          "options": [
+            "was reading",
+            "had been reading",
+            "had read",
+            "had been read"
+          ],
+          "answer": "had read"
+        },
+        {
+          "num": 32,
+          "prompt": "Karate hurt my hands at first, but I finally ___ it in the end.",
+          "options": [
+            "got used to",
+            "was used to",
+            "was used",
+            "got use to"
+          ],
+          "answer": "got used to"
+        },
+        {
+          "num": 33,
+          "prompt": "I ___ for the match to begin when suddenly a dog ran onto the pitch.",
+          "options": [
+            "had waited",
+            "waited",
+            "was waiting",
+            "wait"
+          ],
+          "answer": "was waiting"
+        },
+        {
+          "num": 34,
+          "prompt": "Before she retired, my grandma ___ go for a run every morning before work.",
+          "options": [
+            "use to",
+            "would",
+            "got used to",
+            "was used to"
+          ],
+          "answer": "would"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "The ___ in the stadium all cheered the athletes.",
+          "options": [
+            "viewers",
+            "witnesses",
+            "spectators",
+            "onlookers"
+          ],
+          "answer": "spectators"
+        },
+        {
+          "num": 36,
+          "prompt": "I got a new baseball ___ yesterday.",
+          "options": [
+            "stick",
+            "club",
+            "racket",
+            "bat"
+          ],
+          "answer": "bat"
+        },
+        {
+          "num": 37,
+          "prompt": "After a hard match, United managed to ___ with City, 1-1.",
+          "options": [
+            "equal",
+            "exact",
+            "draw",
+            "score"
+          ],
+          "answer": "draw"
+        },
+        {
+          "num": 38,
+          "prompt": "In this game, the players ___ it in turns to throw the dice.",
+          "options": [
+            "take",
+            "do",
+            "make",
+            "have"
+          ],
+          "answer": "take"
+        },
+        {
+          "num": 39,
+          "prompt": "It's nice to win, but the important thing is to ___ your best.",
+          "options": [
+            "make",
+            "take",
+            "have",
+            "do"
+          ],
+          "answer": "do"
+        },
+        {
+          "num": 40,
+          "prompt": "Just ask them if you can play and I'm sure they'll let you ___.",
+          "options": [
+            "take up",
+            "join in",
+            "go off",
+            "take to"
+          ],
+          "answer": "join in"
+        },
+        {
+          "num": 41,
+          "prompt": "Everyone expects Johnson to ___ Smith in today's final.",
+          "options": [
+            "beat",
+            "score",
+            "win",
+            "champion"
+          ],
+          "answer": "beat"
+        }
+      ]
+    }
+  ]
+}

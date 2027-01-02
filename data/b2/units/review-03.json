@@ -1,0 +1,450 @@
+{
+  "id": "review-3",
+  "number": 3,
+  "type": "review",
+  "title": "Review 3",
+  "subtitle": "Units 5 and 6",
+  "unitsCovered": [
+    5,
+    6
+  ],
+  "bookPages": "40-41",
+  "pdfPages": [
+    42,
+    43
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Egypt and South America",
+      "passage": "There is still no adequate (1) ___ why, several thousand years ago, cultures in both Egypt and South America saw the (2) ___ of pyramids. Was it coincidence? Many (3) ___ believe that it was, and state that there is no (4) ___ at all that people from two distant continents traded information on (5) ___ techniques. However, some (6) ___ theories in recent years, based on the (7) ___ that the two cultures also share key myths, legends and beliefs, suggest that the (8) ___ of pyramids on opposite sides of the world was no coincidence at all. One (9) ___ working on this, Crystal Davis, said: 'The (10) ___ of finding out the truth here cannot be exaggerated. It could change our whole understanding of the history of the world.'",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "EXPLAIN",
+          "answers": [
+            "explanation"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "INTRODUCE",
+          "answers": [
+            "introduction"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "SCIENCE",
+          "answers": [
+            "scientists"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "POSSIBLE",
+          "answers": [
+            "possibility"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "BUILD",
+          "answers": [
+            "building"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "REVOLUTION",
+          "answers": [
+            "revolutionary"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "DISCOVER",
+          "answers": [
+            "discovery"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "APPEAR",
+          "answers": [
+            "appearance"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "RESEARCH",
+          "answers": [
+            "researcher"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "IMPORTANT",
+          "answers": [
+            "importance"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 11,
+          "text": "The fax machine has broken ..."
+        },
+        {
+          "num": 12,
+          "text": "A number of experiments have been carried ..."
+        },
+        {
+          "num": 13,
+          "text": "Whoever came ..."
+        },
+        {
+          "num": 14,
+          "text": "The electricity was cut ..."
+        },
+        {
+          "num": 15,
+          "text": "I'd like to find ..."
+        },
+        {
+          "num": 16,
+          "text": "This chemical gives ..."
+        },
+        {
+          "num": 17,
+          "text": "Cancer treatments have come ..."
+        },
+        {
+          "num": 18,
+          "text": "I wonder if you could put me ..."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "out by physicists which prove that time can speed up and slow down."
+        },
+        {
+          "key": "B",
+          "text": "on enormously in recent years."
+        },
+        {
+          "key": "C",
+          "text": "off for over three hours yesterday."
+        },
+        {
+          "key": "D",
+          "text": "down, so I'm afraid you'll have to wait until tomorrow."
+        },
+        {
+          "key": "E",
+          "text": "off a very nasty smell when it's heated."
+        },
+        {
+          "key": "F",
+          "text": "up with that idea should have won the Nobel Prize."
+        },
+        {
+          "key": "G",
+          "text": "through to the Radiology Department, please."
+        },
+        {
+          "key": "H",
+          "text": "out much more about technology in the Bronze Age."
+        }
+      ],
+      "answers": {
+        "11": "D",
+        "12": "A",
+        "13": "F",
+        "14": "C",
+        "15": "H",
+        "16": "E",
+        "17": "B",
+        "18": "G"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "I can't wait until we do some experiments in the science lab.",
+          "keyword": "forward",
+          "prefix": "I'm really",
+          "suffix": "some experiments in the science lab.",
+          "answers": [
+            "looking forward to doing"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Communication changed completely when the telephone was introduced.",
+          "keyword": "with",
+          "prefix": "Communication changed completely",
+          "suffix": "the telephone.",
+          "answers": [
+            "with the introduction of"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Dr Frankenstein was finally successful in bringing the monster to life.",
+          "keyword": "managed",
+          "prefix": "Dr Frankenstein",
+          "suffix": "the monster to life.",
+          "answers": [
+            "finally managed to bring"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I can't understand how they built the Pyramids.",
+          "keyword": "impossible",
+          "prefix": "I",
+          "suffix": "how they built the Pyramids.",
+          "answers": [
+            "find it impossible to understand"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Fleming discovered penicillin as a result of a little luck.",
+          "keyword": "resulted",
+          "prefix": "A little luck",
+          "suffix": "penicillin.",
+          "answers": [
+            "resulted in Fleming's discovery of",
+            "resulted in Fleming discovering"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "People sometimes call nurses 'angels'.",
+          "keyword": "known",
+          "prefix": "Nurses",
+          "suffix": "'angels'.",
+          "answers": [
+            "are sometimes known as"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Einstein eventually realised that he was wrong.",
+          "keyword": "conclusion",
+          "prefix": "Einstein eventually",
+          "suffix": "that he was wrong.",
+          "answers": [
+            "came to the conclusion",
+            "reached the conclusion"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Our physics teacher tried to explain the Theory of Relativity.",
+          "keyword": "attempt",
+          "prefix": "Our physics teacher",
+          "suffix": "explaining the Theory of Relativity.",
+          "answers": [
+            "made an attempt at",
+            "made an attempt to"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "We'll save enough money and then we'll buy a computer.",
+          "keyword": "soon",
+          "prefix": "We'll buy a computer",
+          "suffix": "saved enough money.",
+          "answers": [
+            "as soon as we have",
+            "as soon as we've"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 28,
+          "prompt": "This time next week, we ___ the chemistry exam.",
+          "options": [
+            "have finished",
+            "have been finishing",
+            "will have finished",
+            "will have been finishing"
+          ],
+          "answer": "will have finished"
+        },
+        {
+          "num": 29,
+          "prompt": "When I grow up, ___ an inventor.",
+          "options": [
+            "I'm being",
+            "I'm going to be",
+            "I will have been",
+            "I will be being"
+          ],
+          "answer": "I'm going to be"
+        },
+        {
+          "num": 30,
+          "prompt": "Shirley will ___ her research for the next few weeks.",
+          "options": [
+            "have done",
+            "be doing",
+            "have been doing",
+            "have been done"
+          ],
+          "answer": "be doing"
+        },
+        {
+          "num": 31,
+          "prompt": "Next year, Sam will ___ patients at this hospital for twenty-five years.",
+          "options": [
+            "have been treating",
+            "treat",
+            "be treating",
+            "be going to treat"
+          ],
+          "answer": "have been treating"
+        },
+        {
+          "num": 32,
+          "prompt": "'What is it?' 'We won't know until ___ at it under a microscope.'",
+          "options": [
+            "we're going to look",
+            "we'll have looked",
+            "we'll be looking",
+            "we've looked"
+          ],
+          "answer": "we've looked"
+        },
+        {
+          "num": 33,
+          "prompt": "You won't get any radio reception while ___ through the tunnel.",
+          "options": [
+            "you've driven",
+            "you'll drive",
+            "you're driving",
+            "you'll be driving"
+          ],
+          "answer": "you're driving"
+        },
+        {
+          "num": 34,
+          "prompt": "'I'm going to set up the equipment in a minute.' '___ give you a hand?'",
+          "options": [
+            "Shall I",
+            "Will I",
+            "Would I",
+            "Do I"
+          ],
+          "answer": "Shall I"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Do you know who ___ the fact that sound travels in waves?",
+          "options": [
+            "invented",
+            "developed",
+            "discovered",
+            "found"
+          ],
+          "answer": "discovered"
+        },
+        {
+          "num": 36,
+          "prompt": "I'm thinking of getting a fax ___.",
+          "options": [
+            "machine",
+            "engine",
+            "motor",
+            "instrument"
+          ],
+          "answer": "machine"
+        },
+        {
+          "num": 37,
+          "prompt": "The ___ of the outbreak of the disease is still unknown.",
+          "options": [
+            "aim",
+            "reason",
+            "cause",
+            "motive"
+          ],
+          "answer": "cause"
+        },
+        {
+          "num": 38,
+          "prompt": "Ten million text messages are sent on ___ every minute.",
+          "options": [
+            "normal",
+            "common",
+            "general",
+            "average"
+          ],
+          "answer": "average"
+        },
+        {
+          "num": 39,
+          "prompt": "Once they've finished the extension to the ___, there'll be room for them to take on a lot more workers.",
+          "options": [
+            "manufacturing",
+            "trade",
+            "industry",
+            "factory"
+          ],
+          "answer": "factory"
+        },
+        {
+          "num": 40,
+          "prompt": "Shannen doesn't dye her hair; it's ___ blonde.",
+          "options": [
+            "physically",
+            "naturally",
+            "logically",
+            "organically"
+          ],
+          "answer": "naturally"
+        },
+        {
+          "num": 41,
+          "prompt": "I've ___ it in at the mains but it still doesn't seem to work.",
+          "options": [
+            "worked",
+            "turned",
+            "narrowed",
+            "plugged"
+          ],
+          "answer": "plugged"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2225 @@
+{
+  "id": "unit-12",
+  "number": 12,
+  "type": "vocabulary",
+  "title": "Chance and nature",
+  "bookPages": "92-99",
+  "pdfPages": [
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "approximate",
+        "pos": "v, adj",
+        "definition": "(v) to calculate something in a way that is not exact; (adj) not exact, but close to an exact amount, number, time, etc"
+      },
+      {
+        "word": "ascribe",
+        "pos": "v",
+        "definition": "to believe something is the cause of something else"
+      },
+      {
+        "word": "assign",
+        "pos": "v",
+        "definition": "to send someone to a particular place, especially in order for them to work there"
+      },
+      {
+        "word": "attribute",
+        "pos": "v",
+        "definition": "to believe that something is the result of a particular situation, event or person's actions"
+      },
+      {
+        "word": "blow",
+        "pos": "n",
+        "definition": "an event that causes you to feel very sad, disappointed or shocked"
+      },
+      {
+        "word": "cause",
+        "pos": "v, n",
+        "definition": "(v) to make something happen, usually something bad; (n) an event, thing or person that makes something happen"
+      },
+      {
+        "word": "coincidence",
+        "pos": "n",
+        "definition": "a situation in which separate things happen by chance at the same time or in the same way"
+      },
+      {
+        "word": "curse",
+        "pos": "v, n",
+        "definition": "(v) to use magic powers to make bad things happen to someone; (n) a bad situation or event caused by someone's deliberate use of their magic powers"
+      },
+      {
+        "word": "deliberate",
+        "pos": "adj",
+        "definition": "intended, not done by chance or by accident"
+      },
+      {
+        "word": "determine",
+        "pos": "v",
+        "definition": "to calculate something or discover it by examining evidence"
+      },
+      {
+        "word": "fate",
+        "pos": "n",
+        "definition": "a power that some people believe controls everything that happens in their lives"
+      },
+      {
+        "word": "fluctuate",
+        "pos": "v",
+        "definition": "to change frequently"
+      },
+      {
+        "word": "foresee",
+        "pos": "v",
+        "definition": "to see or know something that will happen in the future"
+      },
+      {
+        "word": "freak",
+        "pos": "n, adj",
+        "definition": "(n) something with very unusual features that make it very different from other things of its type; (adj) extremely unusual and unexpected"
+      },
+      {
+        "word": "gamble",
+        "pos": "v",
+        "definition": "to risk money or something valuable in the hope of winning more if you are lucky or if you guess something correctly"
+      },
+      {
+        "word": "haphazard",
+        "pos": "adj",
+        "definition": "done in a way that does not seem to be carefully planned or organised"
+      },
+      {
+        "word": "hazard",
+        "pos": "n",
+        "definition": "something that could be dangerous or cause damage or accidents"
+      },
+      {
+        "word": "inadvertent",
+        "pos": "adj",
+        "definition": "not deliberate"
+      },
+      {
+        "word": "instrumental",
+        "pos": "adj",
+        "definition": "involved in an important way in making something happen"
+      },
+      {
+        "word": "jinxed",
+        "pos": "adj",
+        "definition": "someone or something that is jinxed has a lot of bad luck"
+      },
+      {
+        "word": "likelihood",
+        "pos": "n",
+        "definition": "how certain it is that something will happen"
+      },
+      {
+        "word": "lucky charm",
+        "pos": "n phr",
+        "definition": "something that people believe brings them luck"
+      },
+      {
+        "word": "meander",
+        "pos": "v",
+        "definition": "to move slowly without a particular direction or purpose in mind"
+      },
+      {
+        "word": "mishap",
+        "pos": "n",
+        "definition": "a minor mistake or accident"
+      },
+      {
+        "word": "mutate",
+        "pos": "v",
+        "definition": "to become physically different from other plants or animals of the same type as a result of a genetic change"
+      },
+      {
+        "word": "odds",
+        "pos": "n",
+        "definition": "the chances of something happening"
+      },
+      {
+        "word": "pick",
+        "pos": "v, n",
+        "definition": "(v) to choose someone or something from a group; (n) choice"
+      },
+      {
+        "word": "pot luck",
+        "pos": "n phr",
+        "definition": "a situation in which you do not know what to expect, but you hope that it will be good"
+      },
+      {
+        "word": "random",
+        "pos": "adj",
+        "definition": "chosen or happening without any particular method, pattern or purpose"
+      },
+      {
+        "word": "sign",
+        "pos": "n",
+        "definition": "a piece of evidence that something is happening or that something exists"
+      },
+      {
+        "word": "speculate",
+        "pos": "v",
+        "definition": "to consider or discuss why something has happened"
+      },
+      {
+        "word": "spontaneous",
+        "pos": "adj",
+        "definition": "happening in a natural way without being planned or thought about"
+      },
+      {
+        "word": "startle",
+        "pos": "v",
+        "definition": "to make a person or animal feel suddenly frightened or surprised by doing something they do not expect"
+      },
+      {
+        "word": "statistics",
+        "pos": "n",
+        "definition": "a group of numbers that represent facts or describe a situation"
+      },
+      {
+        "word": "stray",
+        "pos": "v, adj, n",
+        "definition": "(v) to move away from the correct place or path; (adj) lost or without a home; (n) a pet that is lost or has left its home"
+      },
+      {
+        "word": "superstition",
+        "pos": "n",
+        "definition": "a belief that things such as magic or luck have the power to affect your life"
+      },
+      {
+        "word": "superstitious",
+        "pos": "adj",
+        "definition": "believing in the power of magic or luck"
+      },
+      {
+        "word": "transpire",
+        "pos": "v",
+        "definition": "to happen"
+      },
+      {
+        "word": "uncertainty",
+        "pos": "n",
+        "definition": "the fact that something is not known or has not been decided"
+      },
+      {
+        "word": "wobble",
+        "pos": "v",
+        "definition": "to rock slightly from side to side, or to make something do this"
+      },
+      {
+        "word": "agriculture",
+        "pos": "n",
+        "definition": "the work, business or study of farming"
+      },
+      {
+        "word": "appreciate",
+        "pos": "v",
+        "definition": "to understand the true nature of a situation, and realise why it is important or serious; to be grateful for something"
+      },
+      {
+        "word": "catastrophe",
+        "pos": "n",
+        "definition": "an event that causes a lot of damage or makes a lot of people suffer"
+      },
+      {
+        "word": "crop",
+        "pos": "n",
+        "definition": "a plant grown for food, usually on a farm"
+      },
+      {
+        "word": "drought",
+        "pos": "n",
+        "definition": "a long period of time when there is little or no rain and crops die"
+      },
+      {
+        "word": "evacuate",
+        "pos": "v",
+        "definition": "to leave a building or other place because it is not safe"
+      },
+      {
+        "word": "exploit",
+        "pos": "v",
+        "definition": "to use natural resources such as trees, water or oil so that you gain as much as possible; to treat someone unfairly in order to get some benefit for yourself"
+      },
+      {
+        "word": "famine",
+        "pos": "n",
+        "definition": "a serious lack of food that continues for a long time and causes many people in a country to become ill or die"
+      },
+      {
+        "word": "flood",
+        "pos": "v, n",
+        "definition": "(v) if water floods a place, it covers it; (n) a large amount of water that covers an area that was dry before"
+      },
+      {
+        "word": "fossil fuels",
+        "pos": "n phr",
+        "definition": "fuels such as coal or oil, made from decayed material from animals or plants that lived many thousands of years ago"
+      },
+      {
+        "word": "global warming",
+        "pos": "n phr",
+        "definition": "an increase in the average temperature of the Earth"
+      },
+      {
+        "word": "greenery",
+        "pos": "n",
+        "definition": "green plants that are growing somewhere or used as decoration"
+      },
+      {
+        "word": "habitat",
+        "pos": "n",
+        "definition": "the type of place that an animal normally lives in or a plant normally grows in"
+      },
+      {
+        "word": "harvest",
+        "pos": "v, n",
+        "definition": "(v) to collect a crop from the fields; (n) the time when a crop is collected"
+      },
+      {
+        "word": "hurricane",
+        "pos": "n",
+        "definition": "a violent storm with extremely strong winds and heavy rain"
+      },
+      {
+        "word": "instinct",
+        "pos": "n",
+        "definition": "a natural tendency to behave in a particular way that people and animals are born with and that they obey without knowing why"
+      },
+      {
+        "word": "natural disaster",
+        "pos": "n phr",
+        "definition": "something very bad that happens and causes a lot of damage or kills a lot of people"
+      },
+      {
+        "word": "resource",
+        "pos": "n",
+        "definition": "things such as coal, trees and oil that exist in nature and can be used by people"
+      },
+      {
+        "word": "scarce",
+        "pos": "adj",
+        "definition": "if something is scarce, there is not very much of it"
+      },
+      {
+        "word": "species",
+        "pos": "n",
+        "definition": "a plant or animal group whose members all have similar general features and are able to produce young plants or animals together"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "chance upon",
+        "meaning": "find or see someone or something when you did not expect to"
+      },
+      {
+        "verb": "come across",
+        "meaning": "meet someone or find something by chance"
+      },
+      {
+        "verb": "cool down",
+        "meaning": "become cooler, or make something cooler"
+      },
+      {
+        "verb": "cut back (on)",
+        "meaning": "reduce the amount of something, especially money that you spend"
+      },
+      {
+        "verb": "die out",
+        "meaning": "become weaker or less common and then disappear completely"
+      },
+      {
+        "verb": "dig up",
+        "meaning": "remove something from under the ground by digging; dig holes in an area of land; find information by searching carefully"
+      },
+      {
+        "verb": "dry up",
+        "meaning": "if something dries up or is dried up, all the water comes out of it; stop being available"
+      },
+      {
+        "verb": "get through",
+        "meaning": "use or finish something; manage to deal with a difficult situation or stay alive until it is over; finish dealing with some work, a subject, etc"
+      },
+      {
+        "verb": "heat up",
+        "meaning": "make something hot; become hot"
+      },
+      {
+        "verb": "kill off",
+        "meaning": "destroy living things so that most or all of them are dead"
+      },
+      {
+        "verb": "put down to",
+        "meaning": "if you put something down to a particular reason, you think it has happened for that reason"
+      },
+      {
+        "verb": "slip up",
+        "meaning": "make a careless mistake; slip-up (n)"
+      },
+      {
+        "verb": "spring up",
+        "meaning": "appear or be produced suddenly and quickly"
+      },
+      {
+        "verb": "store up",
+        "meaning": "keep a lot of something so that you can use it later; do something that will cause problems in the future"
+      },
+      {
+        "verb": "throw out",
+        "meaning": "get rid of something that you no longer want, for example by putting it in a dustbin; force someone to leave a place or group; if someone in authority throws out a plan, proposal, etc they refuse to accept it"
+      },
+      {
+        "verb": "throw up",
+        "meaning": "produce something new or unexpected; cause something such as dust or water to rise into the air"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "bet",
+        "example": "bet (sth) on, make a bet (with sb), safe bet"
+      },
+      {
+        "phrase": "certain",
+        "example": "know/say for certain, certain to do, make certain, certain of/about, a certain (amount of sth)"
+      },
+      {
+        "phrase": "chance",
+        "example": "take a chance (on), leave to chance, by chance, by any chance, the/sb's chances of (doing), the chance to do, second chance, last chance, pure/sheer chance, there's every/no chance that"
+      },
+      {
+        "phrase": "dint",
+        "example": "by dint of"
+      },
+      {
+        "phrase": "disposal",
+        "example": "waste disposal, at sb's disposal, at the disposal of"
+      },
+      {
+        "phrase": "find",
+        "example": "find yourself (doing), find sb doing, find sth difficult/interesting/etc, find your way"
+      },
+      {
+        "phrase": "green",
+        "example": "green politics, green belt, (give sb) the green light, greenhouse, the greenhouse effect"
+      },
+      {
+        "phrase": "guess",
+        "example": "guess at, guess that, guess right, take/make/hazard a guess (at), rough guess, lucky guess, wild guess, educated guess, at a guess"
+      },
+      {
+        "phrase": "happen",
+        "example": "happen to do, it so happens that, as it happens"
+      },
+      {
+        "phrase": "lightning",
+        "example": "thunder and lightning, a bolt/flash of lightning, struck by lightning, at lightning speed"
+      },
+      {
+        "phrase": "luck",
+        "example": "push your luck, wish sb luck, trust to luck, bring you luck, the luck of the draw, a stroke/piece of luck, as luck would have it, in luck, with any luck"
+      },
+      {
+        "phrase": "natural",
+        "example": "completely/totally natural, natural causes, natural ability, natural resources, natural selection"
+      },
+      {
+        "phrase": "nature",
+        "example": "the nature of, by nature, in nature, Mother Nature, human nature, second nature"
+      },
+      {
+        "phrase": "odds",
+        "example": "the odds of doing, the odds are (that), the odds are in favour of/against, against all the odds"
+      },
+      {
+        "phrase": "rain",
+        "example": "rain hard/heavily, pour with rain, heavy/light rain, rainbow, rainwater, caught in the rain"
+      },
+      {
+        "phrase": "risk",
+        "example": "risk sth on, risk doing, risk one's life, take a risk, run the risk of, put sth at risk, pose a risk to, the risk of, at the risk of doing"
+      },
+      {
+        "phrase": "sun",
+        "example": "sun yourself, in the sun, sunbathe, sunlight, sunrise, sunset, sunshine"
+      },
+      {
+        "phrase": "threat",
+        "example": "pose a threat (to), face a threat, under threat, threat of, idle threat, bomb threat, death threat"
+      },
+      {
+        "phrase": "weather",
+        "example": "good/bad/etc weather, freak weather, in all weathers, under the weather, weather forecast, weatherproof"
+      },
+      {
+        "phrase": "wind",
+        "example": "light/strong wind, gust of wind, in the wind, winds of change"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "an act of God",
+        "meaning": "an event such as a flood, lightning or an earthquake that is produced by natural forces, and that people have no control over"
+      },
+      {
+        "idiom": "come rain or shine",
+        "meaning": "used for saying that something always happens or someone always does something despite bad weather or difficult conditions"
+      },
+      {
+        "idiom": "down on your luck",
+        "meaning": "having a long period of difficulty finding work and earning money"
+      },
+      {
+        "idiom": "draw the short straw",
+        "meaning": "be chosen to do something unpleasant"
+      },
+      {
+        "idiom": "have green fingers",
+        "meaning": "be good at growing plants"
+      },
+      {
+        "idiom": "let nature take its course",
+        "meaning": "allow something to develop without trying to influence it"
+      },
+      {
+        "idiom": "no rhyme or reason",
+        "meaning": "used for emphasising that there is no reason or explanation for something"
+      },
+      {
+        "idiom": "out of the blue",
+        "meaning": "happening in a way that is sudden and unexpected, and does not seem connected with anything that happened before"
+      },
+      {
+        "idiom": "the luck of the draw",
+        "meaning": "used for saying people have limited control over what life brings them"
+      },
+      {
+        "idiom": "touch wood",
+        "meaning": "used when you have said that you have had good luck in order to prevent bad luck from happening to you"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "assess",
+        "forms": [
+          "reassess",
+          "(re)assessment",
+          "assessor",
+          "assessed"
+        ]
+      },
+      {
+        "root": "cause",
+        "forms": [
+          "causation",
+          "causal",
+          "causative"
+        ]
+      },
+      {
+        "root": "conserve",
+        "forms": [
+          "conservation",
+          "conservationist",
+          "conservatism",
+          "conservative(ly)"
+        ]
+      },
+      {
+        "root": "ecology",
+        "forms": [
+          "ecologist",
+          "ecological(ly)"
+        ]
+      },
+      {
+        "root": "elude",
+        "forms": [
+          "elusiveness",
+          "elusive(ly)"
+        ]
+      },
+      {
+        "root": "erode",
+        "forms": [
+          "erosion"
+        ]
+      },
+      {
+        "root": "erupt",
+        "forms": [
+          "eruption"
+        ]
+      },
+      {
+        "root": "extinct",
+        "forms": [
+          "extinction"
+        ]
+      },
+      {
+        "root": "favour",
+        "forms": [
+          "favouritism",
+          "favourite",
+          "(un)favourable",
+          "(un)favourably"
+        ]
+      },
+      {
+        "root": "fortune",
+        "forms": [
+          "misfortune",
+          "(un)fortunate(ly)",
+          "fortuitous(ly)"
+        ]
+      },
+      {
+        "root": "instinct",
+        "forms": [
+          "instinctive(ly)"
+        ]
+      },
+      {
+        "root": "intend",
+        "forms": [
+          "intention",
+          "(un)intended",
+          "(un)intentional(ly)"
+        ]
+      },
+      {
+        "root": "mount",
+        "forms": [
+          "surmount",
+          "mountain",
+          "mountaineer(ing)",
+          "(in)surmountable",
+          "mountainous"
+        ]
+      },
+      {
+        "root": "mystery",
+        "forms": [
+          "mystify",
+          "mystification",
+          "mysterious(ly)"
+        ]
+      },
+      {
+        "root": "occur",
+        "forms": [
+          "recur",
+          "occurrence",
+          "recurrence",
+          "recurring",
+          "recurrent"
+        ]
+      },
+      {
+        "root": "probable",
+        "forms": [
+          "(im)probability",
+          "improbable",
+          "(im)probably"
+        ]
+      },
+      {
+        "root": "risk",
+        "forms": [
+          "risky"
+        ]
+      },
+      {
+        "root": "seem",
+        "forms": [
+          "seeming(ly)"
+        ]
+      },
+      {
+        "root": "threat",
+        "forms": [
+          "threaten",
+          "threatened",
+          "threatening(ly)"
+        ]
+      },
+      {
+        "root": "wild",
+        "forms": [
+          "wilderness",
+          "wildlife",
+          "wildness",
+          "wildly"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Chance",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "attribute",
+        "determine",
+        "fluctuate",
+        "foresee",
+        "gamble",
+        "meander",
+        "mutate",
+        "pick",
+        "startle",
+        "wobble"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The woman claimed to be able to ___ the future, but I knew she was only guessing.",
+          "answers": [
+            [
+              "foresee"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "In a moment of madness, I decided to ___ everything on the turn of one card.",
+          "answers": [
+            [
+              "gamble"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It seems that one of the genes has ___, causing the frog to be blue.",
+          "answers": [
+            [
+              "mutated"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Following the investigation, the accident was ___ to chance.",
+          "answers": [
+            [
+              "attributed"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When the glass fell off the table on its own, it really ___ me.",
+          "answers": [
+            [
+              "startled"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "A casino's profits might ___ from month to month, but you can be sure they will always make money.",
+          "answers": [
+            [
+              "fluctuate"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Police have yet to ___ what caused the building to collapse.",
+          "answers": [
+            [
+              "determine"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The first I knew of the earthquake was when the furniture started to ___.",
+          "answers": [
+            [
+              "wobble"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Is there a winning roulette system that can help you ___ the right number?",
+          "answers": [
+            [
+              "pick"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "As the river gets closer to the sea, it begins to ___ across the flat lowlands.",
+          "answers": [
+            [
+              "meander"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Chance",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "What's the ___ number of accidents which happen in the home each year?",
+          "options": [
+            "approximate",
+            "random",
+            "close",
+            "inexact"
+          ],
+          "answer": "approximate"
+        },
+        {
+          "num": 2,
+          "prompt": "I always take my lucky ___ with me into an exam.",
+          "options": [
+            "sign",
+            "item",
+            "charm",
+            "spell"
+          ],
+          "answer": "charm"
+        },
+        {
+          "num": 3,
+          "prompt": "Did you plan to meet up with Emma in London, or was it just a ___?",
+          "options": [
+            "freak",
+            "fate",
+            "coincidence",
+            "luck"
+          ],
+          "answer": "coincidence"
+        },
+        {
+          "num": 4,
+          "prompt": "Johnnie broke the vase, but I'm sure it wasn't ___.",
+          "options": [
+            "purposeful",
+            "instrumental",
+            "desirable",
+            "deliberate"
+          ],
+          "answer": "deliberate"
+        },
+        {
+          "num": 5,
+          "prompt": "We can only ___ as to the causes of the disaster.",
+          "options": [
+            "think",
+            "speculate",
+            "consider",
+            "ponder"
+          ],
+          "answer": "speculate"
+        },
+        {
+          "num": 6,
+          "prompt": "The ___ of one winning the lottery is hardly worth even considering.",
+          "options": [
+            "hazard",
+            "luck",
+            "fortune",
+            "likelihood"
+          ],
+          "answer": "likelihood"
+        },
+        {
+          "num": 7,
+          "prompt": "I didn't know my guess was going to be right – it was just ___.",
+          "options": [
+            "pot luck",
+            "odds",
+            "draw",
+            "gamble"
+          ],
+          "answer": "pot luck"
+        },
+        {
+          "num": 8,
+          "prompt": "Do you believe in that old ___ about not walking under a ladder?",
+          "options": [
+            "curse",
+            "misfortune",
+            "uncertainty",
+            "superstition"
+          ],
+          "answer": "superstition"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: Chance",
+      "instruction": "Complete using the correct form of the words in the boxes.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Have you ever done something completely ___, like suddenly deciding to quit your job? (haphazard / spontaneous)",
+          "answers": [
+            [
+              "spontaneous"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This government doesn't seem to have a plan and is just reacting to events in a ___ manner. (haphazard / spontaneous)",
+          "answers": [
+            [
+              "haphazard"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Having an accident in the first race was a real ___ to Johnson's ambitions of becoming world champion. (blow / mishap)",
+          "answers": [
+            [
+              "blow"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We should get there by midnight, as long as there are no ___ along the way. (blow / mishap)",
+          "answers": [
+            [
+              "mishaps"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Nobody could have foreseen what would happen – it was just a ___ accident. (freak / inadvertent)",
+          "answers": [
+            [
+              "freak"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The politician's ___ comments to the press started a national scandal. (freak / inadvertent)",
+          "answers": [
+            [
+              "inadvertent"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It seems to me that you can prove just about anything with ___. (odds / statistics)",
+          "answers": [
+            [
+              "statistics"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The ___ are 7-1 against Argentina getting to the final of the competition. (odds / statistics)",
+          "answers": [
+            [
+              "odds"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Seven people have got ill on the voyage so far; I think the cruise is ___. (jinxed / superstitious)",
+          "answers": [
+            [
+              "jinxed"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Aren't ___ people just looking for a way to control things that are really out of their control? (jinxed / superstitious)",
+          "answers": [
+            [
+              "superstitious"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Andy's been lucky enough to be ___ to the Sydney office and he's leaving next week. (ascribe / assign)",
+          "answers": [
+            [
+              "assigned"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Wilson ___ his defeat to bad luck. (ascribe / assign)",
+          "answers": [
+            [
+              "ascribed"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Apparently, the car was hit by a ___ bullet during the riot. (random / stray)",
+          "answers": [
+            [
+              "stray"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Just think of a ___ number and then write it on here. (random / stray)",
+          "answers": [
+            [
+              "random"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "It looks like the fire was ___ by a discarded cigarette. (cause / transpire)",
+          "answers": [
+            [
+              "caused"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "We may never know what ___ that fateful night. (cause / transpire)",
+          "answers": [
+            [
+              "transpired"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: Nature",
+      "instruction": "If the word or phrase in bold is correct, put a tick (✓). If it is incorrect, replace it with a word or phrase in bold from another sentence.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The earthquake was a real **resource** and destroyed most of the buildings in the city. ___",
+          "answers": [
+            [
+              "catastrophe"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "They are going to **harvest** the local people because the volcano might erupt. ___",
+          "answers": [
+            [
+              "evacuate"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We need to find alternatives to **catastrophe** before we destroy our planet. ___",
+          "answers": [
+            [
+              "fossil fuels"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "There's so much **fossil fuels** in England during the summer. ___",
+          "answers": [
+            [
+              "greenery"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The panda is threatened by the destruction of its **greenery**. ___",
+          "answers": [
+            [
+              "habitat"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "They were planning to **evacuate** the grapes the next day and nobody could have predicted the storm. ___",
+          "answers": [
+            [
+              "harvest"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Some animals seem to know by **species** when bad weather is on the way. ___",
+          "answers": [
+            [
+              "instinct"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The oil fields are a vast natural **habitat** that belongs to all the people, not just a few businessmen. ___",
+          "answers": [
+            [
+              "resource"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The sparrow is becoming increasingly **scarce** in this area. ___",
+          "answers": [
+            [
+              "✓",
+              "correct",
+              "scarce"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Scientists claim to have identified a new **instinct** of monkey. ___",
+          "answers": [
+            [
+              "species"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Topic vocabulary: Nature",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It seems that ___ first developed in the Middle East.",
+          "options": [
+            "agriculture",
+            "crop"
+          ],
+          "answer": "agriculture"
+        },
+        {
+          "num": 2,
+          "prompt": "Coffee is a very important ___ in Brazil.",
+          "options": [
+            "agriculture",
+            "crop"
+          ],
+          "answer": "crop"
+        },
+        {
+          "num": 3,
+          "prompt": "The ___ was caused by war in the region.",
+          "options": [
+            "drought",
+            "famine"
+          ],
+          "answer": "famine"
+        },
+        {
+          "num": 4,
+          "prompt": "If the ___ continues, the government is planning to introduce a ban on washing cars.",
+          "options": [
+            "drought",
+            "famine"
+          ],
+          "answer": "drought"
+        },
+        {
+          "num": 5,
+          "prompt": "You have to stop and get out of your car to really ___ the natural beauty of the area.",
+          "options": [
+            "appreciate",
+            "exploit"
+          ],
+          "answer": "appreciate"
+        },
+        {
+          "num": 6,
+          "prompt": "Why do you think that we don't have the right to ___ nature to make money?",
+          "options": [
+            "appreciate",
+            "exploit"
+          ],
+          "answer": "exploit"
+        },
+        {
+          "num": 7,
+          "prompt": "Some scientists still dispute that ___ is caused by human activity.",
+          "options": [
+            "global warming",
+            "natural disaster"
+          ],
+          "answer": "global warming"
+        },
+        {
+          "num": 8,
+          "prompt": "Over half a million people were forced to leave their homes as a result of the recent ___.",
+          "options": [
+            "global warming",
+            "natural disaster"
+          ],
+          "answer": "natural disaster"
+        },
+        {
+          "num": 9,
+          "prompt": "It's been raining for days and there's a real danger of ___ if it doesn't stop soon.",
+          "options": [
+            "floods",
+            "hurricanes"
+          ],
+          "answer": "floods"
+        },
+        {
+          "num": 10,
+          "prompt": "This area is frequently hit by ___ that start at sea and then move inland.",
+          "options": [
+            "floods",
+            "hurricanes"
+          ],
+          "answer": "hurricanes"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Global warming",
+      "passage": "There has been a steady rise in the average temperature around the planet over the last hundred years or so, and the majority of scientists put it (1) ___ to human activity. The solution, they claim, is to cut back (2) ___ our consumption of fossil fuels, which produce the carbon dioxide that drives global warming. However, some scientists argue that the historical evidence shows that over time the Earth heats (3) ___ and cools (4) ___ naturally. According to them, we should just continue to get (5) ___ the fossil fuels that are available and find alternatives when they run out.\nWhatever the cause of global warming, the increase in temperature is undeniable. It is predicted that over the next few decades many species will die (6) ___ as once fertile areas turn to desert. Seas will rise in some areas and rivers will dry (7) ___ in other areas, killing (8) ___ animal and plant life that rely on them. It looks like this debate will only get more intense.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "through"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "off"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using the correct form of the phrasal verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "chance upon",
+        "come across",
+        "dig up",
+        "slip up",
+        "spring up",
+        "store up",
+        "throw out",
+        "throw up"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We were walking through the woods when we ___ a trap set by hunters.",
+          "answers": [
+            [
+              "chanced upon",
+              "came across"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's a huge risk, and we can't afford to ___ or everything will go wrong.",
+          "answers": [
+            [
+              "slip up"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Don't just ___ those plastic bottles – we can recycle them.",
+          "answers": [
+            [
+              "throw out"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Isn't it amazing how squirrels ___ nuts to make sure they have enough to eat in the winter?",
+          "answers": [
+            [
+              "store up"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The new law has ___ a number of problems for farmers that weren't expected.",
+          "answers": [
+            [
+              "thrown up"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "As I was flicking through the magazine, I ___ an article about the local nature reserve.",
+          "answers": [
+            [
+              "chanced upon",
+              "came across"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "According to the evidence that has been ___, people have been farming this area for over a 1,000 years.",
+          "answers": [
+            [
+              "dug up"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Organisations concerned about the environment seem to have ___ everywhere these days.",
+          "answers": [
+            [
+              "sprung up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrasal verbs",
+      "instruction": "The phrasal verb kill off means something like 'remove'. Put the following phrasal verbs into the sentences in the correct form and tick (✓) the sentences where the phrasal verb means something like 'remove'.",
+      "type": "rewrite",
+      "wordBank": [
+        "chop off",
+        "cross off",
+        "drop off",
+        "go off",
+        "peel off",
+        "set off",
+        "shave off",
+        "wipe off"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "After what Maria said, I think we should ___ her ___ the guest list. ___",
+          "answers": [
+            "cross off ✓",
+            "cross ... off ✓",
+            "cross off"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Calvin ___ the chocolate ___ his mouth with the back of his hand. ___",
+          "answers": [
+            "wiped off ✓",
+            "wiped ... off ✓",
+            "wiped off"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Do you think Dad will ever ___ his beard ___? ___",
+          "answers": [
+            "shave off ✓",
+            "shave ... off ✓",
+            "shave off"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "There's a funny smell, like something's ___ in the fridge. ___",
+          "answers": [
+            "gone off"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Aren't you going to ___ the head ___ the fish before you serve it? ___",
+          "answers": [
+            "chop off ✓",
+            "chop ... off ✓",
+            "chop off"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I'm so tired after work that I often just ___ in front of the TV. ___",
+          "answers": [
+            "drop off"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We're going to ___ early in the morning, so try to get some sleep. ___",
+          "answers": [
+            "set off"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You need to ___ the paper ___ the top of the ice cream before you eat it. ___",
+          "answers": [
+            "peel off ✓",
+            "peel ... off ✓",
+            "peel off"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one preposition in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's a million to one against you being struck ___ lightning.",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We got caught ___ the rain so we were completely soaked when we got home.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Many people only manage to give up gambling ___ dint of a lot of hard work.",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "A sudden gust ___ wind blew the letter out of my hand.",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I can't believe you bet your car ___ the toss of a coin!",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I'd love to be a cat and spend all day lying ___ the sun.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I believe we're ___ luck this time and we won't have lost our money.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You're either lucky ___ nature or you have to work hard all your life.",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Earthquake prediction",
+      "passage": "If you were to hazard a (1) ___ at when and where the next major earthquake will strike, there's (2) ___ chance that you'd be almost as accurate as the experts. The science of earthquake prediction is still in its infancy, which is uncomfortable, considering the threat posed (3) ___ human civilisation. Even with vast resources at (4) ___ disposal, often the best that scientists can do is say that (5) ___ odds are that an earthquake will strike where one occurred before. One reason the chances (6) ___ making an accurate prediction are so low is the nature (7) ___ the forces involved. It seems to be impossible to tell the difference between a small earthquake and a warning tremor. Scientists need to decide whether to put lives at (8) ___ by not issuing a warning, or constantly issue warnings about the threat (9) ___ an earthquake that may be ignored. In the end, the odds seem to be (10) ___ us solving this difficult problem any time soon.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "guess"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "every",
+            "a"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "their"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "risk"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "against"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think Jay plays poker, but I couldn't ___ for certain.",
+          "answers": [
+            [
+              "say"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "If one species survives at the expense of another, then I think that's just ___ selection.",
+          "answers": [
+            [
+              "natural"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'll just call Jimmy to ___ certain he can look after the dogs.",
+          "answers": [
+            [
+              "make"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The Minister gave the ___ light for the bypass to go ahead.",
+          "answers": [
+            [
+              "green"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You were a bit hard on him for crashing your car – give him a ___ chance!",
+          "answers": [
+            [
+              "second"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "People are ___ their luck a bit too far when they live on the slopes of a volcano.",
+          "answers": [
+            [
+              "pushing"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Global warming will ___ a great threat to mankind in years to come.",
+          "answers": [
+            [
+              "pose",
+              "present"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Just at the moment we had to go out, it started to ___ with rain.",
+          "answers": [
+            [
+              "pour"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Have you ever ___ yourself wondering what it would be like to be someone else?\nI'm surprised you ___ the test so difficult after all that revision.\nAfter wandering in the forest for an hour, Gale finally ___ her way out.",
+          "answers": [
+            "found"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The problem of conservation is essentially economic in ___.\nIt's only human ___ to want to acquire more wealth.\nI'm quite a calm person by ___, but things like this make me really angry.",
+          "answers": [
+            "nature"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Let's go through things again; I don't want to leave anything to ___.\nExcuse me, but are you Mr Whitehouse, by any ___?\nI mean it – this is your last ___ and next time you make a mistake, you're out.",
+          "answers": [
+            "chance"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I haven't been at work all week because I've been a bit under the ___.\nAccording to the ___ forecast, we're in for thunderstorms.\nWe've had some really awful ___ lately, haven't we?",
+          "answers": [
+            "weather"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I was wondering how to get home when, as ___ would have it, Ben drove past in his car.\nThe assistant said that I was in ___ and that they only had one pair left but they were my size.\nYou've won by betting on red the last three times, but don't push your ___!",
+          "answers": [
+            "luck"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It so ___ that I've already decided to do that, anyway.\nAs it ___, we can cancel the demonstration because the council have changed their mind.\nWhen a freak storm ___, we are not always given any warning of it.",
+          "answers": [
+            "happens"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I have to admit to feeling a ___ amount of fear as I stepped into the lions' cage.\nThe press are ___ to find out about this, and then it'll be all over the papers.\nA ___ Mr Pratt rang this afternoon about your donation to the WWF.",
+          "answers": [
+            "certain"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I ___ you must be right about the weather – it feels hot!\nDon't ask me to ___ at her age as I'd be miles out.\nYou'd never ___ they were married from the way they act in public, would you?",
+          "answers": [
+            "guess"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Idioms",
+      "instruction": "Complete each dialogue using the appropriate form of an idiom in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "act of God",
+        "come rain or shine",
+        "down on your luck",
+        "draw the short straw",
+        "have green fingers",
+        "let nature take its course",
+        "no rhyme or reason",
+        "out of the blue",
+        "the luck of the draw",
+        "touch wood"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I feel sorry for Mrs Shepherd.'\n'Yes, she does seem to have been rather ___ lately, doesn't she?'",
+          "answers": [
+            [
+              "down on her luck"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'I'm sure Carol will get over the divorce eventually.'\n'Yes, I think we should just ___ and see what happens.'",
+          "answers": [
+            [
+              "let nature take its course"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'I couldn't believe it when I saw him.'\n'It must have been a real shock when he turned up ___ after all these years.'",
+          "answers": [
+            [
+              "out of the blue"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'Does Dave still go to the football every week?'\n'Oh, yes. You know him. He's there ___.'",
+          "answers": [
+            [
+              "come rain or shine"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'How come the company chose you to go to New York?'\n'I don't know. It was just ___, I guess.'",
+          "answers": [
+            [
+              "the luck of the draw"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'Why wasn't there any warning before the floods?'\n'Well, it's not easy to predict that kind of ___, is it?'",
+          "answers": [
+            [
+              "act of God"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "'I don't understand Harry's decision.'\n'Me neither. There seems to be ___ to it.'",
+          "answers": [
+            [
+              "no rhyme or reason"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'Who's babysitting tomorrow night?'\n'Well, I ___, so I'm staying in while the others go out.'",
+          "answers": [
+            [
+              "drew the short straw"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "'I'm so looking forward to the wedding this weekend.'\n'The weather should be good, ___.'",
+          "answers": [
+            [
+              "touch wood"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "'I love your garden!'\n'Thanks. Yes, I suppose I've always ___.'",
+          "answers": [
+            [
+              "had green fingers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals to form a word that fits in the space.",
+      "type": "passage-fill",
+      "title": "WWF",
+      "passage": "The World Wide Fund for Nature (WWF) has been involved in (1) ___ (CONSERVE) since its foundation in 1961. Its (2) ___ (INTEND) has always been to protect (3) ___ (WILD) against the effects of human activity. Working very closely with both expert (4) ___ (ECOLOGY) and ordinary local people, the organisation aims to help those animals (5) ___ (THREAT) by the destruction of habitats. Economic growth and tourism force some species to the brink of (6) ___ (EXTINCT). (7) ___ (FORTUNE), the WWF work hard to ensure that animals such as the giant panda will (8) ___ (PROBABLE) survive for a few more years yet. Refusing to accept that the problems are (9) ___ (MOUNT), the WWF works tirelessly on a (10) ___ (SEEM) never-ending list of projects, all of which help to protect the diversity of life on Earth.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "conservation"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "intention"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "wildlife"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "ecologists"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "threatened"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "extinction"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "Fortunately"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "probably"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "insurmountable"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "seemingly"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "section": "Word formation",
+      "instruction": "Complete the sentences by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The chances against this kind of unusual ___ are very high. (OCCUR)",
+          "answers": [
+            [
+              "occurrence"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm not convinced that there's a ___ link between pollution and global warming. (CAUSE)",
+          "answers": [
+            [
+              "causal"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The ___ of the cliffs by the sea has completely changed the landscape. (ERODE)",
+          "answers": [
+            [
+              "erosion"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Female animals have an ___ need to protect their young. (INSTINCT)",
+          "answers": [
+            [
+              "instinctive"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The police are investigating the ___ disappearance from the zoo of a number of animals. (MYSTERY)",
+          "answers": [
+            [
+              "mysterious"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We knew that getting between the whale and the ship was ___, but it was the only way to stop them hunting. (RISK)",
+          "answers": [
+            [
+              "risky"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "What's your ___ of the situation? (ASSESS)",
+          "answers": [
+            [
+              "assessment"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We have to wait for ___ conditions to launch the boat. (FAVOUR)",
+          "answers": [
+            [
+              "favourable"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The expedition travelled miles in search of the ___ mountain gorilla. (ELUDE)",
+          "answers": [
+            [
+              "elusive"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Following the ___ of the volcano, hundreds of villages were destroyed. (ERUPT)",
+          "answers": [
+            [
+              "eruption"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "P",
+      "section": "Word formation",
+      "instruction": "The suffix -y, as in risky, can be added to some nouns and verbs to form adjectives. Write the -y adjective for each word that can take -y (doubling a final letter or removing a final -e where necessary), or write ✗ if it cannot.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "brain → ___",
+          "answers": [
+            [
+              "brainy"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "bump → ___",
+          "answers": [
+            [
+              "bumpy"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "curl → ___",
+          "answers": [
+            [
+              "curly"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "flavour → ___",
+          "answers": [
+            [
+              "✗",
+              "-",
+              "no"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "guilt → ___",
+          "answers": [
+            [
+              "guilty"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "hair → ___",
+          "answers": [
+            [
+              "hairy"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "haste → ___",
+          "answers": [
+            [
+              "hasty"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "juice → ___",
+          "answers": [
+            [
+              "juicy"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "luck → ___",
+          "answers": [
+            [
+              "lucky"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "lump → ___",
+          "answers": [
+            [
+              "lumpy"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "meat → ___",
+          "answers": [
+            [
+              "meaty"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "milk → ___",
+          "answers": [
+            [
+              "milky"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "scare → ___",
+          "answers": [
+            [
+              "scary"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "shine → ___",
+          "answers": [
+            [
+              "shiny"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "sport → ___",
+          "answers": [
+            [
+              "sporty"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "spot → ___",
+          "answers": [
+            [
+              "spotty"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "taste → ___",
+          "answers": [
+            [
+              "tasty"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "waste → ___",
+          "answers": [
+            [
+              "✗",
+              "-",
+              "no"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "water → ___",
+          "answers": [
+            [
+              "watery"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "wealth → ___",
+          "answers": [
+            [
+              "wealthy"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

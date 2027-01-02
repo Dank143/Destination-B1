@@ -1,0 +1,469 @@
+{
+  "id": "revision-test-3",
+  "number": 3,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 3",
+  "subtitle": "Units 9–12",
+  "unitsCovered": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "bookPages": "217-218",
+  "pdfPages": [
+    219,
+    220
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number. (1 mark per answer)",
+      "type": "passage-error",
+      "passage": "How things change!\n1 A few years ago, I was the smallest person in my class. In fact,\n2 I was so much small that most of the other kids teased me.\n3 They would pick up on me and make jokes about me. It was\n4 awful! The worst thing was unless they always got away with it.\n5 The teachers never told them to stop. Then, one day, my body\n6 started to grow. Soon, I was the bigger than all of them and they\n7 all stopped teasing me. Now, if I see someone bullying someone\n8 else, I would immediately tell them to stop. I explain that if they\n9 don't, then I will make them! They know I'm strong enough that\n10 to do that, so they soon change their attitude. How things can\nchange in only a few years!",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "A few years ago, I was the smallest person in my class. In fact,",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "I was so much small that most of the other kids teased me.",
+          "answers": [
+            "much"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "They would pick up on me and make jokes about me. It was",
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "awful! The worst thing was unless they always got away with it.",
+          "answers": [
+            "unless"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "The teachers never told them to stop. Then, one day, my body",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "started to grow. Soon, I was the bigger than all of them and they",
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "all stopped teasing me. Now, if I see someone bullying someone",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "else, I would immediately tell them to stop. I explain that if they",
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "don't, then I will make them! They know I'm strong enough that",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "to do that, so they soon change their attitude. How things can",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the crossword. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "the noun from 'approve' (8 letters): ___",
+          "answers": [
+            [
+              "approval"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "see something by chance for a short time (7 letters): ___",
+          "answers": [
+            [
+              "glimpse"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "extremely old (7 letters): ___",
+          "answers": [
+            [
+              "ancient"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "a person who steals (5 letters): ___",
+          "answers": [
+            [
+              "thief"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "think that someone has done something (7 letters): ___",
+          "answers": [
+            [
+              "suspect"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "the decision of a court (7 letters): ___",
+          "answers": [
+            [
+              "verdict"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "the opposite of 'rude' (6 letters): ___",
+          "answers": [
+            [
+              "polite"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "not guilty (8 letters): ___",
+          "answers": [
+            [
+              "innocent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "If the curtain were longer, it would reach the floor.",
+          "keyword": "enough",
+          "prefix": "The curtain is",
+          "suffix": "the floor.",
+          "answers": [
+            "not long enough to reach"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "You didn't send the invitation and that's why Paula didn't come.",
+          "keyword": "if",
+          "prefix": "Paula",
+          "suffix": "you had sent the invitation.",
+          "answers": [
+            "would have come if"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "You might need to phone home, so take your mobile with you.",
+          "keyword": "case",
+          "prefix": "Take your mobile with you",
+          "suffix": "to phone home.",
+          "answers": [
+            "in case you need"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Wesley is so cheerful that he makes other people around him happy.",
+          "keyword": "such",
+          "prefix": "Wesley is",
+          "suffix": "he makes other people around him happy.",
+          "answers": [
+            "such a cheerful person that",
+            "such a cheerful person",
+            "such a cheerful man that",
+            "such a cheerful man",
+            "such a cheerful boy that",
+            "such a cheerful boy"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Do you agree with national service?",
+          "keyword": "favour",
+          "prefix": "Are",
+          "suffix": "national service?",
+          "answers": [
+            "you in favour of",
+            "you in favor of"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Alan doesn't need to confirm his dentist's appointment.",
+          "keyword": "necessary",
+          "prefix": "It",
+          "suffix": "to confirm his dentist's appointment.",
+          "answers": [
+            "isn't necessary for Alan",
+            "is not necessary for Alan"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Sasha's parents made her apologise.",
+          "keyword": "made",
+          "prefix": "Sasha",
+          "suffix": "by her parents.",
+          "answers": [
+            "was made to apologise",
+            "was made to apologize"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I can't park here.",
+          "keyword": "allowed",
+          "prefix": "I",
+          "suffix": "here.",
+          "answers": [
+            "am not allowed to park",
+            "'m not allowed to park"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "When they thought they had enough evidence, the police ___ the man with murder.",
+          "options": [
+            "charged",
+            "suspected",
+            "arrested",
+            "investigated"
+          ],
+          "answer": "charged"
+        },
+        {
+          "num": 28,
+          "prompt": "David seems to have found a new ___ of friends.",
+          "options": [
+            "group",
+            "company",
+            "audience",
+            "team"
+          ],
+          "answer": "group"
+        },
+        {
+          "num": 29,
+          "prompt": "Can you imagine what it was like to have ___ punishment in schools, with teachers hitting pupils?",
+          "options": [
+            "painful",
+            "capital",
+            "corporal",
+            "harmful"
+          ],
+          "answer": "corporal"
+        },
+        {
+          "num": 30,
+          "prompt": "Mrs Mackenzie waited for the class to ___ before she continued.",
+          "options": [
+            "bring up",
+            "settle down",
+            "pass away",
+            "bring on"
+          ],
+          "answer": "settle down"
+        },
+        {
+          "num": 31,
+          "prompt": "The policeman ___ my details.",
+          "options": [
+            "took in",
+            "made up",
+            "took down",
+            "put up with"
+          ],
+          "answer": "took down"
+        },
+        {
+          "num": 32,
+          "prompt": "If you do go to see Alec Smith's new play, then I'm sure you'll ___ yourself.",
+          "options": [
+            "entertain",
+            "enjoy",
+            "cheer",
+            "please"
+          ],
+          "answer": "enjoy"
+        },
+        {
+          "num": 33,
+          "prompt": "It seems that the thief took ___ of the open window and got inside that way.",
+          "options": [
+            "occasion",
+            "opportunity",
+            "chance",
+            "advantage"
+          ],
+          "answer": "advantage"
+        },
+        {
+          "num": 34,
+          "prompt": "When they were still ___, the Beatles used to play in a club called The Cavern, in Liverpool.",
+          "options": [
+            "unknown",
+            "infamous",
+            "hidden",
+            "covered"
+          ],
+          "answer": "unknown"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Laura is about ___ me.",
+          "options": [
+            "younger than two years",
+            "two years younger than",
+            "younger two years than",
+            "two years than younger"
+          ],
+          "answer": "two years younger than"
+        },
+        {
+          "num": 36,
+          "prompt": "If you ___ iron, it starts to get red hot and then white hot.",
+          "options": [
+            "would heat",
+            "heated",
+            "heat",
+            "will heat"
+          ],
+          "answer": "heat"
+        },
+        {
+          "num": 37,
+          "prompt": "'How are you getting to Rome?' 'It's ___ expensive for us to go by plane, so we're taking the train to Rome.'",
+          "options": [
+            "such",
+            "enough",
+            "too",
+            "that"
+          ],
+          "answer": "too"
+        },
+        {
+          "num": 38,
+          "prompt": "The man could have been sent to prison if the judge ___ his story.",
+          "options": [
+            "wouldn't have believed",
+            "wasn't believing",
+            "wouldn't believe",
+            "hadn't believed"
+          ],
+          "answer": "hadn't believed"
+        },
+        {
+          "num": 39,
+          "prompt": "I've got a good chance of getting the job, ___ I do okay in the interview.",
+          "options": [
+            "unless",
+            "in case",
+            "only",
+            "provided"
+          ],
+          "answer": "provided"
+        },
+        {
+          "num": 40,
+          "prompt": "If you ___ so bad-tempered, Julie wouldn't have got annoyed with you.",
+          "options": [
+            "haven't been",
+            "weren't",
+            "wouldn't have been",
+            "won't have been"
+          ],
+          "answer": "weren't"
+        },
+        {
+          "num": 41,
+          "prompt": "The new law is ___ the old one.",
+          "options": [
+            "more stricter than",
+            "the strictest than",
+            "much strictest from",
+            "much stricter than"
+          ],
+          "answer": "much stricter than"
+        },
+        {
+          "num": 42,
+          "prompt": "We had ___ a good time at the party that I didn't want it to end.",
+          "options": [
+            "so",
+            "too",
+            "enough",
+            "such"
+          ],
+          "answer": "such"
+        }
+      ]
+    }
+  ]
+}

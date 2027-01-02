@@ -1,0 +1,442 @@
+{
+  "id": "review-4",
+  "number": 4,
+  "type": "review",
+  "title": "Review 4",
+  "subtitle": "Units 7 and 8",
+  "unitsCovered": [
+    7,
+    8
+  ],
+  "bookPages": "52-53",
+  "pdfPages": [
+    54,
+    55
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number. (1 mark per answer)",
+      "type": "passage-error",
+      "passage": "Quiz Show\n1 Last month, I wrote to a few local television station asking if\n2 they gave away the free tickets to any shows. A week later,\n3 they sent to me two tickets for a quiz show. I went with my\n4 best friend Angie last night. It was an excellent! The show\n5 is called Know Them Or Not? and contestants have to\n6 answer questions about a lots of different people in their lives,\n7 like friends, relatives and colleagues. There are ten contestants\n8 to start with but one of them gets knocked out at the end of\n9 each round. I'd like to go into on a show like that one day\n10 but, for now, I'm much happy just to have been in the audience.",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "Last month, I wrote to a few local television station asking if",
+          "answers": [
+            "few"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "they gave away the free tickets to any shows. A week later,",
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "they sent to me two tickets for a quiz show. I went with my",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "best friend Angie last night. It was an excellent! The show",
+          "answers": [
+            "an"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "is called Know Them Or Not? and contestants have to",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "answer questions about a lots of different people in their lives,",
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "like friends, relatives and colleagues. There are ten contestants",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "to start with but one of them gets knocked out at the end of",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "each round. I'd like to go into on a show like that one day",
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "but, for now, I'm much happy just to have been in the audience.",
+          "answers": [
+            "much"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "Why can't ___ (POLITICS) ever just say 'yes' or 'no' when they're asked if they agree with something?",
+          "answers": [
+            [
+              "politicians"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I was hoping this book would help me with my history project but in fact it wasn't very ___ (INFORM).",
+          "answers": [
+            [
+              "informative"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "My cousin Dan has kept a ___ (JOURNAL) since he was twelve years old.",
+          "answers": [
+            [
+              "journal"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Did you hear that ___ (ANNOUNCE) on the radio about the water shortage?",
+          "answers": [
+            [
+              "announcement"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "There's an ___ (WRITE) rule in our house about how late we can stay up to watch TV.",
+          "answers": [
+            [
+              "unwritten"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I just stood there in ___ (BELIEVE) when I heard I'd been selected to go on the quiz show.",
+          "answers": [
+            [
+              "disbelief"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "The Internet is an incredibly powerful means of ___ (COMMUNICATE).",
+          "answers": [
+            [
+              "communication"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I wouldn't describe the film as a comedy, but one or two scenes are mildly ___ (HUMOUR).",
+          "answers": [
+            [
+              "humorous"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "These two dictionaries are similar.",
+          "keyword": "little",
+          "prefix": "There",
+          "suffix": "these two dictionaries.",
+          "answers": [
+            "is little difference between"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "My first editor greatly influenced me.",
+          "keyword": "influence",
+          "prefix": "My first editor",
+          "suffix": "me.",
+          "answers": [
+            "was a great influence on",
+            "had a great influence on"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "They described the robber on the evening news.",
+          "keyword": "gave",
+          "prefix": "They",
+          "suffix": "the robber on the evening news.",
+          "answers": [
+            "gave a description of"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Robert Maxdoch has just bought the newspaper.",
+          "keyword": "control",
+          "prefix": "The newspaper is now",
+          "suffix": "Robert Maxdoch.",
+          "answers": [
+            "under the control of"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "You'll be wasting your time if you try to get tickets for that show.",
+          "keyword": "point",
+          "prefix": "There",
+          "suffix": "to get tickets for that show.",
+          "answers": [
+            "is no point in trying",
+            "is no point trying"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I believe that adverts do influence people's buying habits.",
+          "keyword": "view",
+          "prefix": "It",
+          "suffix": "that adverts do influence people's buying habits.",
+          "answers": [
+            "is my view"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "The prime minister will probably make a statement this afternoon.",
+          "keyword": "likely",
+          "prefix": "The prime minister",
+          "suffix": "a statement this afternoon.",
+          "answers": [
+            "is likely to make"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "A programme about the royal family will be shown instead of Friends this evening.",
+          "keyword": "place",
+          "prefix": "This evening,",
+          "suffix": "Friends, a programme about the royal family will be shown.",
+          "answers": [
+            "in place of"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "The Hollywood star wouldn't say anything about the allegations.",
+          "keyword": "comment",
+          "prefix": "The Hollywood star refused",
+          "suffix": "the allegations.",
+          "answers": [
+            "to comment on"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Use the words in the box only once to complete the sentences in Table A. The meaning of the sentences in Table B will help you. There is one word you won't need. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "few",
+        "little",
+        "lot",
+        "lots",
+        "many",
+        "most",
+        "much",
+        "some"
+      ],
+      "items": [
+        {
+          "num": 28,
+          "prompt": "How ___ information do we have at the moment? (asking about an amount)",
+          "answers": [
+            [
+              "much"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "Only a ___ print journalists manage to move into television. (describing a small amount)",
+          "answers": [
+            [
+              "few"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "This magazine's got ___ of adverts in it. (describing a large amount)",
+          "answers": [
+            [
+              "lots"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "I won ___ money on a quiz show once. (describing an imprecise amount)",
+          "answers": [
+            [
+              "some"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "There's ___ chance of getting rich from starting a website. (describing a small amount)",
+          "answers": [
+            [
+              "little"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "I think that ___ children's TV programmes these days are educational. (describing a majority)",
+          "answers": [
+            [
+              "most"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "There aren't ___ opportunities for poets to get published. (describing a small amount)",
+          "answers": [
+            [
+              "many"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "The programme usually ___ on at half past eight.",
+          "options": [
+            "looks",
+            "does",
+            "turns",
+            "comes"
+          ],
+          "answer": "comes"
+        },
+        {
+          "num": 36,
+          "prompt": "I saw the interview while I was ___ through a magazine at the hairdresser's.",
+          "options": [
+            "clicking",
+            "flicking",
+            "picking",
+            "ticking"
+          ],
+          "answer": "flicking"
+        },
+        {
+          "num": 37,
+          "prompt": "Why did you have to bring that subject ___ at dinner?",
+          "options": [
+            "up",
+            "out",
+            "over",
+            "off"
+          ],
+          "answer": "up"
+        },
+        {
+          "num": 38,
+          "prompt": "They mentioned it in the article but they didn't ___ into detail.",
+          "options": [
+            "make",
+            "take",
+            "come",
+            "go"
+          ],
+          "answer": "go"
+        },
+        {
+          "num": 39,
+          "prompt": "The tabloids completely ___ that story about Bruce Willis. It's not true at all!",
+          "options": [
+            "stood out",
+            "filled in",
+            "made up",
+            "turned over"
+          ],
+          "answer": "made up"
+        },
+        {
+          "num": 40,
+          "prompt": "They were ___ out free tickets to the concert to everyone in the shopping centre.",
+          "options": [
+            "handing",
+            "holding",
+            "carrying",
+            "bringing"
+          ],
+          "answer": "handing"
+        },
+        {
+          "num": 41,
+          "prompt": "We had the volume turned down, so I couldn't make ___ what they were talking about.",
+          "options": [
+            "up",
+            "out",
+            "in",
+            "off"
+          ],
+          "answer": "out"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "id": "revision-test-5",
+  "number": 5,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 5",
+  "subtitle": "Units 17–20",
+  "unitsCovered": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "bookPages": "273-274",
+  "pdfPages": [
+    273,
+    274
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The author thanks his editor in the ___ section at the front of the book.",
+          "hint": "KNOW",
+          "answers": [
+            [
+              "acknowledgement",
+              "acknowledgements",
+              "acknowledgment",
+              "acknowledgments"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The rise in crime is extremely small – almost ___, in fact.",
+          "hint": "NEGLECT",
+          "answers": [
+            [
+              "negligible"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Only a ___ of people offered to help set things up for the event.",
+          "hint": "HAND",
+          "answers": [
+            [
+              "handful"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Some analysts worry that violence on TV might ___ children to violence in real life.",
+          "hint": "SENSE",
+          "answers": [
+            [
+              "desensitise",
+              "desensitize"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "He was ___ the greatest writer of his generation.",
+          "hint": "ARGUE",
+          "answers": [
+            [
+              "arguably"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The headmistress commended her on her ___ behaviour.",
+          "hint": "EXAMPLE",
+          "answers": [
+            [
+              "exemplary"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The newspaper report before the trial may have had a ___ effect on the verdict.",
+          "hint": "PREJUDICE",
+          "answers": [
+            [
+              "prejudicial"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "They were attacked without any ___ at all.",
+          "hint": "PROVOKE",
+          "answers": [
+            [
+              "provocation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 9,
+          "prompt": "That man over there lost his temper in the public meeting.",
+          "keyword": "handle",
+          "prefix": "That's",
+          "suffix": "in the public meeting.",
+          "answers": [
+            "the man who flew off the handle",
+            "the man that flew off the handle"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We honestly all found it almost impossible not to laugh when we saw Josh's new haircut.",
+          "keyword": "face",
+          "prefix": "Honestly,",
+          "suffix": "almost impossible when we saw Josh's new haircut.",
+          "answers": [
+            "keeping a straight face was",
+            "our keeping a straight face was"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "The phone bill was so expensive that Dave was furious.",
+          "keyword": "arms",
+          "prefix": "Dave was",
+          "suffix": "an expensive phone bill.",
+          "answers": [
+            "up in arms about such"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "She vividly described the expedition and that made it seem exciting.",
+          "keyword": "life",
+          "prefix": "The thing",
+          "suffix": "was her vivid description.",
+          "answers": [
+            "which brought the expedition to life",
+            "that brought the expedition to life"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "You'd better talk to those in charge about that.",
+          "keyword": "powers",
+          "prefix": "You'd better talk to",
+          "suffix": "about that.",
+          "answers": [
+            "the powers that be"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "You know you're not allowed to cheat, Lucy.",
+          "keyword": "against",
+          "prefix": "You know",
+          "suffix": ", Lucy.",
+          "answers": [
+            "cheating is against the rules",
+            "it's against the rules to cheat",
+            "it is against the rules to cheat"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "My supervisor had just said I couldn't have the day off when her boss said I could.",
+          "keyword": "denied",
+          "prefix": "No sooner",
+          "suffix": "a day off than her boss said I could have one.",
+          "answers": [
+            "had my supervisor denied my request to have",
+            "had my supervisor denied me"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Severely punishing people like that hardly ever has any effect.",
+          "keyword": "book",
+          "prefix": "Hardly ever",
+          "suffix": "people like that have any effect.",
+          "answers": [
+            "does throwing the book at"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "For each question, write one word which can be used in all three sentences. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 17,
+          "prompt": "What ___ is he going to specialise in at university?\nI'm a British ___, which means I have the right to live and work in Britain.\nHe's always getting off the ___ in his lessons so we have to study the coursebook ourselves.",
+          "answers": [
+            "subject"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "The arrow hit the target ___ centre.\nWhy are you so ___ set against having a flatmate?\nYou're in ___ trouble!",
+          "answers": [
+            "dead"
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "The band certainly use the stage to full ___ on their latest tour.\nShe's just saying that for ___; she doesn't mean it.\nWhen will the new regulations come into ___?",
+          "answers": [
+            "effect"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "They invited us to dinner so it's only right that we respond in ___.\nI didn't say anything of the ___!\nWhat ___ of laptop are you thinking of getting?",
+          "answers": [
+            "kind"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "They're unlikely to stick to the truce, but you ___ in hope, don't you?\nI have to work one Saturday a month, but I can ___ with that.\nI didn't think we'd ___ to tell the tale, to be honest.",
+          "answers": [
+            "live"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "It's time to lay down the ___ to the twins about bedtimes.\nThe Conservative Party are the natural party of ___ and order.\nVigilantes are people who take the ___ into their own hands.",
+          "answers": [
+            "law"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Could I speak to someone in ___, please?\nI have it on good ___ that the factory's going to be closed down.\nMost of these services will be provided by your local ___.",
+          "answers": [
+            "authority"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "We tend not to go out on Saturday evenings any more, as a ___.\nDivide by eight and multiply by five is a good ___ of thumb.\nThe ___ of law has completely broken down in some quarters of the city.",
+          "answers": [
+            "rule"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "You should be setting an ___ to your younger sister.\nThe judge said she was going to make an ___ of Watkins to deter other burglars.\nLet me give you another ___ of what I'm talking about.",
+          "answers": [
+            "example"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "To have access to clean drinking water should be a basic human ___ in my opinion.\nYou've got no ___ to take my things without asking me first.\nHumans have to be taught the difference between ___ and wrong.",
+          "answers": [
+            "right"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I've got to summon ___ the courage to tell my parents I'm not going to university after all.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "People began to cotton ___ that Doug was leaving when he started emptying his desk.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "I've come ___ in spots all over my back.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "The police are planning to crack ___ on drink-driving over the holiday period.",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "You were lucky to get ___ with just a warning.",
+          "answers": [
+            [
+              "off",
+              "away"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "I would single this poem ___ for its wonderful use of imagery.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "Carl's speech went ___ very well at the reception, didn't it?",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "The Prime Minister had to back ___ in the face of fierce opposition to the scheme.",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "___ rare artefacts were they that the museum decided to insure them.",
+          "options": [
+            "So",
+            "Such",
+            "Too",
+            "Very"
+          ],
+          "answer": "Such"
+        },
+        {
+          "num": 36,
+          "prompt": "Even ___ I work all night I won't finish.",
+          "options": [
+            "although",
+            "if",
+            "so",
+            "when"
+          ],
+          "answer": "if"
+        },
+        {
+          "num": 37,
+          "prompt": "Little ___ that it was actually all a joke.",
+          "options": [
+            "my realising",
+            "for me to realise",
+            "I realised",
+            "did I realise"
+          ],
+          "answer": "did I realise"
+        },
+        {
+          "num": 38,
+          "prompt": "Do you think you could pull a few ___ for me and get someone at the office to look at my drawings?",
+          "options": [
+            "strings",
+            "chords",
+            "ropes",
+            "wires"
+          ],
+          "answer": "strings"
+        },
+        {
+          "num": 39,
+          "prompt": "I didn't get the job, but I'll just have to ___ and bear it, won't I?",
+          "options": [
+            "smile",
+            "grin",
+            "smirk",
+            "beam"
+          ],
+          "answer": "grin"
+        },
+        {
+          "num": 40,
+          "prompt": "This drug has no known ___ effects.",
+          "options": [
+            "fringe",
+            "corner",
+            "edge",
+            "side"
+          ],
+          "answer": "side"
+        },
+        {
+          "num": 41,
+          "prompt": "___ as I'd love to, I won't be able to come.",
+          "options": [
+            "Though",
+            "Despite",
+            "Even",
+            "Much"
+          ],
+          "answer": "Much"
+        },
+        {
+          "num": 42,
+          "prompt": "I hope the government reduces the amount of ___ tape required to start a new company.",
+          "options": [
+            "green",
+            "blue",
+            "red",
+            "yellow"
+          ],
+          "answer": "red"
+        }
+      ]
+    }
+  ]
+}

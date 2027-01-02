@@ -1,0 +1,453 @@
+{
+  "id": "review-7",
+  "number": 7,
+  "type": "review",
+  "title": "Review 7",
+  "subtitle": "Units 13 and 14",
+  "unitsCovered": [
+    13,
+    14
+  ],
+  "bookPages": "88-89",
+  "pdfPages": [
+    90,
+    91
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "SCORPION FISH",
+      "passage": "Have you ever heard of scorpion fish? I was completely (1) ___ (AWARE) they existed until I trod on one in the sea. I can't (2) ___ (EMPHASIS) enough how painful it was! The fish has a spike which gives you an (3) ___ (INJECT) of a (4) ___ (POISON) substance. It's not dangerous, but you begin to feel extremely (5) ___ (COMFORT), and the pain just gets worse and worse. Luckily, there was a doctor on the beach – she was a (6) ___ (SURGERY) at the local hospital – and she told me what the best (7) ___ (TREAT) was. I had to bathe my foot in warm, salty water and then apply an ammonia-based solution. After my holiday, my foot still seemed to be a little infected, so my local GP gave me a (8) ___ (PRESCRIBE) for antibiotics. Unfortunately, it turned out I was (9) ___ (ALLERGY) to them, so I came out in a red rash all over my body. It was over a week before I had made a complete (10) ___ (RECOVER).",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "unaware"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "emphasise"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "injection"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "poisonous"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "uncomfortable"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "surgeon"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "treatment"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "prescription"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "allergic"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "recovery"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "Thankfully, Adrian doesn't need to have an operation.",
+          "keyword": "no",
+          "prefix": "Thankfully, there",
+          "suffix": "to have an operation.",
+          "answers": [
+            "is no need for Adrian"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The minister had to resign because of ill health.",
+          "keyword": "led",
+          "prefix": "Ill health",
+          "suffix": "resignation.",
+          "answers": [
+            "led to the minister's"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "You won't benefit from seeing the doctor if you've just got a cold.",
+          "keyword": "worth",
+          "prefix": "It",
+          "suffix": "the doctor if you've just got a cold.",
+          "answers": [
+            "is not worth seeing",
+            "is not worth your seeing",
+            "isn't worth seeing",
+            "isn't worth your seeing"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I'm seeing the nutritionist at three tomorrow.",
+          "keyword": "appointment",
+          "prefix": "I've",
+          "suffix": "the nutritionist at three tomorrow.",
+          "answers": [
+            "made an appointment with",
+            "made an appointment to see",
+            "got an appointment with",
+            "got an appointment to see"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I don't want to be a vegan any more!",
+          "keyword": "tired",
+          "prefix": "I",
+          "suffix": "a vegan!",
+          "answers": [
+            "am tired of being",
+            "'m tired of being"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Your arm probably won't heal before the match on Saturday.",
+          "keyword": "unlikely",
+          "prefix": "Your arm",
+          "suffix": "heal before the match on Saturday.",
+          "answers": [
+            "is unlikely to"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "I wish I could do a hundred press-ups in one go.",
+          "keyword": "able",
+          "prefix": "I'd love",
+          "suffix": "a hundred press-ups in one go.",
+          "answers": [
+            "to be able to do"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Do you think I should reduce the amount of chocolate I eat?",
+          "keyword": "on",
+          "prefix": "Do you think I should",
+          "suffix": "chocolate?",
+          "answers": [
+            "cut down on"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write a phrasal verb in the correct form to replace the words in bold. (2 marks per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Dan's ___ flu, so he can't come to work today. (**started to suffer from**)",
+          "answers": [
+            [
+              "come down with",
+              "gone down with"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "It took Shirley a long time to ___ the death of her hamster. (**recover from**)",
+          "answers": [
+            [
+              "get over"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Many people feel sick when they ___ after a general anaesthetic. (**regain consciousness**)",
+          "answers": [
+            [
+              "come round",
+              "come to"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "It was so hot and stuffy, I nearly ___. (**suddenly lost consciousness**)",
+          "answers": [
+            [
+              "passed out"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Fern's ___ a lot of weight recently. (**gained**)",
+          "answers": [
+            [
+              "put on"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Disease is more likely to ___ in areas of extreme poverty. (**suddenly start**)",
+          "answers": [
+            [
+              "break out"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I don't know what's been ___ my terrible headaches. (**causing**)",
+          "answers": [
+            [
+              "bringing on"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "My grandfather's decided to ___ red meat completely. (**stop eating**)",
+          "answers": [
+            [
+              "give up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I ___ have joined a gym but in the end I decided to exercise at home.",
+          "options": [
+            "must",
+            "could",
+            "will",
+            "may"
+          ],
+          "answer": "could"
+        },
+        {
+          "num": 28,
+          "prompt": "'I've been feeling under the weather recently.' 'You ___ more exercise.'",
+          "options": [
+            "should get",
+            "should have got",
+            "would get",
+            "would have got"
+          ],
+          "answer": "should get"
+        },
+        {
+          "num": 29,
+          "prompt": "'It was hard work getting back from the hospital with my leg in plaster.' 'You should ___ me. I'd have picked you up.'",
+          "options": [
+            "call",
+            "be calling",
+            "have called",
+            "have been calling"
+          ],
+          "answer": "have called"
+        },
+        {
+          "num": 30,
+          "prompt": "___ write with your left hand when you broke your arm?",
+          "options": [
+            "Did you had to",
+            "Did you have to",
+            "Needed you to",
+            "Must you"
+          ],
+          "answer": "Did you have to"
+        },
+        {
+          "num": 31,
+          "prompt": "You ___ have huge muscles to look good, you know!",
+          "options": [
+            "don't have to",
+            "mustn't",
+            "can't",
+            "shouldn't"
+          ],
+          "answer": "don't have to"
+        },
+        {
+          "num": 32,
+          "prompt": "That ___ be Ted at the door. He's in bed with chicken pox.",
+          "options": [
+            "hasn't to",
+            "oughtn't to",
+            "mustn't",
+            "can't"
+          ],
+          "answer": "can't"
+        },
+        {
+          "num": 33,
+          "prompt": "You must ___ thrilled when the doctor said it wasn't serious.",
+          "options": [
+            "be",
+            "have been",
+            "be being",
+            "have been being"
+          ],
+          "answer": "have been"
+        },
+        {
+          "num": 34,
+          "prompt": "'Colin's got to stay in bed for eight weeks.' 'I'd hate to ___ do that.'",
+          "options": [
+            "will have to",
+            "must",
+            "have to",
+            "will"
+          ],
+          "answer": "have to"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "The doctor ___ the cut on my knee and said it had completely healed up.",
+          "options": [
+            "investigated",
+            "researched",
+            "examined",
+            "looked into"
+          ],
+          "answer": "examined"
+        },
+        {
+          "num": 36,
+          "prompt": "Dr Parker gave my mum a lovely ___ for spaghetti carbonara.",
+          "options": [
+            "recipe",
+            "prescription",
+            "receipt",
+            "paper"
+          ],
+          "answer": "recipe"
+        },
+        {
+          "num": 37,
+          "prompt": "My feet are ___. I guess my new shoes are a bit tight.",
+          "options": [
+            "hurt",
+            "pain",
+            "ache",
+            "sore"
+          ],
+          "answer": "sore"
+        },
+        {
+          "num": 38,
+          "prompt": "I was shocked when I crashed the car, but at least I wasn't ___.",
+          "options": [
+            "injured",
+            "damaged",
+            "broken",
+            "spoilt"
+          ],
+          "answer": "injured"
+        },
+        {
+          "num": 39,
+          "prompt": "Diana looks terribly ___. You don't think she's ill, do you?",
+          "options": [
+            "slim",
+            "thin",
+            "slender",
+            "slight"
+          ],
+          "answer": "thin"
+        },
+        {
+          "num": 40,
+          "prompt": "Some drugs produce bad side ___.",
+          "options": [
+            "consequences",
+            "products",
+            "results",
+            "effects"
+          ],
+          "answer": "effects"
+        },
+        {
+          "num": 41,
+          "prompt": "I was very sad when the vet said he'd have to ___ Gertie, our labrador.",
+          "options": [
+            "put down",
+            "pull through",
+            "feel up to",
+            "wear off"
+          ],
+          "answer": "put down"
+        },
+        {
+          "num": 42,
+          "prompt": "Going on this diet has really ___ me good. I've lost weight and I feel fantastic!",
+          "options": [
+            "made",
+            "taken",
+            "done",
+            "had"
+          ],
+          "answer": "done"
+        }
+      ]
+    }
+  ]
+}

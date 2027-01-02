@@ -1,0 +1,2373 @@
+{
+  "id": "unit-24",
+  "number": 24,
+  "type": "vocabulary",
+  "title": "Relationships and people",
+  "bookPages": "192-199",
+  "pdfPages": [
+    192,
+    193,
+    194,
+    195,
+    196,
+    197,
+    198,
+    199
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "adjacent",
+        "pos": "adj",
+        "definition": "next to or near something else"
+      },
+      {
+        "word": "attach",
+        "pos": "v",
+        "definition": "to fasten or join one thing to another"
+      },
+      {
+        "word": "bond",
+        "pos": "v, n",
+        "definition": "(v) to fix two things firmly together, usually with glue, or to become fixed in this way; (n) the way that two surfaces are stuck together, usually with glue; something that gives people or groups a reason to love one another or feel they have a duty to one another"
+      },
+      {
+        "word": "coexist",
+        "pos": "v",
+        "definition": "to live or exist at the same time or in the same place"
+      },
+      {
+        "word": "coherent",
+        "pos": "adj",
+        "definition": "a coherent statement is reasonable and sensible"
+      },
+      {
+        "word": "compatible",
+        "pos": "adj",
+        "definition": "likely to have a good relationship because of being similar"
+      },
+      {
+        "word": "comprise",
+        "pos": "v",
+        "definition": "to consist of two or more things"
+      },
+      {
+        "word": "compromise",
+        "pos": "v, n",
+        "definition": "(v) to solve a problem or end an argument by accepting that you cannot have everything that you want; (n) a way of solving a problem or ending an argument in which both people or groups accept that they cannot have everything they want"
+      },
+      {
+        "word": "conflict",
+        "pos": "v, n",
+        "definition": "(v) if different ideas or opinions conflict, they cannot all be right or cannot all happen; (n) angry disagreement between people or groups"
+      },
+      {
+        "word": "confront",
+        "pos": "v",
+        "definition": "to go close to someone in a threatening way; to deal with a difficult situation"
+      },
+      {
+        "word": "consistent",
+        "pos": "adj",
+        "definition": "not changing in behaviour, attitudes or qualities"
+      },
+      {
+        "word": "contradict",
+        "pos": "v",
+        "definition": "to say that the opposite of what someone has said is true; if one statement, piece of evidence, story, etc contradicts another, they disagree and cannot both be true"
+      },
+      {
+        "word": "contrasting",
+        "pos": "adj",
+        "definition": "different from each other in a noticeable or interesting way"
+      },
+      {
+        "word": "cooperate",
+        "pos": "v",
+        "definition": "to work with other people to achieve a result that is good for everyone involved"
+      },
+      {
+        "word": "correspond",
+        "pos": "v",
+        "definition": "to be the same as something else or very much like it"
+      },
+      {
+        "word": "dispute",
+        "pos": "v, n",
+        "definition": "(v) to say that something such as a fact is not true or correct; (n) a serious disagreement, especially one between groups of people that lasts for a long time"
+      },
+      {
+        "word": "distinguish",
+        "pos": "v",
+        "definition": "to recognise the differences between things"
+      },
+      {
+        "word": "diverse",
+        "pos": "adj",
+        "definition": "very different from each other"
+      },
+      {
+        "word": "divorce",
+        "pos": "v, n",
+        "definition": "(v) to take legal action to end your marriage; (n) a legal way of ending a marriage"
+      },
+      {
+        "word": "equivalent",
+        "pos": "n, adj",
+        "definition": "(n) someone or something that has the same size, value, importance or meaning as someone or something else; (adj) of the same size, value, importance or meaning as something else"
+      },
+      {
+        "word": "exclude",
+        "pos": "v",
+        "definition": "to deliberately not include something"
+      },
+      {
+        "word": "external",
+        "pos": "adj",
+        "definition": "coming from outside a place or organisation; on or from the outside of something such as a building or someone's body"
+      },
+      {
+        "word": "identify",
+        "pos": "v",
+        "definition": "to recognise someone and be able to say who they are; (identify with) to feel that you can understand and share someone else's feelings"
+      },
+      {
+        "word": "integral",
+        "pos": "adj",
+        "definition": "forming an essential part of something and needed to make it complete"
+      },
+      {
+        "word": "integrate",
+        "pos": "v",
+        "definition": "to make someone become a full member of a group or society and be involved completely in its activities"
+      },
+      {
+        "word": "interfere",
+        "pos": "v",
+        "definition": "to deliberately become involved in a situation and try to influence the way that it develops, although you have no right to do this"
+      },
+      {
+        "word": "intermediate",
+        "pos": "adj",
+        "definition": "in between two stages, places, levels, times, etc; at an academic level below advanced"
+      },
+      {
+        "word": "internal",
+        "pos": "adj",
+        "definition": "existing or happening inside an object, a building or your body"
+      },
+      {
+        "word": "intervene",
+        "pos": "v",
+        "definition": "to become involved in a situation in order to try to stop or change it"
+      },
+      {
+        "word": "intimate",
+        "pos": "adj",
+        "definition": "an intimate relationship is a very close personal relationship, especially a sexual one; relating to very private or personal things"
+      },
+      {
+        "word": "involve",
+        "pos": "v",
+        "definition": "to include something as a necessary part of an activity, event or situation"
+      },
+      {
+        "word": "joint",
+        "pos": "adj",
+        "definition": "involving two or more people or done by them together"
+      },
+      {
+        "word": "liken",
+        "pos": "v",
+        "definition": "to say that someone or something is similar to someone or something else"
+      },
+      {
+        "word": "link",
+        "pos": "v, n",
+        "definition": "(v) if people, things or events are linked, they are related to each other in some way; to say or show that two things are related, or that one of the things causes the other; (n) a connection between two or more people, places, facts or events, especially when one is affected or caused by the other"
+      },
+      {
+        "word": "merge",
+        "pos": "v",
+        "definition": "if two organisations merge, or you merge them, they combine to form one bigger organisation"
+      },
+      {
+        "word": "mutual",
+        "pos": "adj",
+        "definition": "felt or done in the same way by each of two or more people"
+      },
+      {
+        "word": "negotiate",
+        "pos": "v",
+        "definition": "to try to reach an agreement by discussing something in a formal way, especially in a business or political situation"
+      },
+      {
+        "word": "related",
+        "pos": "adj",
+        "definition": "if two or more things are related, there is a connection between them"
+      },
+      {
+        "word": "relative",
+        "pos": "adj",
+        "definition": "having a particular quality when compared to something else"
+      },
+      {
+        "word": "resemblance",
+        "pos": "n",
+        "definition": "if there is a resemblance between two people or things, they are similar, especially in their appearance"
+      },
+      {
+        "word": "acquaintance",
+        "pos": "n",
+        "definition": "someone you know a little, who is not a close friend"
+      },
+      {
+        "word": "adopt",
+        "pos": "v",
+        "definition": "to decide to start using a particular idea, plan or method; to take someone else's child into your family and legally make him or her your own child"
+      },
+      {
+        "word": "ancestor",
+        "pos": "n",
+        "definition": "someone who is related to you who lived a long time ago"
+      },
+      {
+        "word": "citizen",
+        "pos": "n",
+        "definition": "someone who has the right to live permanently in a particular country and has the right to the legal and social benefits of that country as well as legal obligations towards it"
+      },
+      {
+        "word": "companion",
+        "pos": "n",
+        "definition": "someone who is with you"
+      },
+      {
+        "word": "dependant",
+        "pos": "n",
+        "definition": "a child or other relative to whom you give food, money and a home"
+      },
+      {
+        "word": "descendant",
+        "pos": "n",
+        "definition": "a relative of a person who lived in the past"
+      },
+      {
+        "word": "empathise",
+        "pos": "v",
+        "definition": "to understand how someone feels because you can imagine what it is like to be them"
+      },
+      {
+        "word": "extrovert",
+        "pos": "n",
+        "definition": "someone who is very confident, lively and likes social situations"
+      },
+      {
+        "word": "foster",
+        "pos": "v",
+        "definition": "to look after a child as part of your family for a period of time because the child's parents cannot look after them"
+      },
+      {
+        "word": "guardian",
+        "pos": "n",
+        "definition": "someone who is legally responsible for another person such as a child, whose parents have died"
+      },
+      {
+        "word": "introvert",
+        "pos": "n",
+        "definition": "someone who tends to concentrate on their own thoughts and feelings rather than communicating with other people"
+      },
+      {
+        "word": "partner",
+        "pos": "n",
+        "definition": "someone that you do a particular activity with; someone that you live with and have a sexual relationship with"
+      },
+      {
+        "word": "peer",
+        "pos": "n",
+        "definition": "someone who is of the same age as another person"
+      },
+      {
+        "word": "predecessor",
+        "pos": "n",
+        "definition": "the person who had a job or official position before someone else"
+      },
+      {
+        "word": "sibling",
+        "pos": "n",
+        "definition": "your siblings are your brothers and sisters"
+      },
+      {
+        "word": "spouse",
+        "pos": "n",
+        "definition": "a husband or wife"
+      },
+      {
+        "word": "stepmother/son/etc",
+        "pos": "n",
+        "definition": "someone's stepmother/son/etc is their mother/son/etc because of a second marriage, not because of a biological connection"
+      },
+      {
+        "word": "successor",
+        "pos": "n",
+        "definition": "someone who has a position after someone else"
+      },
+      {
+        "word": "sympathise",
+        "pos": "v",
+        "definition": "to behave in a kind way and show that you understand someone's problems"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "answer back",
+        "meaning": "reply rudely to someone who has more authority than you"
+      },
+      {
+        "verb": "ask out",
+        "meaning": "invite someone to go with you to a cinema, restaurant, etc because you want to start a romantic or sexual relationship with them"
+      },
+      {
+        "verb": "break up",
+        "meaning": "if two people break up, they end their relationship; break something to make smaller pieces; if a meeting or other event breaks up, or if you break it up, it ends and people leave"
+      },
+      {
+        "verb": "bring out",
+        "meaning": "make someone or something show a quality that they have; produce a new product and start to sell it"
+      },
+      {
+        "verb": "bring together",
+        "meaning": "create a situation in which people meet and do something together, especially when they would not usually do so"
+      },
+      {
+        "verb": "bump into",
+        "meaning": "meet someone unexpectedly; accidentally hit against something"
+      },
+      {
+        "verb": "cancel out",
+        "meaning": "stop something from having any effect"
+      },
+      {
+        "verb": "come between",
+        "meaning": "cause a disagreement or argument between people"
+      },
+      {
+        "verb": "crowd around",
+        "meaning": "move to a particular place at the same time as a lot of other people"
+      },
+      {
+        "verb": "go together",
+        "meaning": "if two or more things go together, they frequently exist together; if two things go together, they seem good, natural or attractive in combination with each other"
+      },
+      {
+        "verb": "meet up",
+        "meaning": "come together with someone, either unexpectedly or as planned"
+      },
+      {
+        "verb": "open up",
+        "meaning": "talk more about your personal feelings and experiences; open a locked door, container or building; make it easier to travel or do business in a country"
+      },
+      {
+        "verb": "pick on",
+        "meaning": "keep treating someone badly or unfairly, especially by criticising them"
+      },
+      {
+        "verb": "sound out",
+        "meaning": "try to find out someone's opinions, ideas, feelings, etc by talking to them"
+      },
+      {
+        "verb": "take after",
+        "meaning": "look or behave like an older relative"
+      },
+      {
+        "verb": "take to",
+        "meaning": "begin to like someone or something; start doing something as a habit"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "born",
+        "example": "born to do, born on/in, born of, born into, born and bred, born-again, newborn"
+      },
+      {
+        "phrase": "child",
+        "example": "as a child, only child, a child of, child abuse, childcare, child's play, child support"
+      },
+      {
+        "phrase": "common",
+        "example": "have sth in common (with sb), common for sb/sth to do, common to, common language, the common people, common practice"
+      },
+      {
+        "phrase": "equal",
+        "example": "of equal size/quality/value, equal in size/quality/value, equal to, roughly equal (to), equal rights"
+      },
+      {
+        "phrase": "family",
+        "example": "have/start a family, nuclear family, extended family, single-parent family, a family of, in the family, one of the family, family tree, family name, family values"
+      },
+      {
+        "phrase": "feature",
+        "example": "feature sb/sth in, a feature of, distinguishing feature, safety features, feature film, feature writer"
+      },
+      {
+        "phrase": "friend",
+        "example": "make friends (with), close/good/great friend, old friend, friend of the family, family friend, circle of friends, friends with"
+      },
+      {
+        "phrase": "generation",
+        "example": "the older/younger generation, generation gap, Generation X, future generations"
+      },
+      {
+        "phrase": "human",
+        "example": "human behaviour, human being, human error, human nature, human race, human rights"
+      },
+      {
+        "phrase": "love",
+        "example": "love to do, love doing, give/send your love to, (fall) in love (with sb), love for, true love, love at first sight, love affair, loved ones"
+      },
+      {
+        "phrase": "marriage",
+        "example": "(related) by marriage, marriage guidance, marriage vows, marriage of convenience"
+      },
+      {
+        "phrase": "mother",
+        "example": "the mother of, mother country, mother-in-law, motherland, Mother Nature, Mother's Day, mother-to-be, mother tongue"
+      },
+      {
+        "phrase": "national",
+        "example": "in the national interest, national anthem, national costume/dress, national debt, national holiday"
+      },
+      {
+        "phrase": "native",
+        "example": "go native, native to, a native of, native speaker, non-native speaker, native land, native species"
+      },
+      {
+        "phrase": "near",
+        "example": "near to (doing sth), the near future, from near and far, a near thing, the nearest thing to, your nearest and dearest"
+      },
+      {
+        "phrase": "person",
+        "example": "do sth in person, meet sb in person"
+      },
+      {
+        "phrase": "relative",
+        "example": "it's (all) relative, relative to, close/near relative, distant relative, a relative of yours, relative clause/pronoun"
+      },
+      {
+        "phrase": "respect",
+        "example": "respect sb for, respect sb as, gain/lose sb's respect, command/deserve/earn/win respect, treat sb with respect, with respect to, in this/that respect"
+      },
+      {
+        "phrase": "support",
+        "example": "support doing sth, support sb (financially), support an idea, support a team, offer support, in support of"
+      },
+      {
+        "phrase": "wedding",
+        "example": "wedding anniversary, wedding cake, wedding ceremony, wedding dress, wedding invitation, wedding ring, wedding present"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "be born with a silver spoon in your mouth",
+        "meaning": "have advantages because you come from a rich family"
+      },
+      {
+        "idiom": "be on the same wavelength",
+        "meaning": "understand the way another person thinks because you often have the same ideas and opinions they do"
+      },
+      {
+        "idiom": "get on like a house on fire",
+        "meaning": "become good friends very quickly and have a lot to talk to each other about"
+      },
+      {
+        "idiom": "in sb's bad/good books",
+        "meaning": "used for saying that someone is annoyed/pleased with you"
+      },
+      {
+        "idiom": "like two peas in a pod",
+        "meaning": "used for saying that two people look, behave or think exactly the same"
+      },
+      {
+        "idiom": "on good terms (with)",
+        "meaning": "have a good relationship with someone"
+      },
+      {
+        "idiom": "put sth in perspective",
+        "meaning": "provide a sensible way of judging how good, bad, important, etc something is in comparison with other things"
+      },
+      {
+        "idiom": "sb is only human",
+        "meaning": "used for saying someone has been weak in the ways most people are weak and should not be blamed for their behaviour"
+      },
+      {
+        "idiom": "see eye to eye (with sb)",
+        "meaning": "agree with someone or have the same opinion as them"
+      },
+      {
+        "idiom": "your flesh and blood",
+        "meaning": "your relative"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "appear",
+        "forms": [
+          "disappear",
+          "reappear",
+          "(dis/re)appearance",
+          "apparition",
+          "apparent(ly)"
+        ]
+      },
+      {
+        "root": "appreciate",
+        "forms": [
+          "appreciation",
+          "appreciable",
+          "appreciably",
+          "(un)appreciative(ly)"
+        ]
+      },
+      {
+        "root": "associate",
+        "forms": [
+          "dissociate",
+          "association",
+          "associate",
+          "associated"
+        ]
+      },
+      {
+        "root": "attach",
+        "forms": [
+          "reattach",
+          "attachment",
+          "(un)attached"
+        ]
+      },
+      {
+        "root": "character",
+        "forms": [
+          "characterise",
+          "characterisation",
+          "(un)characteristic",
+          "characterless"
+        ]
+      },
+      {
+        "root": "connect",
+        "forms": [
+          "disconnect",
+          "reconnect",
+          "interconnect",
+          "(dis/re)connection",
+          "(inter)connecting",
+          "(un/dis/inter)connected",
+          "connector"
+        ]
+      },
+      {
+        "root": "familiar",
+        "forms": [
+          "familiarise",
+          "(un)familiarity",
+          "unfamiliar",
+          "familiarly"
+        ]
+      },
+      {
+        "root": "human",
+        "forms": [
+          "humanise",
+          "humanity",
+          "humanism",
+          "humanist",
+          "humanities",
+          "humanitarian",
+          "humane",
+          "humanly"
+        ]
+      },
+      {
+        "root": "individual",
+        "forms": [
+          "individualise",
+          "individualisation",
+          "individuality",
+          "individualist",
+          "individually"
+        ]
+      },
+      {
+        "root": "inherit",
+        "forms": [
+          "inheritance",
+          "heritage",
+          "heredity",
+          "hereditary"
+        ]
+      },
+      {
+        "root": "intimate",
+        "forms": [
+          "intimacy",
+          "intimately"
+        ]
+      },
+      {
+        "root": "loyal",
+        "forms": [
+          "(dis)loyalty",
+          "disloyal",
+          "(dis)loyally"
+        ]
+      },
+      {
+        "root": "observe",
+        "forms": [
+          "observation",
+          "observance",
+          "observer",
+          "observatory",
+          "observable",
+          "observant",
+          "observably"
+        ]
+      },
+      {
+        "root": "parent",
+        "forms": [
+          "parenting",
+          "parentage",
+          "parenthood",
+          "parental(ly)"
+        ]
+      },
+      {
+        "root": "perceive",
+        "forms": [
+          "perception",
+          "perceptiveness",
+          "(im)perceptible",
+          "(im)perceptibly",
+          "perceptive(ly)"
+        ]
+      },
+      {
+        "root": "person",
+        "forms": [
+          "personalise",
+          "impersonate",
+          "personality",
+          "personnel",
+          "interpersonal",
+          "personalised",
+          "(im)personal(ly)"
+        ]
+      },
+      {
+        "root": "race",
+        "forms": [
+          "racism",
+          "racist",
+          "interracial",
+          "racial(ly)"
+        ]
+      },
+      {
+        "root": "relate",
+        "forms": [
+          "relation",
+          "relationship",
+          "(un)related",
+          "relative(ly)"
+        ]
+      },
+      {
+        "root": "self",
+        "forms": [
+          "(un)selfishness",
+          "selflessness",
+          "(un)selfish(ly)",
+          "selfless(ly)"
+        ]
+      },
+      {
+        "root": "separate",
+        "forms": [
+          "separation",
+          "(in)separable",
+          "separated",
+          "separately"
+        ]
+      },
+      {
+        "root": "sympathy",
+        "forms": [
+          "sympathise",
+          "sympathiser",
+          "(un)sympathetic",
+          "(un)sympathetically"
+        ]
+      },
+      {
+        "root": "young",
+        "forms": [
+          "youngster",
+          "youth",
+          "youthful"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Relationships",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "attach",
+        "comprise",
+        "confront",
+        "contradict",
+        "correspond",
+        "dispute",
+        "distinguish",
+        "exclude",
+        "identify",
+        "integrate",
+        "involve",
+        "liken",
+        "merge",
+        "negotiate"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's not easy to ___ between Nick and Rick because they're identical twins.",
+          "answers": [
+            [
+              "distinguish"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Why do you always ___ me and say that what I'm saying isn't true?",
+          "answers": [
+            [
+              "contradict"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I love mountaineering, and I suppose I would ___ it to the excitement of winning the lottery.",
+          "answers": [
+            [
+              "liken"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "One of the reasons we grow to love characters in films is that we ___ with them.",
+          "answers": [
+            [
+              "identify"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You need to ___ the handle to the drawer using these screws.",
+          "answers": [
+            [
+              "attach"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I wouldn't ___ the possibility that you could be completely wrong on this.",
+          "answers": [
+            [
+              "exclude"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Your answer to the maths problem should be the same as mine, but they don't ___.",
+          "answers": [
+            [
+              "correspond"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I'm going to ___ Roy about his behaviour because I think it's unacceptable.",
+          "answers": [
+            [
+              "confront"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Don't you think that people who come to live in this country should ___ into our culture?",
+          "answers": [
+            [
+              "integrate"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "In some countries, children under 16 ___ the majority of the population.",
+          "answers": [
+            [
+              "comprise"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "They say the price for the house is two hundred thousand, but I'm sure they'll ___.",
+          "answers": [
+            [
+              "negotiate"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I'm not ___ the facts – I just don't agree with your interpretation of them.",
+          "answers": [
+            [
+              "disputing"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Our office is going to ___ with the one in the next town so some people will lose their jobs.",
+          "answers": [
+            [
+              "merge"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Having a successful marriage ___ learning how to keep quiet at the right time.",
+          "answers": [
+            [
+              "involves"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Relationships",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I couldn't believe it when Marcy accused me of ___ in her relationship with Joe.",
+          "options": [
+            "intervening",
+            "interacting",
+            "interfering",
+            "intercepting"
+          ],
+          "answer": "interfering"
+        },
+        {
+          "num": 2,
+          "prompt": "Do you think there might be a ___ between Angie's behaviour and the accident she had?",
+          "options": [
+            "link",
+            "tie",
+            "bond",
+            "junction"
+          ],
+          "answer": "link"
+        },
+        {
+          "num": 3,
+          "prompt": "Suddenly, I overheard Melissa and Alex talking about me in the ___ room.",
+          "options": [
+            "attached",
+            "beside",
+            "near",
+            "adjacent"
+          ],
+          "answer": "adjacent"
+        },
+        {
+          "num": 4,
+          "prompt": "It's difficult to translate because there's no ___ for that word in English.",
+          "options": [
+            "twin",
+            "clone",
+            "copy",
+            "equivalent"
+          ],
+          "answer": "equivalent"
+        },
+        {
+          "num": 5,
+          "prompt": "Andrea and Theresa are so different! You couldn't have two more ___ sisters.",
+          "options": [
+            "dislike",
+            "contrasting",
+            "conflicting",
+            "distinguished"
+          ],
+          "answer": "contrasting"
+        },
+        {
+          "num": 6,
+          "prompt": "Keeping a relationship going is hard enough, without any ___ pressure from parents.",
+          "options": [
+            "external",
+            "incoming",
+            "outward",
+            "outdoor"
+          ],
+          "answer": "external"
+        },
+        {
+          "num": 7,
+          "prompt": "Having your heart broken is an ___ part of growing up.",
+          "options": [
+            "inward",
+            "inset",
+            "integral",
+            "internal"
+          ],
+          "answer": "integral"
+        },
+        {
+          "num": 8,
+          "prompt": "Getting divorced was a ___ decision, so I don't blame my ex-wife.",
+          "options": [
+            "relative",
+            "related",
+            "cooperative",
+            "joint"
+          ],
+          "answer": "joint"
+        },
+        {
+          "num": 9,
+          "prompt": "But what you're saying now isn't ___ with what you said last week.",
+          "options": [
+            "coherent",
+            "consistent",
+            "confirmed",
+            "continuous"
+          ],
+          "answer": "consistent"
+        },
+        {
+          "num": 10,
+          "prompt": "You have to go through a number of ___ stages before you become an expert.",
+          "options": [
+            "medium",
+            "average",
+            "moderate",
+            "intermediate"
+          ],
+          "answer": "intermediate"
+        },
+        {
+          "num": 11,
+          "prompt": "There's no ___ between Gary and Mark, even though they are brothers.",
+          "options": [
+            "resemblance",
+            "appearance",
+            "correspondence",
+            "reflection"
+          ],
+          "answer": "resemblance"
+        },
+        {
+          "num": 12,
+          "prompt": "There's no reason why people of different races can't ___ quite peacefully together.",
+          "options": [
+            "endure",
+            "be",
+            "inhabit",
+            "coexist"
+          ],
+          "answer": "coexist"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: Relationships",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "passage-fill",
+      "title": "Relate",
+      "wordBank": [
+        "bond",
+        "compatible",
+        "compromise",
+        "conflict",
+        "cooperate",
+        "diverse",
+        "divorce",
+        "intimate",
+        "mutual",
+        "relative"
+      ],
+      "passage": "When people are in (1) ___, it can often help to talk to someone outside the relationship. When the (2) ___ that holds people together weakens and arguments break out, the (3) ___ calm of a counsellor's office can make a big difference. Relate is a registered charity in the UK that exists to give advice to couples. It started life as the Marriage Guidance Council in 1943 and was founded by Dr Herbert Gray, who was concerned at the increase in (4) ___. They have dealt with a (5) ___ range of problems over the years, from couples who feel that their personalities aren't (6) ___ to couples who have problems being (7) ___ with each other. Getting people to (8) ___ with each other on rebuilding the relationship and encouraging (9) ___ respect often helps. Often, people need to learn that they can't have exactly what they want and that (10) ___ is necessary.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "conflict"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "bond"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "relative"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "divorce"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "diverse"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "compatible"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "intimate"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "cooperate"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "mutual"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "compromise"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: People",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "acquaintance",
+        "citizen",
+        "companion",
+        "extrovert",
+        "guardian",
+        "introvert",
+        "spouse",
+        "stepmother"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't know Tony that well. We see each other on the way to work, and we always say hello. I wouldn't call him a friend, more of a/an ___, really.",
+          "answers": [
+            [
+              "acquaintance"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I don't get on that well with my ___. Since my parents got divorced and Dad married her, things haven't exactly been peaceful in our house.",
+          "answers": [
+            [
+              "stepmother"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Everyone who wants to go on the school trip needs to bring their form into class tomorrow. And remember that you have to get your legal ___ to sign it, giving you permission to go.",
+          "answers": [
+            [
+              "guardian"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I suppose I'm something of a/an ___. I wouldn't exactly describe myself as sociable. I'm quite shy, really, and don't like meeting new people.",
+          "answers": [
+            [
+              "introvert"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You need to write your full name at the top of the form. If you're married, write the name of your ___ in the space provided.",
+          "answers": [
+            [
+              "spouse"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "As I waited at the airport, I saw a rather strange-looking woman who didn't seem to have any luggage. Then I noticed her travelling ___, a small woman of a similar age with four suitcases.",
+          "answers": [
+            [
+              "companion"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Guy's a real ___. He'll chat to anybody. He always seems to get into conversation wherever we go and everyone seems to find him charming.",
+          "answers": [
+            [
+              "extrovert"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "When my grandfather arrived in the States, he wanted to become an American ___ as soon as he could. It was very important to him to feel that he belonged here.",
+          "answers": [
+            [
+              "citizen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Topic vocabulary: People",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I do ___ with Kim, but I can't say I really understand what she's going through.",
+          "options": [
+            "empathise",
+            "sympathise"
+          ],
+          "answer": "sympathise"
+        },
+        {
+          "num": 2,
+          "prompt": "I understand you're trying to be kind, but I don't think you can really ___ with me when you haven't experienced anything similar.",
+          "options": [
+            "empathise",
+            "sympathise"
+          ],
+          "answer": "empathise"
+        },
+        {
+          "num": 3,
+          "prompt": "My parents often ___ children for a few months when I was young and they must have looked after about 50 youngsters altogether.",
+          "options": [
+            "adopted",
+            "fostered"
+          ],
+          "answer": "fostered"
+        },
+        {
+          "num": 4,
+          "prompt": "I was ___ by Frank and Mavis when I was just six weeks old, so they're the only parents I've ever known.",
+          "options": [
+            "adopted",
+            "fostered"
+          ],
+          "answer": "adopted"
+        },
+        {
+          "num": 5,
+          "prompt": "To some people, it's very important not to be different from their ___ and to fit in with the group.",
+          "options": [
+            "partners",
+            "peers"
+          ],
+          "answer": "peers"
+        },
+        {
+          "num": 6,
+          "prompt": "I thought it strange that the invitation didn't say that ___ were invited.",
+          "options": [
+            "partners",
+            "peers"
+          ],
+          "answer": "partners"
+        },
+        {
+          "num": 7,
+          "prompt": "It was a real blow when Jim lost his job because he's got a large number of ___, including three children and a mother-in-law.",
+          "options": [
+            "dependants",
+            "siblings"
+          ],
+          "answer": "dependants"
+        },
+        {
+          "num": 8,
+          "prompt": "I never really got on with any of my ___ as I was growing up.",
+          "options": [
+            "dependants",
+            "siblings"
+          ],
+          "answer": "siblings"
+        },
+        {
+          "num": 9,
+          "prompt": "My ___ in the job left things in a real mess.",
+          "options": [
+            "ancestor",
+            "predecessor"
+          ],
+          "answer": "predecessor"
+        },
+        {
+          "num": 10,
+          "prompt": "The family home was built by a/an ___ of mine and six generations of Barretts have lived in it since then.",
+          "options": [
+            "ancestor",
+            "predecessor"
+          ],
+          "answer": "ancestor"
+        },
+        {
+          "num": 11,
+          "prompt": "I have decided to leave the company, but I'm sure my ___ will carry on the good work.",
+          "options": [
+            "descendant",
+            "successor"
+          ],
+          "answer": "successor"
+        },
+        {
+          "num": 12,
+          "prompt": "You won't believe me, but I'm a ___ of Isaac Newton, although I don't share the same name.",
+          "options": [
+            "descendant",
+            "successor"
+          ],
+          "answer": "descendant"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I haven't seen much of Cameron since he and Nicola broke ___.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "She really loves him and is determined not to let anything come ___ them.",
+          "answers": [
+            [
+              "between"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Why don't we meet ___ here again on the 12th, when I get back from Germany?",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I didn't take ___ my stepbrother at first, but after a while we grew closer.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We should bring everyone ___ and discuss what we're going to do for Grandpa's 80th birthday.",
+          "answers": [
+            [
+              "together"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Being given some responsibility really brought ___ a side of Lindsay's character I hadn't seen before.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'd like to ask Melanie ___ on a date, but I'm afraid of being rejected.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I had a row with Elizabeth and it just cancelled ___ all the effort I'd put into getting her to like me.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using a phrasal verb with a word from box A in the right form and a word from box B.",
+      "type": "fill-blank",
+      "wordBank": [
+        "A: answer, bump, crowd, go, open, pick, sound, take",
+        "B: after, around, back, into, on, out, together, up"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Guess who I ___ in town. Our old physics teacher, Mr Watson.",
+          "answers": [
+            [
+              "bumped into"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "After I got to know Ben a bit better, he started to ___ about his feelings.",
+          "answers": [
+            [
+              "open up"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The jeans and the top are both fine on their own, but they don't really ___.",
+          "answers": [
+            [
+              "go together"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Don't ___ the other children in your class just because you're bigger than them.",
+          "answers": [
+            [
+              "pick on"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I wish you would just do as you're told and not ___ every time I ask you to do something.",
+          "answers": [
+            [
+              "answer back"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You should ___ your parents ___ and see what they think of your plan.",
+          "answers": [
+            [
+              "sound"
+            ],
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "When the woman fainted in the street, everyone ___ her but no one seemed to know what to do.",
+          "answers": [
+            [
+              "crowded around"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Michael really ___ his grandfather, doesn't he? They've both got the same red hair.",
+          "answers": [
+            [
+              "takes after"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrasal verbs",
+      "instruction": "Some phrasal verbs with back, such as answer back, have meanings connected to 'responding to other people'. Complete the sentences using the words in the box in the correct form.",
+      "type": "fill-blank",
+      "wordBank": [
+        "call",
+        "fight",
+        "fire",
+        "get",
+        "hit",
+        "pay",
+        "talk",
+        "write"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'm not aggressive, but if someone attacks me, then I'll ___ back.",
+          "answers": [
+            [
+              "fight",
+              "hit"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The Prime Minister ___ back at his critics and accused them of being biased.",
+          "answers": [
+            [
+              "hit",
+              "fought"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Don't be surprised if you get into trouble for ___ back to the teacher.",
+          "answers": [
+            [
+              "talking"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The robber shot at the police, who ___ back.",
+          "answers": [
+            [
+              "fired",
+              "fought"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Nigel rang and he wants you to ___ back as soon as you can.",
+          "answers": [
+            [
+              "call"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Read the e-mail from Carter Brothers and ___ back to them, explaining where their order is.",
+          "answers": [
+            [
+              "write",
+              "get"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Lend me enough money for dinner and I'll ___ you back next week.",
+          "answers": [
+            [
+              "pay"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I've got a good plan to ___ back at Charlotte for all the trouble she's caused me.",
+          "answers": [
+            [
+              "get"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "One word in each sentence is incorrect. Underline the incorrect word and write the correct word on the line.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We didn't share the same father tongue, but we managed to communicate in English.",
+          "answers": [
+            "mother"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "When my brother got married, my sister-in-law very quickly became one from the family.",
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I sometimes find that born speakers of English speak a bit too fast for me.",
+          "answers": [
+            "native"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We need to get something for Mum and Dad's marriage anniversary next week.",
+          "answers": [
+            "wedding"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Since tomorrow's a country holiday, I thought we might drive up into the mountains.",
+          "answers": [
+            "national"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I got an e-mail yesterday from a far relative who's researching our family tree.",
+          "answers": [
+            "distant"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "This maths problem should be kid's play to someone with as much talent as you.",
+          "answers": [
+            "child's"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "She's not my biological aunt, but she's my aunt with marriage.",
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Following the train crash, people concerned about their liked ones were given a special number to call.",
+          "answers": [
+            "loved"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The problem of child misuse is much bigger than you might think.",
+          "answers": [
+            "abuse"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "It took me a long time to do friends with Justine, but it was worth it in the end.",
+          "answers": [
+            "make"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "It's only mankind nature to want to settle down, get married and start a family.",
+          "answers": [
+            "human"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Arranged marriages",
+      "passage": "The usual western idea of marriage is that you meet someone, (1) ___ in love, and then decide to marry each other. For those born (2) ___ some cultures, however, marriage may have quite a different meaning. In an arranged marriage, it is the parents who choose the partner and it's possible (3) ___ the young person getting married not to meet their future bride or groom (4) ___ person until the day of the wedding. Indeed, a young person might be promised to another (5) ___ a child, many years before the wedding day.\nAmongst communities that practise arranged marriage, it's not unusual for a generation (6) ___ to open up between parents and children, with many young people refusing to accept an arranged marriage. However, if the partners treat each other (7) ___ respect and recognise that they are both (8) ___ equal value, there doesn't seem to be any real barrier to having a happy married life.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "fall"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "gap"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "of"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Oh, tell Carrie that I send my ___ when you see her.\nWhen my mum and dad met, my mum says it was ___ at first sight.\nMy ___ for travelling comes from the fact that we moved around a lot when I was young.",
+          "answers": [
+            "love"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "One of the reasons why Damian and I get on so well is that we have a lot in ___.\nThe architect told us that it was ___ practice to start building before getting all the permits.\nThere are some words which are ___ to a number of the languages spoken in the area.",
+          "answers": [
+            "common"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I don't really see myself settling down any time in the ___ future.\nPeople came from ___ and far to attend the celebrity wedding of the year.\nWe just about managed to get to the airport on time, but it was a ___ thing.",
+          "answers": [
+            "near"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The two countries are similar with ___ to the divorce rates.\nOf course we argue, but I don't think we're any different from other couples in that ___.\nTodd lost a lot of people's ___ when they saw how he treats his wife.",
+          "answers": [
+            "respect"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "One of the important ___ of the law is that it recognises the rights of unmarried partners.\nIn order to find the woman's missing husband, the police asked if he had any distinguishing ___.\nI was quite impressed by the safety ___ on Bill's new car.",
+          "answers": [
+            "features"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We ___ our son while he was at university so he didn't have to work while he was studying.\nMy father ___ Chelsea, and so did his father before him, so it was only natural that I would too.\nWhen I saw the results of the survey, I was quite surprised by the number of people who ___ the death penalty.",
+          "answers": [
+            "supported"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Idioms",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Vivian and I usually agree, but we're not always on the ___ wavelength.",
+          "answers": [
+            [
+              "same"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I don't know Pauline that well, but I'm on good ___ with her sister.",
+          "answers": [
+            [
+              "terms"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I know I made a mistake, but I'm only ___, after all.",
+          "answers": [
+            [
+              "human"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "My brother and Jack got on like a ___ on fire when they first met.",
+          "answers": [
+            [
+              "house"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's a shame to fall out so badly with your own ___ and blood.",
+          "answers": [
+            [
+              "flesh"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Life's very easy for you. You were born with a ___ spoon in your mouth.",
+          "answers": [
+            [
+              "silver"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Jill and Emily are so alike. They're like two ___ in a pod.",
+          "answers": [
+            [
+              "peas"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I don't think we're ever going to ___ eye to eye on this issue.",
+          "answers": [
+            [
+              "see"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "When something like that happens, it certainly ___ your own problems in perspective.",
+          "answers": [
+            [
+              "puts"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I'm avoiding Mr Hunter because I think I'm in his bad ___.",
+          "answers": [
+            [
+              "books"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "Complete the sentences by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Theo and his brother are always together. They're completely ___. **SEPARATE**",
+          "answers": [
+            [
+              "inseparable"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's very ___ of you to notice that Sean's not his usual self. **PERCEIVE**",
+          "answers": [
+            [
+              "perceptive"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "There was a long legal battle over the ___, but in the end I did get quite a bit of money. **INHERIT**",
+          "answers": [
+            [
+              "inheritance"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I think saying that all black people are lazy is a very ___ remark, to be honest. **RACE**",
+          "answers": [
+            [
+              "racist"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Despite his ___ lack of concern, I think Gabriel really does care what other people think of him. **APPEAR**",
+          "answers": [
+            [
+              "apparent"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Don't feel that you're being ___ to Sharon if you tell me what's bothering you about her. **LOYAL**",
+          "answers": [
+            [
+              "disloyal"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "James got into trouble for ___ a police officer. **PERSON**",
+          "answers": [
+            [
+              "impersonating"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "If you have any complaints about a neighbour, take them to your residents' ___, where they should be able to advise you further. **ASSOCIATE**",
+          "answers": [
+            [
+              "association"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Marvin used to be quite wild, but he's ___ calm these days. **RELATE**",
+          "answers": [
+            [
+              "relatively"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "According to Lionel, losing his job and then getting divorced were ___, but I think there's probably a link. **CONNECT**",
+          "answers": [
+            [
+              "unconnected"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Young animals very quickly form a strong ___ to their mothers. **ATTACH**",
+          "answers": [
+            [
+              "attachment"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "What I don't like about school uniform is that it completely destroys all ___. **INDIVIDUAL**",
+          "answers": [
+            [
+              "individuality"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals to form a word that fits in the space.",
+      "type": "passage-fill",
+      "title": "Becoming a parent",
+      "passage": "Very little in our lives prepares us for (1) ___ (PARENT). Suddenly, your life is turned upside down and all sorts of (2) ___ (FAMILIAR) demands are placed on you. How we ourselves were treated by our parents in our (3) ___ (YOUNG) can have an (4) ___ (APPRECIATE) effect on who we become as parents. Our own (5) ___ (OBSERVE) of how our parents responded to us creates a model of parenting that is (6) ___ (INTIMATE) connected to the kind of parents we become. It's not uncommon for people to show the same child-rearing (7) ___ (CHARACTER) as their own parents. If your father was an (8) ___ (SYMPATHY) figure who always seemed too busy to care about how you felt, then there's a chance you will repeat the same behaviour. If your mother was utterly (9) ___ (SELF) in her devotion to her children, there's a chance that you too will be equally giving and do all that is (10) ___ (HUMAN) possible for your offspring.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "parenthood",
+            "parenting"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "unfamiliar"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "youth"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "appreciable"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "observation",
+            "observations"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "intimately"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "characteristics"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "unsympathetic"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "selfless"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "humanly"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "section": "Word formation",
+      "instruction": "The prefix re-, as in reappear, can go before verbs, nouns and adjectives to mean 'again'. Tick the words below which can form words using re-.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "arrange",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 2,
+          "prompt": "build",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 3,
+          "prompt": "consider",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 4,
+          "prompt": "count",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 5,
+          "prompt": "create",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 6,
+          "prompt": "cycle",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 7,
+          "prompt": "develop",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 8,
+          "prompt": "dial",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 9,
+          "prompt": "do",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 10,
+          "prompt": "fill",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 11,
+          "prompt": "fresh",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 12,
+          "prompt": "heat",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 13,
+          "prompt": "join",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 14,
+          "prompt": "new",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 15,
+          "prompt": "pass",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 16,
+          "prompt": "print",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 17,
+          "prompt": "produce",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 18,
+          "prompt": "say",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 19,
+          "prompt": "think",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 20,
+          "prompt": "train",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 21,
+          "prompt": "trial",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 22,
+          "prompt": "use",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 23,
+          "prompt": "worry",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 24,
+          "prompt": "write",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "letter": "P",
+      "section": "Word formation",
+      "instruction": "Complete the sentences using words formed in exercise O in the correct form.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'm beginning to ___ my plans for the future.",
+          "answers": [
+            [
+              "reconsider",
+              "rethink"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Why don't you ___ the soup in the microwave?",
+          "answers": [
+            [
+              "reheat"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Don't forget to ___ your passport, or you won't be able to come on holiday!",
+          "answers": [
+            [
+              "renew"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You've spilt coffee on my notebook! Now I'm going to have to ___ my whole essay!",
+          "answers": [
+            [
+              "redo",
+              "rewrite"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When my mum lost her job, she decided to ___ as an engineer.",
+          "answers": [
+            [
+              "retrain"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Empty that bit of Coke down the sink and then you can ___ the bottle with water.",
+          "answers": [
+            [
+              "refill"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The election result was so close that they've decided to ___ the votes.",
+          "answers": [
+            [
+              "recount"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I left my friends in Paris while I explored the area and then I ___ them a few days later.",
+          "answers": [
+            [
+              "rejoined"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Scientists are hoping to ___ the conditions that existed on Earth millions of years ago.",
+          "answers": [
+            [
+              "recreate"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "You'll easily pass the exam if you can ___ the very good performance you put in during the mock exams.",
+          "answers": [
+            [
+              "reproduce"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2112 @@
+{
+  "id": "unit-14",
+  "number": 14,
+  "type": "vocabulary",
+  "title": "Quantity and money",
+  "bookPages": "112-119",
+  "pdfPages": [
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "abundant",
+        "pos": "adj",
+        "definition": "existing or available in large quantities"
+      },
+      {
+        "word": "ample",
+        "pos": "adj",
+        "definition": "enough, and often more than you need"
+      },
+      {
+        "word": "area",
+        "pos": "n",
+        "definition": "a place on the surface of something such as a part of your body; the amount of space that the surface of a place or shape covers"
+      },
+      {
+        "word": "average",
+        "pos": "n, adj",
+        "definition": "(adj) around a usual or ordinary level or standard; not very good; calculated by adding a group of numbers together and dividing the total by the amount of numbers; (n) the amount, level, standard, etc that is typical of a group of people or things; an amount that is calculated by adding several numbers together and dividing the total by the original number of things you added together"
+      },
+      {
+        "word": "batch",
+        "pos": "v, n",
+        "definition": "(n) a number of things or people that arrive or are dealt with at the same time; (v) to group things together"
+      },
+      {
+        "word": "bulk",
+        "pos": "n",
+        "definition": "something that is very large, wide and solid; the majority or largest part of something; if something is bought or sold in bulk, it is bought or sold in large quantities"
+      },
+      {
+        "word": "considerable",
+        "pos": "adj",
+        "definition": "large in size, amount or degree"
+      },
+      {
+        "word": "countless",
+        "pos": "adj",
+        "definition": "very many, especially more than you think is reasonable"
+      },
+      {
+        "word": "dimension",
+        "pos": "n",
+        "definition": "a part of a situation, especially when it influences the way you think about the situation; length, height or width"
+      },
+      {
+        "word": "diminish",
+        "pos": "v",
+        "definition": "to become less; to make something become less"
+      },
+      {
+        "word": "equation",
+        "pos": "n",
+        "definition": "a statement in mathematics that two sets of numbers or expressions are equal; all the different aspects that you have to consider in a situation"
+      },
+      {
+        "word": "equidistant",
+        "pos": "adj",
+        "definition": "at the same distance from two places"
+      },
+      {
+        "word": "expand",
+        "pos": "v",
+        "definition": "to become or make larger in size and fill more space"
+      },
+      {
+        "word": "extent",
+        "pos": "n",
+        "definition": "the importance of a problem or situation; the degree to which something happens or is likely to happen; the size or area of something"
+      },
+      {
+        "word": "finite",
+        "pos": "adj",
+        "definition": "existing only in limited numbers or amounts or continuing only for a limited time or distance"
+      },
+      {
+        "word": "force",
+        "pos": "v, n",
+        "definition": "(n) physical strength or violence; the influence or powerful effect that someone has; a power that makes an object move or changes the way it moves; (v) to make someone do something that they do not want to do, for example by using or threatening to use violence; to use physical force to move something in a particular direction"
+      },
+      {
+        "word": "fraction",
+        "pos": "n",
+        "definition": "a small part or amount of something; a division or part of a whole number, for example 1/2 or 3/4"
+      },
+      {
+        "word": "heap",
+        "pos": "v, n",
+        "definition": "(n) a large pile of something, especially an untidy pile; (v) to make a big untidy pile of things"
+      },
+      {
+        "word": "imbalance",
+        "pos": "n",
+        "definition": "a situation in which the balance between two things is not equal or fair"
+      },
+      {
+        "word": "immense",
+        "pos": "adj",
+        "definition": "extremely large"
+      },
+      {
+        "word": "intensity",
+        "pos": "n",
+        "definition": "strength"
+      },
+      {
+        "word": "magnitude",
+        "pos": "n",
+        "definition": "great size, importance or effect"
+      },
+      {
+        "word": "major",
+        "pos": "adj",
+        "definition": "important, serious, large or great"
+      },
+      {
+        "word": "mass",
+        "pos": "n",
+        "definition": "a large quantity or number; the amount of physical matter an object contains"
+      },
+      {
+        "word": "meagre",
+        "pos": "adj",
+        "definition": "smaller or less than you want or need"
+      },
+      {
+        "word": "minor",
+        "pos": "adj",
+        "definition": "not very important in comparison with people or things of the same type"
+      },
+      {
+        "word": "minute",
+        "pos": "adj",
+        "definition": "very small"
+      },
+      {
+        "word": "multiple",
+        "pos": "n, adj",
+        "definition": "(adj) involving or consisting of many people, things or parts; (n) a number that you can divide by a smaller number an exact number of times"
+      },
+      {
+        "word": "proportion",
+        "pos": "n",
+        "definition": "a quantity of something that is a part or share of the whole"
+      },
+      {
+        "word": "quantify",
+        "pos": "v",
+        "definition": "to measure or describe something as a quantity"
+      },
+      {
+        "word": "rate",
+        "pos": "v, n",
+        "definition": "(n) the number of times something happens, or the number of examples of something within a particular period of time; the speed at which something happens within a particular period of time; (v) to consider that someone or something has a particular quality or has achieved a particular standard or level"
+      },
+      {
+        "word": "ratio",
+        "pos": "n",
+        "definition": "a relationship between two things expressed as two numbers or amounts"
+      },
+      {
+        "word": "ration",
+        "pos": "v, n",
+        "definition": "(n) a limited amount of something, especially food, that you are allowed to have, for example when there is not much available or when someone else is controlling it; (v) to control the supply of something such as food so that people are allowed only a fixed amount"
+      },
+      {
+        "word": "shrink",
+        "pos": "v",
+        "definition": "to become or make something smaller in size"
+      },
+      {
+        "word": "sufficient",
+        "pos": "adj",
+        "definition": "as much as is needed"
+      },
+      {
+        "word": "sum",
+        "pos": "n",
+        "definition": "an amount of money; a simple calculation"
+      },
+      {
+        "word": "uneven",
+        "pos": "adj",
+        "definition": "not regular in terms of size, length, quality or quantity"
+      },
+      {
+        "word": "vast",
+        "pos": "adj",
+        "definition": "extremely large"
+      },
+      {
+        "word": "volume",
+        "pos": "n",
+        "definition": "an amount of something; the amount of space something takes or can be filled with"
+      },
+      {
+        "word": "widespread",
+        "pos": "adj",
+        "definition": "happening or existing in many places, or affecting many people"
+      },
+      {
+        "word": "benefit",
+        "pos": "v, n",
+        "definition": "(n) money or other help that the government gives people who need financial help, for example because they do not have a job; an advantage you get from a situation; (v) to get help or an advantage from something"
+      },
+      {
+        "word": "compensation",
+        "pos": "n",
+        "definition": "money that someone receives because something bad has happened to them"
+      },
+      {
+        "word": "damages",
+        "pos": "n",
+        "definition": "money that a court orders you to pay someone because you have harmed them or their property"
+      },
+      {
+        "word": "debt",
+        "pos": "n",
+        "definition": "an amount of money that you owe"
+      },
+      {
+        "word": "deduct",
+        "pos": "v",
+        "definition": "to take an amount or number from a total"
+      },
+      {
+        "word": "deposit",
+        "pos": "v, n",
+        "definition": "(n) a first payment that you make when you agree to buy or rent something expensive such as a car or house; an amount of money that you pay into a bank account; (v) to pay money into a bank account"
+      },
+      {
+        "word": "direct debit",
+        "pos": "n phr",
+        "definition": "an order to a bank to regularly pay money from your account to a person or organisation"
+      },
+      {
+        "word": "dividend",
+        "pos": "n",
+        "definition": "a share of the profits of a company, paid once or twice a year to the people who own the company's shares"
+      },
+      {
+        "word": "down payment",
+        "pos": "n phr",
+        "definition": "a first payment that you make when you are buying something and are going to pay the rest later"
+      },
+      {
+        "word": "finance",
+        "pos": "v, n",
+        "definition": "(n) decisions on how money is spent or invested; money that is used to pay for something such as a large project; (v) to pay for something such as a large project"
+      },
+      {
+        "word": "insurance",
+        "pos": "n",
+        "definition": "an arrangement in which you regularly pay an insurance company or other organisation an amount of money so that they will give you money if something you own is damaged, lost or stolen, or if you die or are ill or injured"
+      },
+      {
+        "word": "interest",
+        "pos": "n",
+        "definition": "money that a person or institution such as a bank charges you for lending you money"
+      },
+      {
+        "word": "investment",
+        "pos": "n",
+        "definition": "money used in a way that may earn you more money, for example money used for buying property or shares in a company; the process of spending money in order to improve something or make it more successful"
+      },
+      {
+        "word": "lump sum",
+        "pos": "n phr",
+        "definition": "money in a single large payment rather than small separate payments"
+      },
+      {
+        "word": "mortgage",
+        "pos": "n",
+        "definition": "a legal agreement in which you borrow money from a bank in order to buy a house. You pay back your mortgage by making monthly payments"
+      },
+      {
+        "word": "overdraft",
+        "pos": "n",
+        "definition": "an agreement with your bank that allows you to spend money when you have no money left in your account"
+      },
+      {
+        "word": "pension",
+        "pos": "n",
+        "definition": "an amount of money that someone who no longer works because of their age or an illness, etc is paid regularly, either by a company they once worked for or by the government"
+      },
+      {
+        "word": "share",
+        "pos": "n",
+        "definition": "one of the equal parts of a company that you can buy as a way of investing money"
+      },
+      {
+        "word": "speculate",
+        "pos": "v",
+        "definition": "to take the risk of investing your money in a company in the hope that you can make a big profit later by selling the shares you buy"
+      },
+      {
+        "word": "withdraw",
+        "pos": "v",
+        "definition": "to take money from a bank account"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "add up to",
+        "meaning": "if separate amounts add up to a total amount, together they form that total; combine to produce a particular result or effect"
+      },
+      {
+        "verb": "break down",
+        "meaning": "divide something such as a total amount into separate parts; breakdown (n)"
+      },
+      {
+        "verb": "build up",
+        "meaning": "increase or make something increase; gradually develop; talk about someone or something in a very positive way so that people are impressed with them; make someone bigger, healthier and stronger, especially by making them eat more; build-up (n)"
+      },
+      {
+        "verb": "buy off",
+        "meaning": "give someone money so that they do not act against you"
+      },
+      {
+        "verb": "buy out",
+        "meaning": "pay money to your business partner so that you can control all of a business you previously owned together; buyout (n)"
+      },
+      {
+        "verb": "buy up",
+        "meaning": "buy large amounts of something or all of it that is available"
+      },
+      {
+        "verb": "carry over",
+        "meaning": "take something that you earn or are given in one year or period of time into the next one; carry-over (n)"
+      },
+      {
+        "verb": "clock up",
+        "meaning": "reach a particular number or amount"
+      },
+      {
+        "verb": "club together",
+        "meaning": "if people club together, each of them gives some money so all the money collected can be used to buy something"
+      },
+      {
+        "verb": "drum up",
+        "meaning": "try to make people support you or buy something from you"
+      },
+      {
+        "verb": "mount up",
+        "meaning": "get much larger"
+      },
+      {
+        "verb": "pay back",
+        "meaning": "give someone the same amount of money that you borrowed from them"
+      },
+      {
+        "verb": "pay out",
+        "meaning": "spend or pay money, especially a lot of money; provide money from an amount invested over a period of time"
+      },
+      {
+        "verb": "size up",
+        "meaning": "think carefully and form an opinion about a person or a situation"
+      },
+      {
+        "verb": "take away",
+        "meaning": "remove one number or quantity from another number or quantity"
+      },
+      {
+        "verb": "weigh down",
+        "meaning": "make someone heavy and unable to move easily; cause problems for someone or something or make someone worried"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "big",
+        "example": "make a big thing out of, make it big, big on, big of sb (to do), great big, big business, big-headed, big-hearted, Big Bang, big name, big money, big game"
+      },
+      {
+        "phrase": "deal",
+        "example": "deal in, deal with, deal a blow to, make a big deal (out) of, cut/make/reach/strike a deal (with), get/have a good deal (on), big deal, a good/great deal of"
+      },
+      {
+        "phrase": "depth",
+        "example": "in depth, to/at a depth of, hidden depths, the depths of, out of your depth"
+      },
+      {
+        "phrase": "fat",
+        "example": "get/grow fat (on), fat chance, a fat lot of good/help/use"
+      },
+      {
+        "phrase": "high",
+        "example": "look/search high and low, high risk of, high priority, in high spirits, high finance, high time, on a high, a new/all-time/record high, high tech, high street"
+      },
+      {
+        "phrase": "large",
+        "example": "(as) large as life, at large, in large measure/part, larger than life, large-scale"
+      },
+      {
+        "phrase": "length",
+        "example": "go to great/any/etc lengths, run the length (and breadth) of, of (un)equal length, in length, (for any) length of time, at (some/great) length"
+      },
+      {
+        "phrase": "load",
+        "example": "load sth with/into, take a load off (your feet), a (whole) load of, loads of, a heavy load to bear/carry"
+      },
+      {
+        "phrase": "long",
+        "example": "take a long hard look at, at long last, long way, in the long run/term, long time no see, as/so long as, long-distance, all day/week/etc long"
+      },
+      {
+        "phrase": "lot",
+        "example": "that's your lot, have a lot on, lots of, a lot of, an awful lot, a lot on your mind, the lot, sb's lot (in life)"
+      },
+      {
+        "phrase": "money",
+        "example": "make/earn/spend/cost/etc money, get your money's worth, put your money where your mouth is, pay good money for, made of money, for my money"
+      },
+      {
+        "phrase": "pay",
+        "example": "pay dearly for, pay sb a compliment, pay your way, pay your (last) respects to, pay the penalty/price for, it pays to, pay rise, pay and display, pay freeze, take-home pay"
+      },
+      {
+        "phrase": "poor",
+        "example": "(come a) poor second, poor loser, poor girl/boy/etc, poor relation, a poor man's sth"
+      },
+      {
+        "phrase": "rich",
+        "example": "rich in, filthy/stinking rich, rich and famous, (the) rich and (the) poor"
+      },
+      {
+        "phrase": "share",
+        "example": "share with/between/among, share and share alike, share in/of, shareholder, share index, share option, share-out"
+      },
+      {
+        "phrase": "short",
+        "example": "(run) short of, (have a) short temper/fuse, draw/get the short straw, make short work of, a short while/period/spell, at short notice, short and sweet, shortlist"
+      },
+      {
+        "phrase": "size",
+        "example": "that's about the size of it, cut sth to size, in size, full size, size of, downsize"
+      },
+      {
+        "phrase": "small",
+        "example": "feel/look small, (it's a) small world, in a/some/no small way, with a small 'c'/etc, small change, small hours, small screen, small talk"
+      },
+      {
+        "phrase": "thin",
+        "example": "have a thin skin, skating on thin ice, out of/from/into thin air, thin on the ground, thin on top"
+      },
+      {
+        "phrase": "weak",
+        "example": "weak at the knees, weak on, on weak ground, weak argument, weak point/spot, weak-willed"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "a drop in the ocean",
+        "meaning": "a very small amount that will not have much effect"
+      },
+      {
+        "idiom": "break even",
+        "meaning": "if a person or business breaks even, they neither make a profit nor lose money"
+      },
+      {
+        "idiom": "fall short",
+        "meaning": "not reach a particular level or to fail to achieve something you were trying to do"
+      },
+      {
+        "idiom": "fifty-fifty",
+        "meaning": "equal, or into two equal parts"
+      },
+      {
+        "idiom": "go halves",
+        "meaning": "share the cost of something with someone so that you each pay 50%"
+      },
+      {
+        "idiom": "it's as broad as it's long",
+        "meaning": "used for saying that you cannot choose between two things or actions because they are equal"
+      },
+      {
+        "idiom": "keep up with the Joneses",
+        "meaning": "try to be as rich, successful, etc as your neighbours"
+      },
+      {
+        "idiom": "knee-high to a grasshopper",
+        "meaning": "very small, because you were very young"
+      },
+      {
+        "idiom": "line your pocket(s)",
+        "meaning": "obtain money, especially by acting dishonestly"
+      },
+      {
+        "idiom": "lock, stock and barrel",
+        "meaning": "including every part of a particular thing, situation, place, etc"
+      },
+      {
+        "idiom": "six of one (and) half a dozen of the other",
+        "meaning": "used for saying that two things are equally good or bad"
+      },
+      {
+        "idiom": "tidy sum/amount",
+        "meaning": "large sum/amount"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "add",
+        "forms": [
+          "addition",
+          "addendum",
+          "addenda",
+          "additive",
+          "additional(ly)"
+        ]
+      },
+      {
+        "root": "benefit",
+        "forms": [
+          "beneficiary",
+          "beneficial(ly)"
+        ]
+      },
+      {
+        "root": "brief",
+        "forms": [
+          "debrief",
+          "(de)briefing",
+          "brevity",
+          "briefs",
+          "briefly"
+        ]
+      },
+      {
+        "root": "broad",
+        "forms": [
+          "broaden",
+          "breadth",
+          "broadly"
+        ]
+      },
+      {
+        "root": "consider",
+        "forms": [
+          "consideration",
+          "considered",
+          "considering",
+          "(in)considerable",
+          "considerably"
+        ]
+      },
+      {
+        "root": "deep",
+        "forms": [
+          "deepen",
+          "depth",
+          "deeply"
+        ]
+      },
+      {
+        "root": "distant",
+        "forms": [
+          "(equi)distance",
+          "equidistant",
+          "(equi)distantly"
+        ]
+      },
+      {
+        "root": "draw",
+        "forms": [
+          "withdraw",
+          "withdrew",
+          "drew",
+          "drawn",
+          "withdrawal",
+          "drawing",
+          "overdraft",
+          "overdrawn",
+          "withdrawn"
+        ]
+      },
+      {
+        "root": "extend",
+        "forms": [
+          "extent",
+          "extension",
+          "(un)extended",
+          "extensive(ly)"
+        ]
+      },
+      {
+        "root": "finite",
+        "forms": [
+          "infinity",
+          "infinitive",
+          "infinite(ly)",
+          "infinitesimal(ly)"
+        ]
+      },
+      {
+        "root": "high",
+        "forms": [
+          "heighten",
+          "highlight",
+          "height",
+          "Highness",
+          "heightened",
+          "highbrow",
+          "highly"
+        ]
+      },
+      {
+        "root": "large",
+        "forms": [
+          "enlarge",
+          "enlargement",
+          "largely"
+        ]
+      },
+      {
+        "root": "long",
+        "forms": [
+          "prolong",
+          "lengthen",
+          "length",
+          "longevity",
+          "longhand",
+          "longing(ly)",
+          "longwinded",
+          "lengthy",
+          "prolonged",
+          "lengthways",
+          "lengthwise"
+        ]
+      },
+      {
+        "root": "lot",
+        "forms": [
+          "allot",
+          "allotment"
+        ]
+      },
+      {
+        "root": "magnify",
+        "forms": [
+          "magnificence",
+          "magnification",
+          "magnificent(ly)",
+          "magnifying"
+        ]
+      },
+      {
+        "root": "major",
+        "forms": [
+          "majority",
+          "majorette"
+        ]
+      },
+      {
+        "root": "minor",
+        "forms": [
+          "minority"
+        ]
+      },
+      {
+        "root": "pay",
+        "forms": [
+          "overpay",
+          "underpay",
+          "repay",
+          "overpayment",
+          "underpayment",
+          "(re)payment",
+          "payback",
+          "payee",
+          "payer",
+          "payload",
+          "payoff",
+          "payout",
+          "payroll",
+          "payslip",
+          "overpaid",
+          "underpaid",
+          "payable"
+        ]
+      },
+      {
+        "root": "portion",
+        "forms": [
+          "apportion"
+        ]
+      },
+      {
+        "root": "weigh",
+        "forms": [
+          "weight",
+          "weightlifter",
+          "weightlifting",
+          "weighting",
+          "overweight",
+          "underweight",
+          "weighted",
+          "weightless",
+          "weighty"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Quantity",
+      "instruction": "Choose the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Thankfully, she only suffered ___ injuries in the accident.",
+          "options": [
+            "minor",
+            "meagre",
+            "minute",
+            "tiny"
+          ],
+          "answer": "minor"
+        },
+        {
+          "num": 2,
+          "prompt": "A half, written as a/an ___, looks like this: 1/2.",
+          "options": [
+            "fraction",
+            "rate",
+            "ratio",
+            "equation"
+          ],
+          "answer": "fraction"
+        },
+        {
+          "num": 3,
+          "prompt": "In a few hundred years' time, oil will not be nearly so ___ here on Earth.",
+          "options": [
+            "abundant",
+            "ample",
+            "considerable",
+            "immense"
+          ],
+          "answer": "abundant"
+        },
+        {
+          "num": 4,
+          "prompt": "___ is measured in cm³ or m³.",
+          "options": [
+            "Mass",
+            "Extent",
+            "Volume",
+            "Magnitude"
+          ],
+          "answer": "Volume"
+        },
+        {
+          "num": 5,
+          "prompt": "Don't wash that sweater in really hot water or it'll ___.",
+          "options": [
+            "diminish",
+            "shrink",
+            "reduce",
+            "decrease"
+          ],
+          "answer": "shrink"
+        },
+        {
+          "num": 6,
+          "prompt": "Maps on paper can only show the world in two ___.",
+          "options": [
+            "areas",
+            "masses",
+            "dimensions",
+            "proportions"
+          ],
+          "answer": "dimensions"
+        },
+        {
+          "num": 7,
+          "prompt": "Why are all your clothes in a ___ on the floor?",
+          "options": [
+            "bulk",
+            "batch",
+            "heap",
+            "sum"
+          ],
+          "answer": "heap"
+        },
+        {
+          "num": 8,
+          "prompt": "Sending out e-mails that people haven't asked for to ___ addresses is often known as 'spamming'.",
+          "options": [
+            "sufficient",
+            "widespread",
+            "countless",
+            "multiple"
+          ],
+          "answer": "multiple"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Quantity",
+      "instruction": "Each of the words in bold is in the wrong sentence. Write the correct words on the lines.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The **uneven** age of everyone in this class is 16.5.",
+          "answers": [
+            "average"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's impossible to **expand** how much destruction the hurricane has caused.",
+          "answers": [
+            "quantify",
+            "quantity"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "There was a severe shortage of food in the Second World War so many governments had to **force** it.",
+          "answers": [
+            "ration"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Balloons **ration** when you blow into them.",
+          "answers": [
+            "expand"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "There isn't a/an **equidistant** number of numbers because you can always add one more onto the biggest number you can think of.",
+          "answers": [
+            "finite"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Russia is an absolutely **finite** country – it can take two weeks to travel from one side to the other by train.",
+          "answers": [
+            "vast"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Any point on a circle is **vast** from the centre.",
+          "answers": [
+            "equidistant"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "There's a huge **quantify** between what the rich and the poorest members of society earn.",
+          "answers": [
+            "imbalance"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The **imbalance** that makes things drop to the ground is called gravity.",
+          "answers": [
+            "force"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The walls of the old cottage were rough and **average** in height.",
+          "answers": [
+            "uneven"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "The density of an object is calculated by dividing its **intensity** by its volume.",
+          "answers": [
+            "mass"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The storm hit the coast with such **mass** that many buildings in the region were destroyed.",
+          "answers": [
+            "intensity",
+            "force"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: Money",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The judge awarded us 1,000 euros ___ when the builder admitted he hadn't followed safety standards.",
+          "options": [
+            "damage",
+            "damages"
+          ],
+          "answer": "damages"
+        },
+        {
+          "num": 2,
+          "prompt": "The hotel was so bad I'm thinking of asking for ___ from the travel agency.",
+          "options": [
+            "compensation",
+            "debit"
+          ],
+          "answer": "compensation"
+        },
+        {
+          "num": 3,
+          "prompt": "Many companies ___ tax from your salary before you get paid.",
+          "options": [
+            "withdraw",
+            "deduct"
+          ],
+          "answer": "deduct"
+        },
+        {
+          "num": 4,
+          "prompt": "Hello. I'd like to ___ 500 euros from my account, please.",
+          "options": [
+            "withdraw",
+            "deduct"
+          ],
+          "answer": "withdraw"
+        },
+        {
+          "num": 5,
+          "prompt": "You can pay in 12 monthly instalments, but you'll have to make an initial ___ of £25.",
+          "options": [
+            "lump sum",
+            "down payment"
+          ],
+          "answer": "down payment"
+        },
+        {
+          "num": 6,
+          "prompt": "If you win, you can choose to receive it all in one go as a ___ or you can have a certain amount per year for life.",
+          "options": [
+            "lump sum",
+            "down payment"
+          ],
+          "answer": "lump sum"
+        },
+        {
+          "num": 7,
+          "prompt": "I'll ___ the money in your bank account in the morning.",
+          "options": [
+            "finance",
+            "deposit"
+          ],
+          "answer": "deposit"
+        },
+        {
+          "num": 8,
+          "prompt": "I'm thinking of ___ on the stock exchange. Do you think it's risky?",
+          "options": [
+            "speculating",
+            "depositing"
+          ],
+          "answer": "speculating"
+        },
+        {
+          "num": 9,
+          "prompt": "Why don't you arrange to pay your bills by direct ___? That way, they're automatically paid from your account.",
+          "options": [
+            "debt",
+            "debit"
+          ],
+          "answer": "debit"
+        },
+        {
+          "num": 10,
+          "prompt": "Where is the company planning to get the ___ for this project from?",
+          "options": [
+            "sum",
+            "finance"
+          ],
+          "answer": "finance"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: Money",
+      "instruction": "Write a word from the box in the correct form in each gap.",
+      "type": "passage-fill",
+      "title": "Money management – an introduction",
+      "wordBank": [
+        "benefit",
+        "debt",
+        "dividend",
+        "insurance",
+        "interest",
+        "investment",
+        "mortgage",
+        "overdraft",
+        "pension",
+        "share"
+      ],
+      "passage": "• Different bank accounts pay different amounts of (1) ___. It makes sense to shop around before you open an account.\n• If your salary doesn't always get you to the end of the month, you'll have to arrange a/an (2) ___ with your bank, so it's worth being on good terms with your bank manager.\n• If you're planning to buy a house, you'll probably need to get a/an (3) ___. Once again, shop around to get the best deal.\n• If you're thinking about taking out life (4) ___, make sure you talk to an independent financial advisor. They'll give you unbiased advice.\n• Make sure you know what (5) ___ you're entitled to. If you're on a low income and have a family, you may be surprised how much you'll receive from the state each month.\n• Even if you're only in your early twenties, it pays to plan for the future. If you can, start paying into a/an (6) ___ scheme now to ensure you have a comfortable retirement.\n• It goes without saying that you should try to avoid getting into too much (7) ___. Only buy things on credit if you're sure you can afford to pay the monthly instalments.\n• If you do manage to start saving a little each month, you might want to think about buying some (8) ___. Their value can go down of course, but they can be a good (9) ___, particularly in the mid- to long-term. Many companies pay an annual (10) ___ to shareholders – this can be a welcome source of extra income if the company's doing well.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "interest"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "overdraft"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "mortgage"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "insurance"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "benefits"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "pension"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "debt"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "shares"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "investment"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "dividend"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Dealing with debt",
+      "passage": "If your debts are mounting (1) ___ and your financial problems are weighing you (2) ___, the first thing to do is to stay calm. Sizing (3) ___ your financial situation – however painful – is far better than just ignoring it. The next thing to do is to make a financial plan.\n\nAt the top, write down your total monthly income. Then make a list of all your monthly outgoings. Break these outgoings (4) ___ into essentials (such as electricity bills and food) and luxuries (such as nights out). Cross the luxuries off – there's no more of them for the time being – and take your essential outgoings (5) ___ from your income. The amount that's remaining is the amount you can afford to pay (6) ___ to your creditors each month. Most credit card companies are willing to accept payment in instalments as they know that if you – and they – just let the debt build (7) ___ indefinitely it will never be paid off. If your essential expenses add up (8) ___ more than your income, then your situation is more serious and you'll have to consider drastic action either to increase your income or reduce the amount of money you have to pay (9) ___ each month on essentials.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "away"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "back"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "out"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "The big supermarket chains have bought"
+        },
+        {
+          "num": 2,
+          "text": "If we club"
+        },
+        {
+          "num": 3,
+          "text": "Phil's clocked"
+        },
+        {
+          "num": 4,
+          "text": "One good way to drum"
+        },
+        {
+          "num": 5,
+          "text": "Six managers bought"
+        },
+        {
+          "num": 6,
+          "text": "I've got two weeks' holiday left but I think I'll carry"
+        },
+        {
+          "num": 7,
+          "text": "I'd never buy"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "up over 700 hours of flying time already."
+        },
+        {
+          "key": "B",
+          "text": "up support is to get people in the high street to sign a petition."
+        },
+        {
+          "key": "C",
+          "text": "it over till next year and take it in January."
+        },
+        {
+          "key": "D",
+          "text": "up most of the land round here already."
+        },
+        {
+          "key": "E",
+          "text": "out the company when it was threatened with closure."
+        },
+        {
+          "key": "F",
+          "text": "blackmailers off – I'd rather go to the police and face the consequences."
+        },
+        {
+          "key": "G",
+          "text": "together, I'm sure we can afford to get Mrs Timms a nice leaving present."
+        }
+      ],
+      "answers": {
+        "1": "D",
+        "2": "G",
+        "3": "A",
+        "4": "B",
+        "5": "E",
+        "6": "C",
+        "7": "F"
+      }
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "Phrasal verbs with *together*, such as *club together*, often contain the idea of people doing something as a group. Tick the sentences which contain that idea.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Eight countries in the region have **banded together** to make a free-trade zone.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 2,
+          "prompt": "I didn't know anyone was coming to dinner, so I had to **cobble** a meal **together** from whatever was in the fridge.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 3,
+          "prompt": "Why don't we all **get together** on Tuesday evening?",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 4,
+          "prompt": "The twins have been behaving so badly recently. I should **knock** their heads **together**!",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 5,
+          "prompt": "Everyone in the village **pulled together** to make the carnival a success.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 6,
+          "prompt": "The only way we'll all get off this mountain alive is if we **stick together**.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 7,
+          "prompt": "The three of us **put together** quite an interesting proposal.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It took quite a while but at ___ last the website's starting to take off.",
+          "options": [
+            "slow",
+            "long"
+          ],
+          "answer": "long"
+        },
+        {
+          "num": 2,
+          "prompt": "Did you really offer Liz a 50 per cent ___ in the business?",
+          "options": [
+            "share",
+            "piece"
+          ],
+          "answer": "share"
+        },
+        {
+          "num": 3,
+          "prompt": "No, you can't borrow a thousand euros! I'm not made ___ money, you know!",
+          "options": [
+            "of",
+            "with"
+          ],
+          "answer": "of"
+        },
+        {
+          "num": 4,
+          "prompt": "Nice apartments are a bit ___ on the ground round here.",
+          "options": [
+            "thin",
+            "slim"
+          ],
+          "answer": "thin"
+        },
+        {
+          "num": 5,
+          "prompt": "I literally went weak ___ the knees when he told me how much he'd won.",
+          "options": [
+            "on",
+            "at"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 6,
+          "prompt": "Let's discuss this ___ depth tomorrow.",
+          "options": [
+            "in",
+            "with"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 7,
+          "prompt": "The field's just over four hectares ___ size.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 8,
+          "prompt": "They said on the news the escaped convict's still ___ large.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": "at"
+        },
+        {
+          "num": 9,
+          "prompt": "The problem with Jimmy is that he's such a ___ loser.",
+          "options": [
+            "weak",
+            "poor"
+          ],
+          "answer": "poor"
+        },
+        {
+          "num": 10,
+          "prompt": "I hate landlords who grow ___ on the rent they collect.",
+          "options": [
+            "fat",
+            "large"
+          ],
+          "answer": "fat"
+        },
+        {
+          "num": 11,
+          "prompt": "The area used to be very ___ in tin and copper.",
+          "options": [
+            "rich",
+            "wealthy"
+          ],
+          "answer": "rich"
+        },
+        {
+          "num": 12,
+          "prompt": "It's a good business opportunity ___ my money.",
+          "options": [
+            "for",
+            "with"
+          ],
+          "answer": "for"
+        },
+        {
+          "num": 13,
+          "prompt": "There were a whole ___ of people I knew at the opening.",
+          "options": [
+            "number",
+            "load"
+          ],
+          "answer": "load"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Jane just stood there and watched while we did all the work. A ___ lot of use that was!",
+          "answers": [
+            [
+              "fat"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "You can make a lot of money if you work in ___ finance.",
+          "answers": [
+            [
+              "high"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We've travelled the length and ___ of the country looking for the next Teen Star!",
+          "answers": [
+            [
+              "breadth"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Hi Chloe! Long time no ___!",
+          "answers": [
+            [
+              "see"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The first moments of the universe are often known as the Big ___.",
+          "answers": [
+            [
+              "Bang",
+              "bang"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It only cost five euros and we were there all day. We really did get our money's ___.",
+          "answers": [
+            [
+              "worth"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It's a pay and ___ car park, so get a ticket from the machine before you go shopping.",
+          "answers": [
+            [
+              "display"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'That was very generous of you to give half of your lunch to Tony.'\n'Share and share ___, that's what I say.'",
+          "answers": [
+            [
+              "alike"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "And suddenly Diana appeared out of ___ air.",
+          "answers": [
+            [
+              "thin"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I think you're on very weak ___ with that argument.",
+          "answers": [
+            [
+              "ground"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think we're running ___ of petrol.\nNick would be a terrible teacher – he's got such a ___ temper.\nAt least she apologised for calling me in at such ___ notice.",
+          "answers": [
+            "short"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It ___ to shop around when you're looking for a mortgage.\nI don't mind Guy moving in for a few weeks as long as he ___ his way.\nIt always puts a smile on my face when someone ___ me a compliment.",
+          "answers": [
+            "pays"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You can have one more bowl of ice cream but then that's your ___.\nMaybe it's just my ___ in life never to find someone to settle down with.\nI've got a ___ on this weekend, so I doubt we'll be able to meet up unfortunately.",
+          "answers": [
+            "lot"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Pauline seems to be in very ___ spirits this afternoon.\nThere's quite a ___ risk of side effects with this medicine, apparently.\nIt's ___ time you started thinking about your future.",
+          "answers": [
+            "high"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Tom's actually quite a ___ name in the poultry industry.\nI've said I'm sorry; there's no need to make such a ___ thing out of it.\nIt's every teenager's dream to make it ___ in the entertainment business.",
+          "answers": [
+            "big"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I don't think I've got any ___ change, I'm afraid.\nYou made me feel so ___ when you criticised me like that in front of everyone.\nI'm really not keen on making ___ talk at parties.",
+          "answers": [
+            "small"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Some people will do anything to make money. **lengths**\nSome people will ___ to make money.",
+          "answers": [
+            "go to any lengths"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I don't know why you're saying this is so important. **deal**\nI don't know why you're ___ this.",
+          "answers": [
+            "making a big deal of",
+            "making a big deal out of",
+            "making such a big deal of",
+            "making such a big deal out of"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Simon said he had no idea what he was doing for the first few weeks of his new job. **depth**\nSimon said he ___ for the first few weeks of his new job.",
+          "answers": [
+            "was out of his depth",
+            "was completely out of his depth",
+            "was totally out of his depth"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I think they're largely responsible for what's happened. **small**\nI hold them ___ responsible for what's happened.",
+          "answers": [
+            "in no small way"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We've searched everywhere for the lottery ticket and can't find it anywhere. **low**\nWe've searched ___ for the lottery ticket and can't find it anywhere.",
+          "answers": [
+            "high and low"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We talked about investments for a very long time. **length**\nWe talked ___ about investments.",
+          "answers": [
+            "at length",
+            "at great length"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Idioms",
+      "instruction": "Each of the words or phrases in bold is incorrect. Rewrite them correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I was hoping I'd raise about 1,000 euros for the local hospital, but I fell **small** by a few hundred euros.",
+          "answers": [
+            "short"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Jerry and I agreed to split the costs **twenty-twenty** so we'd each pay exactly half.",
+          "answers": [
+            "fifty-fifty"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "There are two ways to get to Innsbruck, but I think it's as **wide** as it's long.",
+          "answers": [
+            "broad"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "My dad taught me about the importance of saving money when I was knee-high to a **locust**.",
+          "answers": [
+            "grasshopper"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "So many politicians just seem to be trying to line their own **wallets** these days – it's disgraceful.",
+          "answers": [
+            "pockets"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We shouldn't worry about paying for that advert. The cost is a drop in the **sea** in terms of the whole marketing budget.",
+          "answers": [
+            "ocean"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I've decided to sell the whole business – lock, stock and **trigger**.",
+          "answers": [
+            "barrel"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Don't pay the whole bill. Let's go **half**.",
+          "answers": [
+            "halves",
+            "fifty-fifty"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "There are two ways to get to Innsbruck, but I think it's six of one and half a **twelve** of the other.",
+          "answers": [
+            "dozen"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Lucy managed to save quite a **clean** sum last summer.",
+          "answers": [
+            "tidy"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "We're not going to make a profit this year, but we should just break **equal**.",
+          "answers": [
+            "even"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Colin gets a new car every August. He's just trying to **stay** up with the Joneses, if you ask me.",
+          "answers": [
+            "keep"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "Complete the sentences by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "How dare they ___ blame without knowing all the facts first? (PORTION)",
+          "answers": [
+            [
+              "apportion"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "At the ___ of summer, the temperature can reach 50°C. (HIGH)",
+          "answers": [
+            [
+              "height"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'd like to make a ___ from my bank account, please. (DRAW)",
+          "answers": [
+            [
+              "withdrawal"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Doris Carter, who is 107 today, puts her ___ down to having a loving family, and seven cups of tea a day. (LONG)",
+          "answers": [
+            [
+              "longevity"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "A ___ of residents now support the proposal to build a new roundabout in the town centre. (MAJOR)",
+          "answers": [
+            [
+              "majority"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "What strength ___ do those binoculars have? (MAGNIFY)",
+          "answers": [
+            [
+              "magnification"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We took out a loan from the bank, so we're going to have to make monthly ___ for the next five years. (PAY)",
+          "answers": [
+            [
+              "payments",
+              "repayments"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Liskeard and Callington are basically ___ from here, so it'll take about the same time to get to either of them. (DISTANT)",
+          "answers": [
+            [
+              "equidistant"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Their help was hugely ___. (BENEFIT)",
+          "answers": [
+            [
+              "beneficial"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Please keep e-mails short. ___ makes everyone's lives easier. (BRIEF)",
+          "answers": [
+            [
+              "Brevity"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "The school's football pitch has been ___ over the summer to conform to new national standards. (LONG)",
+          "answers": [
+            [
+              "lengthened"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I don't want to ___ the agony for you, but I'm afraid you'll have to wait another two days to know how much money you've won. (LONG)",
+          "answers": [
+            [
+              "prolong"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "You might find it hard to answer all the questions in the ___ time. (LOT)",
+          "answers": [
+            [
+              "allotted"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals to form a word that fits in the space.",
+      "type": "passage-fill",
+      "title": "Albert Einstein",
+      "passage": "Albert Einstein's work has enormously (1) ___ (BROAD) our understanding of the universe and has had a (2) ___ (CONSIDER) impact on all our lives. Thanks to his equation E=mc², we now know that energy and mass (or matter) are directly related to each other. To a very great (3) ___ (EXTEND), it is Einstein who is responsible for our now knowing that space and time are actually one thing: space-time. (4) ___ (ADD), without E=mc², we would not have nuclear power – and nuclear weapons – today.\n\nEinstein did not become famous because of E=mc², which was first published in 1905. At the time, his paper was (5) ___ (LARGE) ignored, even by most scientists. Indeed, it was 14 years later that Einstein first made headlines round the world, when scientific evidence began to show that his Theory of General Relativity, which was an (6) ___ (EXTEND) of his 1905 paper, was correct.\n\nThe idea that only a tiny (7) ___ (MINOR) of scientists can understand Einstein's theories comes from this media reporting. *The New York Times* asked its golfing correspondent to cover the story. As he was clearly out of his (8) ___ (DEEP), he presumed that everyone else was too. A myth was born.\n\nSpace, time, energy and mass are (9) ___ (WEIGH) subjects – no pun intended – to get to grips with, but Einstein's ideas are not impossible to understand by any means. The implications of Einstein's work for our lives, however, may well be (10) ___ (FINITE).",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "broadened"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "considerable"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "extent"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "Additionally"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "largely"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "extension"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "minority"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "depth"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "weighty"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "infinite"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "section": "Word formation",
+      "instruction": "The prefix *en-*, as in *enlarge*, can be put on some adjectives, nouns and verbs to make verbs. Choose the correct category for each word with *en-* (examples: *encircle* = put in/on (a) ..., *enlarge* = make ..., *enact* = bring into effect).",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "able → **enable**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "make ..."
+        },
+        {
+          "num": 2,
+          "prompt": "code → **encode**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "put in/on (a) ..."
+        },
+        {
+          "num": 3,
+          "prompt": "danger → **endanger**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "put in/on (a) ..."
+        },
+        {
+          "num": 4,
+          "prompt": "dear → **endear**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "make ..."
+        },
+        {
+          "num": 5,
+          "prompt": "force → **enforce**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "bring into effect"
+        },
+        {
+          "num": 6,
+          "prompt": "list → **enlist**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "put in/on (a) ..."
+        },
+        {
+          "num": 7,
+          "prompt": "rage → **enrage**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "put in/on (a) ..."
+        },
+        {
+          "num": 8,
+          "prompt": "rich → **enrich**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "make ..."
+        },
+        {
+          "num": 9,
+          "prompt": "slave → **enslave**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "make ..."
+        },
+        {
+          "num": 10,
+          "prompt": "throne → **enthrone**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "put in/on (a) ..."
+        },
+        {
+          "num": 11,
+          "prompt": "tomb → **entomb**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "put in/on (a) ..."
+        },
+        {
+          "num": 12,
+          "prompt": "trap → **entrap**",
+          "options": [
+            "put in/on (a) ...",
+            "make ...",
+            "bring into effect"
+          ],
+          "answer": "put in/on (a) ..."
+        }
+      ]
+    },
+    {
+      "letter": "P",
+      "section": "Word formation",
+      "instruction": "Write a word with *en-* from exercise O in the correct form in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Are you really thinking of ___ in the army?",
+          "answers": [
+            [
+              "enlisting"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This new software should ___ us to speed up the distribution process no end.",
+          "answers": [
+            [
+              "enable"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "There's no point having a law if the police can't ___ it.",
+          "answers": [
+            [
+              "enforce"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We were completely ___ by journalists and photographers and couldn't get to the car.",
+          "answers": [
+            [
+              "encircled"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The destruction of the rainforests is ___ the survival of a number of species.",
+          "answers": [
+            [
+              "endangering"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Can we ___ the photo so we can see their faces in a bit more detail?",
+          "answers": [
+            [
+              "enlarge"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

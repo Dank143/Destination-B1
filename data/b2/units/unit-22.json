@@ -1,0 +1,1181 @@
+{
+  "id": "unit-22",
+  "number": 22,
+  "type": "vocabulary",
+  "title": "Money and shopping",
+  "bookPages": "136-139",
+  "pdfPages": [
+    138,
+    139,
+    140,
+    141
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "economic",
+        "pos": "adjective",
+        "definition": "relating to the economy, business and trade"
+      },
+      {
+        "word": "economical",
+        "pos": "adjective",
+        "definition": "not spending or costing much money"
+      },
+      {
+        "word": "receipt",
+        "pos": "noun",
+        "definition": "a document that you get from someone showing that you have given them money or goods"
+      },
+      {
+        "word": "bill",
+        "pos": "noun",
+        "definition": "a piece of paper that shows how much money you owe after you have eaten in a restaurant"
+      },
+      {
+        "word": "make",
+        "pos": "noun",
+        "definition": "a product that is made by a particular company"
+      },
+      {
+        "word": "brand",
+        "pos": "noun",
+        "definition": "a product or group of products that has its own name and is made by one particular company"
+      },
+      {
+        "word": "bargain",
+        "pos": "noun",
+        "definition": "something you buy that costs much less than normal"
+      },
+      {
+        "word": "sale",
+        "pos": "noun",
+        "definition": "an event or period of time during which a shop reduces the prices of some of its goods"
+      },
+      {
+        "word": "discount",
+        "pos": "noun",
+        "definition": "a reduction in the price of something"
+      },
+      {
+        "word": "offer",
+        "pos": "noun",
+        "definition": "a special price that is lower than the usual price for something"
+      },
+      {
+        "word": "price",
+        "pos": "noun",
+        "definition": "the amount of money that you have to pay in order to buy something"
+      },
+      {
+        "word": "cost",
+        "pos": "noun",
+        "definition": "the amount of money that you need in order to buy something or to do something"
+      },
+      {
+        "word": "change",
+        "pos": "noun",
+        "definition": "coins rather than notes"
+      },
+      {
+        "word": "cash",
+        "pos": "noun",
+        "definition": "money in the form of notes and coins"
+      },
+      {
+        "word": "wealth",
+        "pos": "noun",
+        "definition": "a large amount of money and other valuable things"
+      },
+      {
+        "word": "fortune",
+        "pos": "noun",
+        "definition": "a large amount of money"
+      },
+      {
+        "word": "till",
+        "pos": "noun",
+        "definition": "a piece of equipment that is used in shops for adding up the amount of money that someone has to pay and for keeping the money in"
+      },
+      {
+        "word": "checkout",
+        "pos": "noun",
+        "definition": "the place where you pay in a supermarket or other large shop"
+      },
+      {
+        "word": "products",
+        "pos": "noun",
+        "definition": "things that are made, grown or obtained in large quantities so that they can be sold"
+      },
+      {
+        "word": "goods",
+        "pos": "noun",
+        "definition": "objects that are produced for sale"
+      },
+      {
+        "word": "refund",
+        "pos": "verb/noun",
+        "definition": "to give money back to someone because they have paid too much for something or have decided that they do not want it / the money that you get back"
+      },
+      {
+        "word": "exchange",
+        "pos": "verb",
+        "definition": "to give someone something in return for something that they give you"
+      },
+      {
+        "word": "fake",
+        "pos": "adjective",
+        "definition": "made to look like something real in order to trick people"
+      },
+      {
+        "word": "plastic",
+        "pos": "adjective",
+        "definition": "made of a very common light, strong substance that is produced by a chemical process"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "bank on",
+        "meaning": "depend on sth happening"
+      },
+      {
+        "verb": "come across",
+        "meaning": "find sth or meet sb by chance"
+      },
+      {
+        "verb": "come by",
+        "meaning": "get sth, especially sth that is hard to get"
+      },
+      {
+        "verb": "come into",
+        "meaning": "inherit"
+      },
+      {
+        "verb": "do without",
+        "meaning": "live without (sth you can't afford)"
+      },
+      {
+        "verb": "get by",
+        "meaning": "manage to survive (financially)"
+      },
+      {
+        "verb": "get through",
+        "meaning": "use all of; finish"
+      },
+      {
+        "verb": "give away",
+        "meaning": "give free of charge; reveal sth you are trying to hide"
+      },
+      {
+        "verb": "live on",
+        "meaning": "use as a source of money"
+      },
+      {
+        "verb": "look round",
+        "meaning": "examine (a place)"
+      },
+      {
+        "verb": "make out",
+        "meaning": "write all the necessary information on a cheque, etc"
+      },
+      {
+        "verb": "make up for",
+        "meaning": "provide sth good, so that sth bad seems less important"
+      },
+      {
+        "verb": "put by",
+        "meaning": "save an amount of money for the future"
+      },
+      {
+        "verb": "save up (for)",
+        "meaning": "save money little by little (for a specific purpose)"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "amount",
+        "example": "an amount of sth; in large/small/etc amounts; amount to"
+      },
+      {
+        "phrase": "charge",
+        "example": "charge sb (an amount of money); pay a charge; take charge (of sth/doing); in charge (of sth/doing)"
+      },
+      {
+        "phrase": "debt",
+        "example": "in debt (to sb); get in/into debt; clear a debt; owe sb a debt of gratitude"
+      },
+      {
+        "phrase": "demand",
+        "example": "in demand; on demand; a demand for sth"
+      },
+      {
+        "phrase": "enough",
+        "example": "have enough (of sth); have enough sth (to do); enough is enough"
+      },
+      {
+        "phrase": "expense",
+        "example": "at sb's/your own expense; go to the expense of; business expense; expense account"
+      },
+      {
+        "phrase": "fortune",
+        "example": "make/earn/win/spend a fortune; cost (you) a fortune; make your fortune"
+      },
+      {
+        "phrase": "increase",
+        "example": "an increase in sth (of a certain amount); a wage/price increase"
+      },
+      {
+        "phrase": "least",
+        "example": "at least; at the very least; last but not least; to say the least"
+      },
+      {
+        "phrase": "money",
+        "example": "make/earn/win/save/have money; spend money (on sth/doing); short of money; do sth for the money"
+      },
+      {
+        "phrase": "notice",
+        "example": "notice sb doing/do; take notice of sth; at short notice; give sb notice of"
+      },
+      {
+        "phrase": "profit",
+        "example": "make a profit (from sth)"
+      },
+      {
+        "phrase": "save",
+        "example": "save money/time; save sth for later"
+      },
+      {
+        "phrase": "shopping",
+        "example": "do the shopping; go shopping; shopping centre; window shopping"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "accept",
+        "forms": [
+          "acceptance",
+          "accepting",
+          "(un)acceptable",
+          "(un)acceptably"
+        ]
+      },
+      {
+        "root": "assist",
+        "forms": [
+          "assistance",
+          "assistant"
+        ]
+      },
+      {
+        "root": "day",
+        "forms": [
+          "daily",
+          "everyday"
+        ]
+      },
+      {
+        "root": "economy",
+        "forms": [
+          "economic",
+          "(un)economical(ly)",
+          "economics",
+          "economist"
+        ]
+      },
+      {
+        "root": "end",
+        "forms": [
+          "endless(ly)",
+          "ending",
+          "unending"
+        ]
+      },
+      {
+        "root": "expense",
+        "forms": [
+          "(in)expensive(ly)",
+          "expenses"
+        ]
+      },
+      {
+        "root": "finance",
+        "forms": [
+          "financial(ly)",
+          "finances"
+        ]
+      },
+      {
+        "root": "invest",
+        "forms": [
+          "investment",
+          "investor"
+        ]
+      },
+      {
+        "root": "luxury",
+        "forms": [
+          "luxuries",
+          "luxurious(ly)"
+        ]
+      },
+      {
+        "root": "pay",
+        "forms": [
+          "paid",
+          "payment",
+          "payable"
+        ]
+      },
+      {
+        "root": "poor",
+        "forms": [
+          "poorly",
+          "poverty"
+        ]
+      },
+      {
+        "root": "real",
+        "forms": [
+          "unreal",
+          "really",
+          "realise",
+          "realisation",
+          "reality",
+          "realistic(ally)"
+        ]
+      },
+      {
+        "root": "value",
+        "forms": [
+          "(in)valuable",
+          "(in)valuably",
+          "valueless",
+          "valuation"
+        ]
+      },
+      {
+        "root": "wealth",
+        "forms": [
+          "wealthy"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "afford to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "argue with sb; argue about sth/doing; argue that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "beg sb (for sth); beg sb to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "belong to sb/sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "borrow sth (from sb)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "charge sb (for sth/doing)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "demand sth (from sb); demand that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "forget to do; forget doing; forget about sth/doing; forget if/whether"
+      },
+      {
+        "category": "patterns",
+        "pattern": "lend sth to sb; lend sb sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "pay sb (for sth/doing); pay sth (to sb)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "profit from sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "save sb from sth/doing; save sth (for sth/sb)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "spend sth (on sth/sb/doing)"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary in contrast",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My grandfather made a ___ by investing at the right time.",
+          "options": [
+            "wealth",
+            "fortune"
+          ],
+          "answer": "fortune"
+        },
+        {
+          "num": 2,
+          "prompt": "I think you'll find that the Microcar is really very ___ to drive.",
+          "options": [
+            "economic",
+            "economical"
+          ],
+          "answer": "economical"
+        },
+        {
+          "num": 3,
+          "prompt": "I'm afraid we can only accept the return of the item if you still have the ___.",
+          "options": [
+            "receipt",
+            "bill"
+          ],
+          "answer": "receipt"
+        },
+        {
+          "num": 4,
+          "prompt": "If you show this coupon at the ___, you'll receive a free gift.",
+          "options": [
+            "checkout",
+            "discount"
+          ],
+          "answer": "checkout"
+        },
+        {
+          "num": 5,
+          "prompt": "I'm not keen on Justin Timberlake so I'll try to ___ this CD for one by Blue.",
+          "options": [
+            "refund",
+            "exchange"
+          ],
+          "answer": "exchange"
+        },
+        {
+          "num": 6,
+          "prompt": "The assistant called the manager when the note I gave her turned out to be ___.",
+          "options": [
+            "plastic",
+            "fake"
+          ],
+          "answer": "fake"
+        },
+        {
+          "num": 7,
+          "prompt": "This unbeatable special ___ is only available until the end of the week, so hurry!",
+          "options": [
+            "offer",
+            "bill"
+          ],
+          "answer": "offer"
+        },
+        {
+          "num": 8,
+          "prompt": "Excuse me, but I don't suppose you have ___ for a fifty, do you?",
+          "options": [
+            "make",
+            "change"
+          ],
+          "answer": "change"
+        },
+        {
+          "num": 9,
+          "prompt": "I went back to the shop a week later, and the ___ had gone up by 50%!",
+          "options": [
+            "price",
+            "cash"
+          ],
+          "answer": "price"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary in contrast",
+      "instruction": "Complete the crossword.",
+      "type": "fill-blank",
+      "imageRef": "page-139",
+      "items": [
+        {
+          "num": 3,
+          "prompt": "Across: Nine out of ten shoppers who tried our washing powder preferred it to any other leading ___.",
+          "hint": "3 Across (5)",
+          "answers": [
+            [
+              "brand"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Across: If the ___ situation continues to worsen, the government may have to take steps.",
+          "hint": "6 Across (8)",
+          "answers": [
+            [
+              "economic"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Across: You only paid €30 for such a gorgeous hat? That's a real ___!",
+          "hint": "7 Across (7)",
+          "answers": [
+            [
+              "bargain"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Across: Businesses are complaining that the ___ of labour is rising.",
+          "hint": "9 Across (4)",
+          "answers": [
+            [
+              "cost"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Across: This is a robbery! Put all the money from the ___ in this sack. Now!",
+          "hint": "10 Across (4)",
+          "answers": [
+            [
+              "till"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Across: I need to find a bank because I didn't bring enough ___ out with me.",
+          "hint": "11 Across (4)",
+          "answers": [
+            [
+              "cash"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Across: Come to Barons summer ___! Everything is down 30%!",
+          "hint": "12 Across (4)",
+          "answers": [
+            [
+              "sale"
+            ]
+          ]
+        },
+        {
+          "num": 1,
+          "prompt": "Down: If you buy an extra battery at the same time as the digital camera, we can offer you a ___ of 10%.",
+          "hint": "1 Down (8)",
+          "answers": [
+            [
+              "discount"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Down: Our supermarket stocks over a thousand household ___ at low, low prices!",
+          "hint": "2 Down (8)",
+          "answers": [
+            [
+              "products"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Down: When I checked the ___ on my way out of the supermarket, I noticed that I had paid twice for the fruit.",
+          "hint": "4 Down (7)",
+          "answers": [
+            [
+              "receipt"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Down: If you take something back to the shop, you might get a ___ or be offered another item instead.",
+          "hint": "5 Down (6)",
+          "answers": [
+            [
+              "refund"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Down: Waiter! Do you think you could bring us the ___, please?",
+          "hint": "7 Down (4)",
+          "answers": [
+            [
+              "bill"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Down: There's very little heavy industry in my country, so we import a lot of ___ from abroad.",
+          "hint": "8 Down (5)",
+          "answers": [
+            [
+              "goods"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using the correct form of the phrasal verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "look round",
+        "come by",
+        "make out",
+        "put by",
+        "get through",
+        "bank on",
+        "give away"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Of course I'll pay you back next week. You can ___ it.",
+          "answers": [
+            [
+              "bank on"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Would you please ___ the cheque to Mr P. Edwards?",
+          "answers": [
+            [
+              "make out"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I try to ___ a little money each year to spend on a nice holiday.",
+          "answers": [
+            [
+              "put by"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We ___ a lot of butter in our family every week.",
+          "answers": [
+            [
+              "get through"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Do you fancy coming into town on Saturday to ___ the shops?",
+          "answers": [
+            [
+              "look round"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The robber couldn't explain how he ___ such a large amount of money when the police caught him.",
+          "answers": [
+            [
+              "came by",
+              "had come by"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Did you hear about the millionaire who ___ his entire fortune to charity?",
+          "answers": [
+            [
+              "gave away"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "A lucky find",
+      "passage": "When I was young, we always had to do (1) ___ a lot of things that other kids had. We lived (2) ___ my dad's wage, which wasn't much, but we managed to get (3) ___. If we needed anything, we would (4) ___ up for it, but there was never very much for luxuries. Then, one day, I was helping my mum clean out my great-aunt's attic after she died when we came (5) ___ my great-aunt's will! In it, she had left all her money to my mum, and my great-aunt had been very rich! We had suddenly come (6) ___ a fortune! Life changed after that, I can tell you. We bought a new house and a new car and went on a great holiday to (7) ___ up for all the times we hadn't been able to afford it. They say money isn't everything, but having money is a lot more fun than not having it!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "without"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "save"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "across"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "make"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrases and collocations",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I suggest not spending all your money now so that you'll have some later.",
+          "keyword": "for",
+          "prefix": "What about",
+          "suffix": "later?",
+          "answers": [
+            "saving some money for",
+            "putting some money by for"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Did your mum gain any money when she sold her business?",
+          "keyword": "profit",
+          "prefix": "Did your mum",
+          "suffix": "when she sold her business?",
+          "answers": [
+            "make a profit"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Not many people want this type of bank account.",
+          "keyword": "demand",
+          "prefix": "There is",
+          "suffix": "this type of bank account.",
+          "answers": [
+            "little demand for",
+            "not much demand for"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I didn't want to owe Sue money, so I didn't borrow any.",
+          "keyword": "debt",
+          "prefix": "I didn't want",
+          "suffix": "Sue, so I didn't borrow any money.",
+          "answers": [
+            "to be in debt to",
+            "to get in debt to",
+            "to get into debt to"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You must have paid a lot of money for such a nice engagement ring, Jim!",
+          "keyword": "fortune",
+          "prefix": "A nice engagement ring like that must",
+          "suffix": ", Jim!",
+          "answers": [
+            "have cost you a fortune",
+            "have cost a fortune"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Inflation has gone up by 3% this year.",
+          "keyword": "increase",
+          "prefix": "There has been an",
+          "suffix": "3% this year.",
+          "answers": [
+            "increase in inflation of"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "You won't have any money if you keep buying CDs.",
+          "keyword": "it",
+          "prefix": "You won't have any money if you keep",
+          "suffix": "CDs.",
+          "answers": [
+            "spending it on"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Don't spend money on hiring a limousine at the airport.",
+          "keyword": "expense",
+          "prefix": "Don't go",
+          "suffix": "hiring a limousine at the airport.",
+          "answers": [
+            "to the expense of"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I had to pay £50 for breaking the vase in the shop!",
+          "keyword": "charged",
+          "prefix": "They",
+          "suffix": "£50 for breaking the vase in the shop!",
+          "answers": [
+            "charged me"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "A lot of money was stolen from the bank in the robbery.",
+          "keyword": "amount",
+          "prefix": "The bank lost",
+          "suffix": "in the robbery.",
+          "answers": [
+            "a large amount of money"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I can't afford a holiday this year.",
+          "keyword": "enough",
+          "prefix": "I don't have",
+          "suffix": "on holiday this year.",
+          "answers": [
+            "enough money to go"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I succeeded through hard work, clever decisions and, finally but importantly, luck.",
+          "keyword": "least",
+          "prefix": "I succeeded through hard work, clever decisions and,",
+          "suffix": ", luck.",
+          "answers": [
+            "last but not least"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "The shoplifter took a packet of crisps without the shopkeeper seeing.",
+          "keyword": "notice",
+          "prefix": "The shopkeeper didn't",
+          "suffix": "a packet of crisps.",
+          "answers": [
+            "notice the shoplifter taking",
+            "notice the shoplifter take"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I'll go and buy what we need and you start cooking.",
+          "keyword": "shopping",
+          "prefix": "I'll go and",
+          "suffix": "and you start cooking.",
+          "answers": [
+            "do the shopping"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word patterns",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "I can't believe they charged me ..."
+        },
+        {
+          "num": 2,
+          "text": "The old lady begged me ..."
+        },
+        {
+          "num": 3,
+          "text": "I'll never forget ..."
+        },
+        {
+          "num": 4,
+          "text": "My dad and my uncle always argue ..."
+        },
+        {
+          "num": 5,
+          "text": "I was shocked when the bank demanded ..."
+        },
+        {
+          "num": 6,
+          "text": "We really can't afford ..."
+        },
+        {
+          "num": 7,
+          "text": "Debra paid the money ..."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "about the economy."
+        },
+        {
+          "key": "B",
+          "text": "that I pay back my loan immediately."
+        },
+        {
+          "key": "C",
+          "text": "learning that I had the winning ticket."
+        },
+        {
+          "key": "D",
+          "text": "to the girl at the desk and left."
+        },
+        {
+          "key": "E",
+          "text": "for using the hotel pool."
+        },
+        {
+          "key": "F",
+          "text": "to buy a new fridge."
+        },
+        {
+          "key": "G",
+          "text": "to give her some money."
+        }
+      ],
+      "answers": {
+        "1": "E",
+        "2": "G",
+        "3": "C",
+        "4": "A",
+        "5": "B",
+        "6": "F",
+        "7": "D"
+      }
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "FINANCIAL CRISIS?",
+      "passage": "Europe is heading for a financial crisis, or so some analysts believe. Although we are spending more money (1) ___ luxury items and recreation than ever before, it is often money we have borrowed (2) ___ a bank. Banks are willing to lend more and more money (3) ___ us because they profit (4) ___ it by charging us interest. We are spending money that doesn't really belong (5) ___ us, and few of us save much (6) ___ our old age.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word formation",
+      "instruction": "Each of the words in bold is in the wrong form. Rewrite them correctly.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'd really like to study **economy** at university. → ___",
+          "answers": [
+            [
+              "economics"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Making lots of money from gambling is a great dream, but the **real** is that most people lose everything. → ___",
+          "answers": [
+            [
+              "reality"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "One of the biggest problems in the developing world is **poor**. → ___",
+          "answers": [
+            [
+              "poverty"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The actress was very **expense** dressed in an outfit. → ___",
+          "answers": [
+            [
+              "expensively"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "That current affairs programme was so boring – it seemed **end**. → ___",
+          "answers": [
+            [
+              "endless"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You can make your **pay** at any of over 2000 cash machines around the country. → ___",
+          "answers": [
+            [
+              "payment"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The bank manager offered us some financial **assist** just when we needed it. → ___",
+          "answers": [
+            [
+              "assistance"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "All employees receive a **day** allowance to cover the cost of meals. → ___",
+          "answers": [
+            [
+              "daily"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The company is doing much better **finance** this year than last. → ___",
+          "answers": [
+            [
+              "financially"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "There are many problems connected to being extremely **wealth**. → ___",
+          "answers": [
+            [
+              "wealthy"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I told the manager I thought the increase in prices was totally **accept**. → ___",
+          "answers": [
+            [
+              "unacceptable"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I thought the painting was worth a lot of money, but it turned out to be completely **value**. → ___",
+          "answers": [
+            [
+              "valueless"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I'd like to be able to afford the little **luxury** that make life enjoyable. → ___",
+          "answers": [
+            [
+              "luxuries"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

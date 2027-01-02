@@ -1,0 +1,2054 @@
+{
+  "id": "unit-6",
+  "number": 6,
+  "type": "vocabulary",
+  "title": "Time and work",
+  "bookPages": "44-51",
+  "pdfPages": [
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "abrupt",
+        "pos": "adj",
+        "definition": "sudden and unexpected, often in an unpleasant way"
+      },
+      {
+        "word": "anachronism",
+        "pos": "n",
+        "definition": "something that is no longer suitable for or relevant to modern times"
+      },
+      {
+        "word": "annual",
+        "pos": "adj",
+        "definition": "happening once a year; calculated or considered over a period of one year"
+      },
+      {
+        "word": "antique",
+        "pos": "adj, n",
+        "definition": "(adj) old and valuable; (n) an old object such as a piece of furniture or jewellery that is valuable because it is rare, beautiful or well made"
+      },
+      {
+        "word": "century",
+        "pos": "n",
+        "definition": "a period of 100 years, usually counted from a year ending in -00"
+      },
+      {
+        "word": "chronological",
+        "pos": "adj",
+        "definition": "arranged or described in the order in which events happened"
+      },
+      {
+        "word": "contemporary",
+        "pos": "n, adj",
+        "definition": "(adj) modern or relating to the present time; alive or existing at the same time as a particular event or person; (n) someone alive at the same time as a particular event or person"
+      },
+      {
+        "word": "decade",
+        "pos": "n",
+        "definition": "a period of ten years, especially one beginning with a year that ends in a 0"
+      },
+      {
+        "word": "duration",
+        "pos": "n",
+        "definition": "the period of time during which something continues to happen or exist"
+      },
+      {
+        "word": "elapse",
+        "pos": "v",
+        "definition": "if time elapses, it passes"
+      },
+      {
+        "word": "era",
+        "pos": "n",
+        "definition": "a period of time that has a particular quality or character"
+      },
+      {
+        "word": "eternal",
+        "pos": "adj",
+        "definition": "continuing for ever or for a very long time"
+      },
+      {
+        "word": "expire",
+        "pos": "v",
+        "definition": "if an agreement, offer or official document expires, the period of time during which it exists or can be used comes to an end"
+      },
+      {
+        "word": "frequency",
+        "pos": "n",
+        "definition": "the number of times that something happens during a period of time"
+      },
+      {
+        "word": "instantaneous",
+        "pos": "adj",
+        "definition": "immediate"
+      },
+      {
+        "word": "interim",
+        "pos": "n, adj",
+        "definition": "(adj) intended to last or perform an activity only until someone or something permanent or final is available; (n) the time between one thing happening and another, or while waiting for something permanent or final to become available"
+      },
+      {
+        "word": "interval",
+        "pos": "n",
+        "definition": "a period of time between two events; a short break between the parts of something such as a play or concert"
+      },
+      {
+        "word": "lapse",
+        "pos": "v, n",
+        "definition": "(n) a short or temporary period when you fail or forget to do things in the right way; a period of time between two events; (v) to stop gradually or for a short time; if an official document, decision or right lapses, it is no longer effective"
+      },
+      {
+        "word": "lifetime",
+        "pos": "n",
+        "definition": "the period of time when someone is alive; the length of time that something exists or works"
+      },
+      {
+        "word": "long-standing",
+        "pos": "adj",
+        "definition": "having existed for a long time"
+      },
+      {
+        "word": "millennium",
+        "pos": "n",
+        "definition": "a period of 1,000 years or the beginning of a period of 1,000 years"
+      },
+      {
+        "word": "obsolete",
+        "pos": "adj",
+        "definition": "no longer used because of being replaced by something newer and more effective"
+      },
+      {
+        "word": "overdue",
+        "pos": "adj",
+        "definition": "if something is overdue, it should have arrived / been done / been paid / etc before now"
+      },
+      {
+        "word": "period",
+        "pos": "n",
+        "definition": "an amount of time during which something happens"
+      },
+      {
+        "word": "permanent",
+        "pos": "adj",
+        "definition": "happening or existing for a long time or for all time in the future"
+      },
+      {
+        "word": "phase",
+        "pos": "n",
+        "definition": "a particular period of time during the development of something"
+      },
+      {
+        "word": "postpone",
+        "pos": "v",
+        "definition": "to decide that something will not be done at the time when it was planned for, but at a later time"
+      },
+      {
+        "word": "prior",
+        "pos": "adj",
+        "definition": "happening, existing or done before a particular time"
+      },
+      {
+        "word": "prompt",
+        "pos": "adj",
+        "definition": "immediate or quick; happening or arriving at exactly a particular time"
+      },
+      {
+        "word": "provisional",
+        "pos": "adj",
+        "definition": "intended to be temporary, and likely to be changed when other arrangements are made; if an arrangement is provisional, the people involved have not yet said that they definitely want to do it"
+      },
+      {
+        "word": "punctual",
+        "pos": "adj",
+        "definition": "arriving or happening at the time agreed on"
+      },
+      {
+        "word": "seasonal",
+        "pos": "adj",
+        "definition": "available only during a particular time of year; suitable or typical of the time of year it is now"
+      },
+      {
+        "word": "simultaneous",
+        "pos": "adj",
+        "definition": "happening or done at the same time"
+      },
+      {
+        "word": "span",
+        "pos": "v, n",
+        "definition": "(n) the amount of time that something lasts; (v) to last for a particular period of time, especially a long period"
+      },
+      {
+        "word": "spell",
+        "pos": "n",
+        "definition": "a period of time, usually a short one"
+      },
+      {
+        "word": "stint",
+        "pos": "n",
+        "definition": "a period of time spent doing something"
+      },
+      {
+        "word": "subsequent",
+        "pos": "adj",
+        "definition": "happening or coming after something else"
+      },
+      {
+        "word": "temporary",
+        "pos": "adj",
+        "definition": "existing, done or used for only a limited period of time"
+      },
+      {
+        "word": "timely",
+        "pos": "adj",
+        "definition": "happening at the most suitable time"
+      },
+      {
+        "word": "vintage",
+        "pos": "n, adj",
+        "definition": "(adj) vintage wine is excellent in quality and was made several years ago; a vintage object or vehicle is old, but kept in good condition because it is interesting or attractive; showing the best or most typical qualities of someone; (n) all of the wine produced in a particular year, or the year it was produced; the time when something was produced"
+      },
+      {
+        "word": "civil service",
+        "pos": "n phr",
+        "definition": "a country's government departments and the people who work in them"
+      },
+      {
+        "word": "client",
+        "pos": "n",
+        "definition": "someone who pays for or uses the services of a professional person such as a doctor or lawyer"
+      },
+      {
+        "word": "colleague",
+        "pos": "n",
+        "definition": "someone who works in the same organisation or department as you"
+      },
+      {
+        "word": "consultant",
+        "pos": "n",
+        "definition": "an expert or a professional person whose job is to give help and advice on a particular subject; a senior doctor in a hospital who is an expert in a particular medical subject"
+      },
+      {
+        "word": "effective",
+        "pos": "adj",
+        "definition": "someone or something that is effective works well and produces the result that was intended"
+      },
+      {
+        "word": "efficient",
+        "pos": "adj",
+        "definition": "someone or something that is efficient works well and produces good results by using the available time, money, supplies, etc in the most effective way"
+      },
+      {
+        "word": "executive",
+        "pos": "n",
+        "definition": "a senior manager in a business or other organisation"
+      },
+      {
+        "word": "fire",
+        "pos": "v",
+        "definition": "to make someone leave their job, sometimes as a punishment"
+      },
+      {
+        "word": "headhunt",
+        "pos": "v",
+        "definition": "to try to persuade someone to leave their job and go to work for another company"
+      },
+      {
+        "word": "leave",
+        "pos": "n",
+        "definition": "a period of time away from your job or the armed forces"
+      },
+      {
+        "word": "marketing",
+        "pos": "n",
+        "definition": "the ways in which a company encourages people to buy its products by deciding on price, type of customer and advertising policy"
+      },
+      {
+        "word": "multinational",
+        "pos": "n, adj",
+        "definition": "(n) a large company that has offices, shops or factories in several countries; (adj) a multinational company or business has offices, shops or factories in several countries"
+      },
+      {
+        "word": "promotion",
+        "pos": "n",
+        "definition": "a move to a higher level in a company, institution or sport; the activity of encouraging or supporting something; the process of attracting people's attention to a product or event, for example by advertising"
+      },
+      {
+        "word": "prospects",
+        "pos": "n pl",
+        "definition": "the possibility that something will happen, especially something good"
+      },
+      {
+        "word": "public/private sector",
+        "pos": "n phr",
+        "definition": "(public sector) the industries and services, for example schools and hospitals, that are supported by tax money and controlled by the government of a country; (private sector) all the businesses, industries and services that are not owned or managed by the government"
+      },
+      {
+        "word": "recruit",
+        "pos": "v, n",
+        "definition": "(n) a new member of a military force or an organisation, especially someone who has recently joined; (v) to get someone to work in a company or join an organisation; to get someone to help you do something"
+      },
+      {
+        "word": "redundant",
+        "pos": "adj",
+        "definition": "if someone is redundant, they have been told they must leave their job because they are no longer needed"
+      },
+      {
+        "word": "sack",
+        "pos": "v",
+        "definition": "to tell someone they can no longer work at their job"
+      },
+      {
+        "word": "strike",
+        "pos": "v, n",
+        "definition": "(n) a period of time during which people refuse to work, as a protest about pay or conditions of work; (v) to refuse to work for a period of time as a protest about your pay or conditions of work"
+      },
+      {
+        "word": "union",
+        "pos": "n",
+        "definition": "an organisation that represents the workers in a particular industry and tries to improve pay, conditions, etc"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "crop up",
+        "meaning": "appear or happen suddenly or unexpectedly"
+      },
+      {
+        "verb": "dive in",
+        "meaning": "start doing something in a very enthusiastic way"
+      },
+      {
+        "verb": "end up",
+        "meaning": "be in a particular place or state after doing something or because of doing it"
+      },
+      {
+        "verb": "kick off (with)",
+        "meaning": "begin (with)"
+      },
+      {
+        "verb": "knock off",
+        "meaning": "stop working"
+      },
+      {
+        "verb": "knuckle down",
+        "meaning": "start working hard, especially when you should have done this earlier"
+      },
+      {
+        "verb": "lay off",
+        "meaning": "end someone's employment, especially temporarily, because there is not enough work for them; stop doing or using something, especially for a short period of time"
+      },
+      {
+        "verb": "lie ahead",
+        "meaning": "if something lies ahead, it is going to happen to you in the future"
+      },
+      {
+        "verb": "make up",
+        "meaning": "work at different times from usual because you have not worked enough at the normal times"
+      },
+      {
+        "verb": "press ahead/on (with)",
+        "meaning": "continue doing something in a determined way, despite difficulties, opposition or interruptions"
+      },
+      {
+        "verb": "set out",
+        "meaning": "start doing or working on something in order to achieve an aim; outset (n)"
+      },
+      {
+        "verb": "snow under",
+        "meaning": "if you are snowed under, you have too much of sth to deal with"
+      },
+      {
+        "verb": "take on",
+        "meaning": "start to employ someone; accept some work or responsibility"
+      },
+      {
+        "verb": "tide over",
+        "meaning": "help someone to get to the end of a difficult period of time, especially by giving them money until they can get some more"
+      },
+      {
+        "verb": "while away",
+        "meaning": "spend time in a relaxed way when you have nothing else to do"
+      },
+      {
+        "verb": "wind down",
+        "meaning": "end or finish something gradually; gradually reduce work before stopping completely; relax after a period of excitement or worry"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "about",
+        "example": "partly/mainly/all about, do sth about, about time, about to do"
+      },
+      {
+        "phrase": "age",
+        "example": "act your age, (at/by/from) the age of, under age, school/working/etc age, with age, age limit, age bracket/group, (in the) Stone/Bronze/Iron Age"
+      },
+      {
+        "phrase": "ages",
+        "example": "take/spend ages (doing), ages ago, seems/feels like ages (since)"
+      },
+      {
+        "phrase": "course",
+        "example": "run its course, in/during the course of, in due course, on a course, course of action/events"
+      },
+      {
+        "phrase": "day",
+        "example": "make sb's day, day by day, from day to day, any day now, in this day and age, day off, day out, day trip"
+      },
+      {
+        "phrase": "end",
+        "example": "come to an end, bring sth to an end, put an end to, at/by the (very) end (of), no end in sight (to), at an end, (for) hours/weeks/etc on end, in the end"
+      },
+      {
+        "phrase": "ever",
+        "example": "hardly ever, if ever, first/only/etc sth ever (to), bigger/better/etc than ever, as ever, ever since, forever/for ever"
+      },
+      {
+        "phrase": "hours",
+        "example": "keep regular/late hours, work long hours, for hours (on end), (during) school/working/etc hours, at/until all hours, after hours, out of hours"
+      },
+      {
+        "phrase": "job",
+        "example": "get/find/take/do a job, it's a good job, leave/lose your job, make/do a good/bad job of, make the best of a bad job, have a job to do / doing, sb's job to do, out of a job, on the job, job losses"
+      },
+      {
+        "phrase": "moment",
+        "example": "take/be a moment, just/wait a moment, any moment (now), at the moment, at this/that moment in time, in a moment, the right moment (to/for), the moment of truth"
+      },
+      {
+        "phrase": "never",
+        "example": "you never know, never again, never mind, never mind if/whether/etc, never ever, never-ending"
+      },
+      {
+        "phrase": "now",
+        "example": "now is the time to, from now on, for now, up to now, right now, now that, any day/moment/etc now, just now, every now and then/again, nowadays"
+      },
+      {
+        "phrase": "office",
+        "example": "take office, run for office, public office, head office, office holder, office block, office hours, office party"
+      },
+      {
+        "phrase": "on",
+        "example": "on time, on and on, on end, from now/that moment/then on, You're on!"
+      },
+      {
+        "phrase": "second",
+        "example": "give/take sb a second to do, in a second, within seconds, seconds later, a split second"
+      },
+      {
+        "phrase": "start",
+        "example": "have/make a good/fine/bad/etc start, get off to a good/flying/head/bad/etc start, make a start (on/at), (right) from the start, for a start, (at/from the) start of, get (sth) started"
+      },
+      {
+        "phrase": "term",
+        "example": "in the long/short term, end of term, term of/in office, term time, prison/jail term, fixed term, long-/short-term"
+      },
+      {
+        "phrase": "time",
+        "example": "pass the time, spend time, make time, find the time, take time, in/on time, by the time, time after time, part-time, full-time, time frame, time limit"
+      },
+      {
+        "phrase": "work",
+        "example": "work on/in/with/as/at/for, work like magic, work both ways, work a treat, work wonders, work your way (through/around), at work, out of / in work, piece of work"
+      },
+      {
+        "phrase": "year",
+        "example": "years of age, years old, year on year, for years, not/never in a million years, leap year"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "a stitch in time (saves nine)",
+        "meaning": "used for saying that it is better to solve a problem now, rather than leave it until later when it may be more difficult to deal with"
+      },
+      {
+        "idiom": "all in good time",
+        "meaning": "used for telling someone to wait for something and not try to make you hurry"
+      },
+      {
+        "idiom": "at the drop of a hat",
+        "meaning": "immediately or in a way that shows that you have no doubts about doing something"
+      },
+      {
+        "idiom": "before your time",
+        "meaning": "used for saying that something happened or existed before you were born or before you lived or worked somewhere"
+      },
+      {
+        "idiom": "for good",
+        "meaning": "permanently, without the possibility of change in the future"
+      },
+      {
+        "idiom": "for the time being",
+        "meaning": "for now"
+      },
+      {
+        "idiom": "from time to time",
+        "meaning": "sometimes, but not often"
+      },
+      {
+        "idiom": "in/for donkey's years",
+        "meaning": "an extremely long time"
+      },
+      {
+        "idiom": "in the nick of time",
+        "meaning": "just in time to prevent something bad happening"
+      },
+      {
+        "idiom": "once in a blue moon",
+        "meaning": "very rarely"
+      },
+      {
+        "idiom": "on the spur of the moment",
+        "meaning": "if you do something on the spur of the moment, you do it suddenly and do not take time to plan it or think carefully about it"
+      },
+      {
+        "idiom": "the other day",
+        "meaning": "recently"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "antique",
+        "forms": [
+          "antiquity",
+          "antiquated"
+        ]
+      },
+      {
+        "root": "apply",
+        "forms": [
+          "reapply",
+          "misapply",
+          "applicant",
+          "application",
+          "(in)applicability",
+          "(in)applicable",
+          "(mis)applied"
+        ]
+      },
+      {
+        "root": "compete",
+        "forms": [
+          "competition",
+          "competitor",
+          "competitiveness",
+          "(un)competitive(ly)"
+        ]
+      },
+      {
+        "root": "employ",
+        "forms": [
+          "(un)employment",
+          "underemployment",
+          "employer",
+          "employee",
+          "(un)employed",
+          "underemployed",
+          "(un)employable"
+        ]
+      },
+      {
+        "root": "end",
+        "forms": [
+          "ending",
+          "unending",
+          "endless(ly)"
+        ]
+      },
+      {
+        "root": "event",
+        "forms": [
+          "eventuality",
+          "(un)eventful",
+          "eventual(ly)"
+        ]
+      },
+      {
+        "root": "expect",
+        "forms": [
+          "expectation",
+          "expectancy",
+          "expectant(ly)",
+          "(un)expected(ly)"
+        ]
+      },
+      {
+        "root": "future",
+        "forms": [
+          "futurist",
+          "futuristic(ally)"
+        ]
+      },
+      {
+        "root": "history",
+        "forms": [
+          "historian",
+          "historic",
+          "historical(ly)"
+        ]
+      },
+      {
+        "root": "incident",
+        "forms": [
+          "incidence",
+          "coincidence",
+          "incidental(ly)",
+          "coincidental(ly)"
+        ]
+      },
+      {
+        "root": "job",
+        "forms": [
+          "jobbing",
+          "jobless"
+        ]
+      },
+      {
+        "root": "last",
+        "forms": [
+          "outlast",
+          "lasting",
+          "everlasting",
+          "lastly"
+        ]
+      },
+      {
+        "root": "manage",
+        "forms": [
+          "mismanage",
+          "manager",
+          "manageress",
+          "(mis)management",
+          "(un)manageable",
+          "mismanaged",
+          "managerial",
+          "managing"
+        ]
+      },
+      {
+        "root": "moment",
+        "forms": [
+          "momentous",
+          "momentary",
+          "momentarily"
+        ]
+      },
+      {
+        "root": "period",
+        "forms": [
+          "periodical",
+          "periodic(ally)"
+        ]
+      },
+      {
+        "root": "produce",
+        "forms": [
+          "producer",
+          "product",
+          "productivity",
+          "production",
+          "counterproductive",
+          "(un)productive(ly)"
+        ]
+      },
+      {
+        "root": "time",
+        "forms": [
+          "mistime",
+          "timer",
+          "timing",
+          "overtime",
+          "timetable",
+          "timelessness",
+          "(un)timely",
+          "timeless(ly)"
+        ]
+      },
+      {
+        "root": "work",
+        "forms": [
+          "rework",
+          "overwork",
+          "worker",
+          "works",
+          "reworking",
+          "workplace",
+          "overworked",
+          "working",
+          "(un)workable"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Time",
+      "instruction": "Write a word from the box in each gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "obsolete",
+        "overdue",
+        "provisional",
+        "punctual",
+        "seasonal",
+        "simultaneous",
+        "temporary",
+        "timely"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I'll only be working here for a couple of weeks. I'm a ___ worker.'",
+          "answers": [
+            [
+              "temporary"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'It couldn't have happened at a better time! What a ___ arrival!'",
+          "answers": [
+            [
+              "timely"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'It depends on the time of year. It's a ___ problem.'",
+          "answers": [
+            [
+              "seasonal"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'I get to work at nine o'clock on the dot every day. I try to be ___.'",
+          "answers": [
+            [
+              "punctual"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'We both said it at exactly the same time. Our answer was ___.'",
+          "answers": [
+            [
+              "simultaneous"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'We can't use that software on our new computers. It's ___!'",
+          "answers": [
+            [
+              "obsolete"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "'It's the first draft of the text. We can change it later if we want. It's only ___.'",
+          "answers": [
+            [
+              "provisional"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'They should have sent that to us ages ago. It's long ___.'",
+          "answers": [
+            [
+              "overdue"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Time",
+      "instruction": "Write a word from the box in each gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "century",
+        "era",
+        "frequency",
+        "millennium",
+        "phase",
+        "span",
+        "spell",
+        "stint"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We live in a/an ___ of mass communication.",
+          "answers": [
+            [
+              "era"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "After a short ___ of being unemployed, I decided to set up my own business.",
+          "answers": [
+            [
+              "spell"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It was in the twentieth ___ that humans first developed nuclear weapons.",
+          "answers": [
+            [
+              "century"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Despite advances in technology, no human being will ever live for a ___ in my opinion.",
+          "answers": [
+            [
+              "millennium"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The council is planning to increase the ___ of buses to the city centre.",
+          "answers": [
+            [
+              "frequency"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I did a brief ___ in the navy, and then decided it wasn't for me.",
+          "answers": [
+            [
+              "stint",
+              "spell"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I've got a very short concentration ___.",
+          "answers": [
+            [
+              "span"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It's just a ___ that most teenagers go through. Don't worry!",
+          "answers": [
+            [
+              "phase"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: Time",
+      "instruction": "Choose the correct word.",
+      "type": "choice",
+      "passage": "Dear Alan,\nI am writing to thank the organisation for the (1) ___ service I received when my membership (2) ___.\nAs you may know, I am a (3) ___ member of the Chaversham (4) ___ Car Club, having spent most of my (5) ___ working with cars built in the (6) ___ following the First World War.\nIndeed, I was under the impression that I did not have to renew my subscription each year as I had been granted the status of '(7) ___ member' for the (8) ___ I spent as Chairperson of the organisation in the 1970s. I was therefore more than a little surprised to receive a rather (9) ___ e-mail from the club saying that as three months had (10) ___ since my membership ran out I was no longer eligible to attend the (11) ___ dinner next month.\nI, of course, immediately replied, stating the facts as I saw them.\nI received a (12) ___ e-mail from the same person, apologising for the confusion, explaining that although I did not have to pay to renew my subscription, I still had to renew it. They kindly explained how I could do this online, and I must say I was most impressed with the whole thing, as the change from my being a non-member to being a member again was literally (13) ___.\nI am now looking forward to meeting up with some of my (14) ___ at the dinner next week. I hope to see you there.\nWarmest regards,\nRobert Thompson",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I am writing to thank the organisation for the (1) ___ service I received...",
+          "options": [
+            "A prior",
+            "B prompt"
+          ],
+          "answer": "B prompt"
+        },
+        {
+          "num": 2,
+          "prompt": "...when my membership (2) ___.",
+          "options": [
+            "A postponed",
+            "B expired"
+          ],
+          "answer": "B expired"
+        },
+        {
+          "num": 3,
+          "prompt": "As you may know, I am a (3) ___ member of the Chaversham...",
+          "options": [
+            "A long-standing",
+            "B timely"
+          ],
+          "answer": "A long-standing"
+        },
+        {
+          "num": 4,
+          "prompt": "...member of the Chaversham (4) ___ Car Club...",
+          "options": [
+            "A Vintage",
+            "B Antique"
+          ],
+          "answer": "A Vintage"
+        },
+        {
+          "num": 5,
+          "prompt": "...having spent most of my (5) ___ working with cars...",
+          "options": [
+            "A spell",
+            "B lifetime"
+          ],
+          "answer": "B lifetime"
+        },
+        {
+          "num": 6,
+          "prompt": "...working with cars built in the (6) ___ following the First World War.",
+          "options": [
+            "A duration",
+            "B decade"
+          ],
+          "answer": "B decade"
+        },
+        {
+          "num": 7,
+          "prompt": "...granted the status of '(7) ___ member'...",
+          "options": [
+            "A chronological",
+            "B permanent"
+          ],
+          "answer": "B permanent"
+        },
+        {
+          "num": 8,
+          "prompt": "...for the (8) ___ I spent as Chairperson of the organisation in the 1970s.",
+          "options": [
+            "A period",
+            "B interval"
+          ],
+          "answer": "A period"
+        },
+        {
+          "num": 9,
+          "prompt": "I was therefore more than a little surprised to receive a rather (9) ___ e-mail from the club...",
+          "options": [
+            "A interim",
+            "B abrupt"
+          ],
+          "answer": "B abrupt"
+        },
+        {
+          "num": 10,
+          "prompt": "...saying that as three months had (10) ___ since my membership ran out...",
+          "options": [
+            "A lapsed",
+            "B elapsed"
+          ],
+          "answer": "B elapsed"
+        },
+        {
+          "num": 11,
+          "prompt": "...I was no longer eligible to attend the (11) ___ dinner next month.",
+          "options": [
+            "A annual",
+            "B eternal"
+          ],
+          "answer": "A annual"
+        },
+        {
+          "num": 12,
+          "prompt": "I received a (12) ___ e-mail from the same person, apologising for the confusion...",
+          "options": [
+            "A subsequent",
+            "B temporary"
+          ],
+          "answer": "A subsequent"
+        },
+        {
+          "num": 13,
+          "prompt": "...the change from my being a non-member to being a member again was literally (13) ___.",
+          "options": [
+            "A simultaneous",
+            "B instantaneous"
+          ],
+          "answer": "B instantaneous"
+        },
+        {
+          "num": 14,
+          "prompt": "I am now looking forward to meeting up with some of my (14) ___ at the dinner next week.",
+          "options": [
+            "A anachronisms",
+            "B contemporaries"
+          ],
+          "answer": "B contemporaries"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: Work",
+      "instruction": "Write a word from the boxes in each gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "marketing",
+        "multinational",
+        "consultant",
+        "executive",
+        "effective",
+        "efficient",
+        "leave",
+        "redundant",
+        "fire",
+        "strike",
+        "headhunted",
+        "sacked"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Would you like to work for a large ___ corporation? (marketing / multinational)",
+          "answers": [
+            [
+              "multinational"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "How much budget is there for the ___ campaign? (marketing / multinational)",
+          "answers": [
+            [
+              "marketing"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Charlene is a freelance business ___; companies hire her to solve particular problems they are facing. (consultant / executive)",
+          "answers": [
+            [
+              "consultant"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "My dad's a senior ___ in a huge American corporation. (consultant / executive)",
+          "answers": [
+            [
+              "executive"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The advertising campaign was ___ in that it increased sales by over 50%. (effective / efficient)",
+          "answers": [
+            [
+              "effective"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Robots are often much more ___ than people because they can work 24 hours a day without getting tired, and they don't make mistakes! (effective / efficient)",
+          "answers": [
+            [
+              "efficient"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The paper had to make several journalists ___ last week due to loss of sales. (leave / redundant)",
+          "answers": [
+            [
+              "redundant"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Darren's home on ___ from the army at the moment. (leave / redundant)",
+          "answers": [
+            [
+              "leave"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "How long is the union planning to ___ for? (fire / strike)",
+          "answers": [
+            [
+              "strike"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "They wouldn't ___ someone just for stealing a bit of stationery, would they? (fire / strike)",
+          "answers": [
+            [
+              "fire"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Sue used to work here, but then she was ___ by a major law firm. (headhunted / sacked)",
+          "answers": [
+            [
+              "headhunted"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I can't believe they ___ Jack just for taking a few paperclips home with him. (headhunted / sacked)",
+          "answers": [
+            [
+              "sacked"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Topic vocabulary: Work",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "passage": "If you're about to graduate but are unsure what to do next, why not consider a career in the (1) state / civil service?\nWorking in the public (2) area / sector provides job security and job satisfaction. There are excellent (3) prospects / predictions for (4) promotion / progress, and you'll know you're doing something to benefit society. You'll be working with highly experienced and professional (5) colleagues / clients in a modern, friendly working environment, and you'll receive a competitive salary too. We also respect our staff's right to be part of a (6) club / union.\nWe want to (7) recruit / elect the brightest and the best. If you think you fit the bill, fill in an application form today.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If you're about to graduate but are unsure what to do next, why not consider a career in the (1) ___ service?",
+          "options": [
+            "state",
+            "civil"
+          ],
+          "answer": "civil"
+        },
+        {
+          "num": 2,
+          "prompt": "Working in the public (2) ___ provides job security and job satisfaction.",
+          "options": [
+            "area",
+            "sector"
+          ],
+          "answer": "sector"
+        },
+        {
+          "num": 3,
+          "prompt": "There are excellent (3) ___ for...",
+          "options": [
+            "prospects",
+            "predictions"
+          ],
+          "answer": "prospects"
+        },
+        {
+          "num": 4,
+          "prompt": "...for (4) ___, and you'll know you're doing something to benefit society.",
+          "options": [
+            "promotion",
+            "progress"
+          ],
+          "answer": "promotion"
+        },
+        {
+          "num": 5,
+          "prompt": "You'll be working with highly experienced and professional (5) ___ in a modern, friendly working environment...",
+          "options": [
+            "colleagues",
+            "clients"
+          ],
+          "answer": "colleagues"
+        },
+        {
+          "num": 6,
+          "prompt": "We also respect our staff's right to be part of a (6) ___.",
+          "options": [
+            "club",
+            "union"
+          ],
+          "answer": "union"
+        },
+        {
+          "num": 7,
+          "prompt": "We want to (7) ___ the brightest and the best.",
+          "options": [
+            "recruit",
+            "elect"
+          ],
+          "answer": "recruit"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Choose the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'm so ___ under with work at the moment – it's awful!",
+          "options": [
+            "A iced",
+            "B rained",
+            "C snowed",
+            "D fogged"
+          ],
+          "answer": "C snowed"
+        },
+        {
+          "num": 2,
+          "prompt": "The company's announced it's ___ off over 1,000 workers.",
+          "options": [
+            "A leaving",
+            "B laying",
+            "C setting",
+            "D giving"
+          ],
+          "answer": "B laying"
+        },
+        {
+          "num": 3,
+          "prompt": "They're planning to ___ down their operation in Greece and concentrate on Eastern Europe.",
+          "options": [
+            "A wind",
+            "B tie",
+            "C roll",
+            "D stretch"
+          ],
+          "answer": "A wind"
+        },
+        {
+          "num": 4,
+          "prompt": "I'm not sure if I'm doing it right, but I'll try to ___ ahead with it anyway.",
+          "options": [
+            "A drive",
+            "B bang",
+            "C touch",
+            "D press"
+          ],
+          "answer": "D press"
+        },
+        {
+          "num": 5,
+          "prompt": "Something's ___ up, so I'm afraid I won't be able to make it this afternoon.",
+          "options": [
+            "A shown",
+            "B pulled",
+            "C cropped",
+            "D cut"
+          ],
+          "answer": "C cropped"
+        },
+        {
+          "num": 6,
+          "prompt": "Could you lend me some money to ___ me over to the end of the month?",
+          "options": [
+            "A hand",
+            "B tide",
+            "C get",
+            "D make"
+          ],
+          "answer": "B tide"
+        },
+        {
+          "num": 7,
+          "prompt": "I didn't ___ out to be a millionaire – I just wanted to run a successful business.",
+          "options": [
+            "A set",
+            "B go",
+            "C begin",
+            "D watch"
+          ],
+          "answer": "A set"
+        },
+        {
+          "num": 8,
+          "prompt": "Mona's going to leave early this afternoon but she says she'll ___ up the hours tomorrow.",
+          "options": [
+            "A find",
+            "B make",
+            "C catch",
+            "D bring"
+          ],
+          "answer": "B make"
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "Write a phrasal verb from the box in the correct form in each gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "dive in",
+        "end up",
+        "kick off",
+        "knock off",
+        "knuckle down",
+        "lie ahead",
+        "take on",
+        "while away"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "If the business does well, I'll hopefully be able to ___ a part-time assistant in the spring.",
+          "answers": [
+            [
+              "take on"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We ___ having to scrap the whole advertising campaign and start again.",
+          "answers": [
+            [
+              "ended up"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Let's ___ this session by introducing ourselves, shall we?",
+          "answers": [
+            [
+              "kick off"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Josh can ___ a whole day playing online computer games with his mates.",
+          "answers": [
+            [
+              "while away"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "No teenager really knows what ___ for them career-wise in the future.",
+          "answers": [
+            [
+              "lies ahead"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "That's enough TV! It's time to ___ and get on with your homework now.",
+          "answers": [
+            [
+              "knuckle down"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I usually ___ work at about half five so I'm home by six thirty most nights.",
+          "answers": [
+            [
+              "knock off"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "As soon as the food was brought out, everyone ___ and helped themselves.",
+          "answers": [
+            [
+              "dived in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrasal verbs",
+      "instruction": "Phrasal verbs with *away*, such as *while away*, are often connected to the idea of an action continuing for a long time. Which of these phrasal verbs with *away* are also connected to this idea?",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Mary was **beavering away** at her desk when I last popped in to see her.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 2,
+          "prompt": "Let's **break away** from the main crowd and go over there for a while.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 3,
+          "prompt": "You can't **explain** it **away** as a simple mistake. You did it on purpose!",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 4,
+          "prompt": "I think I'll **give** these old clothes **away**. Do you know any charity shops around here?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 5,
+          "prompt": "My fingers are tired! I've been **hammering away** at this keyboard for hours.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 6,
+          "prompt": "I'm sorry to tell you that your great-grandfather **passed away** during the night.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 7,
+          "prompt": "Keep **plodding away** and you'll finish your novel eventually.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 8,
+          "prompt": "Can we have a break? We've been **slaving away** all morning.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 9,
+          "prompt": "We can hear Carol **typing away** at her keyboard from the living room.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 10,
+          "prompt": "Don't disturb your father. He's **working away** on some designs at the moment.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The President's just been elected to a second term ___ office.",
+          "answers": [
+            [
+              "of",
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I don't know how anyone can sit in front of a computer for hours ___ end.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My great-grandmother used to work ___ a servant in a huge mansion.",
+          "answers": [
+            [
+              "as"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "My exam results should come ___ day now.",
+          "answers": [
+            [
+              "any"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Applicants must be at least 18 years ___ age.",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You'd better start working a bit harder or you'll be ___ of a job!",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Never mind ___ you get paid for it or not, you can't work this weekend. We're going to a wedding!",
+          "answers": [
+            [
+              "if",
+              "whether"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ the time Jeremy got there, we'd already left.",
+          "answers": [
+            [
+              "By"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The government needs to stop this ridiculous bureaucratic system. **put**\nThe government needs to ___ this ridiculous bureaucratic system.",
+          "answers": [
+            "put an end to",
+            "put a stop to"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "No one except Jake has ever beaten me at a game of chess. **only**\nJake ___ beat me at a game of chess.",
+          "answers": [
+            "is the only person ever to",
+            "is the only one ever to",
+            "'s the only person ever to",
+            "'s the only one ever to"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It's time we began to sort through these cupboards. **start**\nIt's time we ___ through these cupboards.",
+          "answers": [
+            "made a start on sorting",
+            "made a start at sorting",
+            "made a start sorting"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Julie asked for a second's thinking time before she answered. **just**\n'Could ___ think before I answer?' asked Julie.",
+          "answers": [
+            "I just take a second to",
+            "you just give me a second to"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I can't really remember the last time I had a day off. **ages**\nIt feels ___ I had a day off.",
+          "answers": [
+            "like ages since",
+            "like it's been ages since",
+            "like it was ages ago when"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Sorry, Alan, but right now I'm rather busy. **in**\nSorry, Alan, but at ___ I'm rather busy.",
+          "answers": [
+            "this moment in time"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "They painted the wall very well. **made**\nThey ___ the wall.",
+          "answers": [
+            "made a good job of painting"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Jenny, ___ you've been here for three years, we need to start thinking about your promotion.\nI'm sure Harold was here just ___, wasn't he?\nYou can share my computer for ___, but they'll have to get you your own quite soon.",
+          "answers": [
+            "now"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Thanks so much for the flowers – they really made my ___.\nMy grandparents love going on ___ trips to towns by the sea.\nYou'd think that, in this ___ and age, a 25 year old would know what a blog is.",
+          "answers": [
+            "day"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I was just ___ to go home, but that's okay.\nIt's ___ time you got home – we've been worried sick!\nWe're definitely going to have to do something ___ increasing our market share.",
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I should get a reply from them any ___ now.\nIt'll only take them a ___ to update the website.\nNow is the ___ of truth!",
+          "answers": [
+            "moment"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We're definitely living in the ___ of information.\nThis particular wine doesn't really mature with ___.\nIt's time you started acting your ___, young man!",
+          "answers": [
+            "age"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It's just a typical 1960s ___ block.\nThe media start prying into your private life when you run for public ___.\nYou'd better talk to Derek at head ___.",
+          "answers": [
+            "office"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I began to realise in the ___ of the meeting that my proposal was not going to be accepted.\nWe're going to have to decide on a ___ of action to take.\nAll they said was that they'd contact me in due ___.",
+          "answers": [
+            "course"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I do hope we're going to arrive ___ time.\nHow anyone could work in that office for years ___ end I just don't know.\nJim bet me that Doug was going to get the sack so I immediately said: 'You're ___!'",
+          "answers": [
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Idioms",
+      "instruction": "Each of the words in bold is incorrect. Rewrite them correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I haven't seen Carol in **monkey's** years. I wonder what she's doing these days.",
+          "answers": [
+            "donkey's"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "When I started work here, we didn't have e-mail or even fax machines. That was long before your **moment**.",
+          "answers": [
+            "time"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I was talking to Sandra in the Personnel Department the **recent** day and she didn't mention redundancies.",
+          "answers": [
+            "other"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I nearly sent that e-mail to Dave by mistake, but luckily I realised in the **bill** of time.",
+          "answers": [
+            "nick"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Tina's happy with her job for the time **coming**, but I expect she'll start looking for a new one in a year or so.",
+          "answers": [
+            "being"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The boss might take you out for a meal once in a blue **planet**, but don't expect it to happen any time soon!",
+          "answers": [
+            "moon"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Sheila says she's given up smoking **with** good and that she'll never have another cigarette as long as she lives.",
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I get to go on business trips from **once** to time, but it's certainly not a regular occurrence.",
+          "answers": [
+            "time"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I invited Graham to dinner on the **edge** of the moment. I'm sorry I didn't ask you first.",
+          "answers": [
+            "spur"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Let me know if you need help and I'll be there at the drop of a **pen**!",
+          "answers": [
+            "hat"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "'Have you finished the reports yet?' 'Not yet. All in **nice** time!'",
+          "answers": [
+            "good"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The photocopier still worked, but I thought it needed a service. You know what they say: 'a **repair** in time saves nine' and all that!",
+          "answers": [
+            "stitch"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "Each of the words in bold is in an incorrect form. Rewrite them correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The salary they offered me exceeded my wildest **expecting**!",
+          "answers": [
+            "expectations"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I hope I **last** his previous secretary – she only worked here for a week!",
+          "answers": [
+            "outlast"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Once you've been self-employed for a while, it's very difficult to become just another company **employer** again.",
+          "answers": [
+            "employee"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Hargreaves & Son are one of our main **competitions**.",
+          "answers": [
+            "competitors"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "There were over 100 **appliers** for the position, apparently.",
+          "answers": [
+            "applicants"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Your supervisor will be checking up on you **period**.",
+          "answers": [
+            "periodically"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "If this project's successful, the possibilities for expansion are **unending**.",
+          "answers": [
+            "endless"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "A good business suit is **timely** – it never goes out of fashion.",
+          "answers": [
+            "timeless"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The building looks a bit **future** from the outside but it's quite traditional inside.",
+          "answers": [
+            "futuristic"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "You have to be prepared for every **event** in this line of work.",
+          "answers": [
+            "eventuality"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Getting angry with your boss is **productive** because it'll just make a bad situation worse.",
+          "answers": [
+            "counterproductive",
+            "unproductive"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "The prefix *counter-*, as in *counterproductive*, is sometimes used with nouns, adjectives and verbs to suggest the idea of 'opposite'. Write each of these words with *counter-* in the correct gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "counteract",
+        "counterattack",
+        "counterbalance",
+        "counterculture",
+        "counterintelligence",
+        "countermeasures",
+        "counteroffensive",
+        "counterpart"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "As a spy during the war, I was often involved in ___, where we tried to stop the enemy from discovering our secrets.",
+          "answers": [
+            [
+              "counterintelligence"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The government will have to take some ___ to stop inflation from increasing.",
+          "answers": [
+            [
+              "countermeasures"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The reports by independent journalists will hopefully ___ the government's inaccurate propaganda.",
+          "answers": [
+            [
+              "counterbalance",
+              "counteract"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The army's planning to mount a ___ later today.",
+          "answers": [
+            [
+              "counteroffensive",
+              "counterattack"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You'll have to speak to my ___ in the New York office.",
+          "answers": [
+            [
+              "counterpart"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We have to ___ this rise in crime by toughening up the sentencing laws.",
+          "answers": [
+            [
+              "counteract"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'm not interested in mainstream art; I'm far more concerned with art produced in the ___.",
+          "answers": [
+            [
+              "counterculture"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "If he accuses me of lying, I'm going to ___ by saying I know he lied about the sales figures last month.",
+          "answers": [
+            [
+              "counterattack"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of the line to form a word that fits in the space in the same line.",
+      "type": "passage-fill",
+      "passage": "**Margaret Thatcher**\nFew British politicians have aroused more passion than Margaret Thatcher, who was Prime Minister from 1979 until 1990. It is not (1) ___ (INCIDENT) that, during her premiership, Britain went through a period of (2) ___ (MOMENT) change. Those who support Thatcher's policies say she was responsible for changing Britain's (3) ___ (ANTIQUE) union laws and smashing union power, paving the way for the creation of a modern, (4) ___ (COMPETE) economy which required much higher (5) ___ (PRODUCE), efficiency and wage-restraint on the part of the (6) ___ (WORK) than in the past. One of her core beliefs was that it was (7) ___ (MANAGE) which was responsible for running companies, rather than unions or the government.\nCritics of Margaret Thatcher point to the very high (8) ___ (EMPLOY) figures of the 1980s – the official (9) ___ (JOB) total had risen from just over one million people out of work in 1979 to over three million by 1982.\nWhen Margaret Thatcher realised that she had lost the support of many of her MPs in November 1990 and stood down as Prime Minister, the nation was split. Some saw her resignation as (10) ___ (TIME), and wished she would continue. Others felt it could not have come too soon. Even today, (11) ___ (HISTORY) and economists are divided as to whether her legacy was positive or negative overall.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "a coincidence",
+            "coincidental"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "momentous"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "antiquated"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "competitive"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "productivity"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "workers"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "management"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "unemployment"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "jobless"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "untimely"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "historians"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "id": "review-6",
+  "number": 6,
+  "type": "review",
+  "title": "Review 6",
+  "subtitle": "Units 11 and 12",
+  "unitsCovered": [
+    11,
+    12
+  ],
+  "bookPages": "100-101",
+  "pdfPages": [
+    100,
+    101
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals to form a word that fits in the space. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Life in extreme conditions",
+      "passage": "Until relatively recently, it was thought that extreme heat and cold presented (1) ___ (MOUNT) problems to living organisms and that all life existed in a narrow range of (2) ___ (FAVOUR) temperatures. However, the discovery of extremophiles has forced a (3) ___ (ASSESS) of that view.\nExtremophiles are bacteria that survive, and even thrive, in (4) ___ (SEEM) impossible conditions. (5) ___ (PROBABLE) as it may seem, some exist at temperatures exceeding 80°C in geysers and hot springs, while others live in the freezing conditions of the Antarctic (6) ___ (WILD). While most species of larger animals are (7) ___ (THREAT) by global warming, even to the point of (8) ___ (EXTINCT), that kind of (9) ___ (ECOLOGY) change may actually benefit the extremophiles. These (10) ___ (MYSTERY) organisms may survive long after the human race.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "insurmountable"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "favourable"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "reassessment"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "seemingly"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "Improbable"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "wilderness"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "threatened"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "extinction"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "ecological"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "mysterious"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word or phrase. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "We wouldn't have had a problem if you ___ mentioned it to Tony.",
+          "options": [
+            "haven't",
+            "hadn't"
+          ],
+          "answer": "hadn't"
+        },
+        {
+          "num": 12,
+          "prompt": "If you ___ happen to bump into James, ask him to call me, would you?",
+          "options": [
+            "would",
+            "should"
+          ],
+          "answer": "should"
+        },
+        {
+          "num": 13,
+          "prompt": "We should take our tent with us ___ we can't find rooms to stay in.",
+          "options": [
+            "in case",
+            "unless"
+          ],
+          "answer": "in case"
+        },
+        {
+          "num": 14,
+          "prompt": "If you had been more careful, you wouldn't ___ an accident.",
+          "options": [
+            "have",
+            "have had"
+          ],
+          "answer": "have had"
+        },
+        {
+          "num": 15,
+          "prompt": "If he ___ born two hundred years later, would Mozart have become a pop star?",
+          "options": [
+            "was",
+            "had been"
+          ],
+          "answer": "had been"
+        },
+        {
+          "num": 16,
+          "prompt": "___ we pay the electricity bill soon, they might cut us off.",
+          "options": [
+            "Unless",
+            "Otherwise"
+          ],
+          "answer": "Unless"
+        },
+        {
+          "num": 17,
+          "prompt": "It would have been a boring film ___ the action scenes, which were excellent.",
+          "options": [
+            "but for",
+            "if not"
+          ],
+          "answer": "but for"
+        },
+        {
+          "num": 18,
+          "prompt": "We'll hire a car when we get there, ___ it's not too expensive.",
+          "options": [
+            "supposing",
+            "providing"
+          ],
+          "answer": "providing"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "The only reason I haven't moved to London yet is the cost. **for**\nHad ___, I would already have moved to London.",
+          "answers": [
+            "it not been for the cost"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "What do you think was the reason for the failure? **down**\nWhat do you ___ to?",
+          "answers": [
+            "put the failure down",
+            "put the reason for the failure down"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Ian was ill yesterday so he didn't go into work. **weather**\nIan was ___ yesterday so he didn't go into work.",
+          "answers": [
+            "under the weather"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "If the council stopped wasting money, more people might approve of them. **to**\nWere ___ money, more people might approve of them.",
+          "answers": [
+            "the council to stop wasting"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "The doctor's advice was to just wait and see what happened and the baby would be fine. **nature**\nThe doctor said that we should ___ and the baby would be fine.",
+          "answers": [
+            "let nature take its course"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "If the English team can work together, they should win. **so**\nThe English team should win, ___ work together.",
+          "answers": [
+            "so long as they can"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I made a slight mistake at the beginning, so my whole answer to the maths problem was wrong. **slipped**\nMy answer to the maths problem would have been right ___ at the beginning.",
+          "answers": [
+            "if I hadn't slipped up",
+            "had I not slipped up"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "There's a good chance that Ed will be picked for the team. **being**\nEd's ___ for the team are good.",
+          "answers": [
+            "chances of being picked"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "During your stay, all the hotel's facilities are ___ your disposal.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "Pete gave up smoking ___ dint of a lot of determination and willpower.",
+          "answers": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "___ the risk of appearing rude, Minister, would you please answer the question?",
+          "answers": [
+            [
+              "At"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "I don't have a watch, but ___ a guess I would say it was about eleven o'clock.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "John's a very keen fisherman and goes out ___ all weathers.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "I realised I didn't have any money on me, but ___ luck would have it I wasn't far from the bank.",
+          "answers": [
+            [
+              "as"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "I did a lot of research before the job interview because I didn't want to leave anything ___ chance.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "Dad's not much of a gambler, but he does occasionally bet ___ a football match.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "The new regulations have ___ up a number of problems for the company.",
+          "options": [
+            "come",
+            "thrown",
+            "got",
+            "moved"
+          ],
+          "answer": "thrown"
+        },
+        {
+          "num": 36,
+          "prompt": "We ___ on the beach now if we hadn't missed the plane.",
+          "options": [
+            "might have lain",
+            "would lie",
+            "could be lying",
+            "would have lain"
+          ],
+          "answer": "could be lying"
+        },
+        {
+          "num": 37,
+          "prompt": "I admit breaking the window, but it wasn't ___.",
+          "options": [
+            "instrumental",
+            "purposeful",
+            "deliberate",
+            "desirable"
+          ],
+          "answer": "deliberate"
+        },
+        {
+          "num": 38,
+          "prompt": "Ian Mills won the election ___ all the odds.",
+          "options": [
+            "despite",
+            "without",
+            "against",
+            "below"
+          ],
+          "answer": "against"
+        },
+        {
+          "num": 39,
+          "prompt": "We're saving for our holiday, so we're ___ back on luxuries this month.",
+          "options": [
+            "dropping",
+            "moving",
+            "giving",
+            "cutting"
+          ],
+          "answer": "cutting"
+        },
+        {
+          "num": 40,
+          "prompt": "It would have been a great journey, ___ we not got lost along the way.",
+          "options": [
+            "had",
+            "would",
+            "should",
+            "might"
+          ],
+          "answer": "had"
+        },
+        {
+          "num": 41,
+          "prompt": "Nobody wanted to tell Richard he wasn't invited, but I drew the short ___ so I had to do it.",
+          "options": [
+            "straw",
+            "stick",
+            "pole",
+            "rod"
+          ],
+          "answer": "straw"
+        },
+        {
+          "num": 42,
+          "prompt": "Scientists are predicting that the volcano might erupt so people have been ___ from the area.",
+          "options": [
+            "escaped",
+            "emigrated",
+            "exported",
+            "evacuated"
+          ],
+          "answer": "evacuated"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+{
+  "id": "review-9",
+  "number": 9,
+  "type": "review",
+  "title": "Review 9",
+  "subtitle": "Units 17 and 18",
+  "unitsCovered": [
+    17,
+    18
+  ],
+  "bookPages": "152-153",
+  "pdfPages": [
+    152,
+    153
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "passage": "Crying\n\nA boyfriend or girlfriend we love dumps us. How do we react? Most of us go through a period of crying our eyes (1) ___. But have you ever wondered why humans cry? Most mammals produce tears to clean and lubricate the eyes but humans are unique – perhaps with the exception of gorillas and elephants – in producing tears in response (2) ___ emotional stimuli. We might feel (3) ___ crying when we hear sad news, or even cry (4) ___ happiness. Scientists are unsure what, if any, benefits there are from crying as it seems to have little or no immediate effect (5) ___ the situation that has produced the tears. However, many people do say that they feel the benefits (6) ___ a good cry in that after it they are emotionally stronger, so it's possible that crying does in some way help us to get (7) ___ difficult emotional situations.\nSome societies look down on adults crying. This attitude is sometimes seen in the society's language. Expressions such as 'there's no point crying over (8) ___ milk' and '(9) ___ and bear it' in English reflect a culture that – at least historically – does not value adult crying.\nCrying can also be used as a means of deception. If you cry 'crocodile tears', you are (10) ___ on an act – pretending to be upset when in fact you are not.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "like"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "over"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "spilt"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "grin"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "putting"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "That's the impressionist the audience didn't like. **badly**\nThat's the impressionist ___ the audience.",
+          "answers": [
+            "who went down badly with",
+            "that went down badly with",
+            "who was received badly by",
+            "that was received badly by"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "He was arrested when they caught him driving a stolen vehicle. **act**\nBeing ___ a stolen vehicle, he was arrested.",
+          "answers": [
+            "caught in the act of driving"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Where we live now is nothing like Coventry city centre, where we used to live. **cry**\nWhere we live now is ___ Coventry city centre, where we used to live.",
+          "answers": [
+            "a far cry from"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "The price of prescriptions will increase tomorrow. **effect**\nThe price of prescriptions will increase ___ tomorrow.",
+          "answers": [
+            "with effect from"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I can't understand why anyone would want to commit suicide, can you? **own**\nI can't understand why anyone would want to ___, can you?",
+          "answers": [
+            "take their own life"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "You're going to enjoy tonight! **treat**\nYou're ___ tonight!",
+          "answers": [
+            "in for a treat"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Honestly, it was impossible not to laugh when Mrs Harrison slipped in the corridor. **face**\nHonestly, ___ was impossible when Mrs Harrison slipped in the corridor.",
+          "answers": [
+            "keeping a straight face"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "The parents of that girl are furious about her expulsion. **arms**\nThat's the girl ___ about her expulsion.",
+          "answers": [
+            "whose parents are up in arms"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Don't be so ___. Can't you see you've upset Guy? (SENSE)",
+          "answers": [
+            [
+              "insensitive"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Steve's bought a ___ little gadget for tuning his guitar. (HAND)",
+          "answers": [
+            [
+              "handy"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "I want to make sure all my ___ will be financially secure if I'm incapacitated in any way. (DEPEND)",
+          "answers": [
+            [
+              "dependants"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "The audience showed their ___ by booing and slowly clapping their hands. (APPROVE)",
+          "answers": [
+            [
+              "disapproval"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I don't consider myself a political ___, but I am interested in current affairs. (ACT)",
+          "answers": [
+            [
+              "activist"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "At the start of the seminar, they gave us a number of handouts and a nice little ___ to keep them all in. (FOLD)",
+          "answers": [
+            [
+              "folder"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "There's a risk factor with all medication, but honestly the risk with this particular drug is ___. (NEGLECT)",
+          "answers": [
+            [
+              "negligible"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "We still don't know whether the plan will ever come to ___ or not. (FRUIT)",
+          "answers": [
+            [
+              "fruition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write a verb from the box in the correct form in each gap. There is one verb you will not need. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "black",
+        "come",
+        "cotton",
+        "crease",
+        "get",
+        "pass",
+        "play",
+        "pull",
+        "ward"
+      ],
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I thought Tim was serious at first, but then I ___ on to the fact that he was pulling Graham's leg.",
+          "answers": [
+            [
+              "cottoned"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "I've ___ out in a rash all over my body.",
+          "answers": [
+            [
+              "come"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "I almost ___ up when I heard Doug was going to be playing Romeo in the school play.",
+          "answers": [
+            [
+              "creased"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "I'm afraid Mr Jenkins ___ away in his sleep last night.",
+          "answers": [
+            [
+              "passed"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "He's in a critical condition in hospital, so we're all praying he'll ___ through.",
+          "answers": [
+            [
+              "pull"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "I started to feel dizzy and then completely ___ out.",
+          "answers": [
+            [
+              "blacked"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "Did people really think that if you hung garlic by your bed it would ___ off vampires?",
+          "answers": [
+            [
+              "ward"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "My grandad's old war wound is ___ up again, he says.",
+          "answers": [
+            [
+              "playing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "I got totally fed up with telesales, ___ being quite good at it.",
+          "options": [
+            "although",
+            "despite",
+            "however",
+            "even if"
+          ],
+          "answer": "despite"
+        },
+        {
+          "num": 36,
+          "prompt": "___ they get the letter tomorrow, you still won't get a reply before the weekend.",
+          "options": [
+            "Even though",
+            "Even if",
+            "While",
+            "However"
+          ],
+          "answer": "Even if"
+        },
+        {
+          "num": 37,
+          "prompt": "The woman ___ is being held at Granchester Police Station.",
+          "options": [
+            "who arrested",
+            "arresting",
+            "arrested",
+            "was arrested"
+          ],
+          "answer": "arrested"
+        },
+        {
+          "num": 38,
+          "prompt": "Britain has been in the European Community for more than 30 years. ___, there are still occasional calls for its withdrawal.",
+          "options": [
+            "However",
+            "Despite",
+            "Even though",
+            "In spite of"
+          ],
+          "answer": "However"
+        },
+        {
+          "num": 39,
+          "prompt": "___ I'd like to help you out, I'm afraid I just haven't got any spare money at the moment.",
+          "options": [
+            "Even",
+            "Despite",
+            "Much as",
+            "Try as"
+          ],
+          "answer": "Much as"
+        },
+        {
+          "num": 40,
+          "prompt": "Is that the bookshop ___ they've also got a café?",
+          "options": [
+            "where",
+            "which",
+            "whose",
+            "with whom"
+          ],
+          "answer": "where"
+        },
+        {
+          "num": 41,
+          "prompt": "You're the first person I've met ___ political views are more left-wing than mine!",
+          "options": [
+            "who has",
+            "who's",
+            "whose",
+            "for whom"
+          ],
+          "answer": "whose"
+        },
+        {
+          "num": 42,
+          "prompt": "This government would destroy all our civil liberties, ___ half a chance.",
+          "options": [
+            "giving",
+            "being given",
+            "given",
+            "having been given"
+          ],
+          "answer": "given"
+        }
+      ]
+    }
+  ]
+}

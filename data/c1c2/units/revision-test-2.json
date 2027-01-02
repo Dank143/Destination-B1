@@ -1,0 +1,469 @@
+{
+  "id": "revision-test-2",
+  "number": 2,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 2",
+  "subtitle": "Units 5–8",
+  "unitsCovered": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "bookPages": "267-268",
+  "pdfPages": [
+    267,
+    268
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The new house is almost finished, so we should be able to move ___ before too long.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It wasn't too difficult to find our way through the forest and we only ___ astray once or twice.",
+          "answers": [
+            [
+              "went"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My eyes were bothering me so I had ___ checked by an optician.",
+          "answers": [
+            [
+              "them"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm working today, but I knock ___ at six, so why don't we meet for a coffee then?",
+          "answers": [
+            [
+              "off"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Being told I'd got into the university I wanted to go to really ___ my day.",
+          "answers": [
+            [
+              "made"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "There was nobody to ask for directions because we were in the ___ of nowhere.",
+          "answers": [
+            [
+              "middle"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Sorry I'm late – I was reading and I just lost ___ of time.",
+          "answers": [
+            [
+              "track"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "People in the 16-24 ___ bracket are usually more comfortable with technology than many older people.",
+          "answers": [
+            [
+              "age"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "There was still another hour of the flight left, so I whiled the time ___ by doing a crossword.",
+          "answers": [
+            [
+              "away"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The fact that he lost to a six-year-old in the first round of the chess tournament is rather a ___ point with Craig.",
+          "answers": [
+            [
+              "sore"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "For each question, write one word which can be used in all three sentences. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "We will be writing to you in due ___ regarding the matter.\nMy doctor has put me on a ___ of tablets to help with the pain in my knees.\nDuring the ___ of the day, I gradually got more and more short-tempered.",
+          "answers": [
+            "course"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "We were aiming to raise one million euros for charity, but we ___ short by quite a long way.\nI did a survey online and it said that I ___ into the category of people who should consider a career change.\nJane seemed confident going into the interview, but then she ___ to pieces and made a complete mess of it.",
+          "answers": [
+            "fell"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "It's important that parents take ___ out of their schedules to sit down and talk to their children.\nIt's not going to be easy to finish the work within the ___ frame we've been given.\nBy the ___ you've finished getting ready, it'll be too late to go!",
+          "answers": [
+            "time"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "You'll have a ___ persuading your dad to lend you the car.\nIt's a good ___ it's stopped raining or the picnic would be ruined.\nThe situation isn't really ideal, but we'll just have to make the best of a bad ___.",
+          "answers": [
+            "job"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "We're going to have to get a ___ on or we won't get to the campsite before nightfall.\nThe police followed the suspected drug dealer's every ___ for months.\nJake's got loads of energy and he seems to be constantly on the ___.",
+          "answers": [
+            "move"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Thanks for the lift home, and if you could just ___ me at the corner, that would be great.\nGail wouldn't tell me what she'd got me for my birthday, but she did ___ a hint that it had something to do with music.\nI can't believe that the coach decided to ___ me from the team after just one bad match.",
+          "answers": [
+            "drop"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 17,
+          "prompt": "Women should be treated just the same as men in the ___.",
+          "hint": "WORK",
+          "answers": [
+            [
+              "workplace"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "The snow has made the road completely ___.",
+          "hint": "PASS",
+          "answers": [
+            [
+              "impassable"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "What was ___ in my mind was the question of whether Dave knew about the incident or not.",
+          "hint": "UP",
+          "answers": [
+            [
+              "uppermost"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Everyone played well, but the performance of the star striker was absolutely ___.",
+          "hint": "STAND",
+          "answers": [
+            [
+              "outstanding"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "The police were expecting trouble at the football match, but in the end it was fairly ___.",
+          "hint": "EVENT",
+          "answers": [
+            [
+              "uneventful"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "The company is going through something of a ___ period at the moment.",
+          "hint": "TRANSIT",
+          "answers": [
+            [
+              "transitional",
+              "transition"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "The accident was caused by a ___ lack of concentration on the part of the driver.",
+          "hint": "MOMENT",
+          "answers": [
+            [
+              "momentary"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Everyone in the office hopes you have a ___ recovery from your operation.",
+          "hint": "SPEED",
+          "answers": [
+            [
+              "speedy"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Cheap rates are only ___ during the low season.",
+          "hint": "APPLY",
+          "answers": [
+            [
+              "applicable"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "The boss was accused of ___ the company funds.",
+          "hint": "MANAGE",
+          "answers": [
+            [
+              "mismanaging"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "We know that most people prefer buying a car from someone they trust.",
+          "keyword": "known",
+          "prefix": "Most people",
+          "suffix": "buying a car from someone they trust.",
+          "answers": [
+            "are known to prefer"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "I have got such a lot of work at the moment that I can't afford to take the day off.",
+          "keyword": "snowed",
+          "prefix": "I",
+          "suffix": "at the moment so I can't afford to take the day off.",
+          "answers": [
+            "am snowed under with work",
+            "'m snowed under with work",
+            "am snowed under at work",
+            "'m snowed under at work"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "We expect the President will start speaking at eleven.",
+          "keyword": "due",
+          "prefix": "The President",
+          "suffix": "at eleven.",
+          "answers": [
+            "is due to start speaking"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "At the start of the meeting, Ashley summarised what had been discussed last time.",
+          "keyword": "kicked",
+          "prefix": "Ashley",
+          "suffix": "a summary of what had been discussed last time.",
+          "answers": [
+            "kicked off the meeting with",
+            "kicked the meeting off with"
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "A test was planned for the following Monday so I spent the weekend revising.",
+          "keyword": "going",
+          "prefix": "I spent the weekend revising because",
+          "suffix": "the following Monday.",
+          "answers": [
+            "I was going to have a test",
+            "we were going to have a test"
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "Karen was about to leave the house when the phone rang.",
+          "keyword": "point",
+          "prefix": "Karen was",
+          "suffix": "the house when the phone rang.",
+          "answers": [
+            "on the point of leaving",
+            "just on the point of leaving"
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "You have to work here for two years before they consider you for promotion.",
+          "keyword": "been",
+          "prefix": "They will consider you for promotion",
+          "suffix": "for two years.",
+          "answers": [
+            "once you've been working here",
+            "when you've been working here",
+            "after you've been working here",
+            "once you have been working here",
+            "when you have been working here",
+            "after you have been working here"
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "They have been considering widening the road for some time now.",
+          "keyword": "under",
+          "prefix": "Widening the road",
+          "suffix": "for some time now.",
+          "answers": [
+            "has been under consideration"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "They are unlikely to find any new evidence because so much time has ___ since the crime.",
+          "options": [
+            "spanned",
+            "postponed",
+            "lapsed",
+            "elapsed"
+          ],
+          "answer": "elapsed"
+        },
+        {
+          "num": 36,
+          "prompt": "Three Mexican fishermen were rescued today after ___ at sea for nine months.",
+          "options": [
+            "wandering",
+            "roaming",
+            "drifting",
+            "sinking"
+          ],
+          "answer": "drifting"
+        },
+        {
+          "num": 37,
+          "prompt": "By the time we ___ out on a Sunday, the bathroom was full of water.",
+          "options": [
+            "have a plumber come",
+            "got a plumber coming",
+            "got a plumber to come",
+            "had a plumber to come"
+          ],
+          "answer": "got a plumber to come"
+        },
+        {
+          "num": 38,
+          "prompt": "These days, I only see Morgan once in a ___ moon.",
+          "options": [
+            "green",
+            "grey",
+            "blue",
+            "white"
+          ],
+          "answer": "blue"
+        },
+        {
+          "num": 39,
+          "prompt": "Nobody at the time knew that Patrick ___ one day end up running the company.",
+          "options": [
+            "would",
+            "can",
+            "will",
+            "may"
+          ],
+          "answer": "would"
+        },
+        {
+          "num": 40,
+          "prompt": "The accused ___ out to prove his innocence.",
+          "options": [
+            "put",
+            "had",
+            "set",
+            "took"
+          ],
+          "answer": "set"
+        },
+        {
+          "num": 41,
+          "prompt": "My only ambition, really, is to settle down and ___ a family.",
+          "options": [
+            "grow",
+            "raise",
+            "bring",
+            "make"
+          ],
+          "answer": "raise"
+        },
+        {
+          "num": 42,
+          "prompt": "Experts say that there were a number of reasons for the fall of the Roman Empire.\nThere ___ a number of reasons for the fall of the Roman Empire.",
+          "options": [
+            "are said to have been",
+            "said to be",
+            "are said being",
+            "was said being"
+          ],
+          "answer": "are said to have been"
+        }
+      ]
+    }
+  ]
+}

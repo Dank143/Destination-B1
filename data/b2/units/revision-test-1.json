@@ -1,0 +1,509 @@
+{
+  "id": "revision-test-1",
+  "number": 1,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 1",
+  "subtitle": "Units 1–4",
+  "unitsCovered": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "bookPages": "213-214",
+  "pdfPages": [
+    215,
+    216
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "title": "Being a business traveller",
+      "passage": "Are you (1) ___ of travelling? At first sight, having a job which (2) ___ going on long business (3) ___ looks glamorous. The reality, however, often (4) ___ from the image. Many business travellers soon (5) ___ off living out of a suitcase. As a business traveller, you often (6) ___ at a place, (7) ___ into the hotel, have your meetings and then (8) ___ immediately back to the airport. Many business travellers rarely (9) ___ time to see the (10) ___ or experience the local culture.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Are you ___ of travelling?",
+          "options": [
+            "keen",
+            "interested",
+            "fond",
+            "enthusiastic"
+          ],
+          "answer": "fond"
+        },
+        {
+          "num": 2,
+          "prompt": "At first sight, having a job which ___ going on long...",
+          "options": [
+            "contains",
+            "involves",
+            "occupies",
+            "needs"
+          ],
+          "answer": "involves"
+        },
+        {
+          "num": 3,
+          "prompt": "...going on long business ___ looks glamorous.",
+          "options": [
+            "trips",
+            "journeys",
+            "travels",
+            "voyages"
+          ],
+          "answer": "trips"
+        },
+        {
+          "num": 4,
+          "prompt": "The reality, however, often ___ from the image.",
+          "options": [
+            "breaks",
+            "alters",
+            "changes",
+            "differs"
+          ],
+          "answer": "differs"
+        },
+        {
+          "num": 5,
+          "prompt": "Many business travellers soon ___ off living out of a suitcase.",
+          "options": [
+            "come",
+            "go",
+            "are",
+            "take"
+          ],
+          "answer": "go"
+        },
+        {
+          "num": 6,
+          "prompt": "As a business traveller, you often ___ at a place...",
+          "options": [
+            "arrive",
+            "reach",
+            "get",
+            "make"
+          ],
+          "answer": "arrive"
+        },
+        {
+          "num": 7,
+          "prompt": "...___ into the hotel, have your meetings...",
+          "options": [
+            "check",
+            "examine",
+            "look",
+            "inspect"
+          ],
+          "answer": "check"
+        },
+        {
+          "num": 8,
+          "prompt": "...and then ___ immediately back to the airport.",
+          "options": [
+            "run over",
+            "pull out",
+            "set off",
+            "join in"
+          ],
+          "answer": "set off"
+        },
+        {
+          "num": 9,
+          "prompt": "Many business travellers rarely ___ time to see...",
+          "options": [
+            "discover",
+            "find",
+            "locate",
+            "place"
+          ],
+          "answer": "find"
+        },
+        {
+          "num": 10,
+          "prompt": "...to see the ___ or experience the local culture.",
+          "options": [
+            "sights",
+            "pictures",
+            "displays",
+            "scenes"
+          ],
+          "answer": "sights"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences. There is one extra half you do not need. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 11,
+          "text": "My uncle's invited me"
+        },
+        {
+          "num": 12,
+          "text": "I've been thinking"
+        },
+        {
+          "num": 13,
+          "text": "Dave's competing"
+        },
+        {
+          "num": 14,
+          "text": "I just had my turn so it's"
+        },
+        {
+          "num": 15,
+          "text": "You should concentrate"
+        },
+        {
+          "num": 16,
+          "text": "We took it in"
+        },
+        {
+          "num": 17,
+          "text": "I regret not"
+        },
+        {
+          "num": 18,
+          "text": "We always listen"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "in the school tennis tournament."
+        },
+        {
+          "key": "B",
+          "text": "turns to use the skateboard."
+        },
+        {
+          "key": "C",
+          "text": "learning to swim when I had the chance."
+        },
+        {
+          "key": "D",
+          "text": "to go fishing with him next weekend."
+        },
+        {
+          "key": "E",
+          "text": "to what our coach tells us."
+        },
+        {
+          "key": "F",
+          "text": "on improving your technique."
+        },
+        {
+          "key": "G",
+          "text": "to taking part in the competition."
+        },
+        {
+          "key": "H",
+          "text": "of taking up golf."
+        },
+        {
+          "key": "I",
+          "text": "your go now."
+        }
+      ],
+      "answers": {
+        "11": "D",
+        "12": "H",
+        "13": "A",
+        "14": "I",
+        "15": "F",
+        "16": "B",
+        "17": "C",
+        "18": "E"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Head for the castle and you won't get lost.",
+          "keyword": "direction",
+          "prefix": "Go",
+          "suffix": "the castle and you won't get lost.",
+          "answers": [
+            "in the direction of"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Taking a risk doesn't frighten me.",
+          "keyword": "afraid",
+          "prefix": "I",
+          "suffix": "taking a risk.",
+          "answers": [
+            "am not afraid of",
+            "'m not afraid of"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "How likely are you to pass the exam?",
+          "keyword": "chances",
+          "prefix": "What",
+          "suffix": "passing the exam?",
+          "answers": [
+            "are your chances of",
+            "are the chances of you",
+            "are the chances of your"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Sadie is talented at telling jokes.",
+          "keyword": "talent",
+          "prefix": "Sadie",
+          "suffix": "jokes.",
+          "answers": [
+            "has a talent for telling"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I've finally started taking Chinese lessons.",
+          "keyword": "round",
+          "prefix": "I've finally",
+          "suffix": "taking Chinese lessons.",
+          "answers": [
+            "got round to"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I didn't understand maths when I was at school.",
+          "keyword": "used",
+          "prefix": "I",
+          "suffix": "understand maths when I was at school.",
+          "answers": [
+            "never used to"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Living in a foreign country isn't strange to me now.",
+          "keyword": "got",
+          "prefix": "I",
+          "suffix": "in a foreign country.",
+          "answers": [
+            "have got used to living",
+            "'ve got used to living"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I'll stop the car over there so you can get out.",
+          "keyword": "off",
+          "prefix": "I'll",
+          "suffix": "over there.",
+          "answers": [
+            "drop you off"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "How much is the bus ___ to the city centre?",
+          "options": [
+            "fee",
+            "price",
+            "fare",
+            "cost"
+          ],
+          "answer": "fare"
+        },
+        {
+          "num": 28,
+          "prompt": "It took ages to cross the ___ from Turkey to Greece.",
+          "options": [
+            "border",
+            "edge",
+            "line",
+            "boundary"
+          ],
+          "answer": "border"
+        },
+        {
+          "num": 29,
+          "prompt": "Make sure you book a ticket in ___.",
+          "options": [
+            "ahead",
+            "forward",
+            "before",
+            "advance"
+          ],
+          "answer": "advance"
+        },
+        {
+          "num": 30,
+          "prompt": "What's the ___ between New York and Chicago?",
+          "options": [
+            "length",
+            "distance",
+            "space",
+            "gap"
+          ],
+          "answer": "distance"
+        },
+        {
+          "num": 31,
+          "prompt": "I don't know how you ___ up with Carl's complaining all the time.",
+          "options": [
+            "put",
+            "do",
+            "get",
+            "make"
+          ],
+          "answer": "put"
+        },
+        {
+          "num": 32,
+          "prompt": "The tower is 63m in ___.",
+          "options": [
+            "high",
+            "scale",
+            "height",
+            "rise"
+          ],
+          "answer": "height"
+        },
+        {
+          "num": 33,
+          "prompt": "I'm thinking of buying a new fishing ___.",
+          "options": [
+            "rod",
+            "racket",
+            "bat",
+            "stick"
+          ],
+          "answer": "rod"
+        },
+        {
+          "num": 34,
+          "prompt": "I can't believe you ___ Charlie in that chess game.",
+          "options": [
+            "took",
+            "scored",
+            "won",
+            "beat"
+          ],
+          "answer": "beat"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "'What did you use to do on Sundays?' 'We would usually ___ to church in the morning.'",
+          "options": [
+            "go",
+            "went",
+            "were going",
+            "used to go"
+          ],
+          "answer": "go"
+        },
+        {
+          "num": 36,
+          "prompt": "I ___ reading a wonderful book about space travel.",
+          "options": [
+            "just finish",
+            "just do finish",
+            "have just finished",
+            "have just been finishing"
+          ],
+          "answer": "have just finished"
+        },
+        {
+          "num": 37,
+          "prompt": "It was the first time we ___ to a Mexican restaurant.",
+          "options": [
+            "go",
+            "went",
+            "have been",
+            "had been"
+          ],
+          "answer": "had been"
+        },
+        {
+          "num": 38,
+          "prompt": "'Can you come out to play?' 'No, we ___ dinner at the moment.'",
+          "options": [
+            "have",
+            "are having",
+            "have had",
+            "have been having"
+          ],
+          "answer": "are having"
+        },
+        {
+          "num": 39,
+          "prompt": "How much ___ to get into the arena?",
+          "options": [
+            "it costs",
+            "costs it",
+            "does it cost",
+            "does it costs"
+          ],
+          "answer": "does it cost"
+        },
+        {
+          "num": 40,
+          "prompt": "It's only the second time I ___ a job interview.",
+          "options": [
+            "have",
+            "am having",
+            "have had",
+            "have been having"
+          ],
+          "answer": "have had"
+        },
+        {
+          "num": 41,
+          "prompt": "What did you do while ___ for the others to come?",
+          "options": [
+            "were you waiting",
+            "you were waiting",
+            "had you been waiting",
+            "you had been waiting"
+          ],
+          "answer": "you were waiting"
+        },
+        {
+          "num": 42,
+          "prompt": "Don't you think Sam ___ just like his father?",
+          "options": [
+            "looks",
+            "is looking",
+            "has been looking",
+            "had been looking"
+          ],
+          "answer": "looks"
+        }
+      ]
+    }
+  ]
+}

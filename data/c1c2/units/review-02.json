@@ -1,0 +1,444 @@
+{
+  "id": "review-2",
+  "number": 2,
+  "type": "review",
+  "title": "Review 2",
+  "subtitle": "Units 3 and 4",
+  "unitsCovered": [
+    3,
+    4
+  ],
+  "bookPages": "36-37",
+  "pdfPages": [
+    36,
+    37
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals to form a word that fits in the space. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Sir Clive Sinclair",
+      "passage": "Born in 1940, UK businessman Sir Clive Sinclair has an (1) ___ place in the minds of British people for two reasons. First, he was the man who (2) ___ home computing with the ZX series of computers, and secondly, he was the man whose (3) ___ to the car, the C5, failed spectacularly to capture the public imagination.\nSinclair's products, the ZX81 and its successful (4) ___ , the ZX Spectrum, were small, affordable computers that sold in huge numbers in the early 1980s. Despite limited (5) ___ , they allowed people to play computer games in their own home for the first time, and even introduced people to the word (6) ___ .\nThe C5, a one-person vehicle that ran on (7) ___ , was produced in 1984 and was Sinclair's attempt to (8) ___ transport. However, it was (9) ___ criticised in the press for being unsafe and impractical in the British climate and production of the C5 was (10) ___ in August, 1985.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "ENDURE",
+          "answers": [
+            "enduring"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "REVOLT",
+          "answers": [
+            "revolutionised"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "ALTER",
+          "answers": [
+            "alternative"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "PLACE",
+          "answers": [
+            "replacement"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "CAPABLE",
+          "answers": [
+            "capability",
+            "capabilities"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "PROCESS",
+          "answers": [
+            "processor"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "ELECTRIC",
+          "answers": [
+            "electricity"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "MODERN",
+          "answers": [
+            "modernise"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "PERSIST",
+          "answers": [
+            "persistently"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "CONTINUE",
+          "answers": [
+            "discontinued"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word or phrase. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "When I ___ Marty, he was chatting to someone outside the bank.",
+          "options": [
+            "saw",
+            "was seeing"
+          ],
+          "answer": "saw"
+        },
+        {
+          "num": 12,
+          "prompt": "Jason wasn't interested in the film because he ___ it.",
+          "options": [
+            "already saw",
+            "had already seen"
+          ],
+          "answer": "had already seen"
+        },
+        {
+          "num": 13,
+          "prompt": "I was shocked because it was the first time I ___ Alec use such bad language.",
+          "options": [
+            "heard",
+            "had heard"
+          ],
+          "answer": "had heard"
+        },
+        {
+          "num": 14,
+          "prompt": "In his younger days, my grandfather ___ be a pretty good tennis player.",
+          "options": [
+            "would",
+            "used to"
+          ],
+          "answer": "used to"
+        },
+        {
+          "num": 15,
+          "prompt": "I ___ really pleased when my little brother was born.",
+          "options": [
+            "was",
+            "have been"
+          ],
+          "answer": "was"
+        },
+        {
+          "num": 16,
+          "prompt": "Tim ___ into fights at school when he was a kid.",
+          "options": [
+            "was always getting",
+            "had always got"
+          ],
+          "answer": "was always getting"
+        },
+        {
+          "num": 17,
+          "prompt": "The dog ___ in the mud, so he was absolutely filthy.",
+          "options": [
+            "played",
+            "had been playing"
+          ],
+          "answer": "had been playing"
+        },
+        {
+          "num": 18,
+          "prompt": "A week into our camping holiday, we ___ in the open air.",
+          "options": [
+            "were used to cooking",
+            "used to cook"
+          ],
+          "answer": "were used to cooking"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Don't you think we should decorate the living room soon?",
+          "keyword": "up",
+          "prefix": "Isn't it about time",
+          "suffix": "the living room?",
+          "answers": [
+            "we did up"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Why should I offer you advice if you won't listen?",
+          "keyword": "use",
+          "prefix": "What's",
+          "suffix": "you advice if you won't listen?",
+          "answers": [
+            "the use of me offering",
+            "the use of my offering"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Being in prison seems to have changed Kevin's behaviour for the better.",
+          "keyword": "leaf",
+          "prefix": "Kevin has",
+          "suffix": "he got out of prison.",
+          "answers": [
+            "turned over a new leaf since"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Don't complain about it to me because it won't make any difference.",
+          "keyword": "good",
+          "prefix": "It's",
+          "suffix": "it because it won't make any difference.",
+          "answers": [
+            "no good complaining to me about"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "You only have a short time to do this work, so don't waste time.",
+          "keyword": "clock",
+          "prefix": "You are",
+          "suffix": ", so don't waste time.",
+          "answers": [
+            "working against the clock"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "When her dream of meeting Kylie came true after so long, Carol couldn't believe it.",
+          "keyword": "reality",
+          "prefix": "Carol couldn't believe it when her dream of meeting Kylie",
+          "suffix": "after so long.",
+          "answers": [
+            "became a reality"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I often think that Sean is actually his twin brother, Michael.",
+          "keyword": "mix",
+          "prefix": "I often",
+          "suffix": "his twin brother, Michael.",
+          "answers": [
+            "mix Sean up with",
+            "mix up Sean with"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Would you like to do what the Prime Minister does?",
+          "keyword": "places",
+          "prefix": "Would you like to",
+          "suffix": "the Prime Minister?",
+          "answers": [
+            "change places with",
+            "swap places with",
+            "trade places with"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Johnson was ___ the lead until the final bend, where he fell off his bike.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "I'm afraid our Conference Room is ___ use at the moment, but I'll call you when it's free.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "The Internet provides access ___ an incredible amount of information.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "Dr Fisher told us that Grandad's health had changed ___ the better, so we could see him.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "The manager announced that the meeting had been postponed and would be held ___ a later date.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "Don't believe everything you read ___ the Web.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "I don't think Nikki would've hurt your feelings ___ purpose.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "The champion has been ___ very good form recently, so he should win this match.",
+          "answers": [
+            [
+              "in",
+              "on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "When Josh phoned, he sounded like he ___ quite a shock.",
+          "options": [
+            "had",
+            "had had",
+            "had been having",
+            "would have"
+          ],
+          "answer": "had had"
+        },
+        {
+          "num": 36,
+          "prompt": "Just as you arrived, I ___ ready to go out.",
+          "options": [
+            "have got",
+            "would get",
+            "have been getting",
+            "was getting"
+          ],
+          "answer": "was getting"
+        },
+        {
+          "num": 37,
+          "prompt": "The computer has had an enormous ___ on the way we work.",
+          "options": [
+            "impression",
+            "influence",
+            "change",
+            "alteration"
+          ],
+          "answer": "influence"
+        },
+        {
+          "num": 38,
+          "prompt": "It might sound strange, but dinner yesterday was the first time I ___ octopus.",
+          "options": [
+            "was eating",
+            "have eaten",
+            "have been eating",
+            "had eaten"
+          ],
+          "answer": "had eaten"
+        },
+        {
+          "num": 39,
+          "prompt": "Make sure you ___ up the data on your computer, because you might get a virus.",
+          "options": [
+            "back",
+            "copy",
+            "store",
+            "save"
+          ],
+          "answer": "back"
+        },
+        {
+          "num": 40,
+          "prompt": "The Minister was accused of ___ the truth.",
+          "options": [
+            "distorting",
+            "revising",
+            "reforming",
+            "shifting"
+          ],
+          "answer": "distorting"
+        },
+        {
+          "num": 41,
+          "prompt": "That new painting looks a bit out of ___ in our living room, don't you think?",
+          "options": [
+            "room",
+            "space",
+            "place",
+            "spot"
+          ],
+          "answer": "place"
+        },
+        {
+          "num": 42,
+          "prompt": "I woke up late for my interview because I ___ about it all night and didn't get much sleep.",
+          "options": [
+            "worried",
+            "have been worrying",
+            "had been worrying",
+            "had worried"
+          ],
+          "answer": "had been worrying"
+        }
+      ]
+    }
+  ]
+}

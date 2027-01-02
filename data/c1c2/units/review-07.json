@@ -1,0 +1,439 @@
+{
+  "id": "review-7",
+  "number": 7,
+  "type": "review",
+  "title": "Review 7",
+  "subtitle": "Units 13 and 14",
+  "unitsCovered": [
+    13,
+    14
+  ],
+  "bookPages": "120-121",
+  "pdfPages": [
+    120,
+    121
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals to form a word that fits in the space. (1 mark per answer)",
+      "type": "passage-fill",
+      "passage": "A recent government report (1) ___ (HIGH) the (2) ___ (EXTEND) to which credit card debt is spiralling. Blame is (3) ___ (PORTION) solely to the credit card companies, who, the report claims, will go to any (4) ___ (LONG) to attract new customers. (5) ___ (ADD), according to the report, they are responsible for encouraging existing customers to borrow more by raising their monthly limit. Certainly a recent advertising campaign by a major credit card company – which has since been (6) ___ (DRAW) – seems to bear these findings out.\n\nHowever, while the responsibility of the credit card companies is not (7) ___ (CONSIDER), it is, in my opinion, unfair to lay all the blame on their shoulders. The (8) ___ (MAJOR) of credit card users are able to make their (9) ___ (PAY) on time without difficulty. There will always be a (10) ___ (MINOR) of people in our society who are financially irresponsible. If they run up huge debts, is it really the credit card company's fault?",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "highlights",
+            "highlighted"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "extent"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "apportioned"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "lengths"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "Additionally"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "withdrawn"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "inconsiderable"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "majority"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "payments",
+            "repayments"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "minority"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "You're asking for trouble by arguing with the boss so aggressively like that. **ice**\nYou're ___ by arguing with the boss so aggressively like that.",
+          "answers": [
+            "skating on thin ice"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Are you saying Dan gets angry easily, Fiona? **short**\nAre you saying Dan ___, Fiona?",
+          "answers": [
+            "has a short temper",
+            "has got a short temper",
+            "has a short fuse",
+            "has got a short fuse"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "There's no doubt shopping around is a good idea. **pays**\nThere's no doubt ___ around.",
+          "answers": [
+            "it pays to shop"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I'd prefer to get value for money by staying at the theme park all day. **worth**\nI'd rather I ___ by staying at the theme park all day.",
+          "answers": [
+            "got my money's worth"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I think Dad's worried about a lot of things at the moment. **mind**\nI think Dad ___ at the moment.",
+          "answers": [
+            "has a lot on his mind",
+            "has got a lot on his mind",
+            "has a lot of things on his mind",
+            "has got a lot of things on his mind"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Why didn't you search everywhere for your wallet? Then you might have found it. **low**\nIf ___ for your wallet, you might have found it.",
+          "answers": [
+            "you had searched high and low",
+            "you'd searched high and low"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "I can't cope at all with my new job, and that bothers me. **depth**\nI wish ___ my new job.",
+          "answers": [
+            "I wasn't out of my depth in",
+            "I wasn't out of my depth with",
+            "I weren't out of my depth in",
+            "I weren't out of my depth with",
+            "I was not out of my depth in",
+            "I was not out of my depth with",
+            "I were not out of my depth in",
+            "I were not out of my depth with"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Jane was the unlucky one so she had to tell Ed he was losing his company car. **straw**\nIf Jane ___, she wouldn't have had to tell Ed he was losing his company car.",
+          "answers": [
+            "hadn't drawn the short straw",
+            "had not drawn the short straw"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write a word from the box in each gap. There is one word you will not use. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "compensation",
+        "debit",
+        "deposit",
+        "dividend",
+        "mortgage",
+        "overdraft",
+        "payment",
+        "pension",
+        "sum"
+      ],
+      "items": [
+        {
+          "num": 19,
+          "prompt": "It'll take me 25 years to pay off the ___. Then the house will be mine!",
+          "answers": [
+            [
+              "mortgage"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "We pay all our bills by direct ___, so we don't have to spend hours in long queues.",
+          "answers": [
+            [
+              "debit"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "We're paying for the car in instalments. In fact, we made the first down ___ yesterday.",
+          "answers": [
+            [
+              "payment"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "When the insurance policy matures, you can either have a one-off lump ___ payment, or receive a certain amount per month for ten years.",
+          "answers": [
+            [
+              "sum"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "My grandfather used to be in the army, so he gets a small serviceman's ___ every month.",
+          "answers": [
+            [
+              "pension"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I never seem to have any money left in the last week of the month. Maybe I should arrange a/an ___ with the bank.",
+          "answers": [
+            [
+              "overdraft"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "We ask that you pay a 10% ___ now, and the balance on receipt of the goods.",
+          "answers": [
+            [
+              "deposit"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "The judge awarded Mrs Thompson £300,000 ___ for unfair dismissal.",
+          "answers": [
+            [
+              "compensation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the correct word. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "If we all ___ together, we should be able to afford something special.",
+          "options": [
+            "collect",
+            "club",
+            "group"
+          ],
+          "answer": "club"
+        },
+        {
+          "num": 28,
+          "prompt": "You'll need to ___ up a lot more support before the council listens to you.",
+          "options": [
+            "drum",
+            "beat",
+            "bang"
+          ],
+          "answer": "drum"
+        },
+        {
+          "num": 29,
+          "prompt": "Reggie's ___ up over 3,000 hours' flying time already.",
+          "options": [
+            "watched",
+            "timed",
+            "clocked"
+          ],
+          "answer": "clocked"
+        },
+        {
+          "num": 30,
+          "prompt": "My debts are ___ up and I'm not bringing enough money in. It's worrying!",
+          "options": [
+            "mounting",
+            "climbing",
+            "getting"
+          ],
+          "answer": "mounting"
+        },
+        {
+          "num": 31,
+          "prompt": "Let's ___ the situation up very carefully before making any important decisions.",
+          "options": [
+            "shape",
+            "size",
+            "lengthen"
+          ],
+          "answer": "size"
+        },
+        {
+          "num": 32,
+          "prompt": "I know it sounds a lot, but if you ___ it down into an amount per month, it's actually not that much.",
+          "options": [
+            "break",
+            "knock",
+            "hit"
+          ],
+          "answer": "break"
+        },
+        {
+          "num": 33,
+          "prompt": "I will lend you the money, but you have to ___ me back by the end of the week.",
+          "options": [
+            "give",
+            "pay",
+            "hand"
+          ],
+          "answer": "pay"
+        },
+        {
+          "num": 34,
+          "prompt": "Hundreds of British people have been ___ up land all over western Crete.",
+          "options": [
+            "buying",
+            "spending",
+            "purchasing"
+          ],
+          "answer": "buying"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "It's high time ___ up to your responsibilities as a parent.",
+          "options": [
+            "to face",
+            "you face",
+            "you faced",
+            "you have faced"
+          ],
+          "answer": "you faced"
+        },
+        {
+          "num": 36,
+          "prompt": "I'd rather you ___ anything for tonight, but I suppose it's too late to change things now.",
+          "options": [
+            "not arrange",
+            "don't arrange",
+            "didn't arrange",
+            "hadn't arranged"
+          ],
+          "answer": "hadn't arranged"
+        },
+        {
+          "num": 37,
+          "prompt": "Do you wish ___ a formal complaint?",
+          "options": [
+            "to make",
+            "making",
+            "you made",
+            "you to make"
+          ],
+          "answer": "to make"
+        },
+        {
+          "num": 38,
+          "prompt": "If only people in our grandparents' generation ___ the opportunities that we take for granted nowadays.",
+          "options": [
+            "could have",
+            "could have had",
+            "would have had",
+            "have had"
+          ],
+          "answer": "could have had"
+        },
+        {
+          "num": 39,
+          "prompt": "Joan definitely wishes she ___ to do all the housework.",
+          "options": [
+            "doesn't have",
+            "didn't have",
+            "wouldn't have",
+            "hadn't"
+          ],
+          "answer": "didn't have"
+        },
+        {
+          "num": 40,
+          "prompt": "___ any heavier, we'd never have made it on time.",
+          "options": [
+            "Were the traffic",
+            "Had the traffic been",
+            "Should the traffic be",
+            "Be the traffic"
+          ],
+          "answer": "Had the traffic been"
+        },
+        {
+          "num": 41,
+          "prompt": "I'd never kill an animal unless it ___ me first.",
+          "options": [
+            "has attacked",
+            "will attack",
+            "attacks",
+            "attacked"
+          ],
+          "answer": "attacked"
+        },
+        {
+          "num": 42,
+          "prompt": "Imagine the Internet ___ created. Our lives would be so different, don't you think?",
+          "options": [
+            "wasn't",
+            "hadn't been",
+            "to not be",
+            "to not have been"
+          ],
+          "answer": "hadn't been"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1438 @@
+{
+  "id": "unit-21",
+  "number": 21,
+  "type": "grammar",
+  "title": "Noun phrases",
+  "bookPages": "170-175",
+  "pdfPages": [
+    170,
+    171,
+    172,
+    173,
+    174,
+    175
+  ],
+  "lessons": [
+    {
+      "heading": "Countable nouns",
+      "uses": [
+        {
+          "use": "Countable nouns have a singular and plural form.",
+          "example": "✓ That painting is amazing. ✓ Those paintings are dreadful."
+        },
+        {
+          "use": "Some countable nouns have irregular plurals.",
+          "example": "eg person/people, mouse/mice."
+        },
+        {
+          "use": "Some countable nouns do not change in their plural form.",
+          "example": "eg the sheep is ... , the sheep are ..."
+        },
+        {
+          "use": "With hyphenated countable nouns, we usually form the plural by pluralising the key word.",
+          "example": "eg brothers-in-law and over-achievers."
+        },
+        {
+          "use": "With organisations and groups of people (eg group/team/etc), it often makes no difference whether the verb is singular or plural.",
+          "example": "✓ The government is/are not doing anything to help the arts."
+        },
+        {
+          "use": "With some countable nouns, when we want to refer to a group, we use certain phrases ending in of.",
+          "example": "These include: a flock of birds/sheep, a herd of cows/elephants, a pack of cards/dogs, a bunch of flowers/grapes/keys, a set of encyclopaedias/keys"
+        }
+      ]
+    },
+    {
+      "heading": "Singular uncountable nouns",
+      "uses": [
+        {
+          "use": "Singular uncountable nouns only have a singular form. They only take verbs in the singular.",
+          "example": "✓ Is the information reliable?"
+        },
+        {
+          "use": "Common singular uncountable nouns",
+          "example": "advice, blood, bread, furniture, hair, information, jewellery, knowledge, luggage, milk, money, news, permission, respect, water"
+        },
+        {
+          "use": "With singular uncountable nouns, if we want to describe one particular item, we have to use a phrase ending in of before the noun.",
+          "example": "a bar of chocolate/soap, a bit of help/advice, a blade of grass, a block of concrete, a breath of fresh air, a drop of water, a grain of salt/sand, a gust of wind, a loaf of bread, a lump of sugar, a piece of bread/information, a scrap of paper, a sheet of paper, a slice of bread/cheese, a speck of dust/dirt, a spot of ink"
+        }
+      ]
+    },
+    {
+      "heading": "Plural uncountable nouns",
+      "uses": [
+        {
+          "use": "Plural uncountable nouns only have a plural form. They only take verbs in the plural.",
+          "example": "✓ The scissors aren't on the table."
+        },
+        {
+          "use": "Common plural uncountable nouns",
+          "example": "arms, binoculars, cattle, clothes, congratulations, earnings, glasses, goods, groceries, jeans, odds, pants, pliers, premises, pyjamas, regards, remains, savings, scales, scissors, shorts, surroundings, thanks, tights, trousers, valuables"
+        },
+        {
+          "use": "With plural uncountable nouns, we can sometimes use a pair of, usually when we see something as having two parts/legs/etc.",
+          "example": "eg a pair of binoculars/trousers/scissors/etc."
+        }
+      ],
+      "watchOut": [
+        "Some uncountable nouns end in -s but are singular, eg *diabetes, news, physics, politics*.",
+        "Many nouns are countable with one meaning and uncountable with another meaning. These include: *cake, chicken, chocolate, damage, glass, hair, paper, time, wood, work*\n✓ The table is made of **wood**. (uncountable, = the material)\n✓ It's a picture of **a** local **wood**. (countable, = a small forest)",
+        "Some nouns which are usually uncountable are used as countable nouns in certain expressions, eg *a knowledge of, a great help*."
+      ]
+    },
+    {
+      "heading": "Quantifiers",
+      "uses": [
+        {
+          "use": "Quantifiers only used with countable nouns",
+          "example": "a couple of (the), a number of, another (of the), both (of) (the), each (of the), either (of the), every, neither (of the), the entire, the whole (of) (the), (a) few (of the), only a few (of the), half (of) (the), many (of the), several (of the)"
+        },
+        {
+          "use": "Quantifiers only used with singular uncountable nouns",
+          "example": "an amount of, a great deal of, a little (of the), little (of the), much (of the), only a little (of the)"
+        },
+        {
+          "use": "Quantifiers used with all nouns",
+          "example": "all (of) (the), a lot of / lots of (the), all (of) (the), any (of the), enough (of the), more (of the), most (of the), no, none (of the), plenty of (the), some (of the)"
+        }
+      ],
+      "watchOut": [
+        "*a few* = some; *few* = not many; *only a few* = not many",
+        "*little* + countable noun = small; *little* + uncountable noun = not much; *a little* + uncountable noun = some"
+      ]
+    },
+    {
+      "heading": "Indefinite articles: a/an",
+      "uses": [
+        {
+          "use": "With singular countable nouns: talking about one thing, but not being specific",
+          "example": "I'd like to go to a concert tonight but there's nothing good on."
+        },
+        {
+          "use": "With singular countable nouns: mentioning something for the first time",
+          "example": "I've had a great idea!"
+        },
+        {
+          "use": "With singular countable nouns: talking about things generally (formal)",
+          "example": "A poet sees the world differently. ( = Poets see ... )"
+        }
+      ],
+      "watchOut": [
+        "We use *a* before a consonant sound, and *an* before a vowel sound. It is the sound and not the spelling that is important (eg **a unique** experience, **an umbrella**).",
+        "We use *a/an* to show what group someone or something belongs to, or to classify it/him/her. ✓ Liz is **a** modernist."
+      ]
+    },
+    {
+      "heading": "Definite article: the",
+      "uses": [
+        {
+          "use": "Singular countable nouns: being specific",
+          "example": "Is that the band you were talking about?"
+        },
+        {
+          "use": "Singular countable nouns: talking generally (formal)",
+          "example": "The guitar is one of the oldest musical instruments. ( = Guitars are ... )"
+        },
+        {
+          "use": "Plural countable and uncountable nouns: being specific",
+          "example": "The scales are balanced to symbolise equality."
+        },
+        {
+          "use": "Singular uncountable nouns: being specific",
+          "example": "Who did the publicity for the show?"
+        },
+        {
+          "use": "With some adjectives to mean groups of people: talking generally (formal)",
+          "example": "Pop music has always appealed more to the young than the old."
+        }
+      ],
+      "watchOut": [
+        "We often use *the* with physical things that are unique (eg *the moon, the Queen*).",
+        "We often use *the* with superlatives (eg *the best*) and cardinal numbers (eg *the first*).",
+        "We can use *the* to mean *the well-known* or *the famous*.\n✓ I bumped into Damian Hirst, **the artist**, in the supermarket. ( = the well-known artist)"
+      ]
+    },
+    {
+      "heading": "Zero article: no article at all",
+      "uses": [
+        {
+          "use": "With plural countable and uncountable nouns: talking generally",
+          "example": "Don't let your young child use scissors unsupervised."
+        },
+        {
+          "use": "With singular uncountable nouns: talking generally",
+          "example": "An artist always needs inspiration."
+        }
+      ],
+      "watchOut": [
+        "We often use no article for concepts (ie not physical things), eg *society, space, nature*."
+      ]
+    },
+    {
+      "heading": "Articles by category and with particular phrases and expressions",
+      "uses": [
+        {
+          "use": "Time",
+          "example": "indefinite: in an hour, in a second | definite: in the 1840s, in the winter, in the afternoon | zero: in 2010, in winter, in December, on Tuesday, at night"
+        },
+        {
+          "use": "People and work",
+          "example": "indefinite: have a job, work as a teacher, I met a very nice American last night | definite: the King, the Principal, the President, the British | zero: Russians, become President, go to work, be at work, have work to do"
+        },
+        {
+          "use": "Places",
+          "example": "indefinite: Is there a beach near here? | definite: the Himalayas, the Pacific Ocean, the Seine, the Earth, the Antarctic, the USA, the UK, the Scilly Isles | zero: Mount Everest, Berlin, America, Antarctica, Jupiter, Fleet Street, Lake Michigan, Mykonos"
+        },
+        {
+          "use": "Public buildings",
+          "example": "indefinite: Is there a bank near here? | definite: the bank, the post office, go to the hospital/prison/school (as a visitor) | zero: go to school/hospital/prison (as a student/patient/prisoner)"
+        },
+        {
+          "use": "Entertainment and sport",
+          "example": "indefinite: Play us a song!, I've got a tennis ball. | definite: play the guitar, the media, on the radio, go to the cinema, watch the TV | zero: play tennis, play guitar, listen to music, on television, watch TV"
+        },
+        {
+          "use": "Organisations",
+          "example": "indefinite: Does Switzerland have an army? | definite: the BBC, the police, the emergency services, the United Nations | zero: NATO"
+        },
+        {
+          "use": "Education",
+          "example": "indefinite: have a lesson, take an exam | definite: be in the first year | zero: geography, be in class/year/form 5"
+        },
+        {
+          "use": "Travel",
+          "example": "indefinite: take a taxi, catch a bus/train | definite: in the car/taxi, on the bus/plane | zero: on foot, go home, go by car/plane"
+        },
+        {
+          "use": "Health",
+          "example": "indefinite: have a cold/cough/headache/toothache/stomach ache | definite: have the flu/measles | zero: have flu/measles/toothache/stomach ache"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct word. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Are those ___ or goats in that field over there?",
+          "options": [
+            "sheep",
+            "sheeps",
+            "both"
+          ],
+          "answer": "sheep"
+        },
+        {
+          "num": 2,
+          "prompt": "How many ___ have you got?",
+          "options": [
+            "sister-in-laws",
+            "sisters-in-law",
+            "both"
+          ],
+          "answer": "sisters-in-law"
+        },
+        {
+          "num": 3,
+          "prompt": "Look at those lovely little ___!",
+          "options": [
+            "fish",
+            "fishes",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 4,
+          "prompt": "I've only got one important piece of ___ to tell you, I think.",
+          "options": [
+            "new",
+            "news",
+            "both"
+          ],
+          "answer": "news"
+        },
+        {
+          "num": 5,
+          "prompt": "The hairdresser quickly swept up the ___ on the floor.",
+          "options": [
+            "hair",
+            "hairs",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 6,
+          "prompt": "I'll be giving you a lot of ___, so do please take notes.",
+          "options": [
+            "information",
+            "informations",
+            "both"
+          ],
+          "answer": "information"
+        },
+        {
+          "num": 7,
+          "prompt": "We've bought quite a lot of ___ in the last few days.",
+          "options": [
+            "furniture",
+            "furnitures",
+            "both"
+          ],
+          "answer": "furniture"
+        },
+        {
+          "num": 8,
+          "prompt": "Could you give us both ___ to miss PE tomorrow?",
+          "options": [
+            "permission",
+            "permissions",
+            "both"
+          ],
+          "answer": "permission"
+        },
+        {
+          "num": 9,
+          "prompt": "___ is my favourite subject by far.",
+          "options": [
+            "Physic",
+            "Physics",
+            "both"
+          ],
+          "answer": "Physics"
+        },
+        {
+          "num": 10,
+          "prompt": "I think I've got some ___ on me.",
+          "options": [
+            "money",
+            "monies",
+            "both"
+          ],
+          "answer": "money"
+        },
+        {
+          "num": 11,
+          "prompt": "I'm going to give them all the ___ I can.",
+          "options": [
+            "advice",
+            "advices",
+            "both"
+          ],
+          "answer": "advice"
+        },
+        {
+          "num": 12,
+          "prompt": "What kind of ___ are you interested in getting?",
+          "options": [
+            "jewellery",
+            "jewelleries",
+            "both"
+          ],
+          "answer": "jewellery"
+        },
+        {
+          "num": 13,
+          "prompt": "Would you like some ___?",
+          "options": [
+            "chocolate",
+            "chocolates",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 14,
+          "prompt": "You've got to have very good general ___ to go on *Who Wants To Be A Millionaire*.",
+          "options": [
+            "knowledge",
+            "knowledges",
+            "both"
+          ],
+          "answer": "knowledge"
+        },
+        {
+          "num": 15,
+          "prompt": "I've always been interested in ___.",
+          "options": [
+            "politic",
+            "politics",
+            "both"
+          ],
+          "answer": "politics"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the correct form of the verb in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ (be) all the furniture very expensive when you got it?",
+          "answers": [
+            [
+              "Was"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My earnings ___ (increase) considerably over the last two years.",
+          "answers": [
+            [
+              "have increased"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ (be) all the luggage yours?",
+          "answers": [
+            [
+              "Is",
+              "Was"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Your pyjamas ___ (be) on your bed, I think.",
+          "answers": [
+            [
+              "are",
+              "were"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Politics ___ (be) a love of mine, as well as my profession.",
+          "answers": [
+            [
+              "is",
+              "was"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ (be) your team doing well in the league right now?",
+          "answers": [
+            [
+              "Is",
+              "Are"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The people over there ___ (need) serving.",
+          "answers": [
+            [
+              "need"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ (be) the news good or bad?",
+          "answers": [
+            [
+              "Is",
+              "Was"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "There ___ (be) blood all over the floor!",
+          "answers": [
+            [
+              "is",
+              "was"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The cattle ___ (eat) at the moment.",
+          "answers": [
+            [
+              "are eating"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Diabetes ___ (be) very common these days.",
+          "answers": [
+            [
+              "is"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Where ___ (be) the scissors?",
+          "answers": [
+            [
+              "are",
+              "were"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "My work ___ (be) the most important thing in my life.",
+          "answers": [
+            [
+              "is",
+              "was"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I think the milk ___ (go off). Shall I pour it away?",
+          "answers": [
+            [
+              "has gone off",
+              "is going off"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "The jeans I tried on in the shop yesterday ___ (be) far too small.",
+          "answers": [
+            [
+              "were"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "If a word in bold is correct, put a tick. If it is in the wrong sentence, write the correct word on the line.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'm off to the newsagent's to get a **pair** of chocolate. Do you want anything?",
+          "answers": [
+            "bar"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Could you get me a **flock** of chewing gum when you go to the shops?",
+          "answers": [
+            "pack"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I think I'll have another **herd** of toast.",
+          "answers": [
+            "piece",
+            "slice",
+            "bit"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Just add a **breath** of milk if the mixture starts to get a bit dry.",
+          "answers": [
+            "drop",
+            "bit"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'm popping out for a **pack** of fresh air. Do you want to come?",
+          "answers": [
+            "breath",
+            "bit"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "There was a **block** of cows being taken down the lane for milking, and it took us ages to get by.",
+          "answers": [
+            "herd"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "You said you wanted to get a new **bar** of trousers, didn't you?",
+          "answers": [
+            "pair"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Get us a **bunch** of bread when you go to the shops, won't you?",
+          "answers": [
+            "loaf"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I was thinking of getting Jill a **blade** of flowers for our anniversary. Do you think that's romantic?",
+          "answers": [
+            "bunch"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "There was a really strong **drop** of wind and it blew a man's wig off!",
+          "answers": [
+            "gust"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "My mum's so houseproud; there's never a **gust** of dust anywhere in the house.",
+          "answers": [
+            "speck",
+            "bit"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Could you cut me off a small **slice** of that cheese?",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "That **speck** of birds will be migrating south for the winter, I'd imagine.",
+          "answers": [
+            "flock"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Since we got the goat, there's not a **loaf** of grass longer than about two centimetres!",
+          "answers": [
+            "blade",
+            "bit"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "We do like a nice **bit** of steak every now and again, don't we, Francis?",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "How heavy's that **sheet** of concrete, would you say?",
+          "answers": [
+            "block",
+            "lump",
+            "bit",
+            "piece"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "We'll give you a **set** of keys and a security pass.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "There's not a **grain** of truth in what she said.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "Is one **piece** of sugar enough?",
+          "answers": [
+            "lump"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I'll tear you off a **lump** of paper if you're going to take notes.",
+          "answers": [
+            "sheet",
+            "bit",
+            "piece"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete the pairs of sentences using the correct form of a word in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "arm",
+        "cake",
+        "chicken",
+        "chocolate",
+        "damage",
+        "glass",
+        "hair",
+        "help",
+        "knowledge",
+        "paper",
+        "space",
+        "time",
+        "wood",
+        "work"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Right! I'm off to ___.\nHow many ___ of art by Picasso can you actually name?",
+          "answers": [
+            [
+              "work"
+            ],
+            [
+              "works"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The storm did quite a lot of ___, so I hear.\nThe jury awarded them ___ of over €500,000.",
+          "answers": [
+            [
+              "damage"
+            ],
+            [
+              "damages"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I don't think I've ever baked three ___ from scratch in one day.\nWould you like another piece of ___?",
+          "answers": [
+            [
+              "cakes"
+            ],
+            [
+              "cake"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Thanks, you've been a great ___.\nWithout your ___, we don't know what we'd have done.",
+          "answers": [
+            [
+              "help"
+            ],
+            [
+              "help"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Ed was looking in the mirror and noticed one of his ___ had gone grey.\nI gather that long ___ is back in fashion amongst the young.",
+          "answers": [
+            [
+              "hairs"
+            ],
+            [
+              "hair"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Did you know that ___ is actually a kind of liquid?\nI can't find my ___. Have you seen them anywhere?",
+          "answers": [
+            [
+              "glass"
+            ],
+            [
+              "glasses"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Is your left ___ really longer than your right?\nThe ___ trade is an industry I'd rather have nothing to do with.",
+          "answers": [
+            [
+              "arm"
+            ],
+            [
+              "arms"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Let's have a picnic in the ___.\nThat table's not made of ___. It's plastic!",
+          "answers": [
+            [
+              "wood",
+              "woods"
+            ],
+            [
+              "wood"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Phil's ___ of eighteenth century pottery is astounding.\nPhil's got a great ___ of eighteenth century pottery.",
+          "answers": [
+            [
+              "knowledge"
+            ],
+            [
+              "knowledge"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "No one can hear you scream in ___ because there's no sound.\nWhy are there no parking ___ round here at all?",
+          "answers": [
+            [
+              "space"
+            ],
+            [
+              "spaces"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "How did people write things down before ___ was invented?\nThe story appeared in most of the Sunday ___.",
+          "answers": [
+            [
+              "paper"
+            ],
+            [
+              "papers"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "One of our ___ is ill so we've had to call the vet out.\nThis ___ tastes delicious!",
+          "answers": [
+            [
+              "chickens"
+            ],
+            [
+              "chicken"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "How many ___ have I told you not to do that?\nWhat ___ did you get home last night?",
+          "answers": [
+            [
+              "times"
+            ],
+            [
+              "time"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Let's get a big bar of milk ___.\nOh no! There are only two ___ left in the box!",
+          "answers": [
+            [
+              "chocolate"
+            ],
+            [
+              "chocolates"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete each second sentence using one of the two words in bold and any other words you need so that it has a similar meaning to the first sentence.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Only two boys volunteered to hand out programmes. **double / couple**\nOnly ___ boys volunteered to hand out programmes.",
+          "answers": [
+            "a couple of"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "There were quite a few people at the party who I knew. **number / amount**\nThere were ___ people at the party who I knew.",
+          "answers": [
+            "a number of"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "When I was small, I'd never heard of computers. **little / few**\nWhen I was ___ girl, I'd never heard of computers.",
+          "answers": [
+            "a little"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "There's not much ketchup left in the bottle. **little / few**\nThere's only ___ ketchup left in the bottle.",
+          "answers": [
+            "a little"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Some kids have put their names down already. **little / few**\n___ kids have put their names down already.",
+          "answers": [
+            "A few"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I haven't got much money on me, I'm afraid. **number / amount**\nI've only got ___ money on me, I'm afraid.",
+          "answers": [
+            "a small amount of"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I didn't understand a lot of what she said, to be honest. **much / many**\nI didn't understand ___ what she said, to be honest.",
+          "answers": [
+            "much of"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Not enough British people can speak a foreign language. **little / few**\n___ British people can speak a foreign language.",
+          "answers": [
+            "Very few",
+            "Too few"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Circle the correct word or phrase. More than one option may be correct in each sentence.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Would you like ___ coffee?",
+          "options": [
+            "any",
+            "some",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 2,
+          "prompt": "I've hardly got ___ money left!",
+          "options": [
+            "any",
+            "some",
+            "both"
+          ],
+          "answer": "any"
+        },
+        {
+          "num": 3,
+          "prompt": "___ of the ducks have names.",
+          "options": [
+            "Only a few",
+            "Few",
+            "A few",
+            "Only a few / Few / A few"
+          ],
+          "answer": "Only a few / Few / A few"
+        },
+        {
+          "num": 4,
+          "prompt": "I've only got ___ time, so make it quick!",
+          "options": [
+            "a little",
+            "little",
+            "a small amount of",
+            "a little / a small amount of"
+          ],
+          "answer": "a little / a small amount of"
+        },
+        {
+          "num": 5,
+          "prompt": "___ guards was injured in the attack.",
+          "options": [
+            "Neither",
+            "Neither of the",
+            "Both"
+          ],
+          "answer": "Neither of the"
+        },
+        {
+          "num": 6,
+          "prompt": "___ of the clothes were filthy.",
+          "options": [
+            "All",
+            "Most",
+            "Many",
+            "Much",
+            "Both",
+            "All / Most / Many"
+          ],
+          "answer": "All / Most / Many"
+        },
+        {
+          "num": 7,
+          "prompt": "___ of the glasses had been smashed.",
+          "options": [
+            "None",
+            "Half",
+            "Whole",
+            "Each",
+            "Every",
+            "None / Half / Each"
+          ],
+          "answer": "None / Half / Each"
+        },
+        {
+          "num": 8,
+          "prompt": "___ student in the class whose surname begins with a vowel, please stand up.",
+          "options": [
+            "Each",
+            "Every",
+            "All",
+            "Each / Every"
+          ],
+          "answer": "Each / Every"
+        },
+        {
+          "num": 9,
+          "prompt": "There's ___ we can do about the situation, I'm afraid.",
+          "options": [
+            "a little",
+            "little",
+            "not much",
+            "not many",
+            "little / not much"
+          ],
+          "answer": "little / not much"
+        },
+        {
+          "num": 10,
+          "prompt": "We've got ___ of time, don't worry.",
+          "options": [
+            "most",
+            "plenty",
+            "a lot",
+            "lots",
+            "lot",
+            "plenty / a lot / lots"
+          ],
+          "answer": "plenty / a lot / lots"
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Complete the sentences with *a*, *an* or *the*. If no article is required, put a dash (-).",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think there's ___ chemist open in ___ main road somewhere.",
+          "answers": [
+            [
+              "a"
+            ],
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "One of ___ people who I met at ___ lecture ___ last night is ___ architect for quite ___ well-known firm.",
+          "answers": [
+            [
+              "the"
+            ],
+            [
+              "the"
+            ],
+            [
+              "-",
+              "no article"
+            ],
+            [
+              "an"
+            ],
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ quality screwdriver is ___ essential part of any tool box.",
+          "answers": [
+            [
+              "A"
+            ],
+            [
+              "an"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Who designed ___ invitations for ___ wedding?",
+          "answers": [
+            [
+              "the"
+            ],
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ poor and ___ elderly are often left behind when it comes to ___ modern technology.",
+          "answers": [
+            [
+              "The"
+            ],
+            [
+              "the",
+              "-",
+              "no article"
+            ],
+            [
+              "-",
+              "no article"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "When I was at ___ school, we had to wear ___ shorts until we were ___ 11 and then we were allowed to wear ___ pair of long trousers.",
+          "answers": [
+            [
+              "-",
+              "no article"
+            ],
+            [
+              "-",
+              "no article"
+            ],
+            [
+              "-",
+              "no article"
+            ],
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I met ___ writer ___ Catherine Hawkins ___ other day. She signed ___ copy of her ___ latest book for me.",
+          "answers": [
+            [
+              "the"
+            ],
+            [
+              "-",
+              "no article"
+            ],
+            [
+              "the"
+            ],
+            [
+              "a"
+            ],
+            [
+              "-",
+              "no article"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I honestly believe that ___ car is one of ___ worst inventions in ___ history of ___ world.",
+          "answers": [
+            [
+              "the"
+            ],
+            [
+              "the"
+            ],
+            [
+              "the"
+            ],
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Is that ___ ewe or ___ elk?",
+          "answers": [
+            [
+              "a"
+            ],
+            [
+              "an"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "What's ___ difference between ___ unicorn and ___ postbox? You don't know? Then, I'm not going to ask you to post ___ letter for me!",
+          "answers": [
+            [
+              "the"
+            ],
+            [
+              "a"
+            ],
+            [
+              "a"
+            ],
+            [
+              "a"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Circle the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Are these windows really not made of ___?",
+          "options": [
+            "the glass",
+            "a glass",
+            "glass",
+            "glasses"
+          ],
+          "answer": "glass"
+        },
+        {
+          "num": 2,
+          "prompt": "I fancy playing poker. Have we got a ___ of cards anywhere?",
+          "options": [
+            "pack",
+            "pair",
+            "bunch",
+            "set"
+          ],
+          "answer": "pack"
+        },
+        {
+          "num": 3,
+          "prompt": "Luckily, only ___ of the medicine got spilt.",
+          "options": [
+            "little",
+            "a little",
+            "few",
+            "a few"
+          ],
+          "answer": "a little"
+        },
+        {
+          "num": 4,
+          "prompt": "The ___ on the kitchen table.",
+          "options": [
+            "grocery is",
+            "grocery are",
+            "groceries is",
+            "groceries are"
+          ],
+          "answer": "groceries are"
+        },
+        {
+          "num": 5,
+          "prompt": "Hardly ___ of the paintings at the gallery were for sale.",
+          "options": [
+            "none",
+            "few",
+            "some",
+            "any"
+          ],
+          "answer": "any"
+        },
+        {
+          "num": 6,
+          "prompt": "It's ___ opportunity to see African wildlife in its natural environment.",
+          "options": [
+            "an unique",
+            "a unique",
+            "the unique",
+            "unique"
+          ],
+          "answer": "a unique"
+        },
+        {
+          "num": 7,
+          "prompt": "You can't just demand ___, you have to earn it.",
+          "options": [
+            "a respect",
+            "the respect",
+            "any respect",
+            "respect"
+          ],
+          "answer": "respect"
+        },
+        {
+          "num": 8,
+          "prompt": "Almost ___ person I've asked says they're going on the anti-war demonstration next Saturday.",
+          "options": [
+            "every",
+            "each",
+            "all the",
+            "the entire"
+          ],
+          "answer": "every"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Artists and money",
+      "passage": "In publishing, (1) ___ author will usually earn royalties on sales. For (2) ___ book sold, the author gets a percentage. The more successful the author, the more they are able to negotiate with their publisher, and (3) ___ bigger the percentage they can get. Although the 'struggling author' is still common, it is quite possible for a successful novelist to earn a (4) ___ deal of money. You only have to look at (5) ___ children's author J. K. Rowling to see that.\nFor a painter or sculptor, however, the situation is more difficult. A painter sells his or her work for (6) ___ fee. As the painter becomes more successful, the painting becomes valuable. (7) ___ time it is sold, its value increases. The painter doesn't receive (8) ___ benefit from this, though. To make money, the artist has to be continually producing new pieces. More than a (9) ___ artists today, however, are very aware of this, and so practise what is sometimes called 'holding back'. They produce, say, ten paintings for an exhibition, but only allow a certain (10) ___ of them, say eight, to be sold. The other two they keep, in (11) ___ hope that when they sell them in later years they will have greatly increased in value.\nFor musicians, there are royalties for performance (eg on CD) and for writing. However, since (12) ___ illegal transfer of digital music via the Internet has become widespread, (13) ___ songwriters and performers have become worried that their main source of income will dry up. Certainly, the (14) ___ music industry – be it pop, rock or classical – is in turmoil at the moment, but its future is not bleak. There is still a huge (15) ___ of money to be made from live performances.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "an",
+            "the"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "every",
+            "each"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "great"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "Each",
+            "Every"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "any"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "few"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "number"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "many",
+            "some",
+            "several"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "entire",
+            "whole"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "amount"
+          ]
+        }
+      ]
+    }
+  ]
+}

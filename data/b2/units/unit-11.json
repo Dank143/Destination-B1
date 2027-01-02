@@ -1,0 +1,1203 @@
+{
+  "id": "unit-11",
+  "number": 11,
+  "type": "grammar",
+  "title": "Comparatives and superlatives / so, such, enough, too",
+  "bookPages": "66-71",
+  "pdfPages": [
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+  ],
+  "lessons": [
+    {
+      "heading": "Comparative and superlative adjectives",
+      "extraTable": {
+        "headers": [
+          "Category",
+          "Adjective",
+          "Comparative",
+          "Superlative"
+        ],
+        "rows": [
+          [
+            "regular adjectives with one syllable",
+            "black",
+            "+ -er (blacker)",
+            "+ -est (blackest)"
+          ],
+          [
+            "regular adjectives with one syllable (ending in vowel + consonant)",
+            "thin",
+            "double final letter + -er (thinner)",
+            "double final letter + -est (thinnest)"
+          ],
+          [
+            "regular adjectives with two syllables (ending in -y)",
+            "funny",
+            "replace -y with -ier (funnier)",
+            "replace -y with -iest (funniest)"
+          ],
+          [
+            "regular adjectives with two or more syllables",
+            "intelligent",
+            "more / less + adj (more intelligent)",
+            "most / least + adj (most intelligent)"
+          ],
+          [
+            "irregular adjectives / quantifiers",
+            "good / bad / far / little / much / many",
+            "better / worse / farther, further / less / more / more",
+            "best / worst / farthest, furthest / least / most / most"
+          ]
+        ]
+      },
+      "uses": [
+        {
+          "use": "Comparative: To compare things or people that are different",
+          "example": "The crime rate in this area is higher than in other parts of the country."
+        },
+        {
+          "use": "Superlative: To compare one member of a group of people or things with the whole group",
+          "example": "The robbery was the biggest in the bank's history."
+        }
+      ],
+      "watchOut": [
+        "Regular adjectives with two syllables can often also form the comparative and superlative like adjectives with one syllable. ✓ clever, cleverer, cleverest",
+        "Adjectives with one syllable that end in -e add -r and -st. ✓ white, whiter, whitest",
+        "Remember that comparative forms are often followed by than. ✓ Crime is a much bigger problem in this country than in many other countries.",
+        "Remember that superlative forms are often preceded by the. ✓ Our local police force is the best in the country."
+      ]
+    },
+    {
+      "heading": "Comparative and superlative adverbs",
+      "extraTable": {
+        "headers": [
+          "Category",
+          "Adverb",
+          "Comparative",
+          "Superlative"
+        ],
+        "rows": [
+          [
+            "regular adverbs",
+            "easily",
+            "more / less + adv (more easily)",
+            "most / least + adv (most easily)"
+          ],
+          [
+            "irregular adverbs",
+            "badly / early / far / fast / hard / late / often / near / soon / well",
+            "worse / earlier / farther, further / faster / harder / later / more often / nearer / sooner / better",
+            "worst / earliest / farthest, furthest / fastest / hardest / latest / most often / nearest / soonest / best"
+          ]
+        ]
+      },
+      "uses": [
+        {
+          "use": "Comparative: To compare actions that are different",
+          "example": "Lock your door more carefully next time and maybe you won't get burgled!"
+        },
+        {
+          "use": "Superlative: To compare actions of one member of a group of people or things with the whole group",
+          "example": "Only the criminal who ran fastest managed to escape from the police."
+        }
+      ]
+    },
+    {
+      "heading": "So",
+      "forms": [
+        {
+          "label": "Form",
+          "text": "so + adjective + that | so + adverb + that | so + many/much + noun + that"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To show the results of a situation or action",
+          "example": "The burglar was so clever that no one could catch him. | Jane took the money so quickly that no one saw her. | There was so much money that the robber couldn't carry it all."
+        }
+      ],
+      "watchOut": [
+        "The word that is not usually necessary to introduce the second clause. ✓ The crime rate is so high people are very frightened.",
+        "The word so has a number of other uses. Try not to get confused between them. ✓ The crime rate is so high that people are very frightened. ✓ I saw that burglar leaving the house, so I called the police."
+      ]
+    },
+    {
+      "heading": "Such",
+      "forms": [
+        {
+          "label": "Form",
+          "text": "such + a/an + adjective + singular noun + that | such + adjective + plural noun + that | such + a lot of + noun + that"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To show the results of a situation or action",
+          "example": "It was such a terrible crime that the man was sent to prison for life. | The security guard had such good hearing that he heard the door open immediately. | There is such a lot of crime here that the police can't cope."
+        }
+      ]
+    },
+    {
+      "heading": "Enough",
+      "forms": [
+        {
+          "label": "Form",
+          "text": "enough + noun (+ for and/or + full infinitive) | adjective + enough (+ for and/or + full infinitive) | adverb + enough (+ for and/or + full infinitive)"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To show the results of a situation or action where there is/isn't the right amount/number of something",
+          "example": "There aren't enough police officers on the streets to keep us safe. | It wasn't dark enough for the burglar to start working. | Did the police respond quickly enough to help?"
+        }
+      ],
+      "watchOut": [
+        "A common mistake is to put enough before an adjective when the correct word is quite or fairly. ✓ It's quite / fairly dangerous around here so don't go out alone. ✗ It's enough dangerous around here so don't go out alone."
+      ]
+    },
+    {
+      "heading": "Too",
+      "forms": [
+        {
+          "label": "Form",
+          "text": "too + adjective (+ for and/or + full infinitive) | too + adverb (+ for and/or + full infinitive) | too + many/much + noun (+ for and/or + full infinitive)"
+        }
+      ],
+      "uses": [
+        {
+          "use": "To describe something that is more than necessary and which has a negative effect",
+          "example": "The young man was too young to go to prison. | We arrived too late for the start of the trial. | We send too many innocent people to prison."
+        }
+      ],
+      "watchOut": [
+        "We do not use too when we want to describe something we consider to be positive. Instead, we use very, really or extremely. ✓ You were very / really / extremely lucky not to get caught. ✗ You were too lucky not to get caught."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the comparative forms of the words in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Your brother is much ___ (TALL) than mine.",
+          "answers": [
+            [
+              "taller"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "This island used to be much ___ (GREEN) before the forest fires.",
+          "answers": [
+            [
+              "greener"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Slow down! You're ___ (FIT) than me and I can't keep up!",
+          "answers": [
+            [
+              "fitter"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Veronica seems ___ (HAPPY) since she moved schools.",
+          "answers": [
+            [
+              "happier"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's actually ___ (TRENDY) to wear your hair up this year.",
+          "answers": [
+            [
+              "trendier",
+              "more trendy"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "As the time for the performance got nearer, I got ___ (NERVOUS).",
+          "answers": [
+            [
+              "more nervous"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Old people are often ___ (WISE) than young people.",
+          "answers": [
+            [
+              "wiser"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Why don't you try and find a ___ (CHEAP) computer game and save some money?",
+          "answers": [
+            [
+              "cheaper"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Matt seems to have got even ___ (LAZY) than he used to be and almost never studies.",
+          "answers": [
+            [
+              "lazier"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "If the problem gets any ___ (SERIOUS), we may need to inform the manager about it.",
+          "answers": [
+            [
+              "more serious"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "If you work ___ (QUICKLY), you'll finish sooner and then you can go home earlier.",
+          "answers": [
+            [
+              "more quickly"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Ben says he's feeling much ___ (WELL) after his illness.",
+          "answers": [
+            [
+              "better"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I have even ___ (LITTLE) free time this year than I did last year.",
+          "answers": [
+            [
+              "less"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "The news was much ___ (BAD) than anyone had feared.",
+          "answers": [
+            [
+              "worse"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "You'll need to be able to run ___ (FAR) than this if you're going to do the marathon.",
+          "answers": [
+            [
+              "farther",
+              "further"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the superlative forms of the words in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I think Mohammed Ali was the ___ (GREAT) boxer that ever lived.",
+          "answers": [
+            [
+              "greatest"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It was the ___ (BORING) film I had ever seen.",
+          "answers": [
+            [
+              "most boring"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Our teacher told us that the student with the ___ (HIGH) mark would get a prize.",
+          "answers": [
+            [
+              "highest"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Ginger is one of the ___ (LUCKY) cats alive – he's been hit by a car three times and has never been hurt!",
+          "answers": [
+            [
+              "luckiest"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Out of all the students in my music school, I practise ___ (OFTEN).",
+          "answers": [
+            [
+              "most often",
+              "the most often"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The Pacific is the ___ (DEEP) ocean in the world.",
+          "answers": [
+            [
+              "deepest"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "That's the ___ (UGLY) fish I've ever seen!",
+          "answers": [
+            [
+              "ugliest"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I was ill before the exam and I did ___ (BADLY) out of the whole class.",
+          "answers": [
+            [
+              "worst",
+              "the worst"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The ___ (FAR) I've run in one day is about ten kilometres.",
+          "answers": [
+            [
+              "farthest",
+              "furthest"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Don't you think this would be the ___ (LOVELY) spot for a picnic?",
+          "answers": [
+            [
+              "loveliest"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "But that's the ___ (CRAZY) idea I've ever heard!",
+          "answers": [
+            [
+              "craziest"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I asked the assistant to show me the ___ (MODERN) phone they had.",
+          "answers": [
+            [
+              "most modern"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I told the manager that it was the ___ (BAD) hotel I had ever stayed in.",
+          "answers": [
+            [
+              "worst"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Who do you think is the ___ (LITTLE) talented actor to win an Oscar?",
+          "answers": [
+            [
+              "least"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Out of all the members of the choir, Jason sang ___ (WELL).",
+          "answers": [
+            [
+              "best",
+              "the best"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "passage": "FILM REVIEW\nCrime Does Pay, the (1) ___ comedy from director Sam Martin, has to be one of the (2) ___ interesting films I have ever seen. The acting is terrible and the story is much (3) ___ than Martin's other flop, Escape. Crime Does Pay was apparently (4) ___ expensive than any other film this year, but it's hard to see where the money went. The plot concerns a gang of burglars who decide to steal the (5) ___ valuable painting in the world. Fine, except these criminals are far (6) ___ amusing than they should be. There isn't a single real laugh in the whole movie. When I saw it, even (7) ___ members of the audience thought it was stupidly childish. Dean Richards, playing Scarnose, does a slightly (8) ___ job than the others, but there isn't much in it. When will Hollywood realise that as ticket prices get (9) ___, more people are finding that the (10) ___ form of entertainment is to spend an evening at home with a DVD?",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Crime Does Pay, the ___ comedy from director Sam Martin...",
+          "options": [
+            "later",
+            "latest"
+          ],
+          "answer": "latest"
+        },
+        {
+          "num": 2,
+          "prompt": "...has to be one of the ___ interesting films I have ever seen.",
+          "options": [
+            "little",
+            "least"
+          ],
+          "answer": "least"
+        },
+        {
+          "num": 3,
+          "prompt": "The acting is terrible and the story is much ___ than Martin's other flop, Escape.",
+          "options": [
+            "worse",
+            "worst"
+          ],
+          "answer": "worse"
+        },
+        {
+          "num": 4,
+          "prompt": "Crime Does Pay was apparently ___ expensive than any other film this year...",
+          "options": [
+            "more",
+            "most"
+          ],
+          "answer": "more"
+        },
+        {
+          "num": 5,
+          "prompt": "...who decide to steal the ___ valuable painting in the world.",
+          "options": [
+            "more",
+            "most"
+          ],
+          "answer": "most"
+        },
+        {
+          "num": 6,
+          "prompt": "Fine, except these criminals are far ___ amusing than they should be.",
+          "options": [
+            "less",
+            "least"
+          ],
+          "answer": "less"
+        },
+        {
+          "num": 7,
+          "prompt": "When I saw it, even ___ members of the audience thought it was stupidly childish.",
+          "options": [
+            "younger",
+            "youngest"
+          ],
+          "answer": "younger"
+        },
+        {
+          "num": 8,
+          "prompt": "Dean Richards, playing Scarnose, does a slightly ___ job than the others...",
+          "options": [
+            "better",
+            "best"
+          ],
+          "answer": "better"
+        },
+        {
+          "num": 9,
+          "prompt": "...as ticket prices get ___...",
+          "options": [
+            "higher",
+            "highest"
+          ],
+          "answer": "higher"
+        },
+        {
+          "num": 10,
+          "prompt": "...more people are finding that the ___ form of entertainment is to spend an evening at home with a DVD?",
+          "options": [
+            "well",
+            "best"
+          ],
+          "answer": "best"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I have never read a better book than this one.",
+          "keyword": "ever",
+          "prefix": "This is the",
+          "suffix": "read.",
+          "answers": [
+            "best book I have ever",
+            "best book I've ever"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Nobody has ever been this far into the jungle.",
+          "keyword": "the",
+          "prefix": "This is",
+          "suffix": "has ever been into the jungle.",
+          "answers": [
+            "the farthest anybody",
+            "the farthest anyone",
+            "the furthest anybody",
+            "the furthest anyone"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I have never worked so hard in my whole life.",
+          "keyword": "ever",
+          "prefix": "It was the",
+          "suffix": "in my whole life.",
+          "answers": [
+            "hardest I have ever worked",
+            "hardest I've ever worked"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Liam is the tallest boy in the class.",
+          "keyword": "than",
+          "prefix": "Every other boy in the class",
+          "suffix": "Liam.",
+          "answers": [
+            "is shorter than"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "This is the nicest beach along this part of the coast.",
+          "keyword": "than",
+          "prefix": "This",
+          "suffix": "the others along this part of the coast.",
+          "answers": [
+            "beach is nicer than"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I read that Mount Everest is the highest mountain.",
+          "keyword": "no",
+          "prefix": "I read that",
+          "suffix": "Mount Everest.",
+          "answers": [
+            "no mountain is higher than"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Has anyone ever been this far north before?",
+          "keyword": "the",
+          "prefix": "Is",
+          "suffix": "has ever been?",
+          "answers": [
+            "the farthest anybody",
+            "the farthest anyone",
+            "the furthest anybody",
+            "the furthest anyone",
+            "this the farthest anybody",
+            "this the farthest anyone",
+            "this the furthest anybody",
+            "this the furthest anyone"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The painting Ed did is the ugliest one you can imagine.",
+          "keyword": "than",
+          "prefix": "You can't imagine",
+          "suffix": "the one Ed did.",
+          "answers": [
+            "an uglier painting than",
+            "a painting uglier than"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "This stamp is rarer than any other in my collection.",
+          "keyword": "more",
+          "prefix": "The other stamps in my collection",
+          "suffix": "this one.",
+          "answers": [
+            "are more common than",
+            "are commoner than"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Nobody in the class runs as fast as Pedro.",
+          "keyword": "runner",
+          "prefix": "Pedro",
+          "suffix": "in the class.",
+          "answers": [
+            "is the fastest runner"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Rewrite each sentence using so... that.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "John can see over the wall because he is tall.",
+          "answers": [
+            "John is so tall that he can see over the wall."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm sure my sister will go to university because she is clever.",
+          "answers": [
+            "My sister is so clever that I'm sure she will go to university."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I can't stop playing this computer game because it's good.",
+          "answers": [
+            "This computer game is so good that I can't stop playing it."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Tim can't come out because he has a lot of work to do.",
+          "answers": [
+            "Tim has so much work to do that he can't come out."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's hot, which means I can't sleep.",
+          "answers": [
+            "It's so hot that I can't sleep."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Tina arrived late, which meant she missed the train.",
+          "answers": [
+            "Tina arrived so late that she missed the train."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We don't have any money for luxuries because we have a lot of bills to pay.",
+          "answers": [
+            "We have so many bills to pay that we don't have any money for luxuries."
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It takes a day to get to Australia because it's very far away.",
+          "answers": [
+            "Australia is so far away that it takes a day to get there."
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "Last year, winter started so"
+        },
+        {
+          "num": 2,
+          "text": "Last winter, there were so"
+        },
+        {
+          "num": 3,
+          "text": "Last year, we had such"
+        },
+        {
+          "num": 4,
+          "text": "Last winter, there was so"
+        },
+        {
+          "num": 5,
+          "text": "Last winter, there was such a lot of"
+        },
+        {
+          "num": 6,
+          "text": "Last winter was so"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "many storms that we had floods."
+        },
+        {
+          "key": "B",
+          "text": "cold that the water in the pipes froze."
+        },
+        {
+          "key": "C",
+          "text": "a cold winter that I had to sleep with a hat on!"
+        },
+        {
+          "key": "D",
+          "text": "suddenly that many people were taken by surprise."
+        },
+        {
+          "key": "E",
+          "text": "much snow that I skied nearly every day."
+        },
+        {
+          "key": "F",
+          "text": "snow that many wild animals died."
+        }
+      ],
+      "answers": {
+        "1": "D",
+        "2": "A",
+        "3": "C",
+        "4": "E",
+        "5": "F",
+        "6": "B"
+      }
+    },
+    {
+      "letter": "G",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't think there's ___ for everyone.",
+          "options": [
+            "enough pizza",
+            "pizza enough"
+          ],
+          "answer": "enough pizza"
+        },
+        {
+          "num": 2,
+          "prompt": "I'm afraid you're not ___ to see this film.",
+          "options": [
+            "enough old",
+            "old enough"
+          ],
+          "answer": "old enough"
+        },
+        {
+          "num": 3,
+          "prompt": "Luckily, we got to the box office ___ and got the tickets.",
+          "options": [
+            "enough early",
+            "early enough"
+          ],
+          "answer": "early enough"
+        },
+        {
+          "num": 4,
+          "prompt": "Anne's ___ to realise she needs to work hard this year.",
+          "options": [
+            "enough sensible",
+            "sensible enough"
+          ],
+          "answer": "sensible enough"
+        },
+        {
+          "num": 5,
+          "prompt": "If you don't train ___, you'll never win the race.",
+          "options": [
+            "enough hard",
+            "hard enough"
+          ],
+          "answer": "hard enough"
+        },
+        {
+          "num": 6,
+          "prompt": "Have you got ___ to call Yiota on your mobile?",
+          "options": [
+            "enough credits",
+            "credits enough"
+          ],
+          "answer": "enough credits"
+        },
+        {
+          "num": 7,
+          "prompt": "It should be ___ for a picnic this weekend.",
+          "options": [
+            "enough warm",
+            "warm enough"
+          ],
+          "answer": "warm enough"
+        },
+        {
+          "num": 8,
+          "prompt": "I don't think I'm good enough ___ into the swimming team.",
+          "options": [
+            "for getting",
+            "to get"
+          ],
+          "answer": "to get"
+        },
+        {
+          "num": 9,
+          "prompt": "Are you sure you've got enough chairs for ___?",
+          "options": [
+            "us all to sit down",
+            "we all sit down"
+          ],
+          "answer": "us all to sit down"
+        },
+        {
+          "num": 10,
+          "prompt": "In mountaineering, you have to be strong enough ___ yourself up with your fingers.",
+          "options": [
+            "for pull",
+            "to pull"
+          ],
+          "answer": "to pull"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Tick (✓) the correct sentences. If a sentence is incorrect, write another word to replace the word in bold.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I wanted to get some new trainers but they were **too** expensive.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Japanese is a **too** difficult language for Westerners to learn.",
+          "answers": [
+            "very",
+            "really"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Daniel's **too** good at art and he's starting art school next year.",
+          "answers": [
+            "very",
+            "really",
+            "extremely"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Don't invite **too** many people to the party or we won't have enough room.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "If you try to write your essay **too** quickly, you'll make mistakes.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "My new computer is **too** fast and can run all the latest programs.",
+          "answers": [
+            "very",
+            "really",
+            "extremely"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Joanne was fined for driving **too** fast.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Carol couldn't climb over the wall because it was **too** high.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Cornwall is **too** beautiful and we go there every year on holiday.",
+          "answers": [
+            "very",
+            "really",
+            "extremely"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "My grandparents are **too** old to work now and have retired.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "It was **too** dark for me to see the map and I got lost.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "My best friend is **too** funny and always makes me laugh.",
+          "answers": [
+            "very",
+            "really",
+            "extremely"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It was ___ windy that I couldn't stand up!",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "so"
+        },
+        {
+          "num": 2,
+          "prompt": "Everyone had ___ a good time when we went bowling that we agreed to go again.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "such"
+        },
+        {
+          "num": 3,
+          "prompt": "Emma and Karen used to be ___ good friends that I'm surprised they don't get on now.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "such"
+        },
+        {
+          "num": 4,
+          "prompt": "I hope I've got ___ money to pay for this meal!",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "enough"
+        },
+        {
+          "num": 5,
+          "prompt": "I'm sorry, but I've got ___ much work to do to come to the beach today.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "too"
+        },
+        {
+          "num": 6,
+          "prompt": "My mum was ___ angry that I knew I'd better disappear for a while.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "so"
+        },
+        {
+          "num": 7,
+          "prompt": "They were ___ beautiful shoes that I decided I had to get them.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "such"
+        },
+        {
+          "num": 8,
+          "prompt": "The earthquake was ___ powerful that the town was destroyed.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "so"
+        },
+        {
+          "num": 9,
+          "prompt": "The shot was ___ quick for the goalkeeper and the ball hit the back of the net.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "too"
+        },
+        {
+          "num": 10,
+          "prompt": "I had ___ a bad headache that I went to lie down for a while.",
+          "options": [
+            "so",
+            "such",
+            "enough",
+            "too"
+          ],
+          "answer": "such"
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "passage": "CRIMESTOPPERS\n'Hello, and welcome to Crimestoppers, the show that lets you, the viewer, help the police. We've had (1) ___ a lot of letters this week that it's difficult to know where to begin. We'll start with the story of Mrs Pat Williams, of Cambridge. Last Friday, Pat decided to go into town with her baby daughter. It's (2) ___ far to walk so they went to the bus stop. They waited (3) ___ a long time that baby Caroline started to cry. Pat picked the baby up out of the pram and she was (4) ___ busy she didn't notice the man beside her until it was (5) ___ late. He grabbed her handbag and ran off (6) ___ quickly for her to catch him. It all happened (7) ___ fast that there was nothing anyone could do. Police are appealing for witnesses. Maybe you were in the area. Maybe you think that what you saw is (8) ___ unimportant that the police won't be interested. Remember that no detail is (9) ___ small to be useful to the police. Call us here at Crimestoppers now.'",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "such"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "too"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "such"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "so"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "too"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "too"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "so"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "so"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "too"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "id": "review-11",
+  "number": 11,
+  "type": "review",
+  "title": "Review 11",
+  "subtitle": "Units 21 and 22",
+  "unitsCovered": [
+    21,
+    22
+  ],
+  "bookPages": "184-185",
+  "pdfPages": [
+    184,
+    185
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "The Librarians – On the bookshelf ***",
+      "passage": "They stole the (1) ___ at last year's Brit Awards. Their last album was described by *New Music Today* as '(2) ___ of this world'. Then, after acrimonious and bitter infighting, they announced they'd split up. But fans of *The Librarians* will be cheered to know the band have now patched things (3) ___ and have recorded a brand (4) ___ album. The two ballads on the album, *Carefree* and *Tomorrow I'm leaving* don't particularly (5) ___ out as anything special, but (6) ___ its best, *On the bookshelf* contains some of the finest songs *The Librarians* have ever written. There's no doubt they've got alternative electro-rock (7) ___ to a fine art, and when they get it right, they get it right (8) ___ style.\n\n★ don't bother\n★★ only for die-hard fans\n★★★ check it (9) ___\n★★★★ takes (10) ___ of place in anyone's CD collection",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "show"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "new"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "stand"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "in",
+            "with"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "pride"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "There's not that much difference between irony and sarcasm. **line**\nThere's ___ between irony and sarcasm.",
+          "answers": [
+            "a fine line"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I sincerely promise you that I'm telling you the truth. **bottom**\nI promise you ___ that I'm telling you the truth.",
+          "answers": [
+            "from the bottom of my heart"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "As far as I know, no one's talking about you behind your back. **best**\nTo ___, no one's talking about you behind your back.",
+          "answers": [
+            "the best of my knowledge"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Maybe I didn't explain exactly what I mean – our relationship is over! **clear**\nMaybe I didn't ___ – our relationship is over!",
+          "answers": [
+            "make myself clear",
+            "make it clear",
+            "make clear exactly what I mean",
+            "make exactly what I mean clear"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I'm finding it difficult to cope with all the work I have to do. **top**\nAll the work I have to do ___ me.",
+          "answers": [
+            "is getting on top of"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I don't feel guilty at all, Mary. **clear**\nI ___, Mary.",
+          "answers": [
+            "have a clear conscience",
+            "have got a clear conscience",
+            "have a completely clear conscience",
+            "have got a completely clear conscience"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Our detectives are determined to find out exactly what happened in this case. **bottom**\nOur detectives are determined to ___ this case.",
+          "answers": [
+            "get to the bottom of"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I'm afraid your grandmother got worse during the night. **turn**\nI'm afraid your grandmother ___ during the night.",
+          "answers": [
+            "took a turn for the worse"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the words in the box in the correct form. You will not need one of the words. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "brighten",
+        "liven",
+        "pick",
+        "run",
+        "scrape",
+        "smarten",
+        "touch",
+        "waste",
+        "write"
+      ],
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Sales should ___ up in the third quarter of the year.",
+          "answers": [
+            [
+              "pick"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "The car was so badly damaged they had to ___ it off.",
+          "answers": [
+            [
+              "write"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "If the government ___ this area down any more, it'll become a wasteland.",
+          "answers": [
+            [
+              "run",
+              "runs"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "There's a slight mark in the corner of this photo, but we can ___ that up electronically.",
+          "answers": [
+            [
+              "touch"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Most students end up ___ up their appearance when they enter the world of work.",
+          "answers": [
+            [
+              "smartening"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "The meal was a bit dull at first but everyone ___ up when Tricia got there.",
+          "answers": [
+            [
+              "livened",
+              "brightened"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I'm either going to fail the exam or just ___ through.",
+          "answers": [
+            [
+              "scrape"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "There'll be a lot of cloud cover in the morning, but it should ___ up a little in the afternoon.",
+          "answers": [
+            [
+              "brighten"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Are those flowers real or are they ___? (ART)",
+          "answers": [
+            [
+              "artificial"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "I'm looking for a flatmate so I'm going to put an ad in the ___. (CLASS)",
+          "answers": [
+            [
+              "classifieds"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "I suppose my biggest fault is that I'm a ___. (PERFECT)",
+          "answers": [
+            [
+              "perfectionist"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "The hurricane has caused widespread ___ along the whole coastal region. (DESTROY)",
+          "answers": [
+            [
+              "destruction"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "My teacher saying that I'd never amount to anything really ___ my resolve to prove him wrong. And I did! (STRONG)",
+          "answers": [
+            [
+              "strengthened"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "It's not a real Rolex, unfortunately – just a cheap ___. (IMITATE)",
+          "answers": [
+            [
+              "imitation"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "Please contact reception regarding the storing of ___ in the hotel safe. (VALUE)",
+          "answers": [
+            [
+              "valuables"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "The positive relationship between a business and a customer, often referred to as '___', is difficult to quantify financially. (GOOD)",
+          "answers": [
+            [
+              "goodwill"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "I always clean the flat before my mum comes round, but she always finds at least one ___ of dust and says it's filthy!",
+          "options": [
+            "scrap",
+            "gust",
+            "speck",
+            "blade"
+          ],
+          "answer": "speck"
+        },
+        {
+          "num": 36,
+          "prompt": "There seem to be a/an ___ of people in the street. What's happening?",
+          "options": [
+            "amount",
+            "deal",
+            "number",
+            "plenty"
+          ],
+          "answer": "number"
+        },
+        {
+          "num": 37,
+          "prompt": "___ of birds over a city usually predict cold weather.",
+          "options": [
+            "Herds",
+            "Flocks",
+            "Packs",
+            "Groups"
+          ],
+          "answer": "Flocks"
+        },
+        {
+          "num": 38,
+          "prompt": "Only ___ people have joined the website so far, but we're hoping membership will increase over the next couple of months.",
+          "options": [
+            "few",
+            "a few",
+            "little",
+            "a little"
+          ],
+          "answer": "a few"
+        },
+        {
+          "num": 39,
+          "prompt": "It's one of the worst books I've ever read. Its only redeeming ___ is that it's quite short!",
+          "options": [
+            "aspect",
+            "feature",
+            "element",
+            "factor"
+          ],
+          "answer": "feature"
+        },
+        {
+          "num": 40,
+          "prompt": "With over 500 hits from the 60s, 70s and 80s, this is the ___ hits collection.",
+          "options": [
+            "exquisite",
+            "satisfactory",
+            "optimum",
+            "ultimate"
+          ],
+          "answer": "ultimate"
+        },
+        {
+          "num": 41,
+          "prompt": "The concrete is ___ by putting metal bars in it; this makes it stronger and more durable.",
+          "options": [
+            "reinforced",
+            "refurbished",
+            "renovated",
+            "streamlined"
+          ],
+          "answer": "reinforced"
+        },
+        {
+          "num": 42,
+          "prompt": "This plate's a collector's ___ and is actually worth quite a lot of money.",
+          "options": [
+            "bit",
+            "article",
+            "object",
+            "item"
+          ],
+          "answer": "item"
+        }
+      ]
+    }
+  ]
+}

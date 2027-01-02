@@ -1,0 +1,871 @@
+{
+  "id": "progress-test-1",
+  "number": 1,
+  "type": "review",
+  "isProgressTest": true,
+  "title": "Progress Test 1",
+  "subtitle": "Units 1–12",
+  "unitsCovered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "bookPages": "102-105",
+  "pdfPages": [
+    102,
+    103,
+    104,
+    105
+  ],
+  "totalMarks": 100,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of the line to form a word that fits in the space in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Car review: the XR1200",
+      "passage": "Although still a relative (1) ___ (COME) to the world of high-performance sports cars, General Autos has (2) ___ (GO) quite a transformation since their first effort, the Xtreme, attracted such (3) ___ (FAVOUR) comment in the motoring press, which led to disappointing sales. Their latest effort, the XR1200 (4) ___ (CONVERT), went into (5) ___ (PRODUCE) last month, and I had the chance to test-drive one. To say that the XR1200 is better than the Xtreme is a huge (6) ___ (STATE). Not only is it much better, it represents a (7) ___ (REVOLT) new approach to this class of car. From the seats to the angle of the steering wheel, everything on this car is (8) ___ (ADJUST), meaning that you can set the car up to fit you perfectly. The engine, too, is easy to set up for maximum efficiency, with the help of powerful dual (9) ___ (PROCESS) that monitor performance 1,000 times a second.\nEven the bodywork incorporates state-of-the-art ideas, with a new durable material that should mean that your XR1200 (10) ___ (LAST) almost anything else on the road.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "newcomer"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "undergone"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "unfavourable"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "convertible"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "production"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "understatement"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "revolutionary"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "adjustable"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "processors"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "outlasts"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "Did you hear that Rita told Charles the wrong time for the meeting ___ purpose so that he'd be late?",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "We will be writing to you ___ due course with details of the conditions of your employment.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "She didn't understand what I was driving ___ so I had to make it very simple for her.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "The company is currently ___ discussion with the bank regarding a large loan.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I think you need to focus more ___ the central character of the book in your essay.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "From now ___, all orders must be accompanied by form E4-17.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "I didn't manage to book anything, so we'll just have to trust ___ luck and hope we find rooms when we get there.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "There are a number of changes ___ the way, and I'm afraid that some people will lose their jobs.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "We need to do two hours' work before we can take a break. **been**\nWe can't take a break ___ two hours.",
+          "answers": [
+            "until we have been working for"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I was just about to ask Amy to marry me when she told me she wanted to split up! **verge**\nI was just ___ Amy to marry me when she told me she wanted to split up!",
+          "answers": [
+            "on the verge of asking"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "We were going to be 12 for dinner, but Vicky couldn't come in the end. **meant**\nThere ___ 12 for dinner, but Vicky couldn't come in the end.",
+          "answers": [
+            "were meant to be",
+            "were meant to have been"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Dad decided to pay a mechanic to look at the car when he couldn't find the problem. **looked**\nDad decided to ___ by a mechanic when he couldn't find the problem.",
+          "answers": [
+            "have the car looked at",
+            "get the car looked at"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Jan has been having problems with her e-mail so it's quite likely she hasn't got your message. **well**\nJan ___ your message because she's been having e-mail problems.",
+          "answers": [
+            "may well not have got",
+            "might well not have got"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Letting Brittany walk home on her own was a mistake. **have**\nYou ___ Brittany walk home on her own.",
+          "answers": [
+            "oughtn't to have let",
+            "shouldn't have let"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I strongly suggest that you don't forget your dictionary next lesson. **better**\nYou ___ your dictionary next lesson.",
+          "answers": [
+            "had better not forget"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I'm sure that the only thing that prevented me from leaving university was my dad's advice. **it**\nI'm sure that ___ I would have left university.",
+          "answers": [
+            "had it not been for my dad's advice"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "You have to put more effort in if you want to succeed. **fail**\nYou ___ you put more effort in.",
+          "answers": [
+            "will fail unless",
+            "are going to fail unless"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "The start of the debate is scheduled for six. **due**\nThe debate ___ at six.",
+          "answers": [
+            "is due to start"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the words in the box. There is one word you will not need to use. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "abrupt",
+        "alternate",
+        "ambiguous",
+        "colloquial",
+        "ingenious",
+        "provisional",
+        "simultaneous",
+        "timely"
+      ],
+      "items": [
+        {
+          "num": 29,
+          "prompt": "What you've written here is a bit ___ and your position isn't really clear.",
+          "answers": [
+            [
+              "ambiguous"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "We've made a/an ___ decision, but you'll know our final decision at the end of the week.",
+          "answers": [
+            [
+              "provisional"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "I've just bought myself a/an ___ device that turns any mobile into a metal detector.",
+          "answers": [
+            [
+              "ingenious"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "You might hear native speakers saying 'ain't' in ___ speech.",
+          "answers": [
+            [
+              "colloquial"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "My flying lessons came to a/an ___ halt when the flying school closed down.",
+          "answers": [
+            [
+              "abrupt"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "Only the ___ intervention of the managing director prevented a costly mistake.",
+          "answers": [
+            [
+              "timely"
+            ]
+          ]
+        },
+        {
+          "num": 35,
+          "prompt": "The film was the first to have a/an ___ launch in the US, Europe and Japan.",
+          "answers": [
+            [
+              "simultaneous",
+              "a simultaneous"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Instant decisions",
+      "passage": "We often assume the best way to come to a decision is to (36) ___ ages taking (37) ___ account a lot of information before we arrive (38) ___ our conclusion. We weigh the evidence (39) ___ the belief that instant decisions are unreliable. However, there are arguments (40) ___ a reassessment of that view. It may be that from (41) ___ to time our subconscious mind does a better job (42) ___ a moment than our conscious mind does.\nWhen Evelyn Harrison, an expert on sculpture, (43) ___ shown a statue that the J. Paul Getty Museum had purchased for $10 million, she blurted (44) ___ that it was a fake. It came (45) ___ a shock to the museum. Harrison was unable to explain why she had formed that impression, but it was enough to cast doubt (46) ___ the statue. Now most experts have come (47) ___ to her position, but how did she tell the (48) ___ between that and the real article so quickly?\nIt's probable that her subconscious mind sorted through information that (49) ___ the notice of her conscious mind. Although we are rarely, (50) ___ ever, aware of our subconscious mind, it can be surprisingly effective.",
+      "blanks": [
+        {
+          "num": 36,
+          "answers": [
+            "take",
+            "spend"
+          ]
+        },
+        {
+          "num": 37,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 38,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 39,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 40,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 41,
+          "answers": [
+            "time"
+          ]
+        },
+        {
+          "num": 42,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 43,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 44,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 45,
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "num": 46,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 47,
+          "answers": [
+            "round",
+            "around"
+          ]
+        },
+        {
+          "num": 48,
+          "answers": [
+            "difference"
+          ]
+        },
+        {
+          "num": 49,
+          "answers": [
+            "escaped"
+          ]
+        },
+        {
+          "num": 50,
+          "answers": [
+            "if"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using the words in the box. You will have to use some words more than once. There is one word you will not need to use. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "apart",
+        "down",
+        "in",
+        "on",
+        "out",
+        "over",
+        "through",
+        "up"
+      ],
+      "items": [
+        {
+          "num": 51,
+          "prompt": "Timmy's only six, but he comes ___ with the funniest things sometimes.",
+          "answers": [
+            [
+              "out",
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 52,
+          "prompt": "The destruction of this area of habitat will mean that some species of plant will die ___.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 53,
+          "prompt": "You're going to have to knuckle ___ if you don't want to fail the exam next month.",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 54,
+          "prompt": "Could you pass a message ___ to your brother?",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 55,
+          "prompt": "I see that you've managed to take the dishwasher ___, but can you put it back together again?",
+          "answers": [
+            [
+              "apart"
+            ]
+          ]
+        },
+        {
+          "num": 56,
+          "prompt": "I decided to have a few lessons to brush ___ my German before I went on holiday.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 57,
+          "prompt": "I had to give a talk about history, so I spent the weekend reading ___ on the Second World War.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 58,
+          "prompt": "Mull my offer ___ for a few days and then let me know what you think.",
+          "answers": [
+            [
+              "over"
+            ]
+          ]
+        },
+        {
+          "num": 59,
+          "prompt": "You'll have to postpone your holiday because I'm afraid something has cropped ___ at work.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 60,
+          "prompt": "I can't believe you've already got ___ the lemonade I bought at the supermarket.",
+          "answers": [
+            [
+              "through"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "For each question, write one word which can be used in all three sentences. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 61,
+          "prompt": "Have you ever seen Ivor doing an ___ of Mike? It's hilarious!\nI'm going to wear my new suit to the interview to make a good ___.\nWe were under the ___ that the order would be delivered by today.",
+          "answers": [
+            "impression"
+          ]
+        },
+        {
+          "num": 62,
+          "prompt": "Let's just ___ through what's going to be happening at the wedding tomorrow.\nWe should have finished building by the end of July, if we don't ___ into any problems.\nI always get a headache when we visit Georgia because she just lets her kids ___ riot.",
+          "answers": [
+            "run"
+          ]
+        },
+        {
+          "num": 63,
+          "prompt": "I don't know what the ___ for the council's decision was, but it doesn't seem like a good idea.\nI've been promoted to assistant manager on a temporary ___, but I hope it'll become permanent.\nOn the ___ of your interview, we're very happy to be able to offer you a position at our company.",
+          "answers": [
+            "basis"
+          ]
+        },
+        {
+          "num": 64,
+          "prompt": "The new legislation has ___ up a number of unexpected problems.\nThe board of directors have ___ the budget out and asked that we look at the figures again.\nMr Parris turned round from the blackboard and demanded to know who had ___ the piece of paper.",
+          "answers": [
+            "thrown"
+          ]
+        },
+        {
+          "num": 65,
+          "prompt": "The detectives checked everyone's story and by a ___ of elimination they were left with one suspect.\nIt is hoped that the current peace ___ will bring the civil war to an end.\nI was in the ___ of cooking dinner when Madison rang to say that she'd be late.",
+          "answers": [
+            "process"
+          ]
+        },
+        {
+          "num": 66,
+          "prompt": "Our teacher keeps a ___ of our test scores so that she can see how much we've progressed.\nI wrote my autobiography because I want to set the ___ straight about a few things that have appeared in the press.",
+          "answers": [
+            "record"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 67,
+          "prompt": "No matter what we said, Dimitris ___ to his guns and wouldn't change his mind.",
+          "answers": [
+            [
+              "stuck"
+            ]
+          ]
+        },
+        {
+          "num": 68,
+          "prompt": "The fact that Jenny and Ben didn't invite us to the wedding ___ volumes.",
+          "answers": [
+            [
+              "speaks",
+              "spoke"
+            ]
+          ]
+        },
+        {
+          "num": 69,
+          "prompt": "Matt finally decided to ___ clean and admitted that he'd broken the TV.",
+          "answers": [
+            [
+              "come"
+            ]
+          ]
+        },
+        {
+          "num": 70,
+          "prompt": "Take the second left and then just ___ your nose and the post office is on the right.",
+          "answers": [
+            [
+              "follow"
+            ]
+          ]
+        },
+        {
+          "num": 71,
+          "prompt": "As soon as the kids got to the party, they ___ a beeline for the ice cream.",
+          "answers": [
+            [
+              "made"
+            ]
+          ]
+        },
+        {
+          "num": 72,
+          "prompt": "You should sit down and ___ stock of your life and decide whether this is the right thing to do.",
+          "answers": [
+            [
+              "take"
+            ]
+          ]
+        },
+        {
+          "num": 73,
+          "prompt": "Jill ___ cars inside out, so why don't you get her to have a look at the engine?",
+          "answers": [
+            [
+              "knows"
+            ]
+          ]
+        },
+        {
+          "num": 74,
+          "prompt": "I ___ two and two together and realised that Tracy had been lying to me.",
+          "answers": [
+            [
+              "put"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 75,
+          "prompt": "I expect you'll feel a lot better when you ___ your exams out of the way.",
+          "options": [
+            "will get",
+            "have got",
+            "had got",
+            "are getting"
+          ],
+          "answer": "have got"
+        },
+        {
+          "num": 76,
+          "prompt": "I suppose I found it hard at my new school because I just ___ to the situation.",
+          "options": [
+            "didn't use",
+            "used not",
+            "wasn't used",
+            "wasn't getting used"
+          ],
+          "answer": "wasn't used"
+        },
+        {
+          "num": 77,
+          "prompt": "By the end of next month Annabel and I ___ out with each other for three years.",
+          "options": [
+            "will have been going",
+            "will go",
+            "have been going",
+            "will be going"
+          ],
+          "answer": "will have been going"
+        },
+        {
+          "num": 78,
+          "prompt": "We have to leave now because we are due ___ in Edinburgh by six.",
+          "options": [
+            "being",
+            "to being",
+            "to be",
+            "be"
+          ],
+          "answer": "to be"
+        },
+        {
+          "num": 79,
+          "prompt": "Our plane tickets never arrived, ___ in the post.",
+          "options": [
+            "were lost",
+            "having lost",
+            "had been lost",
+            "having been lost"
+          ],
+          "answer": "having been lost"
+        },
+        {
+          "num": 80,
+          "prompt": "It ___ that there is easily enough food in the world to feed everyone.",
+          "options": [
+            "has been calculated",
+            "calculates",
+            "being calculated",
+            "would calculate"
+          ],
+          "answer": "has been calculated"
+        },
+        {
+          "num": 81,
+          "prompt": "It was the first time I ___ in such an important match.",
+          "options": [
+            "was ever playing",
+            "have ever played",
+            "have ever been playing",
+            "had ever played"
+          ],
+          "answer": "had ever played"
+        },
+        {
+          "num": 82,
+          "prompt": "It turned out that I ___ have bought Frank a present after all.",
+          "options": [
+            "mustn't",
+            "oughtn't",
+            "needn't",
+            "mightn't"
+          ],
+          "answer": "needn't"
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 83,
+          "prompt": "Nobody has any firm information, so we can only ___ on what caused the accident.",
+          "options": [
+            "guess",
+            "contemplate",
+            "speculate",
+            "assume"
+          ],
+          "answer": "speculate"
+        },
+        {
+          "num": 84,
+          "prompt": "Cars have been banned from the city centre, which makes the area much safer for ___.",
+          "options": [
+            "passersby",
+            "onlookers",
+            "pedestrians",
+            "footmen"
+          ],
+          "answer": "pedestrians"
+        },
+        {
+          "num": 85,
+          "prompt": "There has been a real boom in ___ electronics over the last three decades.",
+          "options": [
+            "consumer",
+            "customer",
+            "buyer",
+            "client"
+          ],
+          "answer": "consumer"
+        },
+        {
+          "num": 86,
+          "prompt": "When I realised that I'd left my homework at home, I quickly ___ back to get it.",
+          "options": [
+            "crept",
+            "dashed",
+            "crawled",
+            "drifted"
+          ],
+          "answer": "dashed"
+        },
+        {
+          "num": 87,
+          "prompt": "I know it's got his name on the cover, but he used a ___.",
+          "options": [
+            "correspondent",
+            "model",
+            "ghostwriter",
+            "fellow"
+          ],
+          "answer": "ghostwriter"
+        },
+        {
+          "num": 88,
+          "prompt": "The text doesn't give you the answer explicitly – you have to ___ it from the evidence.",
+          "options": [
+            "convert",
+            "grasp",
+            "reckon",
+            "deduce"
+          ],
+          "answer": "deduce"
+        },
+        {
+          "num": 89,
+          "prompt": "Are you having a ___ exam before you sit the actual exam in June?",
+          "options": [
+            "fake",
+            "mock",
+            "false",
+            "dress"
+          ],
+          "answer": "mock"
+        },
+        {
+          "num": 90,
+          "prompt": "I couldn't decide what to write about, when I suddenly ___ upon the idea of doing something on writer's block.",
+          "options": [
+            "thought",
+            "chanced",
+            "hit",
+            "arrived"
+          ],
+          "answer": "hit"
+        }
+      ]
+    }
+  ]
+}

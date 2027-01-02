@@ -1,0 +1,1176 @@
+{
+  "id": "unit-8",
+  "number": 8,
+  "type": "vocabulary",
+  "title": "The media",
+  "bookPages": "48-51",
+  "pdfPages": [
+    50,
+    51,
+    52,
+    53
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "deny",
+        "pos": "verb",
+        "definition": "to say that something is not true"
+      },
+      {
+        "word": "refuse",
+        "pos": "verb",
+        "definition": "to say that you will not do or accept something, or will not let someone do something"
+      },
+      {
+        "word": "agree",
+        "pos": "verb",
+        "definition": "to have the same opinion as someone else"
+      },
+      {
+        "word": "accept",
+        "pos": "verb",
+        "definition": "to recognise that something is true, fair or right"
+      },
+      {
+        "word": "headline",
+        "pos": "noun",
+        "definition": "the title of a newspaper story, printed in large letters"
+      },
+      {
+        "word": "heading",
+        "pos": "noun",
+        "definition": "the title at the top of a page or piece of writing"
+      },
+      {
+        "word": "feature",
+        "pos": "noun",
+        "definition": "a newspaper or magazine article, or a part of a television or radio programme that concentrates on a particular subject"
+      },
+      {
+        "word": "article",
+        "pos": "noun",
+        "definition": "a piece of writing in a newspaper or magazine"
+      },
+      {
+        "word": "talk show",
+        "pos": "noun",
+        "definition": "a television or radio programme in which famous people talk about themselves and their work"
+      },
+      {
+        "word": "quiz show",
+        "pos": "noun",
+        "definition": "a television or radio programme in which people answer questions in order to win prizes"
+      },
+      {
+        "word": "game show",
+        "pos": "noun",
+        "definition": "a television programme in which people play games or answer questions in order to win prizes"
+      },
+      {
+        "word": "announcer",
+        "pos": "noun",
+        "definition": "someone whose job is to give information about television or radio programmes between other programmes"
+      },
+      {
+        "word": "commentator",
+        "pos": "noun",
+        "definition": "someone whose job is to give a description of an event on television or radio as it happens"
+      },
+      {
+        "word": "tabloid",
+        "pos": "noun",
+        "definition": "a newspaper that has small pages and not much serious news"
+      },
+      {
+        "word": "broadsheet",
+        "pos": "noun",
+        "definition": "a serious type of newspaper that is printed on large sheets of paper"
+      },
+      {
+        "word": "journalist",
+        "pos": "noun",
+        "definition": "someone whose job is to report the news for a newspaper, magazine, radio programme or television programme"
+      },
+      {
+        "word": "columnist",
+        "pos": "noun",
+        "definition": "a journalist who writes a regular series of articles for a particular newspaper or magazine"
+      },
+      {
+        "word": "press",
+        "pos": "noun",
+        "definition": "newspapers and news magazines, or the journalists who work on them"
+      },
+      {
+        "word": "media",
+        "pos": "noun",
+        "definition": "radio, television, newspapers, the Internet and magazines, considered as a group"
+      },
+      {
+        "word": "programme",
+        "pos": "noun",
+        "definition": "a television or radio broadcast"
+      },
+      {
+        "word": "program",
+        "pos": "noun",
+        "definition": "a series of instructions that makes a computer do something"
+      },
+      {
+        "word": "channel",
+        "pos": "noun",
+        "definition": "a television station and the programmes that it broadcasts"
+      },
+      {
+        "word": "broadcast",
+        "pos": "noun",
+        "definition": "a programme that is broadcast"
+      },
+      {
+        "word": "bulletin",
+        "pos": "noun",
+        "definition": "a short news broadcast"
+      },
+      {
+        "word": "newsflash",
+        "pos": "noun",
+        "definition": "a short broadcast of an important piece of news in the middle of a television or radio programme"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "bring up",
+        "meaning": "start discussing a subject"
+      },
+      {
+        "verb": "come on",
+        "meaning": "start to be broadcast"
+      },
+      {
+        "verb": "come out",
+        "meaning": "be published"
+      },
+      {
+        "verb": "fill in",
+        "meaning": "add information in the spaces on a document"
+      },
+      {
+        "verb": "flick through",
+        "meaning": "turn and look at the pages of a magazine, etc quickly"
+      },
+      {
+        "verb": "go into",
+        "meaning": "deal with sth in detail"
+      },
+      {
+        "verb": "hand out",
+        "meaning": "give things to people in a group"
+      },
+      {
+        "verb": "look up",
+        "meaning": "try to find information in a book or list, etc"
+      },
+      {
+        "verb": "make out",
+        "meaning": "pretend that something is true; see, hear or understand sb or sth with difficulty"
+      },
+      {
+        "verb": "make up",
+        "meaning": "invent an explanation, excuse, etc; create a story, poem, etc"
+      },
+      {
+        "verb": "put forward",
+        "meaning": "suggest"
+      },
+      {
+        "verb": "see through",
+        "meaning": "recognise that sth is not true and not be tricked by it"
+      },
+      {
+        "verb": "stand out",
+        "meaning": "be easy to see because of being different"
+      },
+      {
+        "verb": "turn over",
+        "meaning": "turn a page so that the other side is towards you"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "control",
+        "example": "in control (of sth); take control (of sth); under control; under the control of sb; out of control"
+      },
+      {
+        "phrase": "description",
+        "example": "give a description of sth/sb"
+      },
+      {
+        "phrase": "difference",
+        "example": "make a difference (to sth/sb); tell the difference (between); there's no/some/little/etc difference between"
+      },
+      {
+        "phrase": "granted",
+        "example": "take sth/sb for granted"
+      },
+      {
+        "phrase": "influence",
+        "example": "influence sth/sb; have/be an influence on sth/sb"
+      },
+      {
+        "phrase": "Internet",
+        "example": "on the Internet; over the Internet; surf the Internet"
+      },
+      {
+        "phrase": "news",
+        "example": "in the news; on the news; hear the news; newsflash; newspaper"
+      },
+      {
+        "phrase": "place",
+        "example": "take place; in place of; at a place"
+      },
+      {
+        "phrase": "question",
+        "example": "ask/answer a question; question sth/sb; in question; question mark"
+      },
+      {
+        "phrase": "view",
+        "example": "have/hold/take a view; be sb's view that; in my view; in view of; look at/see the view; view of sth; view from sth/swh"
+      },
+      {
+        "phrase": "watch",
+        "example": "watch sth/sb; watch (out) for sth/sb; keep watch"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "announce",
+        "forms": [
+          "announcement",
+          "(un)announced"
+        ]
+      },
+      {
+        "root": "belief",
+        "forms": [
+          "disbelief",
+          "believe",
+          "(un)believable",
+          "(un)believably"
+        ]
+      },
+      {
+        "root": "communicate",
+        "forms": [
+          "communication",
+          "(un)communicative",
+          "communicator"
+        ]
+      },
+      {
+        "root": "convince",
+        "forms": [
+          "convinced",
+          "(un)convincing"
+        ]
+      },
+      {
+        "root": "discuss",
+        "forms": [
+          "discussion"
+        ]
+      },
+      {
+        "root": "edit",
+        "forms": [
+          "editor",
+          "editorial",
+          "edited"
+        ]
+      },
+      {
+        "root": "humour",
+        "forms": [
+          "humorous",
+          "humourless"
+        ]
+      },
+      {
+        "root": "inform",
+        "forms": [
+          "information",
+          "(un)informed",
+          "(un)informative"
+        ]
+      },
+      {
+        "root": "journal",
+        "forms": [
+          "journalist",
+          "journalism",
+          "journalistic"
+        ]
+      },
+      {
+        "root": "politics",
+        "forms": [
+          "political(ly)",
+          "politician"
+        ]
+      },
+      {
+        "root": "power",
+        "forms": [
+          "powerful(ly)",
+          "powerless(ly)",
+          "empower"
+        ]
+      },
+      {
+        "root": "ridicule",
+        "forms": [
+          "ridiculous(ly)",
+          "ridiculousness"
+        ]
+      },
+      {
+        "root": "second",
+        "forms": [
+          "secondly",
+          "secondary"
+        ]
+      },
+      {
+        "root": "write",
+        "forms": [
+          "writer",
+          "writing",
+          "wrote",
+          "(un)written"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "according to sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "announce sth (to sb); announce that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "believe sth; believe in sth; believe that; believe to be"
+      },
+      {
+        "category": "patterns",
+        "pattern": "comment on sth; make a comment (to sb) about sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "confuse sth/sb with sth/sb; confused about/by sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "correspond with sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "describe sth/sb as; describe sth/sb to sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "hear sth/sb; hear about sth/sb; hear from sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "inform sb that; inform sb about/of sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "likely to do; likely that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "persuade sb to do; persuade sb that; persuade sb of sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "point (in) doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "send sb sth; send sth (to sb)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "surprise by surprise; surprised at/by sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "tell sb sth; tell sb that; tell sb about sth/doing; tell sb (not) to do"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "deny",
+        "refuse",
+        "agree",
+        "accept",
+        "heading",
+        "headline",
+        "feature",
+        "article",
+        "press",
+        "media",
+        "bulletin",
+        "newsflash"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "John Sanders, MP, ___ any involvement in the scandal when asked about it yesterday.",
+          "answers": [
+            [
+              "denied"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The politician ___ to say more when questioned by reporters this morning.",
+          "answers": [
+            [
+              "refused"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Johnny Depp rarely ___ invitations to do interviews.",
+          "answers": [
+            [
+              "accepts"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Johnny Depp ___ to appear at a press conference to promote his latest film.",
+          "answers": [
+            [
+              "agreed",
+              "has agreed"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Did you see the newspaper ___ this morning?",
+          "answers": [
+            [
+              "headline",
+              "headlines"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "If you give every paragraph of your report a ___, it'll be easier to read.",
+          "answers": [
+            [
+              "heading"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Living Today has got a special ___ this month on healthy diets. There are interviews with nutritionists, menus, recipes, and loads of other things too.",
+          "answers": [
+            [
+              "feature"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "There's an interesting ___ in the paper about the Constitution of the European Union.",
+          "answers": [
+            [
+              "article"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I generally trust what I hear on the news, but rarely believe anything I read in the ___.",
+          "answers": [
+            [
+              "press"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The ___ involve print journalism, TV, radio and even electronic forms of communication such as the Internet.",
+          "answers": [
+            [
+              "media"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "We interrupt this programme to bring you an urgent ___.",
+          "answers": [
+            [
+              "newsflash"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "And we'll be back with our regular ___ at seven o'clock.",
+          "answers": [
+            [
+              "bulletin"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's a great computer ___ once you get the hang of it.",
+          "options": [
+            "programme",
+            "program"
+          ],
+          "answer": "program"
+        },
+        {
+          "num": 2,
+          "prompt": "I hate ___ newspapers; they're just full of gossip, scandal and lies!",
+          "options": [
+            "tabloid",
+            "broadsheet"
+          ],
+          "answer": "tabloid"
+        },
+        {
+          "num": 3,
+          "prompt": "As a ___ for a local paper, you don't have to interview people or attend events. You just have to express your opinions about the issues of the day.",
+          "options": [
+            "journalist",
+            "columnist"
+          ],
+          "answer": "columnist"
+        },
+        {
+          "num": 4,
+          "prompt": "There's a great ___ show on BBC1 tonight. Contestants have to race through a supermarket as quickly as they can, filling up their trolleys as they go.",
+          "options": [
+            "talk",
+            "quiz",
+            "game"
+          ],
+          "answer": "game"
+        },
+        {
+          "num": 5,
+          "prompt": "On some TV channels, ___ tells you what the next programme is going to be.",
+          "options": [
+            "an announcer",
+            "a commentator"
+          ],
+          "answer": "an announcer"
+        },
+        {
+          "num": 6,
+          "prompt": "Join us at half past nine for a live ___ of the State Opening of Parliament.",
+          "options": [
+            "broadcast",
+            "channel"
+          ],
+          "answer": "broadcast"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Please do not ___ over your examination papers until you are instructed to do so.",
+          "answers": [
+            [
+              "turn"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I had to ___ in so many forms. It took me hours!",
+          "answers": [
+            [
+              "fill"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'd like everyone here to ___ forward as many suggestions as possible.",
+          "answers": [
+            [
+              "put"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "There was a guy in the street ___ out free tickets to that new quiz show.",
+          "answers": [
+            [
+              "handing",
+              "giving"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "He ___ out that he'd worked in children's TV, but in fact he's never been near a TV studio!",
+          "answers": [
+            [
+              "made"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Could you ___ up her number in the phone book?",
+          "answers": [
+            [
+              "look"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "She ___ out as one of the finest contemporary British novelists around at the moment.",
+          "answers": [
+            [
+              "stands"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Her latest bestseller was published last month.",
+          "keyword": "out",
+          "prefix": "Her latest bestseller",
+          "suffix": "last month.",
+          "answers": [
+            "came out",
+            "was brought out"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "That story's not true, is it?",
+          "keyword": "up",
+          "prefix": "You",
+          "suffix": ", didn't you?",
+          "answers": [
+            "made that story up",
+            "made up that story"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The programme starts at half past six.",
+          "keyword": "on",
+          "prefix": "The programme",
+          "suffix": "at half past six.",
+          "answers": [
+            "comes on",
+            "is on"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The documentary didn't really explore why the rainforests are being cut down.",
+          "keyword": "into",
+          "prefix": "The documentary didn't really",
+          "suffix": "why the rainforests are being cut down.",
+          "answers": [
+            "go into"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I had a quick look at the magazine in the dentist's waiting room.",
+          "keyword": "through",
+          "prefix": "I",
+          "suffix": "in the dentist's waiting room.",
+          "answers": [
+            "flicked through the magazine"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I don't think we need to mention that now.",
+          "keyword": "up",
+          "prefix": "I don't think we need to",
+          "suffix": "now.",
+          "answers": [
+            "bring that up"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Your lies don't fool me!",
+          "keyword": "through",
+          "prefix": "I can",
+          "suffix": "your lies!",
+          "answers": [
+            "see through"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's not always easy to ___ the difference between fact and opinion.",
+          "options": [
+            "make",
+            "do",
+            "say",
+            "tell"
+          ],
+          "answer": "tell"
+        },
+        {
+          "num": 2,
+          "prompt": "The debate will ___ place tonight.",
+          "options": [
+            "be",
+            "have",
+            "take",
+            "make"
+          ],
+          "answer": "take"
+        },
+        {
+          "num": 3,
+          "prompt": "In my ___, freedom of the press must be maintained.",
+          "options": [
+            "mind",
+            "view",
+            "sight",
+            "thought"
+          ],
+          "answer": "view"
+        },
+        {
+          "num": 4,
+          "prompt": "Media mogul Ronald Morduck has ___ control of another tabloid.",
+          "options": [
+            "made",
+            "found",
+            "given",
+            "taken"
+          ],
+          "answer": "taken"
+        },
+        {
+          "num": 5,
+          "prompt": "They ___ a description of the robber on CrimeTime and it sounded like you!",
+          "options": [
+            "made",
+            "told",
+            "said",
+            "gave"
+          ],
+          "answer": "gave"
+        },
+        {
+          "num": 6,
+          "prompt": "J. K. Rowling has ___ an enormous influence on children's literature.",
+          "options": [
+            "had",
+            "given",
+            "done",
+            "set"
+          ],
+          "answer": "had"
+        },
+        {
+          "num": 7,
+          "prompt": "I could spend hours ___ the Internet!",
+          "options": [
+            "surfing",
+            "diving",
+            "sailing",
+            "swimming"
+          ],
+          "answer": "surfing"
+        },
+        {
+          "num": 8,
+          "prompt": "They said ___ the news that the price of petrol is going up again.",
+          "options": [
+            "from",
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 9,
+          "prompt": "The issue ___ question is more complex than you think.",
+          "options": [
+            "from",
+            "in",
+            "on",
+            "at"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 10,
+          "prompt": "Watch ___ for words like 'so-called' in articles as they express the writer's bias.",
+          "options": [
+            "about",
+            "around",
+            "over",
+            "out"
+          ],
+          "answer": "out"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Each of the words in bold is incorrect. Rewrite them correctly.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "He's been described by several critics **for** our greatest living poet. → ___",
+          "answers": [
+            [
+              "as"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I think you've confused tabloids **by** broadsheets. → ___",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Do you believe **about** telepathy? → ___",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "There's no point **of** trying to get an interview with him. He never does interviews! → ___",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "According **from** this report, scientists have discovered a new planet. → ___",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The facts in this article don't correspond **about** my own experience at all. → ___",
+          "answers": [
+            [
+              "with"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Water has damaged part of this text about an announcement. Read it and decide what you think each of the original words was. Write the words in the blank spaces.",
+      "type": "passage-fill",
+      "title": "The announcement",
+      "passage": "The editor sent an e-mail (1) ___ every journalist on the news desk announcing (2) ___ there would be an emergency editorial meeting at one o'clock. I had heard (3) ___ the problems the paper was facing and I heard (4) ___ one of my colleagues that the paper might be going to close. Whatever it was, it was likely (5) ___ be bad news. At the meeting, the editor told us (6) ___ to tell anyone else yet, but the paper had been taken over by Ronald Morduck. He said he had only been informed (7) ___ the decision that morning. We were all so surprised (8) ___ the news that nobody knew what to say. I made a comment (9) ___ a colleague that it was time to start looking for a new job. The editor heard this, and finally managed to persuade us not (10) ___ quit until we had seen what changes would be made.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "not"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "of",
+            "about"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "by",
+            "at"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Why do press photographers think they can turn up at a celebrity's house completely ___ (ANNOUNCE)?",
+          "answers": [
+            [
+              "unannounced"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "How many means of ___ (COMMUNICATE) do you use on a regular basis?",
+          "answers": [
+            [
+              "communication"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Could you write an ___ (EDIT) for the next issue of the school magazine?",
+          "answers": [
+            [
+              "editorial"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You have to have a sense of ___ (HUMOUR) to work on children's TV!",
+          "answers": [
+            [
+              "humour"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "There's an ___ (WRITE) rule on tabloid newspapers that the truth always takes second place to a good story.",
+          "answers": [
+            [
+              "unwritten"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "When Jill was at ___ (SECOND) school she used to dream of being a DJ on local radio.",
+          "answers": [
+            [
+              "secondary"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Are you thinking of a career in ___ (JOURNAL)?",
+          "answers": [
+            [
+              "journalism"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You don't actually get a lot of ___ (INFORM) from a news report on radio or TV.",
+          "answers": [
+            [
+              "information"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Complete the text by changing the form of the word in capitals.",
+      "type": "passage-fill",
+      "title": "Politics on TV",
+      "passage": "I love watching (1) ___ programmes, and I love politics, so you'd think I'd enjoy watching (2) ___ being interviewed on TV. But I don't. All too often, (3) ___ ask them the most (4) ___ questions, and, when they do get an interesting question, I sit there watching in (5) ___ as some of the most (6) ___ people in the country give totally (7) ___ responses. It's as if they don't care whether their reply is (8) ___ or not. Often, they're very poor (9) ___, and they're frequently even more (10) ___ about key issues than I am. I don't expect them to be particularly (11) ___ – they are serious people, after all – but at least they could say something interesting occasionally. It makes me want to stand for election myself!",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "DISCUSS",
+          "answers": [
+            "discussion"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "POLITICS",
+          "answers": [
+            "politicians"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "JOURNAL",
+          "answers": [
+            "journalists"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "RIDICULE",
+          "answers": [
+            "ridiculous"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "BELIEVE",
+          "answers": [
+            "disbelief"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "POWER",
+          "answers": [
+            "powerful"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "CONVINCE",
+          "answers": [
+            "unconvincing"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "BELIEVE",
+          "answers": [
+            "believable"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "COMMUNICATE",
+          "answers": [
+            "communicators"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "INFORM",
+          "answers": [
+            "uninformed"
+          ]
+        },
+        {
+          "num": 11,
+          "hint": "HUMOUR",
+          "answers": [
+            "humorous"
+          ]
+        }
+      ]
+    }
+  ]
+}

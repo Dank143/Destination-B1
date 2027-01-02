@@ -1,0 +1,465 @@
+{
+  "id": "review-5",
+  "number": 5,
+  "type": "review",
+  "title": "Review 5",
+  "subtitle": "Units 9 and 10",
+  "unitsCovered": [
+    9,
+    10
+  ],
+  "bookPages": "84-85",
+  "pdfPages": [
+    84,
+    85
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "title": "Wikipedia",
+      "passage": "The online encyclopaedia Wikipedia challenges our preconceptions about factual information.\nBefore Wikipedia, it was (1) ___ as read that encyclopaedias were written by paid experts. In other (2) ___, before Wikipedia, the 'reader' of an encyclopaedia had no control over the content. Wikipedia has changed all that, as anyone is allowed to edit and add content. The idea has certainly (3) ___ on and, for millions of people, Wikipedia (4) ___ a vital need.\nWikipedia's founders (5) ___ that, on the whole, the information on the site is no less accurate than more traditional encyclopaedias. Despite this, critics have (6) ___ the site for its inaccuracies. Articles on the site have certainly (7) ___ things which are not in fact true. However, although these have received wide media (8) ___, they essentially (9) ___ the problem. Most people have little (10) ___ how many inaccuracies there are in traditional printed encyclopaedias too.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "(1)",
+          "options": [
+            "given",
+            "taken",
+            "made",
+            "put"
+          ],
+          "answer": "taken"
+        },
+        {
+          "num": 2,
+          "prompt": "(2)",
+          "options": [
+            "speech",
+            "ways",
+            "words",
+            "terms"
+          ],
+          "answer": "words"
+        },
+        {
+          "num": 3,
+          "prompt": "(3)",
+          "options": [
+            "got",
+            "put",
+            "taken",
+            "caught"
+          ],
+          "answer": "caught"
+        },
+        {
+          "num": 4,
+          "prompt": "(4)",
+          "options": [
+            "says",
+            "responds",
+            "tells",
+            "answers"
+          ],
+          "answer": "answers"
+        },
+        {
+          "num": 5,
+          "prompt": "(5)",
+          "options": [
+            "insist",
+            "assist",
+            "consist",
+            "desist"
+          ],
+          "answer": "insist"
+        },
+        {
+          "num": 6,
+          "prompt": "(6)",
+          "options": [
+            "pronounced",
+            "renounced",
+            "denounced",
+            "announced"
+          ],
+          "answer": "denounced"
+        },
+        {
+          "num": 7,
+          "prompt": "(7)",
+          "options": [
+            "assented",
+            "assigned",
+            "asserted",
+            "associated"
+          ],
+          "answer": "asserted"
+        },
+        {
+          "num": 8,
+          "prompt": "(8)",
+          "options": [
+            "treatment",
+            "coverage",
+            "handling",
+            "usage"
+          ],
+          "answer": "coverage"
+        },
+        {
+          "num": 9,
+          "prompt": "(9)",
+          "options": [
+            "exaggerate",
+            "boast",
+            "flatter",
+            "extend"
+          ],
+          "answer": "exaggerate"
+        },
+        {
+          "num": 10,
+          "prompt": "(10)",
+          "options": [
+            "gist",
+            "hint",
+            "hunch",
+            "inkling"
+          ],
+          "answer": "inkling"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "My dad's not happy with me at all because he heard me swearing. **books**\nI ___ because he heard me swearing.",
+          "answers": [
+            "am not in my dad's good books",
+            "am in my dad's bad books",
+            "'m not in my dad's good books",
+            "'m in my dad's bad books"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "There's no need for me to tell you that you'll be paid handsomely for this. **saying**\nIt ___ that you'll be paid handsomely for this.",
+          "answers": [
+            "goes without saying"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "He hasn't announced anything, but my take on the situation is that the Prime Minister's going to resign soon. **lines**\nHe hasn't announced anything, but, ___, I'd say that the Prime Minister's going to resign soon.",
+          "answers": [
+            "reading between the lines"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Tom and Barbara aren't talking to each other at the moment. **terms**\nTom and Barbara aren't ___ at the moment.",
+          "answers": [
+            "on speaking terms"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Persuading Adrian to lie for you was a bad thing to do. **talked**\nYou should ___ for you.",
+          "answers": [
+            "not have talked Adrian into lying"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I'm sure she discussed this with Bob first. **word**\nShe ___ this first.",
+          "answers": [
+            "must have had a word with Bob about",
+            "must have had a word about",
+            "would have had a word with Bob about",
+            "would have had a word about",
+            "will have had a word with Bob about",
+            "will have had a word about"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "I'm sure Jasmin didn't misunderstand, Carol. **stick**\nJasmin can't ___, Carol.",
+          "answers": [
+            "have got the wrong end of the stick"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "It's not necessary for you to promise – I know I can trust you. **word**\nYou ___ – I know I can trust you.",
+          "answers": [
+            "don't need to give me your word",
+            "don't have to give me your word"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Under her fine ___, circulation has increased by 100,000. (EDIT)",
+          "answers": [
+            [
+              "editorship"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "It's pure ___ – there's no evidence to support these allegations at all. (HEAR)",
+          "answers": [
+            [
+              "hearsay"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "The factory's closure will have far-reaching ___ for the whole region. (IMPLY)",
+          "answers": [
+            [
+              "implications"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Saying Shakespeare was 'quite a good writer' is a bit of a/an ___, don't you think? (STATE)",
+          "answers": [
+            [
+              "understatement",
+              "an understatement"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Greg's not a very ___ person, really. (TALK)",
+          "answers": [
+            [
+              "talkative"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "There's a/an ___ rule in this office that we all go out for a drink together after work on a Friday. (WRITE)",
+          "answers": [
+            [
+              "unwritten",
+              "an unwritten"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "In formal writing, it is unusual to make use of the ___ mark to express surprise. (EXCLAIM)",
+          "answers": [
+            [
+              "exclamation"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "You are ___ forbidden to use a calculator in this examination. (EXPRESS)",
+          "answers": [
+            [
+              "expressly"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "What day of the week does that magazine come ___ on?",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "Mum took some persuading, but we managed to talk her ___ in the end.",
+          "answers": [
+            [
+              "round"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "I can't give you permission now – I'll have to talk it ___ with your mother first.",
+          "answers": [
+            [
+              "over"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "I know it's a secret but you can tell me. I won't let ___, I promise!",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "I stupidly blurted ___ in front of Rachel that it's your fortieth birthday next week.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "I've learnt all my lines for the play now, but there's always the fear that you'll dry ___ when you actually get on stage.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "It's time somebody spoke ___ loudly and clearly against this war.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "The Minister was shouted ___ by hecklers and was unable to finish her speech.",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "You ___ that film last week – it was only released yesterday.",
+          "options": [
+            "A can't have seen",
+            "B couldn't see",
+            "C mustn't have seen",
+            "D didn't need to see"
+          ],
+          "answer": "A can't have seen"
+        },
+        {
+          "num": 36,
+          "prompt": "___ we better get an expert's opinion on this before we make a decision?",
+          "options": [
+            "A Hadn't",
+            "B Oughtn't",
+            "C Didn't",
+            "D Shouldn't"
+          ],
+          "answer": "A Hadn't"
+        },
+        {
+          "num": 37,
+          "prompt": "I'd love ___ afford to take a month or two off.",
+          "options": [
+            "A I could",
+            "B to can",
+            "C that I will",
+            "D to be able to"
+          ],
+          "answer": "D to be able to"
+        },
+        {
+          "num": 38,
+          "prompt": "They're definitely not going to call now, so we might ___ go to bed.",
+          "options": [
+            "A and",
+            "B too",
+            "C as well",
+            "D also"
+          ],
+          "answer": "C as well"
+        },
+        {
+          "num": 39,
+          "prompt": "___ stand up when the teacher entered the room at your school?",
+          "options": [
+            "A Had you",
+            "B Did you have to",
+            "C Must you",
+            "D Needed you to"
+          ],
+          "answer": "B Did you have to"
+        },
+        {
+          "num": 40,
+          "prompt": "Tamsin ___ to her graduation ceremony, but she decided not to in the end.",
+          "options": [
+            "A could go",
+            "B can go",
+            "C can have gone",
+            "D could have gone"
+          ],
+          "answer": "D could have gone"
+        },
+        {
+          "num": 41,
+          "prompt": "You ___ have told us you were going to be a bit late!",
+          "options": [
+            "A could",
+            "B may",
+            "C would",
+            "D will"
+          ],
+          "answer": "A could"
+        },
+        {
+          "num": 42,
+          "prompt": "Thankfully we ___ another ticket as Jean didn't turn up.",
+          "options": [
+            "A needn't have got",
+            "B didn't need to get",
+            "C needed not to get",
+            "D hadn't to get"
+          ],
+          "answer": "B didn't need to get"
+        }
+      ]
+    }
+  ]
+}

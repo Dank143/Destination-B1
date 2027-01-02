@@ -18,16 +18,27 @@ BOOK_META = {
         "authors": "Malcolm Mann & Steve Taylore-Knowles",
         "global": "DESTINATION_B1_DATA",
         "totalPdfPages": 256,
+        "unitsPerModule": 3,
+        "pt1After": 7,
+        "pt2After": 14,
     },
     "b2": {
         "book": "Destination B2: Grammar & Vocabulary",
         "authors": "Malcolm Mann & Steve Taylore-Knowles",
         "global": "DESTINATION_B2_DATA",
+        "totalPdfPages": 258,
+        "unitsPerModule": 2,
+        "pt1After": 7,
+        "pt2After": 14,
     },
     "c1c2": {
         "book": "Destination C1 & C2: Grammar & Vocabulary",
         "authors": "Malcolm Mann & Steve Taylore-Knowles",
         "global": "DESTINATION_C1C2_DATA",
+        "totalPdfPages": 313,
+        "unitsPerModule": 2,
+        "pt1After": 6,
+        "pt2After": 13,
     },
 }
 
@@ -61,28 +72,31 @@ def normalize_pos(pos: str) -> str:
     return ", ".join(parts)
 
 
-def sort_key(u: dict):
-    """Canonical Destination book order:
-    Modules of 3 units + 1 review, Progress Test 1 after Review 7,
-    Progress Test 2 after Review 14, then Revision Tests 1..N.
-    """
-    uid = u.get("id", "")
-    num = int(u.get("number") or 0)
-    if uid.startswith("unit-"):
-        mod = (num - 1) // 3 + 1
-        pos_in_mod = (num - 1) % 3
-        return (0, mod, 0, pos_in_mod, uid)
-    if uid.startswith("review-"):
-        return (0, num, 1, 0, uid)
-    if uid == "progress-test-1":
-        return (0, 7, 2, 0, uid)
-    if uid == "progress-test-2":
-        return (0, 14, 2, 0, uid)
-    if uid.startswith("progress-test-"):
-        return (1, num, 0, 0, uid)
-    if uid.startswith("revision-test-"):
-        return (2, num, 0, 0, uid)
-    return (3, num, 0, 0, uid)
+def make_sort_key(meta: dict):
+    upm = meta.get("unitsPerModule", 3)
+    pt1 = meta.get("pt1After", 7)
+    pt2 = meta.get("pt2After", 14)
+
+    def sort_key(u: dict):
+        uid = u.get("id", "")
+        num = int(u.get("number") or 0)
+        if uid.startswith("unit-"):
+            mod = (num - 1) // upm + 1
+            pos_in_mod = (num - 1) % upm
+            return (0, mod, 0, pos_in_mod, uid)
+        if uid.startswith("review-"):
+            return (0, num, 1, 0, uid)
+        if uid == "progress-test-1":
+            return (0, pt1, 2, 0, uid)
+        if uid == "progress-test-2":
+            return (0, pt2, 2, 0, uid)
+        if uid.startswith("progress-test-"):
+            return (1, num, 0, 0, uid)
+        if uid.startswith("revision-test-"):
+            return (2, num, 0, 0, uid)
+        return (3, num, 0, 0, uid)
+
+    return sort_key
 
 
 def main():
@@ -107,7 +121,7 @@ def main():
         if isinstance(u, dict) and u.get("id"):
             all_units.append(u)
 
-    all_units.sort(key=sort_key)
+    all_units.sort(key=make_sort_key(meta))
 
     for u in all_units:
         if u.get("vocabulary"):

@@ -1,0 +1,424 @@
+{
+  "id": "review-5",
+  "number": 5,
+  "type": "review",
+  "title": "Review 5",
+  "subtitle": "Units 9 and 10",
+  "unitsCovered": [
+    9,
+    10
+  ],
+  "bookPages": "64-65",
+  "pdfPages": [
+    66,
+    67
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "CULTURE SHOCK",
+      "passage": "Many people dream (1) ___ living in a foreign country. It can be an amazing experience for those who (2) ___ the courage to leave their family and friends and settle (3) ___ in a new place. However, there's one potential problem you should be aware of: culture shock. Culture shock is the feeling we get from living in a place that is so different to where we (4) ___ up that we are not sure how to deal with it. Societies are organised in many different ways, and we can often be (5) ___ aback by some of the things we find in foreign countries. Customs and traditions can be very different and that can sometimes make it difficult to (6) ___ on with local people and to (7) ___ friends. They might not approve (8) ___ things you do or might object (9) ___ things you say. You might even be banned (10) ___ doing things in another country that are perfectly legal in your own. (11) ___ you were to move to a country such as Singapore, say, you might find some of the laws very strict. There, people can be forced (12) ___ pay a large fine just for dropping litter. Eventually, though, most people who live abroad (13) ___ in love with their adopted country and learn to accept its differences. It does (14) ___ real courage to make such a big change to your life, but many people agree (15) ___ it is worth it in the end.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "of",
+            "about"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "grew"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "taken"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "get"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "make",
+            "find"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "If"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "fall"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "take",
+            "require"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 16,
+          "prompt": "My ___ (FRIEND) with Harriet is one of the most important things in my life.",
+          "answers": [
+            [
+              "friendship"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Many parents complain of their children's ___ (OBEY), but I think they were probably exactly the same.",
+          "answers": [
+            [
+              "disobedience"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Don't listen to Mary – she's just ___ (JEALOUS) of you.",
+          "answers": [
+            [
+              "jealous"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "We all watched ___ (NERVE) as Mark made his speech of thanks.",
+          "answers": [
+            [
+              "nervously"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Don't you think that we should make sure that ___ (ABLE) people have the same rights as everyone else?",
+          "answers": [
+            [
+              "disabled"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Terry is really ___ (ARGUE) and is always looking for fights with other people.",
+          "answers": [
+            [
+              "argumentative"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Hasn't anyone ever told you that it's very ___ (POLITE) to interrupt when other people are talking?",
+          "answers": [
+            [
+              "impolite"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 23,
+          "prompt": "I promised my mum that I would work hard this year.",
+          "keyword": "made",
+          "prefix": "I",
+          "suffix": "that I would work hard this year.",
+          "answers": [
+            "made my mum a promise"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "My parents allowed me to go out even though it was very late.",
+          "keyword": "let",
+          "prefix": "My parents",
+          "suffix": "even though it was very late.",
+          "answers": [
+            "let me go out"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Margaret and I have had an argument, so we're not talking to each other.",
+          "keyword": "out",
+          "prefix": "Margaret and I",
+          "suffix": ", so we're not talking to each other.",
+          "answers": [
+            "have fallen out"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Nobody approved of the new law when it was introduced.",
+          "keyword": "approval",
+          "prefix": "The new law didn't",
+          "suffix": "when it was introduced.",
+          "answers": [
+            "meet with anyone's approval"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "I didn't want to have an argument, so I changed the subject.",
+          "keyword": "mood",
+          "prefix": "I wasn't",
+          "suffix": "an argument, so I changed the subject.",
+          "answers": [
+            "in the mood for"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "Tina was depressed because she couldn't make friends at summer camp.",
+          "keyword": "inability",
+          "prefix": "Tina was depressed because",
+          "suffix": "friends at summer camp.",
+          "answers": [
+            "of her inability to make"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "'Could you open the door for me, please?' said Simon.",
+          "keyword": "me",
+          "prefix": "Simon",
+          "suffix": "the door for him.",
+          "answers": [
+            "asked me to open"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "Make sure you look after your little brother while I'm out.",
+          "keyword": "care",
+          "prefix": "Make sure you",
+          "suffix": "your little brother while I'm out.",
+          "answers": [
+            "take care of"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 31,
+          "prompt": "If I ___ the lottery, I'd give some of the money to each member of my family.",
+          "options": [
+            "win",
+            "have won",
+            "will win",
+            "won"
+          ],
+          "answer": "won"
+        },
+        {
+          "num": 32,
+          "prompt": "'Did you have an argument with Francis?'\n'If you had been there, you ___ the same.'",
+          "options": [
+            "did",
+            "would have done",
+            "had done",
+            "will do"
+          ],
+          "answer": "would have done"
+        },
+        {
+          "num": 33,
+          "prompt": "If you see Nina on Friday, ___ her to give me a ring.",
+          "options": [
+            "you will tell",
+            "tell to",
+            "you would have told",
+            "tell"
+          ],
+          "answer": "tell"
+        },
+        {
+          "num": 34,
+          "prompt": "If I'd known you were coming, I ___ a cake.",
+          "options": [
+            "would have baked",
+            "would bake",
+            "will bake",
+            "baked"
+          ],
+          "answer": "would have baked"
+        },
+        {
+          "num": 35,
+          "prompt": "Remind Tony about the party ___ he's forgotten.",
+          "options": [
+            "in case",
+            "unless",
+            "provided that",
+            "except"
+          ],
+          "answer": "in case"
+        },
+        {
+          "num": 36,
+          "prompt": "'Did you have a message for Dan?'\n'Tell him I'll call him on Friday if you ___ him.'",
+          "options": [
+            "had seen",
+            "see",
+            "will see",
+            "saw"
+          ],
+          "answer": "see"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 37,
+          "prompt": "This fascinating book covers some of the most ___ crimes of the twentieth century.",
+          "options": [
+            "unknown",
+            "hidden",
+            "covered",
+            "infamous"
+          ],
+          "answer": "infamous"
+        },
+        {
+          "num": 38,
+          "prompt": "The government should do more for ___ people.",
+          "options": [
+            "usual",
+            "ordinary",
+            "everyday",
+            "typical"
+          ],
+          "answer": "ordinary"
+        },
+        {
+          "num": 39,
+          "prompt": "Ivan tells me he really ___ himself at your barbecue last week.",
+          "options": [
+            "pleased",
+            "played",
+            "enjoyed",
+            "interested"
+          ],
+          "answer": "enjoyed"
+        },
+        {
+          "num": 40,
+          "prompt": "I know we had an argument, but now I'd quite like to ___.",
+          "options": [
+            "look down",
+            "make up",
+            "fall out",
+            "bring up"
+          ],
+          "answer": "make up"
+        },
+        {
+          "num": 41,
+          "prompt": "Harry and Sam both denied that the fight was their ___.",
+          "options": [
+            "blame",
+            "cause",
+            "criticism",
+            "fault"
+          ],
+          "answer": "fault"
+        },
+        {
+          "num": 42,
+          "prompt": "The curtain went up, the ___ grew silent and the actors on stage began to speak.",
+          "options": [
+            "crowd",
+            "congregation",
+            "jury",
+            "audience"
+          ],
+          "answer": "audience"
+        }
+      ]
+    }
+  ]
+}

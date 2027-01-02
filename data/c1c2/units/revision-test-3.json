@@ -1,0 +1,456 @@
+{
+  "id": "revision-test-3",
+  "number": 3,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 3",
+  "subtitle": "Units 9–12",
+  "unitsCovered": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "bookPages": "269-270",
+  "pdfPages": [
+    269,
+    270
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Your article's a little ___. Maybe you could make this paragraph a bit shorter.",
+          "hint": "WORD",
+          "answers": [
+            [
+              "wordy"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's going to be a difficult challenge but the problems aren't ___.",
+          "hint": "MOUNT",
+          "answers": [
+            [
+              "insurmountable"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The film is ___ boring!",
+          "hint": "SPEAK",
+          "answers": [
+            [
+              "unspeakably"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We've got a serious problem with soil ___ in one of the fields.",
+          "hint": "ERODE",
+          "answers": [
+            [
+              "erosion"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The newspaper article gave us tremendous free ___.",
+          "hint": "PUBLIC",
+          "answers": [
+            [
+              "publicity"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Do you think you've got that ___ quality that makes someone a star?",
+          "hint": "ELUDE",
+          "answers": [
+            [
+              "elusive"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I ___ dialled Bob's number instead of Ken's, so was surprised when Bob answered.",
+          "hint": "INTEND",
+          "answers": [
+            [
+              "unintentionally"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "When was the latest ___ of the dictionary published?",
+          "hint": "EDIT",
+          "answers": [
+            [
+              "edition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 9,
+          "prompt": "I think you misunderstood, Kevin.",
+          "keyword": "stick",
+          "prefix": "I think you must",
+          "suffix": ", Kevin.",
+          "answers": [
+            "have got the wrong end of the stick"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Please don't tell anyone but I'm handing in my resignation this afternoon.",
+          "keyword": "hat",
+          "prefix": "You'd",
+          "suffix": ", but I'm handing in my resignation this afternoon.",
+          "answers": [
+            "better keep it under your hat",
+            "better keep this under your hat"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "There are going to be a few changes round here; do you see what I mean, Tim?",
+          "keyword": "drift",
+          "prefix": "There are going to be a few changes round here, if",
+          "suffix": ", Tim.",
+          "answers": [
+            "you catch my drift",
+            "you get my drift"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I didn't get home late so Dad wasn't upset with me.",
+          "keyword": "books",
+          "prefix": "I",
+          "suffix": "if I'd got home late.",
+          "answers": [
+            "would have been in Dad's bad books",
+            "'d have been in Dad's bad books"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "It was a bad idea to turn up unexpectedly without calling first.",
+          "keyword": "blue",
+          "prefix": "You should",
+          "suffix": "without calling first.",
+          "answers": [
+            "not have turned up out of the blue"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Actually I wanted to be a politician when I was younger, but then I changed my mind.",
+          "keyword": "happens",
+          "prefix": "I wanted to be a politician when I was younger",
+          "suffix": ", but then I changed my mind.",
+          "answers": [
+            "as it happens"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Do you happen to know what's on at the cinema tonight?",
+          "keyword": "chance",
+          "prefix": "Do you",
+          "suffix": "know what's on at the cinema tonight?",
+          "answers": [
+            "by any chance"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "It's highly likely I'll be late if the situation doesn't change.",
+          "keyword": "every",
+          "prefix": "There's",
+          "suffix": "the situation changes.",
+          "answers": [
+            "every chance I'll be late unless",
+            "every likelihood I'll be late unless",
+            "every possibility I'll be late unless",
+            "every chance I will be late unless",
+            "every likelihood I will be late unless",
+            "every possibility I will be late unless"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "For each question, write one word which can be used in all three sentences. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 17,
+          "prompt": "Somebody had better ___ some sense into Adam.\nLet's ___ this over in the meeting on Thursday.\nMum won't let me go to the rock festival but I'm trying to ___ her round.",
+          "answers": [
+            "talk"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Feel free to ___ your mind, won't you?\nIt's time to ___ out against this attack on all our civil liberties.\nThe boss has given Rupert a yellow card, so to ___.",
+          "answers": [
+            "speak"
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "Just do it by the ___ and you won't go wrong.\nThey should lock him up and throw away the key in my ___.\nI always know what Freda's thinking – I can read her like a ___.",
+          "answers": [
+            "book"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Why don't you ever take any ___ of what we think?\nThey only gave us two hours' ___ before they started digging up the lawn.\nNo one's allowed to enter the building until further ___.",
+          "answers": [
+            "notice"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Johnson was in the lead from the ___ go.\nCould I have a quick ___ with you?\nThe website caught on mainly through ___ of mouth.",
+          "answers": [
+            "word"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Everyone deserves a second ___.\nI bumped into Julie quite by ___ in the chemist's.\nNot enough people get the ___ to live in a foreign country.",
+          "answers": [
+            "chance"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Who we play in the first round depends on the ___ of the draw.\nFinding such a cheap flat was a stroke of ___, wasn't it?\nYou're in ___ – we've got one left.",
+          "answers": [
+            "luck"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "You want to borrow the car tonight and some money? You're pushing your ___!\nRight, I'm off to my exam. Wish me ___!\nAs ___ would have it, Lee's going to be in town at the same time.",
+          "answers": [
+            "luck"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I'm not an aggressive person by ___.\nUsing a computer is second ___ to me now.\nYou never know where you'll be tomorrow, but that's just the ___ of the job.",
+          "answers": [
+            "nature"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "At the ___ of sounding stupid, what do chartered accountants actually do?\nYou know you're putting your health at ___, don't you?\nI'm going to take a ___ and say the answer's 'C'.",
+          "answers": [
+            "risk"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Don't let ___ to anyone yet, but I've just won the lottery!",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "As soon as Dad came home, Billy blurted ___ that I'd had a fight at school.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "It took me a while to catch ___ to the fact that Ed was kidding.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "The opposition are trying to get the point ___ that the government have failed to reduce crime.",
+          "answers": [
+            [
+              "across"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "What do you put your success ___ to?",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "We're really going to have to cut ___ on expenses from now on.",
+          "answers": [
+            [
+              "back",
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "Where did you chance ___ such a rare stamp?",
+          "answers": [
+            [
+              "upon"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "I've really slipped ___. I sent that private memo to the managing director of Laster's by mistake.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Do please ___ me posted on this, won't you?",
+          "options": [
+            "get",
+            "have",
+            "make",
+            "keep"
+          ],
+          "answer": "keep"
+        },
+        {
+          "num": 36,
+          "prompt": "As it's not out on DVD yet, we might ___ get it on video, I suppose.",
+          "options": [
+            "also",
+            "as well",
+            "too",
+            "and"
+          ],
+          "answer": "as well"
+        },
+        {
+          "num": 37,
+          "prompt": "___ for you, I'd never have had the courage to enter the talent show.",
+          "options": [
+            "Except",
+            "Had it not",
+            "But",
+            "Apart"
+          ],
+          "answer": "But"
+        },
+        {
+          "num": 38,
+          "prompt": "Had the electrician not come in time, we would ___ last night's party by candlelight.",
+          "options": [
+            "have to have",
+            "have to be having",
+            "have had to have had",
+            "have had to have been having"
+          ],
+          "answer": "have had to have had"
+        },
+        {
+          "num": 39,
+          "prompt": "There's so much technical ___ in this manual that I can't really understand it.",
+          "options": [
+            "jargon",
+            "slang",
+            "tongue",
+            "speech"
+          ],
+          "answer": "jargon"
+        },
+        {
+          "num": 40,
+          "prompt": "That ___ the day we went to Margate because it was raining that day, not sunny.",
+          "options": [
+            "mustn't have been",
+            "couldn't have been",
+            "shouldn't have been",
+            "needn't have been"
+          ],
+          "answer": "couldn't have been"
+        },
+        {
+          "num": 41,
+          "prompt": "Water is a very ___ resource in the desert.",
+          "options": [
+            "odd",
+            "stray",
+            "random",
+            "scarce"
+          ],
+          "answer": "scarce"
+        },
+        {
+          "num": 42,
+          "prompt": "Why do I always ___ the short straw?",
+          "options": [
+            "draw",
+            "pull",
+            "drag",
+            "pluck"
+          ],
+          "answer": "draw"
+        }
+      ]
+    }
+  ]
+}

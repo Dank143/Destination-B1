@@ -1,0 +1,458 @@
+{
+  "id": "revision-test-6",
+  "number": 6,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 6",
+  "subtitle": "Units 21–24",
+  "unitsCovered": [
+    21,
+    22,
+    23,
+    24
+  ],
+  "bookPages": "223-224",
+  "pdfPages": [
+    225,
+    226
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Online auctions",
+      "passage": "Have you decided it's time to part (1) ___ all those old books (2) ___ you haven't read for years, or all those CDs you never listen to? One way to profit (3) ___ the things you no longer want is to sell them. Over the last few years, there has been an enormous increase (4) ___ the number of people (5) ___ sell things online through services like ebay. It can be a fun way of making money and you are bound (6) ___ enjoy it. Here's how it works.\n\n(7) ___ decided to sell your things, you need to set up an ebay account. Then, you need to tell people what the things you are selling (8) ___ like. You can also add photographs so that people take more notice (9) ___ your advertisement. People visiting the website can then offer you money for your things. The person who promises (10) ___ pay the most money wins the auction. If you've got just the right thing for sale that someone is looking for, you can make a fortune!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "that",
+            "which"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "who",
+            "that"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "Having"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "are",
+            "look"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences below by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "I actually found the show quite ___; in fact, I almost fell asleep in the middle!",
+          "hint": "EXCITE",
+          "answers": [
+            [
+              "unexciting"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "By the time he was 30, Frank was a very ___ man.",
+          "hint": "WEALTH",
+          "answers": [
+            [
+              "wealthy"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "My mum has very ___ tastes and spends a lot on clothes each month.",
+          "hint": "EXPENSE",
+          "answers": [
+            [
+              "expensive"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Everyone agrees that the ___ problems were caused by mistakes made in the past.",
+          "hint": "CURRENT",
+          "answers": [
+            [
+              "current"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "You can make your ___ through a cash machine or at the Post Office.",
+          "hint": "PAY",
+          "answers": [
+            [
+              "payment"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "The ___ of programmes like this is based on the way they make stars out of ordinary people.",
+          "hint": "POPULAR",
+          "answers": [
+            [
+              "popularity"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Works of art can often be a good ___ for the future.",
+          "hint": "INVEST",
+          "answers": [
+            [
+              "investment"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Gary's ___ was that we see what's on at the theatre.",
+          "hint": "SUGGEST",
+          "answers": [
+            [
+              "suggestion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "'I enjoyed myself yesterday,' said Brian.",
+          "keyword": "day",
+          "prefix": "Brian said he",
+          "suffix": "before.",
+          "answers": [
+            "had enjoyed himself the day"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "'Don't touch my bag!' Josie said to Michael.",
+          "keyword": "her",
+          "prefix": "Josie told",
+          "suffix": "bag.",
+          "answers": [
+            "Michael not to touch her"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "'Where did you put my ruler?' Kate asked me.",
+          "keyword": "I",
+          "prefix": "Kate asked me",
+          "suffix": "ruler.",
+          "answers": [
+            "where I had put her"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "'Please don't tell anyone my secret!' said Sandra to Kevin.",
+          "keyword": "begged",
+          "prefix": "Sandra",
+          "suffix": "anyone her secret.",
+          "answers": [
+            "begged Kevin not to tell"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "'I'm sorry I didn't believe you,' I said to Veronica.",
+          "keyword": "not",
+          "prefix": "I apologised",
+          "suffix": "her.",
+          "answers": [
+            "to Veronica for not believing"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "'I must remember to set the video,' said Denise.",
+          "keyword": "she",
+          "prefix": "Denise",
+          "suffix": "to set the video.",
+          "answers": [
+            "said she had to remember"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "'I didn't make fun of Ian after the party!' Joe said.",
+          "keyword": "denied",
+          "prefix": "Joe",
+          "suffix": "after the party.",
+          "answers": [
+            "denied making fun of Ian"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "'I've won a fortune on the lottery!' Don said.",
+          "keyword": "have",
+          "prefix": "Don claimed",
+          "suffix": "a fortune on the lottery.",
+          "answers": [
+            "to have won"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "When we ___ at global poverty, it can often feel like we will never solve the problem.",
+          "options": [
+            "see",
+            "look",
+            "watch",
+            "observe"
+          ],
+          "answer": "look"
+        },
+        {
+          "num": 28,
+          "prompt": "One of my favourite actors is Jim Carrey, who has ___ in some very funny films.",
+          "options": [
+            "played",
+            "acted",
+            "gone",
+            "pretended"
+          ],
+          "answer": "acted"
+        },
+        {
+          "num": 29,
+          "prompt": "I don't know what we're going to ___ if I lose this job.",
+          "options": [
+            "get by",
+            "give away",
+            "live on",
+            "grow on"
+          ],
+          "answer": "live on"
+        },
+        {
+          "num": 30,
+          "prompt": "The man was arrested when his ___ passport was spotted at the airport.",
+          "options": [
+            "artificial",
+            "plastic",
+            "unreal",
+            "fake"
+          ],
+          "answer": "fake"
+        },
+        {
+          "num": 31,
+          "prompt": "That necklace is wonderful! It must have ___ you a fortune!",
+          "options": [
+            "done",
+            "charged",
+            "spent",
+            "cost"
+          ],
+          "answer": "cost"
+        },
+        {
+          "num": 32,
+          "prompt": "I hope I can ___ you to be there if I need any help.",
+          "options": [
+            "let down",
+            "get through",
+            "make out",
+            "count on"
+          ],
+          "answer": "count on"
+        },
+        {
+          "num": 33,
+          "prompt": "Only $300 for that laptop? That's a real ___!",
+          "options": [
+            "sale",
+            "bargain",
+            "contract",
+            "donation"
+          ],
+          "answer": "bargain"
+        },
+        {
+          "num": 34,
+          "prompt": "Why don't you ___ the queue while I go and get some cash out of the machine?",
+          "options": [
+            "enter",
+            "stand",
+            "join",
+            "belong"
+          ],
+          "answer": "join"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "This is the book in ___ Foster describes his experience of the war.",
+          "options": [
+            "that",
+            "what",
+            "where",
+            "which"
+          ],
+          "answer": "which"
+        },
+        {
+          "num": 36,
+          "prompt": "Isn't that Tim, the boy ___ father owns a huge yacht?",
+          "options": [
+            "whose",
+            "his",
+            "which",
+            "that"
+          ],
+          "answer": "whose"
+        },
+        {
+          "num": 37,
+          "prompt": "'What did Maria ask you?'\n'She asked me ___ I had ever been abroad.'",
+          "options": [
+            "that",
+            "whether",
+            "for",
+            "about"
+          ],
+          "answer": "whether"
+        },
+        {
+          "num": 38,
+          "prompt": "Tina gave her ticket to the concert to John, ___ then sold it to Nick.",
+          "options": [
+            "which",
+            "he",
+            "who",
+            "whom"
+          ],
+          "answer": "who"
+        },
+        {
+          "num": 39,
+          "prompt": "Mr Anderson refused ___ the policeman into his house.",
+          "options": [
+            "allowing",
+            "to allowing",
+            "that he allowed",
+            "to allow"
+          ],
+          "answer": "to allow"
+        },
+        {
+          "num": 40,
+          "prompt": "The explanation ___ for the problems didn't satisfy anybody.",
+          "options": [
+            "giving",
+            "which gave",
+            "given",
+            "having given"
+          ],
+          "answer": "given"
+        },
+        {
+          "num": 41,
+          "prompt": "I'm afraid I'm a little short ___ money this month, so I can't lend you any.",
+          "options": [
+            "of",
+            "from",
+            "with",
+            "for"
+          ],
+          "answer": "of"
+        },
+        {
+          "num": 42,
+          "prompt": "Eventually, William agreed ___ his teacher what he had behind his back.",
+          "options": [
+            "that he shows",
+            "with showing",
+            "to show",
+            "on showing"
+          ],
+          "answer": "to show"
+        }
+      ]
+    }
+  ]
+}

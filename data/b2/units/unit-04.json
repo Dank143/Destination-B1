@@ -1,0 +1,1285 @@
+{
+  "id": "unit-4",
+  "number": 4,
+  "type": "vocabulary",
+  "title": "Hobbies, sport and games",
+  "bookPages": "24-27",
+  "pdfPages": [
+    26,
+    27,
+    28,
+    29
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "pitch",
+        "pos": "n",
+        "definition": "a flat area of ground that is used for playing sports on"
+      },
+      {
+        "word": "track",
+        "pos": "n",
+        "definition": "a piece of ground that is used for running or racing"
+      },
+      {
+        "word": "court",
+        "pos": "n",
+        "definition": "an area marked with lines where some sports are played, including tennis and basketball"
+      },
+      {
+        "word": "course",
+        "pos": "n",
+        "definition": "an area where a race or sport takes place"
+      },
+      {
+        "word": "ring",
+        "pos": "n",
+        "definition": "a raised area that is surrounded by ropes where people take part in boxing or wrestling"
+      },
+      {
+        "word": "rink",
+        "pos": "n",
+        "definition": "a large flat area where people go to skate"
+      },
+      {
+        "word": "win",
+        "pos": "v",
+        "definition": "to defeat everyone else by being the best, or by finishing first in a competition"
+      },
+      {
+        "word": "beat",
+        "pos": "v",
+        "definition": "to defeat someone in a game, competition, election or battle"
+      },
+      {
+        "word": "score",
+        "pos": "v",
+        "definition": "to get a point in a game or sport"
+      },
+      {
+        "word": "play",
+        "pos": "n",
+        "definition": "a piece of writing that is intended to be performed by actors in a theatre or on television or the radio"
+      },
+      {
+        "word": "game",
+        "pos": "n",
+        "definition": "an activity that you take part in for fun, usually one that has rules"
+      },
+      {
+        "word": "spectator",
+        "pos": "n",
+        "definition": "someone who watches a public activity or event"
+      },
+      {
+        "word": "viewer",
+        "pos": "n",
+        "definition": "someone who watches television programmes"
+      },
+      {
+        "word": "umpire",
+        "pos": "n",
+        "definition": "someone whose job is to make sure that players obey the rules in some sports, for example tennis, baseball and cricket"
+      },
+      {
+        "word": "referee",
+        "pos": "n",
+        "definition": "someone whose job is to make sure that players in a game obey the rules"
+      },
+      {
+        "word": "final",
+        "pos": "n",
+        "definition": "the last game, race, etc in a competition, that decides who wins the whole competition"
+      },
+      {
+        "word": "finale",
+        "pos": "n",
+        "definition": "the last part of a performance with the most exciting music and dancing"
+      },
+      {
+        "word": "end",
+        "pos": "n",
+        "definition": "the time when a situation or an event stops"
+      },
+      {
+        "word": "ending",
+        "pos": "n",
+        "definition": "the way in which a story, film or play ends"
+      },
+      {
+        "word": "bat",
+        "pos": "n",
+        "definition": "a wooden object used for hitting the ball in games such as baseball, cricket and table tennis"
+      },
+      {
+        "word": "stick",
+        "pos": "n",
+        "definition": "a long thin piece of wood that is used for hitting or carrying something in a sport"
+      },
+      {
+        "word": "rod",
+        "pos": "n",
+        "definition": "a long thin bar or stick made of metal, plastic or wood"
+      },
+      {
+        "word": "racket",
+        "pos": "n",
+        "definition": "an object used for hitting the ball in games such as tennis"
+      },
+      {
+        "word": "amateur",
+        "pos": "adj",
+        "definition": "done for pleasure instead of as a job"
+      },
+      {
+        "word": "professional",
+        "pos": "adj",
+        "definition": "playing a sport or taking part in an activity as a job rather than for enjoyment"
+      },
+      {
+        "word": "sport",
+        "pos": "n",
+        "definition": "sports in general"
+      },
+      {
+        "word": "athletics",
+        "pos": "n",
+        "definition": "sports such as running, throwing and jumping"
+      },
+      {
+        "word": "interval",
+        "pos": "n",
+        "definition": "a short break between the parts of something such as a play or concert"
+      },
+      {
+        "word": "half time",
+        "pos": "n",
+        "definition": "in football and some other team sports, a period of rest between the two halves of a match"
+      },
+      {
+        "word": "draw",
+        "pos": "v",
+        "definition": "if two teams or opponents draw, or if they draw a match, they both have the same score, so that neither wins"
+      },
+      {
+        "word": "equal",
+        "pos": "v",
+        "definition": "to be as good as someone or something else"
+      },
+      {
+        "word": "competitor",
+        "pos": "n",
+        "definition": "someone who takes part in a competition"
+      },
+      {
+        "word": "opponent",
+        "pos": "n",
+        "definition": "someone who is competing against you"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "bring forward",
+        "meaning": "change the date/time of an event so it happens earlier"
+      },
+      {
+        "verb": "carry on",
+        "meaning": "continue"
+      },
+      {
+        "verb": "get round to",
+        "meaning": "start (after planning to do sth for a long time)"
+      },
+      {
+        "verb": "get up to",
+        "meaning": "do; do sth you should not do"
+      },
+      {
+        "verb": "go in for",
+        "meaning": "enter (a competition, etc); like"
+      },
+      {
+        "verb": "go off",
+        "meaning": "stop liking"
+      },
+      {
+        "verb": "join in",
+        "meaning": "participate, take part"
+      },
+      {
+        "verb": "knock out",
+        "meaning": "defeat and remove from a competition; make unconscious"
+      },
+      {
+        "verb": "look out",
+        "meaning": "be careful"
+      },
+      {
+        "verb": "pull out",
+        "meaning": "stop being involved in an activity"
+      },
+      {
+        "verb": "put off",
+        "meaning": "delay, postpone"
+      },
+      {
+        "verb": "put up with",
+        "meaning": "tolerate"
+      },
+      {
+        "verb": "take to",
+        "meaning": "start (as a habit)"
+      },
+      {
+        "verb": "take up",
+        "meaning": "start (a hobby, sport, etc); fill an amount of space/time"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "best",
+        "example": "make the best of sth; do your best; the best at sth/doing"
+      },
+      {
+        "phrase": "chance",
+        "example": "have/take/get a chance to do; have a chance of doing; some/little/etc chance of (your) doing; the chances of (your) doing; take a chance (on sth); chance of a lifetime"
+      },
+      {
+        "phrase": "go",
+        "example": "your go; have a go"
+      },
+      {
+        "phrase": "height",
+        "example": "in height; afraid of heights; height of sth"
+      },
+      {
+        "phrase": "mad",
+        "example": "mad about/on sth/sb/doing; go/become mad"
+      },
+      {
+        "phrase": "pleasure",
+        "example": "take pleasure in sth/doing; gain/get pleasure from sth/doing"
+      },
+      {
+        "phrase": "popular",
+        "example": "popular with/among"
+      },
+      {
+        "phrase": "side",
+        "example": "(on) the opposite side; (on) the far side; side with sb; on the winning/losing side"
+      },
+      {
+        "phrase": "talent",
+        "example": "have a talent (for sth/doing); talent contest"
+      },
+      {
+        "phrase": "time",
+        "example": "on time; (just) in time; the whole time; high/about time; take your time (doing); take time to do; sth takes up (your) time; spend time doing; spend time on; at/for a certain time; time passes; find time to do; make/find time for; for the time being; have a good/nice time (doing); tell the time; free/spare/leisure time"
+      },
+      {
+        "phrase": "turn",
+        "example": "turn (a)round/away; turn sth over; in turn; take turns; take it in turn(s) (to do); your turn (to do)"
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "compete against/with sb; compete for/in sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "concentrate on sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "difficult to do; find sth difficult; find it difficult to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "fond of sth/sb/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "free to do; free from/of sth; free for sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "interested in sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "involve sth/doing; involved in sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "listen to sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "love sth/sb/doing; love to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "mean to do; it/this means that; it/this means sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "prefer to do (rather than [to] do); prefer sth (rather than sth); prefer sth/doing (to sth/doing)"
+      },
+      {
+        "category": "patterns",
+        "pattern": "stop sth/doing; stop to do; stop sb from doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "sure/certain: make/be sure/certain that; sure/certain to do; be sure/certain of sth"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "allow",
+        "forms": [
+          "disallow",
+          "allowance",
+          "allowable"
+        ]
+      },
+      {
+        "root": "associate",
+        "forms": [
+          "disassociate",
+          "association",
+          "(un)associated"
+        ]
+      },
+      {
+        "root": "compete",
+        "forms": [
+          "competition",
+          "competitor",
+          "competitive(ly)"
+        ]
+      },
+      {
+        "root": "enjoy",
+        "forms": [
+          "enjoyment",
+          "enjoyable"
+        ]
+      },
+      {
+        "root": "equip",
+        "forms": [
+          "equipment",
+          "equipped"
+        ]
+      },
+      {
+        "root": "fortune",
+        "forms": [
+          "misfortune",
+          "(un)fortunate(ly)"
+        ]
+      },
+      {
+        "root": "interest",
+        "forms": [
+          "(un)interesting(ly)"
+        ]
+      },
+      {
+        "root": "know",
+        "forms": [
+          "knowledge",
+          "(un)knowledgeable"
+        ]
+      },
+      {
+        "root": "lose",
+        "forms": [
+          "lost",
+          "loss"
+        ]
+      },
+      {
+        "root": "maintain",
+        "forms": [
+          "maintenance"
+        ]
+      },
+      {
+        "root": "medal",
+        "forms": [
+          "medallist",
+          "medallion"
+        ]
+      },
+      {
+        "root": "oppose",
+        "forms": [
+          "opposition",
+          "opponent",
+          "opposite",
+          "opposing"
+        ]
+      },
+      {
+        "root": "practice",
+        "forms": [
+          "practise",
+          "(im)practical(ly)"
+        ]
+      },
+      {
+        "root": "train",
+        "forms": [
+          "retrain",
+          "trainer"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary in contrast",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "course",
+        "court",
+        "pitch",
+        "ring",
+        "rink",
+        "track",
+        "beat",
+        "win",
+        "score",
+        "bat",
+        "stick",
+        "rod",
+        "racket"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We used to go skating at the ice ___ every Saturday.",
+          "answers": [
+            [
+              "rink"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Keith had never seen such a large golf ___ until he went to Scotland.",
+          "answers": [
+            [
+              "course"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We all met at the basketball ___ at half past three.",
+          "answers": [
+            [
+              "court"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It's called a boxing ___, but it's actually square!",
+          "answers": [
+            [
+              "ring"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "For the 800 metres race, you have to run round the ___ twice.",
+          "answers": [
+            [
+              "track"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The football match had to be called off because the ___ was flooded.",
+          "answers": [
+            [
+              "pitch"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Our team ___ until half time, but in the second half the other team ___ three goals, and so they ___ us. But it was a great match!",
+          "answers": [
+            [
+              "was winning"
+            ],
+            [
+              "scored"
+            ],
+            [
+              "beat"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Adrian got a new fishing ___ for his birthday.",
+          "answers": [
+            [
+              "rod"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Can I borrow your tennis ___?",
+          "answers": [
+            [
+              "racket"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Why are hockey ___ such a strange shape?",
+          "answers": [
+            [
+              "sticks"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I'd spend hours putting linseed oil on my cricket ___ to keep the wood strong.",
+          "answers": [
+            [
+              "bat",
+              "bats"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary in contrast",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The ___ blew the whistle and the most important football match I've ever played began.",
+          "options": [
+            "umpire",
+            "referee"
+          ],
+          "answer": "referee"
+        },
+        {
+          "num": 2,
+          "prompt": "We used to play rugby in the winter term, football in the spring term, and we'd do ___ and swimming in the summer term.",
+          "options": [
+            "athletics",
+            "sport"
+          ],
+          "answer": "athletics"
+        },
+        {
+          "num": 3,
+          "prompt": "Do you fancy a ___ of cards?",
+          "options": [
+            "game",
+            "play"
+          ],
+          "answer": "game"
+        },
+        {
+          "num": 4,
+          "prompt": "I only do magic tricks for fun. I've never thought of becoming ___ magician.",
+          "options": [
+            "an amateur",
+            "a professional"
+          ],
+          "answer": "a professional"
+        },
+        {
+          "num": 5,
+          "prompt": "The play was so boring, we walked out during ___.",
+          "options": [
+            "half time",
+            "the interval"
+          ],
+          "answer": "the interval"
+        },
+        {
+          "num": 6,
+          "prompt": "Coventry City ___ 3-3 with Sunderland in the match last Saturday.",
+          "options": [
+            "equalled",
+            "drew"
+          ],
+          "answer": "drew"
+        },
+        {
+          "num": 7,
+          "prompt": "___ who watched last week's programme will remember we were looking at the history of baseball.",
+          "options": [
+            "Spectators",
+            "Viewers"
+          ],
+          "answer": "Viewers"
+        },
+        {
+          "num": 8,
+          "prompt": "We got through to the ___, but then lost to Cirencester.",
+          "options": [
+            "final",
+            "finale"
+          ],
+          "answer": "final"
+        },
+        {
+          "num": 9,
+          "prompt": "Most people prefer films which have a happy ___.",
+          "options": [
+            "end",
+            "ending"
+          ],
+          "answer": "ending"
+        },
+        {
+          "num": 10,
+          "prompt": "Would all ___ please make their way to the starting line?",
+          "options": [
+            "opponents",
+            "competitors"
+          ],
+          "answer": "competitors"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Phrasal verbs",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't know how you can stand getting up so early to go to the pool.",
+          "keyword": "put",
+          "prefix": "I don't know how you can",
+          "suffix": "up so early to go to the pool.",
+          "answers": [
+            "put up with getting"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I've finally started sorting out my postcard collection.",
+          "keyword": "round",
+          "prefix": "I've finally",
+          "suffix": "sorting out my postcard collection.",
+          "answers": [
+            "got round to"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "What did you do at the weekend?",
+          "keyword": "get",
+          "prefix": "What did you",
+          "suffix": "at the weekend?",
+          "answers": [
+            "get up to"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm not so keen on skiing now I've discovered snowboarding.",
+          "keyword": "gone",
+          "prefix": "I've",
+          "suffix": "since I discovered snowboarding.",
+          "answers": [
+            "gone off skiing"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Why do you continue to have riding lessons if you can't afford them?",
+          "keyword": "on",
+          "prefix": "Why do you",
+          "suffix": "riding lessons if you can't afford them?",
+          "answers": [
+            "carry on having"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We can't delay the match any longer.",
+          "keyword": "put",
+          "prefix": "We can't",
+          "suffix": "any longer.",
+          "answers": [
+            "put off the match",
+            "put the match off"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Tony never used to want to join ___ with the other kids in the playground.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Look ___! There's a car coming!",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Simone's ___ to wearing a helmet whenever she goes cycling.",
+          "answers": [
+            [
+              "taken"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I was thinking of taking ___ scuba diving until I found out how expensive the equipment is.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "They were knocked ___ in the semi-final.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Maybe we should bring the meeting ___ to this Tuesday instead of having it in two weeks' time.",
+          "answers": [
+            [
+              "forward"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Becca had to pull ___ of the race when she sprained her ankle.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Melissa doesn't ___ in for adventure sports.",
+          "answers": [
+            [
+              "go"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrases and collocations",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Why don't you ___ a go? It's not difficult!",
+          "options": [
+            "make",
+            "have",
+            "do",
+            "set"
+          ],
+          "answer": "have"
+        },
+        {
+          "num": 2,
+          "prompt": "Carl wasn't very good at mountain climbing as he's afraid of ___.",
+          "options": [
+            "highs",
+            "highness",
+            "heights",
+            "height"
+          ],
+          "answer": "heights"
+        },
+        {
+          "num": 3,
+          "prompt": "There's little ___ of our getting into the final.",
+          "options": [
+            "opportunity",
+            "chance",
+            "luck",
+            "fortune"
+          ],
+          "answer": "chance"
+        },
+        {
+          "num": 4,
+          "prompt": "Rachel is mad ___ the Eurovision Song Contest.",
+          "options": [
+            "from",
+            "against",
+            "for",
+            "about"
+          ],
+          "answer": "about"
+        },
+        {
+          "num": 5,
+          "prompt": "Just ___ your best – that's all anyone can ask of you.",
+          "options": [
+            "do",
+            "make",
+            "be",
+            "have"
+          ],
+          "answer": "do"
+        },
+        {
+          "num": 6,
+          "prompt": "It's ___ time you learned to swim.",
+          "options": [
+            "big",
+            "tall",
+            "high",
+            "far"
+          ],
+          "answer": "high"
+        },
+        {
+          "num": 7,
+          "prompt": "Grandma ___ a lot of pleasure from gardening.",
+          "options": [
+            "does",
+            "has",
+            "makes",
+            "gets"
+          ],
+          "answer": "gets"
+        },
+        {
+          "num": 8,
+          "prompt": "___ your time – don't rush.",
+          "options": [
+            "Tell",
+            "Find",
+            "Spend",
+            "Take"
+          ],
+          "answer": "Take"
+        },
+        {
+          "num": 9,
+          "prompt": "Each player takes it ___ turn to roll the dice.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "to"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 10,
+          "prompt": "Time ___ so quickly when you're doing something enjoyable.",
+          "options": [
+            "takes",
+            "spends",
+            "passes",
+            "finds"
+          ],
+          "answer": "passes"
+        },
+        {
+          "num": 11,
+          "prompt": "Our new coach is popular ___ the whole team.",
+          "options": [
+            "for",
+            "to",
+            "by",
+            "with"
+          ],
+          "answer": "with"
+        },
+        {
+          "num": 12,
+          "prompt": "She'd ___ hours lying on her bed, reading.",
+          "options": [
+            "spend",
+            "take",
+            "make",
+            "pass"
+          ],
+          "answer": "spend"
+        },
+        {
+          "num": 13,
+          "prompt": "He'd been planning to leave the team the ___ time, and hadn't told anyone.",
+          "options": [
+            "complete",
+            "whole",
+            "total",
+            "full"
+          ],
+          "answer": "whole"
+        },
+        {
+          "num": 14,
+          "prompt": "I'm not siding ___ her because she's my sister, but because she's right.",
+          "options": [
+            "from",
+            "for",
+            "to",
+            "with"
+          ],
+          "answer": "with"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word patterns",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "I'm not very fond ..."
+        },
+        {
+          "num": 2,
+          "text": "She's interested ..."
+        },
+        {
+          "num": 3,
+          "text": "You should concentrate ..."
+        },
+        {
+          "num": 4,
+          "text": "I used to find it difficult ..."
+        },
+        {
+          "num": 5,
+          "text": "Let's listen ..."
+        },
+        {
+          "num": 6,
+          "text": "We stopped ..."
+        },
+        {
+          "num": 7,
+          "text": "The bad weather stopped us ..."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "in playing for the school team."
+        },
+        {
+          "key": "B",
+          "text": "to find enough time to have any hobbies."
+        },
+        {
+          "key": "C",
+          "text": "to try to find the golf balls we'd lost."
+        },
+        {
+          "key": "D",
+          "text": "of playing in goal."
+        },
+        {
+          "key": "E",
+          "text": "from finishing the game."
+        },
+        {
+          "key": "F",
+          "text": "to what the coach thinks first."
+        },
+        {
+          "key": "G",
+          "text": "on getting fit."
+        }
+      ],
+      "answers": {
+        "1": "D",
+        "2": "A",
+        "3": "G",
+        "4": "B",
+        "5": "F",
+        "6": "C",
+        "7": "E"
+      }
+    },
+    {
+      "letter": "G",
+      "section": "Word patterns",
+      "instruction": "Water has damaged part of this text about sport at school. Read it and decide what you think each of the original words was. Write the words in the blank spaces.",
+      "type": "passage-fill",
+      "title": "Sport at school",
+      "passage": "I used to wear glasses when I was at school, and so I (1) ___ sport very difficult. I wanted to be involved (2) ___ school sports competitions, and I loved the idea of teams competing (3) ___ each other, but being on the rugby team, for example, (4) ___ having to take off my glasses, and that meant (5) ___ I couldn't see! And it's difficult (6) ___ catch a ball when you can't see it! So, I wasn't very good and the captains always (7) ___ sure that I wasn't on their team. This meant I (8) ___ free to do other activities, like being on the debating team, and actually I preferred to (9) ___ things I was good at doing (10) ___ than have everyone laugh at me.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "found"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "against",
+            "with"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "involved",
+            "meant"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "made"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "do"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "rather"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word formation",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I need to buy a new pair of ___ (TRAIN).",
+          "answers": [
+            [
+              "trainers"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Ellie used to ___ (PRACTICE) for hours to learn to juggle properly.",
+          "answers": [
+            [
+              "practise"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "That was the most ___ (INTEREST) book I've ever read. I can't wait for the sequel!",
+          "answers": [
+            [
+              "interesting"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Would you describe yourself as a ___ (COMPETE) person?",
+          "answers": [
+            [
+              "competitive"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Many professional basketball players earn a ___ (FORTUNE) these days.",
+          "answers": [
+            [
+              "fortune"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "F.A. stands for Football ___ (ASSOCIATE).",
+          "answers": [
+            [
+              "Association"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The gold, silver and bronze ___ (MEDAL) took their places on the podium for the presentation ceremony.",
+          "answers": [
+            [
+              "medallists"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "In Britain, the money parents give their children is often called pocket money. In America, it's often called an ___ (ALLOW).",
+          "answers": [
+            [
+              "allowance"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I'm afraid the swimming pool is closed at the moment as they're carrying out some essential ___ (MAINTAIN).",
+          "answers": [
+            [
+              "maintenance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "A snooker player speaks",
+      "passage": "When I first started playing snooker, I had no real (1) ___ of the rules. I just thought it looked an (2) ___ game. Also, I didn't need to buy any expensive (3) ___ because the snooker hall near my house had tables and cues. I spent (4) ___ all the free time I had practising, and then decided to enter a (5) ___. It was great fun! My (6) ___ was someone who'd been playing for years. Of course, he beat me, but the fact that I'd (7) ___ didn't put me off at all. And, (8) ___, my game improved enough for me to become a professional snooker player three years ago.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "KNOW",
+          "answers": [
+            "knowledge"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "ENJOY",
+          "answers": [
+            "enjoyable"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "EQUIP",
+          "answers": [
+            "equipment"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "PRACTICAL",
+          "answers": [
+            "practically"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "COMPETE",
+          "answers": [
+            "competition"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "OPPOSE",
+          "answers": [
+            "opponent"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "LOSE",
+          "answers": [
+            "lost"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "FORTUNE",
+          "answers": [
+            "fortunately"
+          ]
+        }
+      ]
+    }
+  ]
+}

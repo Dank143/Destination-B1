@@ -1,0 +1,915 @@
+{
+  "id": "progress-test-1",
+  "number": 1,
+  "type": "review",
+  "isProgressTest": true,
+  "title": "Progress Test 1",
+  "subtitle": "Units 1–14",
+  "unitsCovered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "bookPages": "90-93",
+  "pdfPages": [
+    92,
+    93,
+    94,
+    95
+  ],
+  "totalMarks": 100,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "title": "THE HISTORY OF WRITING",
+      "passage": "The development of writing (1) ___ a huge difference to the world and we might see it as the beginning of the (2) ___. Pieces of pottery with marks on that are probably numbers have been (3) ___ in China that date from around 4000 BC. Hieroglyphics and other forms of 'picture writing' developed in the (4) ___ around Mesopotamia (modern-day Iraq), where the (5) ___ Sumerian civilization was based, from around 3300 BC onwards. However, the first (6) ___ alphabet was used by the Phoenicians around 1050 BC. Their alphabet had 22 letters and it is (7) ___ that it lasted for 1000 years. The first two signs were called 'aleph' and 'beth', which in Greek became 'alpha' and 'beta', which gave us the (8) ___ word 'alphabet'.\nThe modern European alphabet is based on the Greek and (9) ___ to other European countries under the Romans. A number of changes took (10) ___ as time (11) ___. The Romans added the letter G, and the letters J and V were (12) ___ to people in Shakespeare's time.\nIf we (13) ___ the history of punctuation, we also find some interesting facts. The Romans used to write quaesto at the end of a sentence in (14) ___ to show that it was a question. They started to write Qo in (15) ___ of the whole word, and then put the Q above the o. In the end, that became the question mark '?'.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The development of writing ___ a huge difference to the world...",
+          "options": [
+            "did",
+            "had",
+            "made",
+            "took"
+          ],
+          "answer": "made"
+        },
+        {
+          "num": 2,
+          "prompt": "...and we might see it as the beginning of the ___.",
+          "options": [
+            "media",
+            "bulletin",
+            "programme",
+            "journalism"
+          ],
+          "answer": "media"
+        },
+        {
+          "num": 3,
+          "prompt": "Pieces of pottery with marks on that are probably numbers have been ___ in China...",
+          "options": [
+            "invented",
+            "displayed",
+            "discovered",
+            "appeared"
+          ],
+          "answer": "discovered"
+        },
+        {
+          "num": 4,
+          "prompt": "Hieroglyphics and other forms of 'picture writing' developed in the ___ around Mesopotamia...",
+          "options": [
+            "distance",
+            "area",
+            "length",
+            "earth"
+          ],
+          "answer": "area"
+        },
+        {
+          "num": 5,
+          "prompt": "...where the ___ Sumerian civilization was based, from around 3300 BC onwards.",
+          "options": [
+            "antique",
+            "old-fashioned",
+            "ancient",
+            "dated"
+          ],
+          "answer": "ancient"
+        },
+        {
+          "num": 6,
+          "prompt": "However, the first ___ alphabet was used by the Phoenicians around 1050 BC.",
+          "options": [
+            "true",
+            "accurate",
+            "exact",
+            "precise"
+          ],
+          "answer": "true"
+        },
+        {
+          "num": 7,
+          "prompt": "Their alphabet had 22 letters and it is ___ that it lasted for 1000 years.",
+          "options": [
+            "observed",
+            "measured",
+            "counted",
+            "estimated"
+          ],
+          "answer": "estimated"
+        },
+        {
+          "num": 8,
+          "prompt": "...which gave us the ___ word 'alphabet'.",
+          "options": [
+            "new",
+            "trendy",
+            "modern",
+            "fashionable"
+          ],
+          "answer": "modern"
+        },
+        {
+          "num": 9,
+          "prompt": "The modern European alphabet is based on the Greek and ___ to other European countries under the Romans.",
+          "options": [
+            "spread",
+            "appeared",
+            "was",
+            "occurred"
+          ],
+          "answer": "spread"
+        },
+        {
+          "num": 10,
+          "prompt": "A number of changes took ___...",
+          "options": [
+            "place",
+            "part",
+            "control",
+            "account"
+          ],
+          "answer": "place"
+        },
+        {
+          "num": 11,
+          "prompt": "...as time ___.",
+          "options": [
+            "spent",
+            "passed",
+            "went",
+            "developed"
+          ],
+          "answer": "passed"
+        },
+        {
+          "num": 12,
+          "prompt": "The Romans added the letter G, and the letters J and V were ___ to people in Shakespeare's time.",
+          "options": [
+            "infamous",
+            "unpopular",
+            "unknown",
+            "hidden"
+          ],
+          "answer": "unknown"
+        },
+        {
+          "num": 13,
+          "prompt": "If we ___ the history of punctuation, we also find some interesting facts.",
+          "options": [
+            "look into",
+            "bring on",
+            "make off",
+            "hold up"
+          ],
+          "answer": "look into"
+        },
+        {
+          "num": 14,
+          "prompt": "The Romans used to write quaesto at the end of a sentence in ___ to show that it was a question.",
+          "options": [
+            "turn",
+            "fact",
+            "order",
+            "intention"
+          ],
+          "answer": "order"
+        },
+        {
+          "num": 15,
+          "prompt": "They started to write Qo in ___ of the whole word...",
+          "options": [
+            "position",
+            "space",
+            "spot",
+            "place"
+          ],
+          "answer": "place"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 16,
+          "prompt": "I was disappointed that the restaurant had ___ flowers on the table.",
+          "options": [
+            "false",
+            "untrue",
+            "artificial",
+            "forged"
+          ],
+          "answer": "artificial"
+        },
+        {
+          "num": 17,
+          "prompt": "Sarah and Michael's ___ seems to make both of them unhappy.",
+          "options": [
+            "connection",
+            "bond",
+            "relationship",
+            "link"
+          ],
+          "answer": "relationship"
+        },
+        {
+          "num": 18,
+          "prompt": "Anybody found stealing from this shop will be ___.",
+          "options": [
+            "prosecuted",
+            "persuaded",
+            "provoked",
+            "persecuted"
+          ],
+          "answer": "prosecuted"
+        },
+        {
+          "num": 19,
+          "prompt": "Grace thinks she's very ___, but I don't think many people like her, really.",
+          "options": [
+            "famous",
+            "known",
+            "recognisable",
+            "popular"
+          ],
+          "answer": "popular"
+        },
+        {
+          "num": 20,
+          "prompt": "I glanced at the newspaper and saw that the ___ said 'President Resigns'.",
+          "options": [
+            "headline",
+            "subtitle",
+            "heading",
+            "chapter"
+          ],
+          "answer": "headline"
+        },
+        {
+          "num": 21,
+          "prompt": "If our flight is delayed, will we ___ our connection in Los Angeles?",
+          "options": [
+            "drop",
+            "miss",
+            "lose",
+            "lack"
+          ],
+          "answer": "miss"
+        },
+        {
+          "num": 22,
+          "prompt": "The doctor told Bill that he needed ___ on his arm.",
+          "options": [
+            "operation",
+            "surgery",
+            "remedy",
+            "cure"
+          ],
+          "answer": "surgery"
+        },
+        {
+          "num": 23,
+          "prompt": "The judge looked at the ___ and reminded him that he had to tell the whole truth.",
+          "options": [
+            "bystander",
+            "onlooker",
+            "witness",
+            "viewer"
+          ],
+          "answer": "witness"
+        },
+        {
+          "num": 24,
+          "prompt": "I think my favourite ___ is probably table tennis.",
+          "options": [
+            "athletics",
+            "exercise",
+            "sport",
+            "gym"
+          ],
+          "answer": "sport"
+        },
+        {
+          "num": 25,
+          "prompt": "The actor, Michael Read, was today ___ with robbery.",
+          "options": [
+            "charged",
+            "accused",
+            "arrested",
+            "suspected"
+          ],
+          "answer": "charged"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Your first telescope",
+      "passage": "Many people look up at (26) ___ night sky and become fascinated by the wonders of the universe. (27) ___ that sounds like you, then perhaps it's time you got your own telescope. Astronomy (28) ___ be a great hobby and we've provided this simple guide for those of you thinking of (29) ___ it up.\n\nWhat if I don't have much money?\nTry a pair of binoculars. You can still see a lot, as (30) ___ as you don't expect to see so (31) ___ detail. Explore the Moon and the stars – and who knows? You might (32) ___ discover a comet! Remember, though, that you (33) ___ never look at the Sun directly through binoculars or a telescope.\n\nWhat kind of telescope do I need?\nDepending on what you want to do, you need to choose (34) ___ a refracting and a reflecting telescope. A refracting telescope (with two glass lenses) is (35) ___ great way of quickly (36) ___ your way around the heavens. As well as more stars (37) ___ you can imagine, there are the planets to explore! You should have no difficulty (38) ___ finding Mars and even Saturn, with its fantastic rings. If you want to really explore the universe, then you (39) ___ need a reflecting telescope (with a mirror). These telescopes are much (40) ___ at collecting light and allow you to see things in amazing detail!\nWhatever you decide, welcome to the wonderful world of astronomy!",
+      "blanks": [
+        {
+          "num": 26,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 27,
+          "answers": [
+            "If",
+            "if"
+          ]
+        },
+        {
+          "num": 28,
+          "answers": [
+            "can"
+          ]
+        },
+        {
+          "num": 29,
+          "answers": [
+            "taking"
+          ]
+        },
+        {
+          "num": 30,
+          "answers": [
+            "long"
+          ]
+        },
+        {
+          "num": 31,
+          "answers": [
+            "much"
+          ]
+        },
+        {
+          "num": 32,
+          "answers": [
+            "even"
+          ]
+        },
+        {
+          "num": 33,
+          "answers": [
+            "should",
+            "must"
+          ]
+        },
+        {
+          "num": 34,
+          "answers": [
+            "between"
+          ]
+        },
+        {
+          "num": 35,
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 36,
+          "answers": [
+            "learning",
+            "finding"
+          ]
+        },
+        {
+          "num": 37,
+          "answers": [
+            "than"
+          ]
+        },
+        {
+          "num": 38,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 39,
+          "answers": [
+            "will"
+          ]
+        },
+        {
+          "num": 40,
+          "answers": [
+            "better"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 41,
+          "prompt": "I think the discussion has gone on ___ and we should make a decision.",
+          "options": [
+            "enough long",
+            "such long",
+            "long enough",
+            "so long"
+          ],
+          "answer": "long enough"
+        },
+        {
+          "num": 42,
+          "prompt": "'Did you call John?' 'No, because I ___ go out. I'll try him later today.'",
+          "options": [
+            "had to",
+            "must",
+            "might",
+            "need"
+          ],
+          "answer": "had to"
+        },
+        {
+          "num": 43,
+          "prompt": "There ___ be a lot more open space around here before they built the new underground station.",
+          "options": [
+            "would",
+            "used to",
+            "used",
+            "got used to"
+          ],
+          "answer": "used to"
+        },
+        {
+          "num": 44,
+          "prompt": "If you hadn't lost the pieces, we ___ a game of chess.",
+          "options": [
+            "couldn't have had",
+            "can't have",
+            "may have",
+            "could have"
+          ],
+          "answer": "could have"
+        },
+        {
+          "num": 45,
+          "prompt": "'Why are you taking your PlayStation games?' 'Oh, just ___ Tommy wants to borrow them.'",
+          "options": [
+            "as long as",
+            "in case",
+            "provided that",
+            "unless"
+          ],
+          "answer": "in case"
+        },
+        {
+          "num": 46,
+          "prompt": "I suppose we really ___ to book our ferry tickets in advance.",
+          "options": [
+            "should",
+            "can",
+            "must",
+            "ought"
+          ],
+          "answer": "ought"
+        },
+        {
+          "num": 47,
+          "prompt": "I'm afraid we've run out of ___ this week, so we'll see you at the same time tomorrow for It's Worth a Million!",
+          "options": [
+            "the time",
+            "some time",
+            "time",
+            "a time"
+          ],
+          "answer": "time"
+        },
+        {
+          "num": 48,
+          "prompt": "The man might have got away with the crime if the policeman ___ him.",
+          "options": [
+            "wasn't seeing",
+            "hadn't seen",
+            "didn't see",
+            "wouldn't have seen"
+          ],
+          "answer": "hadn't seen"
+        },
+        {
+          "num": 49,
+          "prompt": "'I've been reading a great book.' 'I seem to be ___ busy to find the time for reading these days.'",
+          "options": [
+            "so",
+            "too",
+            "such",
+            "enough"
+          ],
+          "answer": "too"
+        },
+        {
+          "num": 50,
+          "prompt": "The hotel has a poor reputation and ___ people want to stay there.",
+          "options": [
+            "little",
+            "a few",
+            "a little",
+            "few"
+          ],
+          "answer": "few"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Match to make sentences. There is one extra letter you will not use. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 51,
+          "text": "The Pattersons have decided to pull"
+        },
+        {
+          "num": 52,
+          "text": "Mr Greene seems to find it difficult to get"
+        },
+        {
+          "num": 53,
+          "text": "We haven't made a final decision, but we've narrowed it"
+        },
+        {
+          "num": 54,
+          "text": "Dad thought it might be a good idea to look"
+        },
+        {
+          "num": 55,
+          "text": "It seems that Matt has fallen"
+        },
+        {
+          "num": 56,
+          "text": "I think it was Bob who came"
+        },
+        {
+          "num": 57,
+          "text": "The holiday started okay and then turned"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "down to France or Spain for this summer's holiday."
+        },
+        {
+          "key": "B",
+          "text": "up the train times on the Internet."
+        },
+        {
+          "key": "C",
+          "text": "up with the idea of going to Poland."
+        },
+        {
+          "key": "D",
+          "text": "out with Dave over their holiday plans."
+        },
+        {
+          "key": "E",
+          "text": "on with our holiday as if nothing had happened."
+        },
+        {
+          "key": "F",
+          "text": "out of our trip together because Angie's got a fever."
+        },
+        {
+          "key": "G",
+          "text": "into a bit of a nightmare when our luggage got lost."
+        },
+        {
+          "key": "H",
+          "text": "on with people from other countries."
+        }
+      ],
+      "answers": {
+        "51": "F",
+        "52": "H",
+        "53": "A",
+        "54": "B",
+        "55": "D",
+        "56": "C",
+        "57": "G"
+      }
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 58,
+          "prompt": "I lost my keys once before this month.",
+          "keyword": "second",
+          "prefix": "This is the",
+          "suffix": "my keys this month.",
+          "answers": [
+            "second time I have lost",
+            "second time I've lost"
+          ]
+        },
+        {
+          "num": 59,
+          "prompt": "I started playing squash six years ago.",
+          "keyword": "for",
+          "prefix": "I",
+          "suffix": "six years.",
+          "answers": [
+            "have been playing squash for",
+            "'ve been playing squash for"
+          ]
+        },
+        {
+          "num": 60,
+          "prompt": "I can't wait until I'm old enough to go to a match on my own.",
+          "keyword": "forward",
+          "prefix": "I'm really",
+          "suffix": "old enough to go to a match on my own.",
+          "answers": [
+            "looking forward to being"
+          ]
+        },
+        {
+          "num": 61,
+          "prompt": "Accidents are often caused by careless driving.",
+          "keyword": "results",
+          "prefix": "Careless driving",
+          "suffix": "accidents.",
+          "answers": [
+            "often results in"
+          ]
+        },
+        {
+          "num": 62,
+          "prompt": "It's a waste of time denying that you did it when we've got proof.",
+          "keyword": "point",
+          "prefix": "There",
+          "suffix": "that you did it when we've got proof.",
+          "answers": [
+            "is no point in denying",
+            "is no point denying",
+            "is not point in denying",
+            "is not point denying"
+          ]
+        },
+        {
+          "num": 63,
+          "prompt": "Don't you wish you could travel into space?",
+          "keyword": "able",
+          "prefix": "Wouldn't you love",
+          "suffix": "into space?",
+          "answers": [
+            "to be able to travel"
+          ]
+        },
+        {
+          "num": 64,
+          "prompt": "I called the travel agent to check that I had the right timetable.",
+          "keyword": "make",
+          "prefix": "I called the travel agent to",
+          "suffix": "I had the right timetable.",
+          "answers": [
+            "make sure",
+            "make sure that",
+            "make certain",
+            "make certain that"
+          ]
+        },
+        {
+          "num": 65,
+          "prompt": "I'm afraid you're too young to go down the water slide.",
+          "keyword": "old",
+          "prefix": "I'm afraid you",
+          "suffix": "to go down the water slide.",
+          "answers": [
+            "are not old enough",
+            "aren't old enough"
+          ]
+        },
+        {
+          "num": 66,
+          "prompt": "My mum says doctors weren't so expensive in the past.",
+          "keyword": "used",
+          "prefix": "My mum says doctors",
+          "suffix": "so expensive.",
+          "answers": [
+            "never used to be",
+            "used not to be"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number. (1 mark per answer)",
+      "type": "passage-error",
+      "passage": "Our media project\n67 I had a great week at school! We were been having a media\n68 studies lesson when our teacher told to us that we were going\n69 to make a radio advert for the school! I was really keen on\n70 to be involved because I've always had been interested in a\n71 career in the television. She asked us to plan our advert in\n72 detail and to write a script. Most people found it out difficult\n73 to come up with ideas, but I didn't. I decided that I would have\n74 interviews with people who were used to go to the school,\n75 commenting on how they had benefited them from going to that\n76 school. My teacher thought it was a great idea and said I should\n77 to see if I could find some ex-students. I asked the head and\n78 she gave me a few phone numbers. When I called them and\n79 explained them what I wanted to do, they were all happy to\n80 help. I am going to visit them with a tape recorder and record\n81 that what they say. Media studies is definitely turning out to be\nmy favourite subject!",
+      "items": [
+        {
+          "num": 67,
+          "wrong": "I had a great week at school! We were been having a media",
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 68,
+          "wrong": "studies lesson when our teacher told to us that we were going",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 69,
+          "wrong": "to make a radio advert for the school! I was really keen on",
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 70,
+          "wrong": "to be involved because I've always had been interested in a",
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 71,
+          "wrong": "career in the television. She asked us to plan our advert in",
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 72,
+          "wrong": "detail and to write a script. Most people found it out difficult",
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 73,
+          "wrong": "to come up with ideas, but I didn't. I decided that I would have",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 74,
+          "wrong": "interviews with people who were used to go to the school,",
+          "answers": [
+            "were"
+          ]
+        },
+        {
+          "num": 75,
+          "wrong": "commenting on how they had benefited them from going to that",
+          "answers": [
+            "them"
+          ]
+        },
+        {
+          "num": 76,
+          "wrong": "school. My teacher thought it was a great idea and said I should",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 77,
+          "wrong": "to see if I could find some ex-students. I asked the head and",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 78,
+          "wrong": "she gave me a few phone numbers. When I called them and",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 79,
+          "wrong": "explained them what I wanted to do, they were all happy to",
+          "answers": [
+            "them"
+          ]
+        },
+        {
+          "num": 80,
+          "wrong": "help. I am going to visit them with a tape recorder and record",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 81,
+          "wrong": "that what they say. Media studies is definitely turning out to be",
+          "answers": [
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "DISHONEST AND DUMB",
+      "passage": "Some (82) ___ (CRIME) become known for their intelligence and avoid being caught for years. Others are just so stupid that it seems (83) ___ (RIDICULE). Take, for instance, one (84) ___ (ROB), who decided that he was feeling a little tired half-way through burgling a house. Seeing the (85) ___ (COMFORT) bed, he decided to take a nap. It may seem (86) ___ (BELIEF), but he was still asleep when the owners got home! They (87) ___ (NERVOUS) called the police, who came to arrest Sleeping Beauty right away! Another (88) ___ (HUMOUR) story is that of the man who stole a (89) ___ (SECURE) camera. He managed to steal the camera (90) ___ (EQUIP), but left the tape behind. It was used as (91) ___ (EVIDENT) in court because, of course, it showed him taking the camera!",
+      "blanks": [
+        {
+          "num": 82,
+          "answers": [
+            "criminals"
+          ]
+        },
+        {
+          "num": 83,
+          "answers": [
+            "ridiculous"
+          ]
+        },
+        {
+          "num": 84,
+          "answers": [
+            "robber"
+          ]
+        },
+        {
+          "num": 85,
+          "answers": [
+            "comfortable"
+          ]
+        },
+        {
+          "num": 86,
+          "answers": [
+            "unbelievable"
+          ]
+        },
+        {
+          "num": 87,
+          "answers": [
+            "nervously"
+          ]
+        },
+        {
+          "num": 88,
+          "answers": [
+            "humorous"
+          ]
+        },
+        {
+          "num": 89,
+          "answers": [
+            "security"
+          ]
+        },
+        {
+          "num": 90,
+          "answers": [
+            "equipment"
+          ]
+        },
+        {
+          "num": 91,
+          "answers": [
+            "evidence"
+          ]
+        }
+      ]
+    }
+  ]
+}

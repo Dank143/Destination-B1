@@ -1,0 +1,424 @@
+{
+  "id": "review-1",
+  "number": 1,
+  "type": "review",
+  "title": "Review 1",
+  "subtitle": "Units 1 and 2",
+  "unitsCovered": [
+    1,
+    2
+  ],
+  "bookPages": "16-17",
+  "pdfPages": [
+    18,
+    19
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "The Great British Seaside",
+      "passage": "What (1) ___ the phrase 'the great British seaside' bring to mind? Most people, if asked to respond (2) ___ the top of their heads, associate (3) ___ on holiday to places such as Blackpool or Torquay with poor weather, old, faded attractions and a low standard of accommodation. These days, when people are more likely to go abroad to (4) ___ the sights, traditional British seaside towns (5) ___ suffering from an image problem. Now, finally, some of the resorts (6) ___ decided to bring their images up to date in the hope that a (7) ___ of direction will bring back the tourists. Many will need a lot of convincing, but those that (8) ___ come will find that today's Blackpool differs quite a bit (9) ___ the picture postcard past.\n\nAfter years of neglect, Blackpool has to work hard to catch (10) ___ with foreign destinations but that's precisely what it (11) ___ doing. It's the first time so much (12) ___ happened to improve the place in such a short time. A massive building project, including a new casino and indoor entertainment centre, (13) ___ that rainy days are no longer a problem. And it appears (14) ___ be working. As the tourists start to make (15) ___ the bright lights of Blackpool once again, it seems that the great British seaside has a bright future ahead.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "does"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "off"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "going"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "see"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "change"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "do"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "has"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "means"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 16,
+          "prompt": "I've always wanted to be a travel ___ (PHOTOGRAPH) and take pictures of exotic places.",
+          "answers": [
+            [
+              "photographer"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "None of us were sure which ___ (DIRECT) to go in, so we got out the map.",
+          "answers": [
+            [
+              "direction"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Since I was here five years ago, Delhi has changed so much that it's practically ___ (RECOGNISE).",
+          "answers": [
+            [
+              "unrecognisable"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "Once we got to the station, I quickly looked through the ___ (TIME) to see when the next train was.",
+          "answers": [
+            [
+              "timetable"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I've got a cousin at university who is studying ___ (TOUR) and hopes to open a hotel.",
+          "answers": [
+            [
+              "tourism"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "As we got closer to the Amazonian village, the ___ (INHABIT) came out to meet us.",
+          "answers": [
+            [
+              "inhabitants"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "The ___ (ARRIVE) of Flight 472 from Amsterdam has been delayed by one hour.",
+          "answers": [
+            [
+              "arrival"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 23,
+          "prompt": "As soon as we got on the plane, the pilot told us to get off again.",
+          "keyword": "just",
+          "prefix": "We",
+          "suffix": "the plane when the pilot told us to get off again.",
+          "answers": [
+            "had just got on",
+            "'d just got on"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "We arrived in Budapest two days ago.",
+          "keyword": "for",
+          "prefix": "We",
+          "suffix": "two days.",
+          "answers": [
+            "have been in Budapest for",
+            "'ve been in Budapest for"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I visited Paris once before.",
+          "keyword": "second",
+          "prefix": "This is the",
+          "suffix": "Paris.",
+          "answers": [
+            "second time I've visited",
+            "second time I have visited"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I find it hard to go at the same speed as my husband on walking holidays.",
+          "keyword": "up",
+          "prefix": "I find it hard to",
+          "suffix": "my husband on walking holidays.",
+          "answers": [
+            "keep up with"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "Joan has always been very fond of travelling and has been everywhere.",
+          "keyword": "keen",
+          "prefix": "Joan has always been very",
+          "suffix": "and has been everywhere.",
+          "answers": [
+            "keen on travelling"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "We drove away as fast as we could, ready to begin our adventure.",
+          "keyword": "full",
+          "prefix": "We drove away",
+          "suffix": ", ready to begin our adventure.",
+          "answers": [
+            "at full speed"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "As the storm started, we went towards the old house.",
+          "keyword": "direction",
+          "prefix": "As the storm started, we went",
+          "suffix": "the old house.",
+          "answers": [
+            "in the direction of"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "I'm sorry I didn't look at the hotel room before I booked it.",
+          "keyword": "regret",
+          "prefix": "I",
+          "suffix": "the hotel room before I booked it.",
+          "answers": [
+            "regret not looking at"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 31,
+          "prompt": "Our next door neighbour ___ his car every Sunday.",
+          "options": [
+            "is washing",
+            "washes",
+            "has washed",
+            "is wash"
+          ],
+          "answer": "washes"
+        },
+        {
+          "num": 32,
+          "prompt": "Last summer, I ___ to the beach almost every day.",
+          "options": [
+            "went",
+            "was going",
+            "have been",
+            "have been going"
+          ],
+          "answer": "went"
+        },
+        {
+          "num": 33,
+          "prompt": "'Whose is this plane ticket on the floor?' 'Oh, it ___ to me. Thank you.'",
+          "options": [
+            "is belonging",
+            "belongs",
+            "has belonged",
+            "belonged"
+          ],
+          "answer": "belongs"
+        },
+        {
+          "num": 34,
+          "prompt": "'I'm really tired of travelling so much.' 'I thought you ___ a bit quiet.'",
+          "options": [
+            "were seeming",
+            "have seemed",
+            "have been seeming",
+            "seemed"
+          ],
+          "answer": "seemed"
+        },
+        {
+          "num": 35,
+          "prompt": "'You look thoughtful.' 'I ___ about our holiday last year.'",
+          "options": [
+            "just think",
+            "had just thought",
+            "am just think",
+            "was just thinking"
+          ],
+          "answer": "was just thinking"
+        },
+        {
+          "num": 36,
+          "prompt": "'You went to Chile, didn't you?' 'No, but I ___ to Peru, which is right next door.'",
+          "options": [
+            "had gone",
+            "was gone",
+            "did go",
+            "was going"
+          ],
+          "answer": "did go"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 37,
+          "prompt": "Three people were captured at the ___ today trying to get into the country.",
+          "options": [
+            "line",
+            "equator",
+            "border",
+            "edge"
+          ],
+          "answer": "border"
+        },
+        {
+          "num": 38,
+          "prompt": "There's a fantastic ___ from the top of the Empire State Building!",
+          "options": [
+            "view",
+            "sight",
+            "appearance",
+            "look"
+          ],
+          "answer": "view"
+        },
+        {
+          "num": 39,
+          "prompt": "Once we get to the hotel, let's just ___ quickly and then do a bit of sightseeing.",
+          "options": [
+            "set down",
+            "make up",
+            "check in",
+            "turn up"
+          ],
+          "answer": "check in"
+        },
+        {
+          "num": 40,
+          "prompt": "I'm going to ask for directions because I think we've ___ our way.",
+          "options": [
+            "missed",
+            "misplaced",
+            "mistaken",
+            "lost"
+          ],
+          "answer": "lost"
+        },
+        {
+          "num": 41,
+          "prompt": "We usually do go by train, even though the car ___ is a lot quicker.",
+          "options": [
+            "travel",
+            "journey",
+            "trip",
+            "voyage"
+          ],
+          "answer": "journey"
+        },
+        {
+          "num": 42,
+          "prompt": "Passengers requiring a special meal during the flight should inform the airline in ___.",
+          "options": [
+            "ahead",
+            "front",
+            "advance",
+            "forward"
+          ],
+          "answer": "advance"
+        }
+      ]
+    }
+  ]
+}

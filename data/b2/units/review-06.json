@@ -1,0 +1,452 @@
+{
+  "id": "review-6",
+  "number": 6,
+  "type": "review",
+  "title": "Review 6",
+  "subtitle": "Units 11 and 12",
+  "unitsCovered": [
+    11,
+    12
+  ],
+  "bookPages": "76-77",
+  "pdfPages": [
+    78,
+    79
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "STOP PRESS",
+      "passage": "Frank Turner, the (1) ___ in a trial that has attracted national attention, was today convicted of murder. The police (2) ___ lasted for a year and during the trial over 100 hours of (3) ___ were heard. Turner's (4) ___ had all argued that he was not in the area at the time, but could not provide the necessary (5) ___. Police described Turner as a well-known (6) ___ who was responsible for many (7) ___ in the local region. This is not Turner's first (8) ___. Seven years ago, he was found guilty of (9) ___ and served three years in prison. The judge is expected to sentence Turner to a period of (10) ___ later this week.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "ACCUSE",
+          "answers": [
+            "accused"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "INVESTIGATE",
+          "answers": [
+            "investigation"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "EVIDENT",
+          "answers": [
+            "evidence"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "LAW",
+          "answers": [
+            "lawyers"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "PROVE",
+          "answers": [
+            "proof"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "THEFT",
+          "answers": [
+            "thief"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "ROB",
+          "answers": [
+            "robberies"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "CONVICT",
+          "answers": [
+            "conviction"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "FORGE",
+          "answers": [
+            "forgery"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "PRISON",
+          "answers": [
+            "imprisonment"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 11,
+          "text": "I heard that they're going to bring ..."
+        },
+        {
+          "num": 12,
+          "text": "Police are appealing for members of the public to come ..."
+        },
+        {
+          "num": 13,
+          "text": "Nobody was convinced when the man claimed the gun had gone ..."
+        },
+        {
+          "num": 14,
+          "text": "The policewoman started to take ..."
+        },
+        {
+          "num": 15,
+          "text": "Lots of old people have been taken ..."
+        },
+        {
+          "num": 16,
+          "text": "Peterson was found guilty of holding ..."
+        },
+        {
+          "num": 17,
+          "text": "Many people get ..."
+        },
+        {
+          "num": 18,
+          "text": "The policeman decided to let Shaun ..."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "off accidentally in his hand."
+        },
+        {
+          "key": "B",
+          "text": "away with serious crimes every day."
+        },
+        {
+          "key": "C",
+          "text": "in by this trick and have lost a lot of money."
+        },
+        {
+          "key": "D",
+          "text": "forward with any information they feel might be useful."
+        },
+        {
+          "key": "E",
+          "text": "up the bank and was sentenced to five years in prison."
+        },
+        {
+          "key": "F",
+          "text": "off this time, but told him that he wouldn't be so lucky next time."
+        },
+        {
+          "key": "G",
+          "text": "in a law banning smoking in public places."
+        },
+        {
+          "key": "H",
+          "text": "down everything I was saying and I knew I was in serious trouble."
+        }
+      ],
+      "answers": {
+        "11": "G",
+        "12": "D",
+        "13": "A",
+        "14": "H",
+        "15": "C",
+        "16": "E",
+        "17": "B",
+        "18": "F"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Police said there hadn't been a crime as bad as this in over ten years.",
+          "keyword": "the",
+          "prefix": "Police described it",
+          "suffix": "over ten years.",
+          "answers": [
+            "as the worst crime in"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Some people don't respect the law.",
+          "keyword": "have",
+          "prefix": "Some people",
+          "suffix": "the law.",
+          "answers": [
+            "have no respect for"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "The laws in some countries are so strict that people have very little freedom.",
+          "keyword": "such",
+          "prefix": "Some countries",
+          "suffix": "people have very little freedom.",
+          "answers": [
+            "have such strict laws that",
+            "have such strict laws"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "The girl was too young to go to prison.",
+          "keyword": "old",
+          "prefix": "The girl",
+          "suffix": "to go to prison.",
+          "answers": [
+            "was not old enough",
+            "wasn't old enough"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "The witness thought I was the thief, but realised that she was wrong.",
+          "keyword": "for",
+          "prefix": "The witness",
+          "suffix": ", but realised that she was wrong.",
+          "answers": [
+            "took me for the thief",
+            "mistook me for the thief"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Nobody in the country knows the law as well as Mr Parkhurst.",
+          "keyword": "than",
+          "prefix": "Mr Parkhurst knows the law",
+          "suffix": "in the country.",
+          "answers": [
+            "better than anyone",
+            "better than anyone else",
+            "better than anybody",
+            "better than anybody else"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "There have been so many robberies lately that people are afraid.",
+          "keyword": "such",
+          "prefix": "There have been",
+          "suffix": "robberies lately that people are afraid.",
+          "answers": [
+            "such a lot of"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Even though we weren't old enough, we managed to get into the night club.",
+          "keyword": "too",
+          "prefix": "Even though we",
+          "suffix": ", we managed to get into the night club.",
+          "answers": [
+            "were too young"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "The judge told the jury to consider the man's past life.",
+          "keyword": "account",
+          "prefix": "The judge told the jury to",
+          "suffix": "the man's past life.",
+          "answers": [
+            "take into account"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 28,
+          "prompt": "I had ___ a bad time in prison that I never want to go there again.",
+          "options": [
+            "too",
+            "so",
+            "such",
+            "quite"
+          ],
+          "answer": "such"
+        },
+        {
+          "num": 29,
+          "prompt": "One problem is that we don't have ___ officers on the streets.",
+          "options": [
+            "so a lot of",
+            "too many",
+            "enough",
+            "such many"
+          ],
+          "answer": "enough"
+        },
+        {
+          "num": 30,
+          "prompt": "I can't get a car yet because I'm not ___ to drive.",
+          "options": [
+            "enough old",
+            "quite old",
+            "so old",
+            "old enough"
+          ],
+          "answer": "old enough"
+        },
+        {
+          "num": 31,
+          "prompt": "Some crimes seem to be ___ in this country than in others.",
+          "options": [
+            "much less common",
+            "the least common",
+            "too little common",
+            "little common enough"
+          ],
+          "answer": "much less common"
+        },
+        {
+          "num": 32,
+          "prompt": "Police blamed the robberies ___ a local gang.",
+          "options": [
+            "with",
+            "on",
+            "for",
+            "to"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 33,
+          "prompt": "My grandma says there was ___ a lot of crime when she was young that nobody trusted anybody else.",
+          "options": [
+            "too",
+            "so",
+            "such",
+            "quite"
+          ],
+          "answer": "such"
+        },
+        {
+          "num": 34,
+          "prompt": "It became ___ as I walked home and I began to get slightly nervous.",
+          "options": [
+            "enough dark",
+            "such dark",
+            "quite dark",
+            "so dark enough"
+          ],
+          "answer": "quite dark"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "The prisoner knew he had ___ a mistake and would regret it forever.",
+          "options": [
+            "got",
+            "taken",
+            "done",
+            "made"
+          ],
+          "answer": "made"
+        },
+        {
+          "num": 36,
+          "prompt": "The boy ___ that he had had anything to do with the break-in.",
+          "options": [
+            "refused",
+            "denied",
+            "objected",
+            "rejected"
+          ],
+          "answer": "denied"
+        },
+        {
+          "num": 37,
+          "prompt": "Suddenly, someone shouted, 'Thief!' and the man quickly ___ on a motorbike.",
+          "options": [
+            "took in",
+            "made off",
+            "came forward",
+            "handed in"
+          ],
+          "answer": "made off"
+        },
+        {
+          "num": 38,
+          "prompt": "Do you have ___ to take that bicycle?",
+          "options": [
+            "allowance",
+            "exception",
+            "willingness",
+            "permission"
+          ],
+          "answer": "permission"
+        },
+        {
+          "num": 39,
+          "prompt": "He said it was an accident, but I know he did it on ___.",
+          "options": [
+            "purpose",
+            "aim",
+            "goal",
+            "reason"
+          ],
+          "answer": "purpose"
+        },
+        {
+          "num": 40,
+          "prompt": "Things started to ___ wrong for the robbers when the alarm went off.",
+          "options": [
+            "take",
+            "have",
+            "go",
+            "come"
+          ],
+          "answer": "go"
+        },
+        {
+          "num": 41,
+          "prompt": "The sign says that all shoplifters will be ___.",
+          "options": [
+            "persecuted",
+            "disproved",
+            "prosecuted",
+            "prohibited"
+          ],
+          "answer": "prosecuted"
+        }
+      ]
+    }
+  ]
+}

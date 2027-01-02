@@ -1,0 +1,1284 @@
+{
+  "id": "unit-12",
+  "number": 12,
+  "type": "vocabulary",
+  "title": "The law and crime",
+  "bookPages": "72-75",
+  "pdfPages": [
+    74,
+    75,
+    76,
+    77
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "proof",
+        "pos": "noun",
+        "definition": "information or evidence that shows that something is definitely true"
+      },
+      {
+        "word": "evidence",
+        "pos": "noun",
+        "definition": "facts, statements or objects that help to prove whether someone has committed a crime"
+      },
+      {
+        "word": "suspect",
+        "pos": "verb",
+        "definition": "to believe that something is true"
+      },
+      {
+        "word": "arrest",
+        "pos": "verb",
+        "definition": "if the police arrest someone, they take that person to a police station because they think that he or she has committed a crime"
+      },
+      {
+        "word": "charge",
+        "pos": "verb",
+        "definition": "to accuse someone of committing a crime"
+      },
+      {
+        "word": "suspect",
+        "pos": "noun",
+        "definition": "someone who might have committed a crime"
+      },
+      {
+        "word": "accused",
+        "pos": "noun",
+        "definition": "someone who is accused of a crime in a court of law"
+      },
+      {
+        "word": "decision",
+        "pos": "noun",
+        "definition": "a choice that you make after you have thought carefully about something"
+      },
+      {
+        "word": "verdict",
+        "pos": "noun",
+        "definition": "an official judgment made in a court"
+      },
+      {
+        "word": "commit",
+        "pos": "verb",
+        "definition": "to do something that is illegal or morally wrong"
+      },
+      {
+        "word": "break",
+        "pos": "verb",
+        "definition": "to fail to obey a rule or law"
+      },
+      {
+        "word": "rule",
+        "pos": "noun",
+        "definition": "a statement that explains what you can or cannot do in a particular situation"
+      },
+      {
+        "word": "law",
+        "pos": "noun",
+        "definition": "the system of rules that must be obeyed in society"
+      },
+      {
+        "word": "justice",
+        "pos": "noun",
+        "definition": "treatment of people that is fair and morally right"
+      },
+      {
+        "word": "right",
+        "pos": "noun",
+        "definition": "something that you are morally or legally allowed to do or have"
+      },
+      {
+        "word": "judge",
+        "pos": "noun",
+        "definition": "someone whose job is to make decisions in a court of law"
+      },
+      {
+        "word": "jury",
+        "pos": "noun",
+        "definition": "a group of members of the public who decide whether someone is guilty in a court case"
+      },
+      {
+        "word": "prosecute",
+        "pos": "verb",
+        "definition": "to officially accuse someone of a crime and ask a court of law to judge them"
+      },
+      {
+        "word": "persecute",
+        "pos": "verb",
+        "definition": "to treat someone very badly because of their race, religion or political beliefs"
+      },
+      {
+        "word": "capital punishment",
+        "pos": "noun",
+        "definition": "the punishment of legally killing someone who has committed a serious crime"
+      },
+      {
+        "word": "corporal punishment",
+        "pos": "noun",
+        "definition": "punishment that consists of hitting someone"
+      },
+      {
+        "word": "robber",
+        "pos": "noun",
+        "definition": "someone who steals money or property"
+      },
+      {
+        "word": "burglar",
+        "pos": "noun",
+        "definition": "someone who enters a building illegally in order to steal things"
+      },
+      {
+        "word": "thief",
+        "pos": "noun",
+        "definition": "someone who steals something"
+      },
+      {
+        "word": "vandal",
+        "pos": "noun",
+        "definition": "someone who deliberately damages or destroys things, especially public property"
+      },
+      {
+        "word": "hooligan",
+        "pos": "noun",
+        "definition": "someone who is noisy or violent in public places"
+      },
+      {
+        "word": "sentence",
+        "pos": "verb",
+        "definition": "if a judge sentences someone, they officially say what that person's punishment will be"
+      },
+      {
+        "word": "imprison",
+        "pos": "verb",
+        "definition": "to put someone in a prison, or to keep them in a place that they cannot escape from"
+      },
+      {
+        "word": "innocent",
+        "pos": "adjective",
+        "definition": "not guilty of a crime or anything bad"
+      },
+      {
+        "word": "guilty",
+        "pos": "adjective",
+        "definition": "someone who is guilty has committed a crime or has done something wrong"
+      },
+      {
+        "word": "witness",
+        "pos": "noun",
+        "definition": "someone who sees a crime, accident or other event happen"
+      },
+      {
+        "word": "bystander",
+        "pos": "noun",
+        "definition": "someone who sees an event happen, but who is not directly involved in it"
+      },
+      {
+        "word": "lawyer",
+        "pos": "noun",
+        "definition": "someone whose profession is to provide people with legal advice and services"
+      },
+      {
+        "word": "solicitor",
+        "pos": "noun",
+        "definition": "in the UK, a lawyer who gives legal advice, writes legal contracts, and represents people in the lower courts of law"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "back down",
+        "meaning": "stop demanding sth, stop saying that you will do sth"
+      },
+      {
+        "verb": "break out",
+        "meaning": "escape (from prison)"
+      },
+      {
+        "verb": "bring in",
+        "meaning": "introduce a new law or system"
+      },
+      {
+        "verb": "chase after",
+        "meaning": "follow sb/sth quickly in order to catch them"
+      },
+      {
+        "verb": "come forward",
+        "meaning": "offer help or information"
+      },
+      {
+        "verb": "get away with",
+        "meaning": "escape punishment for"
+      },
+      {
+        "verb": "go off",
+        "meaning": "explode; be fired (for a gun, usually accidentally)"
+      },
+      {
+        "verb": "hand in",
+        "meaning": "give to a person in authority"
+      },
+      {
+        "verb": "hold up",
+        "meaning": "rob while threatening violence; delay"
+      },
+      {
+        "verb": "let off",
+        "meaning": "give little or no punishment; make a bomb, etc explode"
+      },
+      {
+        "verb": "look into",
+        "meaning": "investigate"
+      },
+      {
+        "verb": "make off",
+        "meaning": "escape"
+      },
+      {
+        "verb": "take down",
+        "meaning": "write down what someone says"
+      },
+      {
+        "verb": "take in",
+        "meaning": "trick sb into believing sth that is not true"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "account",
+        "example": "on account of; take into account; account for sth"
+      },
+      {
+        "phrase": "advantage",
+        "example": "take advantage of sth/sb; have an advantage over sth/sb; at an advantage; an/one/etc advantage (of sth)"
+      },
+      {
+        "phrase": "blame",
+        "example": "be to blame (for sth/doing); get/take the blame (for sth/doing); put the blame on sth/sb; blame sth (on sb); blame sb for sth/doing"
+      },
+      {
+        "phrase": "damage",
+        "example": "do/cause damage (to sth)"
+      },
+      {
+        "phrase": "fault",
+        "example": "at fault; find fault with sth/sb"
+      },
+      {
+        "phrase": "intention",
+        "example": "have the/no intention of doing"
+      },
+      {
+        "phrase": "mistake",
+        "example": "make a mistake; a mistake (to do); mistake sb for sb; do sth by mistake"
+      },
+      {
+        "phrase": "necessary",
+        "example": "necessary (for sb) to do"
+      },
+      {
+        "phrase": "order",
+        "example": "in order; put sth in order; in order to do; give an order (to sb) (to do)"
+      },
+      {
+        "phrase": "permission",
+        "example": "give sb permission to do; ask (sb) for permission to do; have/ask for/get permission (from sb) to do"
+      },
+      {
+        "phrase": "purpose",
+        "example": "do sth on purpose; purpose of sth"
+      },
+      {
+        "phrase": "reason",
+        "example": "reason why; reason for sth; reason with sb"
+      },
+      {
+        "phrase": "solution",
+        "example": "have/find/think of/work out/come up with/figure out a solution (to sth)"
+      },
+      {
+        "phrase": "wrong",
+        "example": "do wrong; do the wrong thing; the wrong thing to do; go wrong; the wrong way up"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "accuse",
+        "forms": [
+          "accused",
+          "accusation"
+        ]
+      },
+      {
+        "root": "addict",
+        "forms": [
+          "addicted",
+          "addictive",
+          "addiction"
+        ]
+      },
+      {
+        "root": "convict",
+        "forms": [
+          "convicted",
+          "conviction"
+        ]
+      },
+      {
+        "root": "crime",
+        "forms": [
+          "criminal"
+        ]
+      },
+      {
+        "root": "evident",
+        "forms": [
+          "evidence",
+          "evidently"
+        ]
+      },
+      {
+        "root": "forge",
+        "forms": [
+          "forgery",
+          "forger"
+        ]
+      },
+      {
+        "root": "honest",
+        "forms": [
+          "dishonest",
+          "(dis)honesty",
+          "(dis)honestly"
+        ]
+      },
+      {
+        "root": "investigate",
+        "forms": [
+          "investigative",
+          "investigation",
+          "investigator"
+        ]
+      },
+      {
+        "root": "law",
+        "forms": [
+          "lawyer",
+          "(un)lawful"
+        ]
+      },
+      {
+        "root": "murder",
+        "forms": [
+          "murderer"
+        ]
+      },
+      {
+        "root": "offence",
+        "forms": [
+          "offensive",
+          "offend",
+          "offender"
+        ]
+      },
+      {
+        "root": "prison",
+        "forms": [
+          "prisoner",
+          "imprison(ed)",
+          "imprisonment"
+        ]
+      },
+      {
+        "root": "prove",
+        "forms": [
+          "proof",
+          "(un)proven",
+          "disprove"
+        ]
+      },
+      {
+        "root": "rob",
+        "forms": [
+          "robbery",
+          "robber"
+        ]
+      },
+      {
+        "root": "secure",
+        "forms": [
+          "insecure",
+          "(in)security"
+        ]
+      },
+      {
+        "root": "theft",
+        "forms": [
+          "thief"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "accuse sb of sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "arrest sb for sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "charge sb with sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "claim to be/do; claim that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "deny sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "doubt sth; doubt that; doubt if/whether"
+      },
+      {
+        "category": "patterns",
+        "pattern": "forgive sb for sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "glimpse sth; catch a glimpse of sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "guilty of sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "legal (for sb) to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "make sb do; be made to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "refuse to do sth; refuse sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "respect sth; respect sb for sth/doing; have respect for sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "threaten to do, threaten sb with sth"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Each of the words in bold is in the wrong sentence. Write the correct word on the line.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "All twelve members of the **witness** were convinced of Davidson's guilt. → ___",
+          "answers": [
+            [
+              "jury"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I don't think I'd ever **break** a serious crime. → ___",
+          "answers": [
+            [
+              "commit"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If the school **laws** aren't written down anywhere, how are we supposed to know what they are? → ___",
+          "answers": [
+            [
+              "rules"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "A psychiatrist was called as an expert **judge** during the trial. → ___",
+          "answers": [
+            [
+              "witness"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "If a parent smacks a child, that's an example of **commit** punishment. → ___",
+          "answers": [
+            [
+              "corporal"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Everyone should have the **jury** to a fair trial. → ___",
+          "answers": [
+            [
+              "right"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "If you **sentenced** the law, you deserve to be punished! → ___",
+          "answers": [
+            [
+              "break"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Governments must be allowed to introduce, change and scrap **bystanders**. → ___",
+          "answers": [
+            [
+              "laws"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Can you imagine what it's like being **justice** for years in a cell? → ___",
+          "answers": [
+            [
+              "imprisoned"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "It's very important that **capital** is seen to be done. → ___",
+          "answers": [
+            [
+              "justice"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Another phrase for '**right** punishment' is 'the death sentence'. → ___",
+          "answers": [
+            [
+              "capital"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The spy was **imprisoned** to life imprisonment. → ___",
+          "answers": [
+            [
+              "sentenced"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "A number of **rules** watched the robbers speed off in a getaway car. → ___",
+          "answers": [
+            [
+              "bystanders"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "'Silence in court!' shouted the **corporal** angrily. → ___",
+          "answers": [
+            [
+              "judge"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the crossword.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "hint": "2 Across (8)",
+          "prompt": "A football ___ is someone who causes trouble at a football match.",
+          "answers": [
+            [
+              "hooligan"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "4 Across (7)",
+          "prompt": "the decision of a judge or jury: ___",
+          "answers": [
+            [
+              "verdict"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "8 Across (5)",
+          "prompt": "a burglar, robber or any other person who steals: ___",
+          "answers": [
+            [
+              "thief"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "10 Across (8)",
+          "prompt": "It might not be absolute proof of someone's guilt, but it is used to show that someone could be guilty: ___",
+          "answers": [
+            [
+              "evidence"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "11 Across (7)",
+          "prompt": "a person the police think might have committed a crime: ___",
+          "answers": [
+            [
+              "suspect"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "12 Across (6)",
+          "prompt": "The jury found her not ___ of all charges.",
+          "answers": [
+            [
+              "guilty"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "13 Across (9)",
+          "prompt": "take someone to court: ___",
+          "answers": [
+            [
+              "prosecute"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "1 Down (6)",
+          "prompt": "A solicitor is a specific type of ___.",
+          "answers": [
+            [
+              "lawyer"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "3 Down (6)",
+          "prompt": "put someone in handcuffs and take them to the police station, for example: ___",
+          "answers": [
+            [
+              "arrest"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "4 Down (6)",
+          "prompt": "a person who puts graffiti on walls, smashes windows, etc: ___",
+          "answers": [
+            [
+              "vandal"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "hint": "5 Down (8)",
+          "prompt": "not guilty: ___",
+          "answers": [
+            [
+              "innocent"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "hint": "6 Down (6)",
+          "prompt": "If the police feel sure a person is guilty, they ___ that person with the crime.",
+          "answers": [
+            [
+              "charge"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "hint": "7 Down (9)",
+          "prompt": "frequently attack or annoy; treat someone badly and deny them their rights: ___",
+          "answers": [
+            [
+              "persecute"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "hint": "9 Down (7)",
+          "prompt": "the person in court who is on trial (also known as the defendant): ___",
+          "answers": [
+            [
+              "accused"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using the correct form of the phrasal verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "break out",
+        "bring in",
+        "chase after",
+        "come forward",
+        "go off",
+        "hold up",
+        "look into",
+        "make off"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "So many witnesses have ___ that it will take days to interview them all.",
+          "answers": [
+            [
+              "come forward"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The two robbers ___ on a motorbike.",
+          "answers": [
+            [
+              "made off",
+              "went off"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Police are ___ allegations of corruption in the mayor's office.",
+          "answers": [
+            [
+              "looking into"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The government is thinking of ___ a law to allow on-the-spot fines for hooligans.",
+          "answers": [
+            [
+              "bringing in"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "A robber has ___ three banks in town in the last week.",
+          "answers": [
+            [
+              "held up"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "They spent two years planning their escape before they finally ___ of prison.",
+          "answers": [
+            [
+              "broke out"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The policewoman ___ the pickpocket, brought him to the ground and finally arrested him.",
+          "answers": [
+            [
+              "chased after"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Luckily, the bomb disposal squad defused the bomb before it ___.",
+          "answers": [
+            [
+              "went off"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "You've been framed!",
+      "passage": "The most incredible thing happened to me yesterday. I was walking home from school when I saw a wallet on the ground full of money. I picked it up, and was just about to take it to the police station to (1) ___ it in, when a police officer jumped out and told me I was under arrest for stealing. I tried to explain the situation but he wouldn't (2) ___ down. 'I won't let you get (3) ___ with this,' he said. 'You're a thief, and thieves have to be punished.' He handcuffed me and drove me to the police station, where he took (4) ___ my name and address. I started crying, and begged him to (5) ___ me off, again trying to explain that I wasn't going to keep the money. Suddenly, my best friend Adrian and a TV presenter came in and the police officer started laughing. It was a practical joke for a TV show, and I'd been completely (6) ___ in!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "hand"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "back"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "away"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "let"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "taken"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrases and collocations",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't know why you're ___ the blame on me.",
+          "options": [
+            "putting",
+            "taking"
+          ],
+          "answer": "putting"
+        },
+        {
+          "num": 2,
+          "prompt": "Shelley has no ___ of admitting she lied.",
+          "options": [
+            "intention",
+            "purpose"
+          ],
+          "answer": "intention"
+        },
+        {
+          "num": 3,
+          "prompt": "It ___ necessary to set the burglar alarm.",
+          "options": [
+            "doesn't",
+            "isn't"
+          ],
+          "answer": "isn't"
+        },
+        {
+          "num": 4,
+          "prompt": "The judge ___ us permission to call a surprise witness.",
+          "options": [
+            "made",
+            "gave"
+          ],
+          "answer": "gave"
+        },
+        {
+          "num": 5,
+          "prompt": "We don't know who was at ___ yet, but we'll find out.",
+          "options": [
+            "fault",
+            "damage"
+          ],
+          "answer": "fault"
+        },
+        {
+          "num": 6,
+          "prompt": "Sorry, I mistook you ___ someone else.",
+          "options": [
+            "for",
+            "with"
+          ],
+          "answer": "for"
+        },
+        {
+          "num": 7,
+          "prompt": "Should judges take children into ___ when sentencing their parents?",
+          "options": [
+            "reason",
+            "account"
+          ],
+          "answer": "account"
+        },
+        {
+          "num": 8,
+          "prompt": "The plan ___ wrong, didn't it?",
+          "options": [
+            "went",
+            "had"
+          ],
+          "answer": "went"
+        },
+        {
+          "num": 9,
+          "prompt": "We need prisons in ___ to keep society safe from dangerous criminals.",
+          "options": [
+            "solution",
+            "order"
+          ],
+          "answer": "order"
+        },
+        {
+          "num": 10,
+          "prompt": "Many people are ___ advantage of the change in the tax law.",
+          "options": [
+            "making",
+            "taking"
+          ],
+          "answer": "taking"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word patterns",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "They accused me"
+        },
+        {
+          "num": 2,
+          "text": "Our next-door neighbour was arrested"
+        },
+        {
+          "num": 3,
+          "text": "Three people have been charged"
+        },
+        {
+          "num": 4,
+          "text": "She denied"
+        },
+        {
+          "num": 5,
+          "text": "I doubt whether"
+        },
+        {
+          "num": 6,
+          "text": "I caught a glimpse"
+        },
+        {
+          "num": 7,
+          "text": "My friends made me"
+        },
+        {
+          "num": 8,
+          "text": "She says she was made"
+        },
+        {
+          "num": 9,
+          "text": "It is illegal for"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "for shoplifting."
+        },
+        {
+          "key": "B",
+          "text": "she's guilty."
+        },
+        {
+          "key": "C",
+          "text": "someone to steal something from a shop."
+        },
+        {
+          "key": "D",
+          "text": "of someone shoplifting."
+        },
+        {
+          "key": "E",
+          "text": "stealing the clothes."
+        },
+        {
+          "key": "F",
+          "text": "to steal something from the shop."
+        },
+        {
+          "key": "G",
+          "text": "steal something from the shop."
+        },
+        {
+          "key": "H",
+          "text": "with theft."
+        },
+        {
+          "key": "I",
+          "text": "of shoplifting."
+        }
+      ],
+      "answers": {
+        "1": "I",
+        "2": "A",
+        "3": "H",
+        "4": "E",
+        "5": "B",
+        "6": "D",
+        "7": "G",
+        "8": "F",
+        "9": "C"
+      }
+    },
+    {
+      "letter": "G",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "You've let us down, Owen!",
+      "passage": "Owen Davis used to be my hero. One of the greatest athletes of his generation, Owen made us think that everything was possible. I had so much respect (1) ___ him, particularly in terms of his 'no drugs in sport' campaign. And now there's no doubt that all the time Davis was claiming (2) ___ drugs were damaging sport, he himself was taking them. Last week, the International Athletics Association found Davis guilty (3) ___ taking banned body-enhancing substances. Davis has been banned from taking part in national and international events for the next five years, and the IAA are threatening (4) ___ ban future drug-takers for life. I hope they do. I refuse (5) ___ accept that we should show sympathy towards Davis at a time like this. We should never forgive people like Owen Davis (6) ___ bringing sport into disrepute.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Word formation",
+      "instruction": "Each of the words in bold is in the wrong form. Write the correct form on the line.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'm not sure that sending young **offence** to prison is such a good idea. → ___",
+          "answers": [
+            [
+              "offenders"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "There's absolutely no solid **prove** that he was anywhere near the scene of the crime. → ___",
+          "answers": [
+            [
+              "proof"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm not saying another word until I've spoken to my **law**. → ___",
+          "answers": [
+            [
+              "lawyer"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You shouldn't make **accuse** like that without evidence. → ___",
+          "answers": [
+            [
+              "accusations"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When she left the police force, she worked as a private **investigate** for a while. → ___",
+          "answers": [
+            [
+              "investigator"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'I hope that your **prison** has shown you the error of your ways,' said the prison governor. → ___",
+          "answers": [
+            [
+              "imprisonment"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "He was initially sent to a maximum **secure** prison. → ___",
+          "answers": [
+            [
+              "security"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Lying and stealing are both forms of **honest**. → ___",
+          "answers": [
+            [
+              "dishonesty"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Police are looking carefully at the forensic **evident**. → ___",
+          "answers": [
+            [
+              "evidence"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "There's no doubt this painting is a **forge**. → ___",
+          "answers": [
+            [
+              "forgery"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Drug **addict** is no excuse – no one should hold up a petrol station! → ___",
+          "answers": [
+            [
+              "addiction"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The **rob** took place at half past ten in the morning. → ___",
+          "answers": [
+            [
+              "robbery"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "No one is born a **theft**, and no one has to remain one their whole life. → ___",
+          "answers": [
+            [
+              "thief"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "The **convict** of a number of senior executives has left the whole business community in shock. → ___",
+          "answers": [
+            [
+              "conviction"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "The problem with prisons is that they're full of **crime** who can teach new inmates all their tricks and skills! → ___",
+          "answers": [
+            [
+              "criminals"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Should a **murder** be given the death penalty? → ___",
+          "answers": [
+            [
+              "murderer"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

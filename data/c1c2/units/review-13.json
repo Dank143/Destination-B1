@@ -1,0 +1,430 @@
+{
+  "id": "review-13",
+  "number": 13,
+  "type": "review",
+  "title": "Review 13",
+  "subtitle": "Units 25 and 26",
+  "unitsCovered": [
+    25,
+    26
+  ],
+  "bookPages": "216-217",
+  "pdfPages": [
+    216,
+    217
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Teenagers and television",
+      "passage": "Until very recently, teenagers have been hooked on television. Parents have worried that their children are becoming fat, lazy (1) ___ potatoes, and teenagers seem to have preferred watching TV (2) ___ almost any other activity in the home. Except perhaps sleeping. But no more! According to the latest statistics, teenagers have (3) ___ off TV and are turning off in droves. Given the choice (4) ___ TV and the internet, it's clear what most teens prefer. The internet (5) ___ an interactive, social need that TV doesn't. Teenagers at a loose (6) ___ in their bedrooms can hang (7) ___ with their mates in cyberspace. As websites such as MySpace have (8) ___ off, teenagers have been only (9) ___ eager to join in their millions and spend hours a day – and night – online. We're witnessing the birth of the generation of the 'keyboard potato', for (10) ___ of a better expression.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "couch"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "gone"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "between"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "meets",
+            "answers",
+            "fulfils"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "end"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "taken"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "too"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "want"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "'I've decided I really want to go on a cruise round the Med this summer,' said Molly. **heart**\nMolly says ___ on a cruise round the Med this summer.",
+          "answers": [
+            "she has set her heart on going",
+            "that she has set her heart on going",
+            "her heart is set on going",
+            "that her heart is set on going"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "He told us that getting a later plane was our only option. **but**\n'You ___ a later plane,' he said.",
+          "answers": [
+            "have no option but to get",
+            "have got no option but to get"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "'Does Tony follow current affairs closely?' asked Susie. **interest**\nSusie asked me ___ current affairs.",
+          "answers": [
+            "whether Tony takes a close interest in",
+            "if Tony takes a close interest in",
+            "whether Tony had a close interest in",
+            "if Tony had a close interest in",
+            "whether Tony has a keen interest in",
+            "if Tony has a keen interest in",
+            "whether Tony had a keen interest in",
+            "if Tony had a keen interest in"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "'I'm going to enjoy myself now the exams are over,' said Heidi. **hair**\nHeidi said she ___ now the exams were over.",
+          "answers": [
+            "was going to let her hair down"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "As the plane finally stopped on the runway, it was immediately surrounded by fire engines. **rest**\nAs the plane finally ___ on the runway, it was immediately surrounded by fire engines.",
+          "answers": [
+            "came to rest"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Pete said that Josh doesn't usually tell lies. **like**\n'It ___ lies,' said Pete.",
+          "answers": [
+            "isn't like Josh to tell"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "'Let's not make any plans and just see what happens,' said Dawn. **ear**\nDawn suggested ___ and just seeing what happened.",
+          "answers": [
+            "playing it by ear"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I decided right there and then to buy it and now I really regret it! **whim**\nI ___ and now I really regret it!",
+          "answers": [
+            "bought it on a whim"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Alfie does have a ___ to get upset if he loses. (TEND)",
+          "answers": [
+            [
+              "tendency"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I don't see why someone should be given ___ treatment at an airport just because they're famous. (PREFER)",
+          "answers": [
+            [
+              "preferential"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "I was given the ___ task of telling the team that funding had been withdrawn from the project. (ENVY)",
+          "answers": [
+            [
+              "unenviable"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "The Minister attempted to ___ the dispute, saying it was just a minor disagreement. (PLAY)",
+          "answers": [
+            [
+              "downplay"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I hate going clothes shopping with Carlo – he's so ___ that he takes hours to find anything he likes. (CHOICE)",
+          "answers": [
+            [
+              "choosy"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I'm afraid I left the chicken in the oven a bit long so it's a little ___. (DO)",
+          "answers": [
+            [
+              "overdone"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I wouldn't describe myself as a ___ person, but I do enjoy the occasional game of golf. (SPORT)",
+          "answers": [
+            [
+              "sporty"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "A ___ learner is less likely to retain the content of the lesson than one who is enthusiastic about his or her learning. (MOTIVE)",
+          "answers": [
+            [
+              "demotivated"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the words in the box in the correct form. You will not need one of the words. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "centre",
+        "get",
+        "go",
+        "grow",
+        "mess",
+        "pick",
+        "seek",
+        "take",
+        "warm"
+      ],
+      "items": [
+        {
+          "num": 27,
+          "prompt": "We've never really ___ in for camping holidays, have we Susan?",
+          "answers": [
+            [
+              "gone"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "The plot ___ around a group of pensioners in a retirement home.",
+          "answers": [
+            [
+              "centres",
+              "centred"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "See you later! Don't ___ into any trouble, will you?",
+          "answers": [
+            [
+              "get"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "I didn't like this song at first but it's really ___ on me recently.",
+          "answers": [
+            [
+              "grown"
+            ]
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "Could you ___ me up from school at half past five today?",
+          "answers": [
+            [
+              "pick"
+            ]
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "The first volume of her autobiography ___ in her childhood and her arrival in Hollywood.",
+          "answers": [
+            [
+              "takes",
+              "took"
+            ]
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "We'll need ten minutes or so to ___ up before the game.",
+          "answers": [
+            [
+              "warm"
+            ]
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "Stop ___ about!",
+          "answers": [
+            [
+              "messing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "I get so stressed at work it's hard sometimes to ___ in the evenings.",
+          "options": [
+            "unwind",
+            "undo",
+            "undergo",
+            "untie"
+          ],
+          "answer": "unwind"
+        },
+        {
+          "num": 36,
+          "prompt": "How dare you accuse me ___!",
+          "options": [
+            "to cheat",
+            "cheating",
+            "that I cheat",
+            "of cheating"
+          ],
+          "answer": "of cheating"
+        },
+        {
+          "num": 37,
+          "prompt": "You know what they ___: variety is the spice of life!",
+          "options": [
+            "say",
+            "tell",
+            "speak",
+            "state"
+          ],
+          "answer": "say"
+        },
+        {
+          "num": 38,
+          "prompt": "The interviewer asked ___ the question.",
+          "options": [
+            "for him answering 12 times",
+            "that he answer 12 times",
+            "him 12 times to answer",
+            "12 times his answering"
+          ],
+          "answer": "him 12 times to answer"
+        },
+        {
+          "num": 39,
+          "prompt": "Was it always an ___ of yours to play for France?",
+          "options": [
+            "urge",
+            "adoration",
+            "anticipation",
+            "aspiration"
+          ],
+          "answer": "aspiration"
+        },
+        {
+          "num": 40,
+          "prompt": "Jon asked Todd if ___ arrested!",
+          "options": [
+            "he was ever",
+            "was he ever",
+            "he had ever been",
+            "had he ever been"
+          ],
+          "answer": "he had ever been"
+        },
+        {
+          "num": 41,
+          "prompt": "The play wasn't very good but it wasn't very bad either. ___, I'd say.",
+          "options": [
+            "Medium",
+            "Mediocre",
+            "Metric",
+            "Mellow"
+          ],
+          "answer": "Mediocre"
+        },
+        {
+          "num": 42,
+          "prompt": "Going down white-water rapids in a canoe must be extremely ___! Does your heart start beating really fast?",
+          "options": [
+            "trivial",
+            "mundane",
+            "sedentary",
+            "exhilarating"
+          ],
+          "answer": "exhilarating"
+        }
+      ]
+    }
+  ]
+}

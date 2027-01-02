@@ -1,0 +1,513 @@
+{
+  "id": "revision-test-5",
+  "number": 5,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 5",
+  "subtitle": "Units 17–20",
+  "unitsCovered": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "bookPages": "221-222",
+  "pdfPages": [
+    223,
+    224
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "title": "Exams or continuous assessment?",
+      "passage": "How do you feel when you (1) ___ an exam? Do you always (2) ___ in getting all your ideas down on paper, or do you sometimes feel that you're (3) ___ a mess of it? Apart from those lucky few who (4) ___ through exams, most secondary school (5) ___ find them very stressful. Many teachers are (6) ___ of the problems their students face and use a different method for measuring their progress: continuous assessment. With continuous assessment, students are given various (7) ___ to do throughout the year. All their marks are added together to produce a total mark at the (8) ___ of the year. Students have to (9) ___ more responsibility for their education because they can't rely on doing well on just one day. Also, they have more time to (10) ___ over their work, meaning that they are able to do their best.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "How do you feel when you ___ an exam?",
+          "options": [
+            "write",
+            "make",
+            "sit",
+            "give"
+          ],
+          "answer": "sit"
+        },
+        {
+          "num": 2,
+          "prompt": "Do you always ___ in getting all your ideas down on paper...",
+          "options": [
+            "manage",
+            "succeed",
+            "achieve",
+            "pass"
+          ],
+          "answer": "succeed"
+        },
+        {
+          "num": 3,
+          "prompt": "...or do you sometimes feel that you're ___ a mess of it?",
+          "options": [
+            "doing",
+            "having",
+            "taking",
+            "making"
+          ],
+          "answer": "making"
+        },
+        {
+          "num": 4,
+          "prompt": "Apart from those lucky few who ___ through exams...",
+          "options": [
+            "sail",
+            "go",
+            "move",
+            "drive"
+          ],
+          "answer": "sail"
+        },
+        {
+          "num": 5,
+          "prompt": "...most secondary school ___ find them very stressful.",
+          "options": [
+            "colleagues",
+            "prefects",
+            "classmates",
+            "pupils"
+          ],
+          "answer": "pupils"
+        },
+        {
+          "num": 6,
+          "prompt": "Many teachers are ___ of the problems their students face...",
+          "options": [
+            "recognisable",
+            "knowledgeable",
+            "aware",
+            "intelligent"
+          ],
+          "answer": "aware"
+        },
+        {
+          "num": 7,
+          "prompt": "With continuous assessment, students are given various ___ to do throughout the year.",
+          "options": [
+            "efforts",
+            "tasks",
+            "achievements",
+            "results"
+          ],
+          "answer": "tasks"
+        },
+        {
+          "num": 8,
+          "prompt": "All their marks are added together to produce a total mark at the ___ of the year.",
+          "options": [
+            "end",
+            "finish",
+            "edge",
+            "stop"
+          ],
+          "answer": "end"
+        },
+        {
+          "num": 9,
+          "prompt": "Students have to ___ more responsibility for their education...",
+          "options": [
+            "take",
+            "get",
+            "make",
+            "do"
+          ],
+          "answer": "take"
+        },
+        {
+          "num": 10,
+          "prompt": "Also, they have more time to ___ over their work, meaning that they are able to do their best.",
+          "options": [
+            "consider",
+            "imagine",
+            "think",
+            "examine"
+          ],
+          "answer": "think"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Use the words in the box only once to complete the sentences in Table A. The meaning of the sentences in Table B will help you. There's one word you won't need. (1 mark per answer)",
+      "type": "fill-blank",
+      "wordBank": [
+        "prefer",
+        "had",
+        "like",
+        "would",
+        "to",
+        "that",
+        "rather",
+        "better",
+        "than"
+      ],
+      "items": [
+        {
+          "num": 11,
+          "prompt": "You ___ better speak to your teacher about it. (giving advice)",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I'd prefer ___ go by train to Birmingham. (expressing a specific preference)",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Would you ___ have tea or coffee? (asking about a preference)",
+          "answers": [
+            [
+              "rather"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "You'd ___ not touch the papers on my desk. (giving a warning)",
+          "answers": [
+            [
+              "better"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I ___ apples to pears. (expressing a general preference)",
+          "answers": [
+            [
+              "prefer"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I'll arrange the meeting for Monday, if you ___ prefer that. (making an offer)",
+          "answers": [
+            [
+              "would"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "I don't ___ watching horror films. (expressing a negative preference)",
+          "answers": [
+            [
+              "like"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Most people would rather go out ___ watch TV. (expressing a general preference)",
+          "answers": [
+            [
+              "than"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Tom finally succeeded in opening the jar.",
+          "keyword": "managed",
+          "prefix": "Tom finally",
+          "suffix": "the jar.",
+          "answers": [
+            "managed to open"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "We were made to wait behind the line by a policeman.",
+          "keyword": "us",
+          "prefix": "A policeman",
+          "suffix": "behind the line.",
+          "answers": [
+            "made us wait"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Will you tell me how much the entrance fee is?",
+          "keyword": "let",
+          "prefix": "Could",
+          "suffix": "how much the entrance fee is?",
+          "answers": [
+            "you let me know"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "My parents always said I should go to university.",
+          "keyword": "encouraged",
+          "prefix": "My parents",
+          "suffix": "to university.",
+          "answers": [
+            "always encouraged me to go"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I saw the answers to the test on my teacher's desk by accident.",
+          "keyword": "mean",
+          "prefix": "I",
+          "suffix": "the answers to the test on my teacher's desk.",
+          "answers": [
+            "did not mean to see",
+            "didn't mean to see"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "It's better for me if we meet outside the cinema at seven.",
+          "keyword": "rather",
+          "prefix": "I",
+          "suffix": "outside the cinema at seven.",
+          "answers": [
+            "would rather meet",
+            "would rather we met"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I really don't want to go to work today.",
+          "keyword": "feel",
+          "prefix": "I really",
+          "suffix": "to work today.",
+          "answers": [
+            "do not feel like going",
+            "don't feel like going"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Please don't put your feet on the sofa.",
+          "keyword": "would",
+          "prefix": "I",
+          "suffix": "put your feet on the sofa.",
+          "answers": [
+            "would rather you did not",
+            "would rather you didn't",
+            "would prefer you not to"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "The speaker ___ the audience's attention to the numbers on the screen.",
+          "options": [
+            "pulled",
+            "got",
+            "drew",
+            "made"
+          ],
+          "answer": "drew"
+        },
+        {
+          "num": 28,
+          "prompt": "As the storm started, we saw a huge flash of ___.",
+          "options": [
+            "thunder",
+            "rain",
+            "flood",
+            "lightning"
+          ],
+          "answer": "lightning"
+        },
+        {
+          "num": 29,
+          "prompt": "I'm in two ___ about whether to go to the wedding or not.",
+          "options": [
+            "brains",
+            "thoughts",
+            "minds",
+            "heads"
+          ],
+          "answer": "minds"
+        },
+        {
+          "num": 30,
+          "prompt": "Slow down! I can't ___ with you!",
+          "options": [
+            "get on",
+            "drop out",
+            "put down",
+            "keep up"
+          ],
+          "answer": "keep up"
+        },
+        {
+          "num": 31,
+          "prompt": "All the town's drinking water comes from a ___ a few miles away.",
+          "options": [
+            "puddle",
+            "pond",
+            "bowl",
+            "reservoir"
+          ],
+          "answer": "reservoir"
+        },
+        {
+          "num": 32,
+          "prompt": "It's very important in today's world to be able to ___ a foreign language.",
+          "options": [
+            "say",
+            "speak",
+            "talk",
+            "tell"
+          ],
+          "answer": "speak"
+        },
+        {
+          "num": 33,
+          "prompt": "Hugh was quite worried because he hadn't ___ for the test.",
+          "options": [
+            "studied",
+            "examined",
+            "read",
+            "learned"
+          ],
+          "answer": "studied"
+        },
+        {
+          "num": 34,
+          "prompt": "I ___ sight of the robber just before he disappeared around the corner.",
+          "options": [
+            "caught",
+            "got",
+            "took",
+            "had"
+          ],
+          "answer": "caught"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Could you tell me ___?",
+          "options": [
+            "where is the manager",
+            "the manager is where",
+            "where the manager is",
+            "about where is the manager"
+          ],
+          "answer": "where the manager is"
+        },
+        {
+          "num": 36,
+          "prompt": "I can't help ___ that Charlotte would look better if she lost some weight.",
+          "options": [
+            "to think",
+            "thinking",
+            "to thinking",
+            "think"
+          ],
+          "answer": "thinking"
+        },
+        {
+          "num": 37,
+          "prompt": "Did you remember ___ Cheryl to bring her CD player tomorrow night?",
+          "options": [
+            "to ask",
+            "asking",
+            "to asking",
+            "ask"
+          ],
+          "answer": "to ask"
+        },
+        {
+          "num": 38,
+          "prompt": "After finishing her course, Rachel went on ___ a well-known lawyer.",
+          "options": [
+            "to become",
+            "becoming",
+            "to becoming",
+            "become"
+          ],
+          "answer": "to become"
+        },
+        {
+          "num": 39,
+          "prompt": "'The exhibition was great, wasn't it?'\n'Yes. Did you ___ the Picassos?'",
+          "options": [
+            "see",
+            "saw",
+            "have seen",
+            "had seen"
+          ],
+          "answer": "see"
+        },
+        {
+          "num": 40,
+          "prompt": "It's been a really hot summer, ___?",
+          "options": [
+            "wasn't there",
+            "hasn't it",
+            "didn't there",
+            "wasn't it"
+          ],
+          "answer": "hasn't it"
+        },
+        {
+          "num": 41,
+          "prompt": "The company spends more on advertising ___ to increase sales.",
+          "options": [
+            "order",
+            "so",
+            "so as",
+            "for"
+          ],
+          "answer": "so as"
+        },
+        {
+          "num": 42,
+          "prompt": "I've been revising all day and I only stopped for half an hour ___ lunch!",
+          "options": [
+            "to have",
+            "having",
+            "to having",
+            "have"
+          ],
+          "answer": "to have"
+        }
+      ]
+    }
+  ]
+}

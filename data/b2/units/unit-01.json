@@ -1,0 +1,1170 @@
+{
+  "id": "unit-1",
+  "number": 1,
+  "type": "grammar",
+  "title": "Present time",
+  "bookPages": "6-11",
+  "pdfPages": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "lessons": [
+    {
+      "heading": "Present simple",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I/you/we/they travel ... | He/she/it travels ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/we/they don't travel ... | He/she/it doesn't travel ..."
+        },
+        {
+          "label": "question",
+          "text": "Do I/you/we/they travel ...? | Does he/she/it travel ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Current habits",
+          "example": "Toby walks to work."
+        },
+        {
+          "use": "To talk about how often things happen",
+          "example": "Angela doesn't visit us very often."
+        },
+        {
+          "use": "Permanent situations",
+          "example": "Carlo works in a travel agent's."
+        },
+        {
+          "use": "States",
+          "example": "Do you have an up-to-date passport?"
+        },
+        {
+          "use": "General truths and facts",
+          "example": "Poland is in the European Union."
+        }
+      ],
+      "watchOut": [
+        "We can also use *do/does* in present simple statements for emphasis.\n✓ 'You don't like going by bus, do you?' 'Actually, I **do like** going by bus for short distances.'\n✓ The bus isn't quicker than the train but it **does stop** right outside the factory."
+      ]
+    },
+    {
+      "heading": "Present continuous",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I am driving ... | You/we/they are driving ... | He/she/it is driving ..."
+        },
+        {
+          "label": "negative",
+          "text": "I'm not driving ... | You/we/they aren't driving ... or You're/we're/they're not driving ... | He/she/it isn't driving ... or He's/she's/it's not driving ..."
+        },
+        {
+          "label": "question",
+          "text": "Am I driving ...? | Are you/we/they driving ...? | Is he/she/it driving ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions happening now",
+          "example": "Mike is driving to work at the moment."
+        },
+        {
+          "use": "Temporary series of actions",
+          "example": "Taxi drivers aren't stopping at the train station because of the roadworks."
+        },
+        {
+          "use": "Temporary situations",
+          "example": "Are they staying in a hotel near the Olympic stadium?"
+        },
+        {
+          "use": "Changing and developing situations",
+          "example": "Holidays abroad are becoming increasingly popular."
+        },
+        {
+          "use": "Annoying habits (usually with always)",
+          "example": "Dad is always cleaning the car when I want to use it!"
+        }
+      ]
+    },
+    {
+      "heading": "Present perfect simple",
+      "forms": [
+        {
+          "label": "form",
+          "text": "have/has + past participle"
+        },
+        {
+          "label": "statement",
+          "text": "I/you/we/they have flown ... | He/she/it has flown ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/we/they haven't flown ... | He/she/it hasn't flown ..."
+        },
+        {
+          "label": "question",
+          "text": "Have I/you/we/they flown ...? | Has he/she/it flown ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Situations and states that started in the past and are still true",
+          "example": "She's had her motorbike for over six years."
+        },
+        {
+          "use": "A series of actions continuing up to now",
+          "example": "We've travelled by taxi, bus, plane and train – all in the last twenty-four hours!"
+        },
+        {
+          "use": "Completed actions at a time in the past which is not mentioned",
+          "example": "Have you ever flown in a helicopter?"
+        },
+        {
+          "use": "Completed actions where the important thing is the present result",
+          "example": "I've booked the coach tickets."
+        }
+      ],
+      "watchOut": [
+        "Phrases such as *It's the first/second/etc time ...* are followed by the present perfect simple.\n✓ It's the second time **I've been** on a plane."
+      ],
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "**US vs UK Grammar:** Speakers of American English often use the past simple in situations where speakers of British English would use the present perfect simple.",
+          "examples": [
+            "**US:** We already **saw** the Sphinx.",
+            "**UK:** We've already **seen** the Sphinx."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**US vs UK Grammar:** Speakers of American English use *gotten* as the past participle of the verb 'get', except when 'get' means 'have' or 'possess'. Speakers of British English only ever use *got*.",
+          "examples": [
+            "**US:** We've already **gotten** Dan a new backpack for his summer vacation.",
+            "**UK:** We've already **got** Dan a new rucksack for his summer holiday."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Present perfect continuous",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I/you/we/they have been travelling ... | He/she/it has been travelling ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/we/they haven't been travelling ... | He/she/it hasn't been travelling ..."
+        },
+        {
+          "label": "question",
+          "text": "Have I/you/we/they been travelling ...? | Has he/she/it been travelling ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions continuing up to the present moment",
+          "example": "We have been driving for hours. Can't we have a break soon?"
+        },
+        {
+          "use": "Actions stopping just before the present moment",
+          "example": "I'm out of breath because I've been running to get here in time."
+        }
+      ],
+      "watchOut": [
+        "The present perfect continuous is often used with words and phrases like *all day/week/year/etc, for, since, just, etc*.\n✓ **We've been walking** for hours and I need a rest.",
+        "The present perfect continuous is **not** normally used with the words *ever* and *never*.\n✓ **Have** you **ever flown** in a helicopter before?\n✗ ~~Have you ever been flying in a helicopter before?~~",
+        "Sometimes there is very little difference in meaning between the present perfect simple and the present perfect continuous and sometimes there is a difference in meaning.\n✓ **I have worked** at the airport for four years. = **I have been working** at the airport for four years.\n✓ **I have read** that book about cruise ships. (I have finished it.) **I have been reading** that book about cruise ships. (I have not finished it.)"
+      ]
+    },
+    {
+      "heading": "Stative verbs",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "Stative verbs are not normally used in continuous tenses because they don't describe actions.\n✓ **I see** what you mean.\n✗ ~~I am seeing what you mean.~~"
+        }
+      ],
+      "uses": [
+        {
+          "use": "thinking",
+          "example": "believe, imagine, know, mean, think, understand"
+        },
+        {
+          "use": "existence",
+          "example": "be, exist"
+        },
+        {
+          "use": "emotions",
+          "example": "hate, like, love, need, prefer, satisfy, want"
+        },
+        {
+          "use": "the human senses",
+          "example": "hear, see, smell, sound, taste"
+        },
+        {
+          "use": "appearance",
+          "example": "appear, look, resemble, seem"
+        },
+        {
+          "use": "possession and relationships between things",
+          "example": "belong to, consist of, have, include, involve, own"
+        }
+      ],
+      "watchOut": [
+        "Some verbs (such as *be, have, imagine, look, see, smell, taste, think*) are stative with one meaning and non-stative with another meaning.\n✓ Do you **have** your plane ticket with you? (state: possession)\n✓ Are you **having** lunch at the moment? (action: eating)"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Elizabeth ___ to bed at around eleven o'clock.",
+          "options": [
+            "usually goes",
+            "is usually going"
+          ],
+          "answer": "usually goes"
+        },
+        {
+          "num": 2,
+          "prompt": "Dan ___ on the other phone right now.",
+          "options": [
+            "talks",
+            "is talking"
+          ],
+          "answer": "is talking"
+        },
+        {
+          "num": 3,
+          "prompt": "We ___ any meat at the moment as we're both on a diet.",
+          "options": [
+            "don't eat",
+            "aren't eating"
+          ],
+          "answer": "aren't eating"
+        },
+        {
+          "num": 4,
+          "prompt": "___ increasingly safe?",
+          "options": [
+            "Does air travel get",
+            "Is air travel getting"
+          ],
+          "answer": "Is air travel getting"
+        },
+        {
+          "num": 5,
+          "prompt": "My mum ___ me every weekend without fail.",
+          "options": [
+            "calls",
+            "is calling"
+          ],
+          "answer": "calls"
+        },
+        {
+          "num": 6,
+          "prompt": "How much ___?",
+          "options": [
+            "do babysitters generally earn",
+            "are babysitters generally earning"
+          ],
+          "answer": "do babysitters generally earn"
+        },
+        {
+          "num": 7,
+          "prompt": "___ up with excuses for not having done your homework. It's so annoying!",
+          "options": [
+            "You always come",
+            "You're always coming"
+          ],
+          "answer": "You're always coming"
+        },
+        {
+          "num": 8,
+          "prompt": "___ out much during the week but ___ to go out somewhere on Saturday night.",
+          "options": [
+            "I don't go / I always try",
+            "I don't go / I'm always trying",
+            "I'm not going / I always try",
+            "I'm not going / I'm always trying"
+          ],
+          "answer": "I don't go / I always try"
+        },
+        {
+          "num": 9,
+          "prompt": "No, the train ___ at Cirencester on Saturdays.",
+          "options": [
+            "does stop",
+            "is stopping"
+          ],
+          "answer": "does stop"
+        },
+        {
+          "num": 10,
+          "prompt": "My mum ___ part in ice-skating competitions almost every weekend.",
+          "options": [
+            "takes",
+            "is taking"
+          ],
+          "answer": "takes"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Rewrite correctly. Change the words or phrases in bold.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My dad **is often getting up** late on Saturday mornings.",
+          "answers": [
+            "often gets up",
+            "My dad often gets up late on Saturday mornings."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "**Are you speaking** any other languages apart from English?",
+          "answers": [
+            "Do you speak",
+            "Do you speak any other languages apart from English?"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "**I already buy** all my Christmas presents and it's only October!",
+          "answers": [
+            "I've already bought",
+            "I have already bought",
+            "I've already bought all my Christmas presents and it's only October!",
+            "I have already bought all my Christmas presents and it's only October!"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It's the first time **I'm ever having** a party at home.",
+          "answers": [
+            "I've ever had",
+            "I have ever had",
+            "It's the first time I've ever had a party at home.",
+            "It's the first time I have ever had a party at home."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Actually, I think Darren **does works** quite hard sometimes.",
+          "answers": [
+            "works",
+            "does work",
+            "Actually, I think Darren works quite hard sometimes.",
+            "Actually, I think Darren does work quite hard sometimes."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Carlo **is never eating** Chinese food before.",
+          "answers": [
+            "has never eaten",
+            "'s never eaten",
+            "Carlo has never eaten Chinese food before.",
+            "Carlo's never eaten Chinese food before."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Sean **already books** a table for tonight.",
+          "answers": [
+            "Sean has already booked",
+            "Sean's already booked",
+            "has already booked",
+            "'s already booked",
+            "Sean has already booked a table for tonight.",
+            "Sean's already booked a table for tonight."
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "**Needs Melanie** any help painting her new flat?",
+          "answers": [
+            "Does Melanie need",
+            "Does Melanie need any help painting her new flat?"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the correct form of the verb in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's the first time ___ (I / ever / eat) octopus!",
+          "answers": [
+            [
+              "I've ever eaten",
+              "I have ever eaten"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Sandy ___ (not / see) his sister since she went to university.",
+          "answers": [
+            [
+              "hasn't seen",
+              "has not seen"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "They ___ (go) on holiday to Spain and won't be back until the end of the month.",
+          "answers": [
+            [
+              "have gone",
+              "'ve gone"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Poor Tracy! She ___ (write) that essay for hours now and she still hasn't finished!",
+          "answers": [
+            [
+              "has been writing",
+              "'s been writing"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ (you / ever / meet) anyone famous?",
+          "answers": [
+            [
+              "Have you ever met"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ (I / try) to get in touch with Jenny all morning but I can't find her anywhere.",
+          "answers": [
+            [
+              "I've been trying",
+              "I have been trying"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ (I / not finish) the book yet so I can't tell you what happens.",
+          "answers": [
+            [
+              "I haven't finished",
+              "I have not finished"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ (you / already / decide) where you're going this summer?",
+          "answers": [
+            [
+              "Have you already decided"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "___ (We / live) here for the last six years.",
+          "answers": [
+            [
+              "We've lived",
+              "We have lived",
+              "We've been living",
+              "We have been living"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "___ (I / never / hear) such nonsense!",
+          "answers": [
+            [
+              "I've never heard",
+              "I have never heard"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "already",
+        "before",
+        "ever",
+        "for",
+        "just",
+        "rarely",
+        "since",
+        "so",
+        "still",
+        "yet"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Have you ___ dreamt of winning the lottery?",
+          "answers": [
+            [
+              "ever"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I haven't worked out how to set the timer on the video ___.",
+          "answers": [
+            [
+              "yet"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My dad's lived in the same house ___ he was born.",
+          "answers": [
+            [
+              "since"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The film's only been on ___ a couple of minutes.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Bruce has knocked three men out of the competition ___ far.",
+          "answers": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I ___ get the chance to get any exercise – I'm just too busy.",
+          "answers": [
+            [
+              "rarely"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "He's only ___ got home.",
+          "answers": [
+            [
+              "just"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It's eleven o'clock and Todd ___ hasn't come home. Where could he be?",
+          "answers": [
+            [
+              "still"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I've never met Ruth ___. What's she like?",
+          "answers": [
+            [
+              "before"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Have you finished ___? That was quick!",
+          "answers": [
+            [
+              "already"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Ian ___ a shower at the moment, so could you call back in about half an hour?",
+          "options": [
+            "takes",
+            "is taking",
+            "has taken",
+            "has been taking"
+          ],
+          "answer": "is taking"
+        },
+        {
+          "num": 2,
+          "prompt": "___ to Ipswich before?",
+          "options": [
+            "Do you ever go",
+            "Are you ever going",
+            "Have you ever been",
+            "Have you ever been going"
+          ],
+          "answer": "Have you ever been"
+        },
+        {
+          "num": 3,
+          "prompt": "I ___ to all the local newspapers and TV stations to complain.",
+          "options": [
+            "already write",
+            "already writing",
+            "have already written",
+            "have already been writing"
+          ],
+          "answer": "have already written"
+        },
+        {
+          "num": 4,
+          "prompt": "___ TV for the last four hours? Turn it off and get some exercise!",
+          "options": [
+            "Do you watch",
+            "Are you watching",
+            "Watched you",
+            "Have you been watching"
+          ],
+          "answer": "Have you been watching"
+        },
+        {
+          "num": 5,
+          "prompt": "Eric, ___ hockey competitively or just for fun?",
+          "options": [
+            "do you usually play",
+            "are you usually playing",
+            "have you usually played",
+            "have you usually been playing"
+          ],
+          "answer": "do you usually play"
+        },
+        {
+          "num": 6,
+          "prompt": "That's the first time ___ an answer right today!",
+          "options": [
+            "I get",
+            "I am getting",
+            "I have got",
+            "I have been getting"
+          ],
+          "answer": "I have got"
+        },
+        {
+          "num": 7,
+          "prompt": "Jessica has ___ left, I'm afraid.",
+          "options": [
+            "already",
+            "yet",
+            "still",
+            "so far"
+          ],
+          "answer": "already"
+        },
+        {
+          "num": 8,
+          "prompt": "Dan ___ in the living room while we redecorate his bedroom.",
+          "options": [
+            "sleeps",
+            "is sleeping",
+            "has slept",
+            "does sleep"
+          ],
+          "answer": "is sleeping"
+        },
+        {
+          "num": 9,
+          "prompt": "Unfortunately, Simone ___ a day off very often.",
+          "options": [
+            "doesn't get",
+            "isn't getting",
+            "hasn't got",
+            "hasn't been getting"
+          ],
+          "answer": "doesn't get"
+        },
+        {
+          "num": 10,
+          "prompt": "Actually, I ___ a cup of tea first thing every morning but then I switch to coffee.",
+          "options": [
+            "do drink",
+            "am drinking",
+            "have drunk",
+            "have been drinking"
+          ],
+          "answer": "do drink"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "passage-fill",
+      "title": "Ancient aviators?",
+      "wordBank": [
+        "be",
+        "disagree",
+        "do",
+        "include",
+        "know",
+        "look",
+        "see",
+        "seem",
+        "understand"
+      ],
+      "passage": "Everyone (1) ___ that humans have been flying for only a few hundred years. But (2) ___ it possible that ancient civilizations also had the ability and technology to fly?\nIn the Nazcan Desert in southern Peru, there are hundreds of lines which an ancient culture drew in the dust. On the ground, they just (3) ___ like straight lines. But when you (4) ___ them from the air, you (5) ___ exactly what they are. They are incredible and enormous pictures. The pictures (6) ___ animals, birds and symbols.\nOne bizarre theory, which most mainstream scientists (7) ___ with, is that the people who made the lines thousands and thousands of years ago flew above the lines in balloons. It (8) ___ incredible, but a few people (9) ___ believe it's possible.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "knows"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "look"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "see"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "understand",
+            "know",
+            "see"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "include"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "disagree"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "seems"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "do"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "I think ..."
+        },
+        {
+          "num": 2,
+          "text": "I'm thinking ..."
+        },
+        {
+          "num": 3,
+          "text": "Phil's looking ..."
+        },
+        {
+          "num": 4,
+          "text": "Phil looks ..."
+        },
+        {
+          "num": 5,
+          "text": "Claire has ..."
+        },
+        {
+          "num": 6,
+          "text": "Claire is having ..."
+        },
+        {
+          "num": 7,
+          "text": "Andy is ..."
+        },
+        {
+          "num": 8,
+          "text": "Andy is being ..."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "darker hair than her sister."
+        },
+        {
+          "key": "B",
+          "text": "I'm going to buy the new Racetrack CD."
+        },
+        {
+          "key": "C",
+          "text": "a haircut at the moment."
+        },
+        {
+          "key": "D",
+          "text": "for his glasses. Have you seen them?"
+        },
+        {
+          "key": "E",
+          "text": "not old enough to drive a car."
+        },
+        {
+          "key": "F",
+          "text": "of getting Dad a CD for his birthday."
+        },
+        {
+          "key": "G",
+          "text": "very annoying at the moment!"
+        },
+        {
+          "key": "H",
+          "text": "like he needs a holiday!"
+        }
+      ],
+      "answers": {
+        "1": "B",
+        "2": "F",
+        "3": "D",
+        "4": "H",
+        "5": "A",
+        "6": "C",
+        "7": "E",
+        "8": "G"
+      }
+    },
+    {
+      "letter": "H",
+      "instruction": "Find the extra word in each line.",
+      "type": "passage-error",
+      "title": "International friends",
+      "passage": "1 I've been to travelling round Europe all summer. It's the first time I've\n2 ever been going abroad, and I've had a fantastic time! I've seen\n3 loads of interesting places and I have to also made loads of new friends.\n4 I've been decided to stay in touch with them now I'm back. One of\n5 them, Giselle, is French. She was making on holiday too. We now send\n6 text messages are to each other all the time. They're usually in English\n7 because my French isn't very good! I'm planning to have visit her in\n8 France next year sometime. I hope I can. I am love meeting people from\n9 other countries! I want to have had lots of friends from all over the world!\n10 Travelling certainly broadens the mind but it also is broadens your circle of\nfriends!",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "I've been to travelling round Europe all summer. It's the first time I've",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "ever been going abroad, and I've had a fantastic time! I've seen",
+          "answers": [
+            "going"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "loads of interesting places and I have to also made loads of new friends.",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "I've been decided to stay in touch with them now I'm back. One of",
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "them, Giselle, is French. She was making on holiday too. We now send",
+          "answers": [
+            "making"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "text messages are to each other all the time. They're usually in English",
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "because my French isn't very good! I'm planning to have visit her in",
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "France next year sometime. I hope I can. I am love meeting people from",
+          "answers": [
+            "am"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "other countries! I want to have had lots of friends from all over the world!",
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "Travelling certainly broadens the mind but it also is broadens your circle of friends!",
+          "answers": [
+            "is"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Holiday Blues",
+      "passage": "'You've (1) ___ looking at that timetable for the last ten minutes. It can't be that confusing!' said Sheila angrily.\n'I (2) ___ wish you'd be quiet! I've (3) ___ a splitting headache thanks to you!' replied Matt.\n'Mum! Dad! Please!' said Alison. 'You're both (4) ___ very silly. (5) ___ is no point at all in blaming each other. That's not going to help us find out what time the next train to Budapest is due to leave.'\n'You (6) ___ quite right, darling. I (7) ___ sorry,' said Sheila.\n'Me too,' mumbled Matt. 'Now, let's have another look at this timetable. Well, it (8) ___ like we (9) ___ definitely missed the last train today. That was the 18.20 we just missed, wasn't it?'\n'I (10) ___ so,' said Sheila. 'I mean, it did leave at 18.20. Whether it's actually going to Budapest or not is another question.'\n'Well, one thing is (11) ___ in doubt,' said Matt.\n'What's that?' asked Sheila and Alison together.\n'This is the worst holiday we've (12) ___ been on,' said Matt. 'Next year, we're going to try something far less adventurous.'\n'Agreed!' said Sheila and Alison.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "do",
+            "really"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "got"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "being"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "There"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "am"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "looks",
+            "seems"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "think"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "not"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "ever"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "What's the price of the tickets, Jimmy?",
+          "keyword": "much",
+          "prefix": "How",
+          "suffix": ", Jimmy?",
+          "answers": [
+            "much do the tickets cost",
+            "much are the tickets"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Are these your trainers?",
+          "keyword": "to",
+          "prefix": "Do",
+          "suffix": "you?",
+          "answers": [
+            "these trainers belong to"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Sasha's not keen on team sports at all.",
+          "keyword": "like",
+          "prefix": "Sasha",
+          "suffix": "team sports at all.",
+          "answers": [
+            "does not like",
+            "doesn't like"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It's only her second time in a recording studio.",
+          "keyword": "been",
+          "prefix": "She",
+          "suffix": "in a recording studio once before.",
+          "answers": [
+            "has only been",
+            "'s only been"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We got here three hours ago.",
+          "keyword": "have",
+          "prefix": "We",
+          "suffix": "three hours.",
+          "answers": [
+            "have been here for",
+            "have been here"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I started writing this hours ago and it's still not right.",
+          "keyword": "writing",
+          "prefix": "I",
+          "suffix": "hours and it's still not right.",
+          "answers": [
+            "have been writing this for",
+            "'ve been writing this for"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "This is my first experience of flying alone.",
+          "keyword": "time",
+          "prefix": "It is the first",
+          "suffix": "alone.",
+          "answers": [
+            "time I have flown",
+            "time I've flown"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Sharon's in the bath at the moment.",
+          "keyword": "a",
+          "prefix": "Sharon",
+          "suffix": "at the moment.",
+          "answers": [
+            "is having a bath",
+            "'s having a bath"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Paul enjoys surprises apart from on his birthday.",
+          "keyword": "does",
+          "prefix": "Paul",
+          "suffix": "surprises, just not on his birthday!",
+          "answers": [
+            "does enjoy"
+          ]
+        }
+      ]
+    }
+  ]
+}

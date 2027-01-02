@@ -1,0 +1,456 @@
+{
+  "id": "review-11",
+  "number": 11,
+  "type": "review",
+  "title": "Review 11",
+  "subtitle": "Units 21 and 22",
+  "unitsCovered": [
+    21,
+    22
+  ],
+  "bookPages": "140-141",
+  "pdfPages": [
+    142,
+    143
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Developing Countries",
+      "passage": "Although too many people in the West do still live in (1) ___, on the whole, Westerners are far more (2) ___ than those who live in developing countries. Things that are essential to our (3) ___ lives, and which we take for granted, such as electricity, are (4) ___ to millions of people around the world. Is this situation (5) ___ or should the West be giving more (6) ___ to developing countries? Some politicians and (7) ___ believe that Western financial (8) ___ in developing countries would be in everyone's interest. As those countries get richer, they will become (9) ___ trading partners with the West. The (10) ___ is, however, that there is an enormous amount of work to be done before people in developing countries can enjoy the kind of lives that most people lead in the West.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "POOR",
+          "answers": [
+            "poverty"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "WEALTH",
+          "answers": [
+            "wealthy"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "DAY",
+          "answers": [
+            "daily",
+            "everyday"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "LUXURY",
+          "answers": [
+            "luxuries"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "ACCEPT",
+          "answers": [
+            "acceptable"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "ASSIST",
+          "answers": [
+            "assistance"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "ECONOMY",
+          "answers": [
+            "economists"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "INVEST",
+          "answers": [
+            "investment"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "VALUE",
+          "answers": [
+            "valuable",
+            "invaluable"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "REAL",
+          "answers": [
+            "reality"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 11,
+          "text": "Sharon came ..."
+        },
+        {
+          "num": 12,
+          "text": "I manage to put ..."
+        },
+        {
+          "num": 13,
+          "text": "You can bank ..."
+        },
+        {
+          "num": 14,
+          "text": "I don't know how they can get ..."
+        },
+        {
+          "num": 15,
+          "text": "If you could make ..."
+        },
+        {
+          "num": 16,
+          "text": "The shop's giving ..."
+        },
+        {
+          "num": 17,
+          "text": "I'm saving ..."
+        },
+        {
+          "num": 18,
+          "text": "I don't know what we're going to live ..."
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "a little money by each month."
+        },
+        {
+          "key": "B",
+          "text": "out the cheque to Peardrop Limited, that would be fine."
+        },
+        {
+          "key": "C",
+          "text": "up to buy a new DVD player."
+        },
+        {
+          "key": "D",
+          "text": "into some money when her aunt died."
+        },
+        {
+          "key": "E",
+          "text": "away free software with every computer."
+        },
+        {
+          "key": "F",
+          "text": "by on such a low salary."
+        },
+        {
+          "key": "G",
+          "text": "on now I've lost my job."
+        },
+        {
+          "key": "H",
+          "text": "on house prices coming down soon."
+        }
+      ],
+      "answers": {
+        "11": "D",
+        "12": "A",
+        "13": "H",
+        "14": "F",
+        "15": "B",
+        "16": "E",
+        "17": "C",
+        "18": "G"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "I had to pay to park in the supermarket car park!",
+          "keyword": "charged",
+          "prefix": "I",
+          "suffix": "parking in the supermarket car park!",
+          "answers": [
+            "was charged for",
+            "got charged for"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Is this credit card yours?",
+          "keyword": "belong",
+          "prefix": "Does",
+          "suffix": "you?",
+          "answers": [
+            "this credit card belong to"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "I haven't got much money in the bank.",
+          "keyword": "amount",
+          "prefix": "I've only got",
+          "suffix": "money in the bank.",
+          "answers": [
+            "a small amount of"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Getting the car repaired was so expensive!",
+          "keyword": "fortune",
+          "prefix": "It",
+          "suffix": "to get the car repaired!",
+          "answers": [
+            "cost me a fortune",
+            "cost a fortune"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Sophie demanded that the shop assistant apologise to her.",
+          "keyword": "apology",
+          "prefix": "Sophie demanded",
+          "suffix": "the shop assistant.",
+          "answers": [
+            "an apology from"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Buying things online means I don't have to go into town so often.",
+          "keyword": "saves",
+          "prefix": "Buying things online",
+          "suffix": "to go into town so often.",
+          "answers": [
+            "saves me from having",
+            "saves me having"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Don't pay attention to what Dan says; your new shoes are lovely!",
+          "keyword": "notice",
+          "prefix": "Take",
+          "suffix": "what Dan says; your new shoes are lovely!",
+          "answers": [
+            "no notice of"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I haven't got much cash at the moment.",
+          "keyword": "short",
+          "prefix": "I",
+          "suffix": "cash at the moment.",
+          "answers": [
+            "am short of",
+            "am a bit short of",
+            "am a little short of",
+            "'m short of",
+            "'m a bit short of",
+            "'m a little short of"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "Can you lend me some money?",
+          "keyword": "borrow",
+          "prefix": "Can",
+          "suffix": "you?",
+          "answers": [
+            "I borrow some money from"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 28,
+          "prompt": "The shop assistant finally agreed ___ a full refund.",
+          "options": [
+            "giving me",
+            "to give me",
+            "give to me",
+            "to me to give"
+          ],
+          "answer": "to give me"
+        },
+        {
+          "num": 29,
+          "prompt": "Bill asked me why ___ to go shopping with me.",
+          "options": [
+            "I hadn't invited him",
+            "hadn't I invited him",
+            "I hadn't him invited",
+            "hadn't I him invited"
+          ],
+          "answer": "I hadn't invited him"
+        },
+        {
+          "num": 30,
+          "prompt": "Ellie asked Stan ___ to look at the new catalogue.",
+          "options": [
+            "did he want",
+            "do you want",
+            "whether he wants",
+            "if he wanted"
+          ],
+          "answer": "if he wanted"
+        },
+        {
+          "num": 31,
+          "prompt": "Stephen ___ me he'd bought that suit in a sale.",
+          "options": [
+            "said",
+            "spoke",
+            "told",
+            "claimed"
+          ],
+          "answer": "told"
+        },
+        {
+          "num": 32,
+          "prompt": "'What did the man say when you challenged him?' 'He said he ___ pay for the things in his bag, but I didn't believe him!'",
+          "options": [
+            "is going to",
+            "has been going to",
+            "goes to",
+            "was going to"
+          ],
+          "answer": "was going to"
+        },
+        {
+          "num": 33,
+          "prompt": "When I last saw Carrie, she told me she ___ of buying a house, but now she's changed her mind.",
+          "options": [
+            "thought",
+            "is thinking",
+            "was thinking",
+            "has been thinking"
+          ],
+          "answer": "was thinking"
+        },
+        {
+          "num": 34,
+          "prompt": "'What did they say when they realised you weren't a shoplifter?' 'They apologised ___ me.'",
+          "options": [
+            "to doubt",
+            "they had doubted",
+            "for doubting",
+            "the doubt of"
+          ],
+          "answer": "for doubting"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "This car is very ___ as it goes so far on one tank of petrol.",
+          "options": [
+            "financial",
+            "economical",
+            "costly",
+            "endless"
+          ],
+          "answer": "economical"
+        },
+        {
+          "num": 36,
+          "prompt": "I can't believe how cheap these shorts were. They were a real ___!",
+          "options": [
+            "bargain",
+            "sale",
+            "discount",
+            "offer"
+          ],
+          "answer": "bargain"
+        },
+        {
+          "num": 37,
+          "prompt": "What ___ of car does your mum drive?",
+          "options": [
+            "name",
+            "brand",
+            "make",
+            "form"
+          ],
+          "answer": "make"
+        },
+        {
+          "num": 38,
+          "prompt": "Could you tell me who's in ___ here, please?",
+          "options": [
+            "charge",
+            "responsibility",
+            "rule",
+            "organisation"
+          ],
+          "answer": "charge"
+        },
+        {
+          "num": 39,
+          "prompt": "I paid the assistant and took the books but then stupidly left the bookshop without waiting for my ___.",
+          "options": [
+            "cash",
+            "fee",
+            "refund",
+            "change"
+          ],
+          "answer": "change"
+        },
+        {
+          "num": 40,
+          "prompt": "I think she ___ her fortune in the shipping industry.",
+          "options": [
+            "took",
+            "made",
+            "won",
+            "saved"
+          ],
+          "answer": "made"
+        },
+        {
+          "num": 41,
+          "prompt": "I didn't find a new top but at ___ I got some new jeans.",
+          "options": [
+            "less",
+            "the less",
+            "least",
+            "the least"
+          ],
+          "answer": "least"
+        }
+      ]
+    }
+  ]
+}

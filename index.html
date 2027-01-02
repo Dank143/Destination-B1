@@ -4,14 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#2c5f8a" />
+  <meta name="description" content="Interactive Destination B1, B2, and C1 &amp; C2 grammar guides, vocabulary flashcards, crosswords, exercises, and quizzes with optional Vietnamese Assist Mode." />
+  <meta property="og:title" content="Destination — Grammar &amp; Vocabulary Studio" />
+  <meta property="og:description" content="Practice Destination B1, B2, and C1 &amp; C2 interactively — 163 units, reviews &amp; tests, 11,000+ checkable questions, flashcards, and cloud sync." />
+  <meta property="og:type" content="website" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-title" content="Destination B1" />
+  <meta name="apple-mobile-web-app-title" content="Destination" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <title>Destination B1 — Grammar &amp; Vocabulary Studio</title>
+  <title>Destination — Grammar &amp; Vocabulary Studio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400..700&family=DM+Sans:wght@400..700&family=EB+Garamond:wght@400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Literata:opsz,wght@7..72,400..700&family=Lora:wght@400..700&family=Merriweather:wght@300;400;700&family=Nunito:wght@400..700&family=Plus+Jakarta+Sans:wght@400..700&family=Roboto+Slab:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=26" />
+  <link rel="stylesheet" href="styles.css?v=51" />
 </head>
 <body>
   <div class="app">
@@ -19,7 +25,7 @@
     <aside class="sidebar" id="sidebar" aria-label="Main navigation">
       <div class="sb-head">
         <a href="#/" class="brand">
-          <span class="brand-text"><strong id="brandTitle">Destination B1</strong><small id="brandSub">Grammar &amp; Vocabulary</small></span>
+          <span class="brand-text"><strong id="brandTitle">Destination</strong></span>
         </a>
         <select id="bookSwitcher" class="select book-switcher" aria-label="Select book" title="Switch book"></select>
       </div>
@@ -46,6 +52,21 @@
 
       <div class="sb-section-label">Units</div>
       <nav class="sb-units" id="sbUnits" aria-label="Book units"></nav>
+
+      <div class="sb-foot">
+        <button type="button" class="sb-account" id="sbAccountBtn" aria-label="Sign in with Google">
+          <span class="sb-av-wrap">
+            <img class="sb-av" id="sbCloudAv" alt="" referrerpolicy="no-referrer" hidden />
+            <span class="sb-av-fallback sb-av-google" id="sbCloudInit">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>
+            </span>
+          </span>
+          <span class="sb-account-meta">
+            <strong id="sbCloudName">Sign in with Google</strong>
+            <small><span class="cloud-dot" id="sbCloudDot"></span><span id="sbCloudSub">Sync across devices</span></small>
+          </span>
+        </button>
+      </div>
     </aside>
     <div class="scrim" id="scrim"></div>
 
@@ -60,6 +81,23 @@
         </div>
       </header>
       <main class="main" id="main" tabindex="-1"></main>
+      <footer class="site-footer" aria-label="Site footer">
+        <div class="sf-inner">
+          <div class="sf-brand">
+            <strong>Destination</strong>
+            <span class="sf-sep">·</span>
+            <span>B1, B2 &amp; C1–C2 interactive study companion</span>
+          </div>
+          <span class="sf-sep sf-pipe" aria-hidden="true">|</span>
+          <div class="sf-links">
+            <button type="button" class="sf-link" data-open-about>Guide</button>
+            <span class="sf-sep">·</span>
+            <button type="button" class="sf-link" data-open-verbs>Irregular verbs</button>
+            <span class="sf-sep">·</span>
+            <button type="button" class="sf-link" data-open-settings>Settings</button>
+          </div>
+        </div>
+      </footer>
     </div>
 
     <!-- ============ Bottom nav (mobile / touch mode) ============ -->
@@ -241,7 +279,7 @@
   <div class="overlay" id="verbsModal" hidden>
     <div class="modal modal-verbs" role="dialog" aria-label="Irregular verbs">
       <header class="modal-head">
-        <div><h3>Irregular verbs</h3><span class="muted">Companion to book p.182 · tap the speaker to hear UK pronunciation</span></div>
+        <div><h3>Irregular verbs</h3><span class="muted">Companion to book p.182 · click any row to hear UK audio</span></div>
         <div class="modal-tools"><button class="icon-btn" data-close aria-label="Close"><span data-icon="x"></span></button></div>
       </header>
       <div class="verbs-search">
@@ -249,16 +287,48 @@
         <input type="search" id="verbsInput" placeholder="Filter: go, went, gone…" autocomplete="off" />
         <span class="muted" id="verbsCount"></span>
       </div>
+      <div class="verbs-jump" id="verbsJump" aria-label="Jump to letter"></div>
       <div class="modal-body" id="verbsHost"></div>
+    </div>
+  </div>
+
+  <!-- ============ Guide / About ============ -->
+  <div class="overlay" id="aboutModal" hidden>
+    <div class="modal modal-about" role="dialog" aria-label="About Destination">
+      <header class="modal-head">
+        <div><h3>About Destination</h3><span class="muted">Grammar &amp; Vocabulary interactive study companion</span></div>
+        <div class="modal-tools"><button class="icon-btn" data-close aria-label="Close"><span data-icon="x"></span></button></div>
+      </header>
+      <div class="modal-body about-body">
+        <section class="about-grid">
+          <div class="about-card">
+            <strong>3 Complete Books</strong>
+            <p>Switch seamlessly between <b>B1</b> (65 units), <b>B2</b> (51 units), and <b>C1 &amp; C2</b> (47 units) from the sidebar dropdown — over 11,500 checkable questions.</p>
+          </div>
+          <div class="about-card">
+            <strong>Vietnamese Assist Mode</strong>
+            <p>Turn on in Settings with 3 levels: <b>Light</b> (rules &amp; instructions), <b>Guided</b> (+ all vocabulary, idioms &amp; hints), and <b>Full</b> (dual language + worked 1st item).</p>
+          </div>
+          <div class="about-card">
+            <strong>Interactive Crosswords</strong>
+            <p>Live 2-way synced crossword grids in B1 &amp; B2 — type in the grid or the clue inputs, use arrow keys to navigate, and check right/wrong letters instantly.</p>
+          </div>
+          <div class="about-card">
+            <strong>Offline &amp; Cloud Sync</strong>
+            <p>All progress saves automatically in your browser. Sign in with Google in Settings to sync B1, B2, and C1 &amp; C2 live across phone, tablet, and desktop.</p>
+          </div>
+        </section>
+        <p class="about-note">Independent study companion built for personal revision. All progress and preferences stay private to your device or Google account.</p>
+      </div>
     </div>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="data/books.js?v=2"></script>
+  <script src="data/books.js?v=4"></script>
   <script src="data/b1/units-data.js?v=5"></script>
-  <script src="data/b1/i18n-vi.js?v=10"></script>
-  <script src="app.js?v=35"></script>
+  <script src="data/b1/i18n-vi.js?v=12"></script>
+  <script src="app.js?v=52"></script>
   <script type="module" src="firebase-sync.js?v=3"></script>
 </body>
 </html>

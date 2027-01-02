@@ -1,0 +1,1244 @@
+{
+  "id": "unit-10",
+  "number": 10,
+  "type": "vocabulary",
+  "title": "People and society",
+  "bookPages": "60-63",
+  "pdfPages": [
+    62,
+    63,
+    64,
+    65
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "relationship",
+        "pos": "noun",
+        "definition": "the way in which two or more people or groups behave towards each other"
+      },
+      {
+        "word": "connection",
+        "pos": "noun",
+        "definition": "a relationship between things or people"
+      },
+      {
+        "word": "blame",
+        "pos": "noun",
+        "definition": "responsibility for an accident, problem or bad situation"
+      },
+      {
+        "word": "fault",
+        "pos": "noun",
+        "definition": "the fact of being responsible for a bad or unpleasant situation"
+      },
+      {
+        "word": "old",
+        "pos": "adjective",
+        "definition": "something that is old has existed or been used for a long time"
+      },
+      {
+        "word": "ancient",
+        "pos": "adjective",
+        "definition": "relating to a period of history a very long time ago"
+      },
+      {
+        "word": "crowd",
+        "pos": "noun",
+        "definition": "a large number of people in the same place"
+      },
+      {
+        "word": "audience",
+        "pos": "noun",
+        "definition": "the people who watch or listen to a performance"
+      },
+      {
+        "word": "enjoy",
+        "pos": "verb",
+        "definition": "to get pleasure from something"
+      },
+      {
+        "word": "please",
+        "pos": "verb",
+        "definition": "to make someone feel happy and satisfied"
+      },
+      {
+        "word": "support",
+        "pos": "verb",
+        "definition": "to provide someone with the money, food, shelter or other things that they need in order to live"
+      },
+      {
+        "word": "assist",
+        "pos": "verb",
+        "definition": "to help someone or something"
+      },
+      {
+        "word": "kind",
+        "pos": "adjective",
+        "definition": "behaving in a way that shows you care about other people and want to help them"
+      },
+      {
+        "word": "polite",
+        "pos": "adjective",
+        "definition": "behaving towards other people in a pleasant way that follows all the usual rules of society"
+      },
+      {
+        "word": "sympathetic",
+        "pos": "adjective",
+        "definition": "willing to understand someone's problems and help them"
+      },
+      {
+        "word": "likeable",
+        "pos": "adjective",
+        "definition": "pleasant, friendly and easy to like"
+      },
+      {
+        "word": "nervous",
+        "pos": "adjective",
+        "definition": "feeling excited and worried, or slightly afraid"
+      },
+      {
+        "word": "bad-tempered",
+        "pos": "adjective",
+        "definition": "made annoyed or angry very easily"
+      },
+      {
+        "word": "sensitive",
+        "pos": "adjective",
+        "definition": "likely to become upset very easily"
+      },
+      {
+        "word": "sensible",
+        "pos": "adjective",
+        "definition": "reasonable and practical"
+      },
+      {
+        "word": "company",
+        "pos": "noun",
+        "definition": "the activity of being with other people"
+      },
+      {
+        "word": "group",
+        "pos": "noun",
+        "definition": "several people or things that are together or that are related to each other in some way"
+      },
+      {
+        "word": "popular",
+        "pos": "adjective",
+        "definition": "liked by many people"
+      },
+      {
+        "word": "famous",
+        "pos": "adjective",
+        "definition": "if someone or something is famous, a lot of people know their name or have heard about them"
+      },
+      {
+        "word": "typical",
+        "pos": "adjective",
+        "definition": "behaving in a way that is usual for a particular person"
+      },
+      {
+        "word": "usual",
+        "pos": "adjective",
+        "definition": "typical of what happens in most situations, or of what people do in most situations"
+      },
+      {
+        "word": "ordinary",
+        "pos": "adjective",
+        "definition": "normal or average, and not unusual or special"
+      },
+      {
+        "word": "close",
+        "pos": "adjective",
+        "definition": "related to you directly, for example by being your parent, child, brother or sister"
+      },
+      {
+        "word": "near",
+        "pos": "adjective",
+        "definition": "close to someone or something"
+      },
+      {
+        "word": "unknown",
+        "pos": "adjective",
+        "definition": "if something is unknown, people do not know about it or do not know what it is"
+      },
+      {
+        "word": "infamous",
+        "pos": "adjective",
+        "definition": "well known for something bad"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "ask after",
+        "meaning": "ask for news about"
+      },
+      {
+        "verb": "bring up",
+        "meaning": "look after a child until he or she becomes an adult"
+      },
+      {
+        "verb": "fall for",
+        "meaning": "fall in love with; believe (a lie/trick/etc)"
+      },
+      {
+        "verb": "fall out (with)",
+        "meaning": "have an argument with and stop being friends"
+      },
+      {
+        "verb": "get on (with)",
+        "meaning": "have a good relationship (with)"
+      },
+      {
+        "verb": "grow up",
+        "meaning": "become older"
+      },
+      {
+        "verb": "look down on",
+        "meaning": "think that you are better than"
+      },
+      {
+        "verb": "look up to",
+        "meaning": "admire and respect"
+      },
+      {
+        "verb": "make up",
+        "meaning": "become friends again after an argument"
+      },
+      {
+        "verb": "pass away",
+        "meaning": "die"
+      },
+      {
+        "verb": "pick on",
+        "meaning": "keep treating someone badly or unfairly"
+      },
+      {
+        "verb": "put down",
+        "meaning": "criticise, make someone feel stupid"
+      },
+      {
+        "verb": "settle down",
+        "meaning": "become calm after being upset, etc; stay in one place or get married and live quietly"
+      },
+      {
+        "verb": "stand up for",
+        "meaning": "support in an argument or fight"
+      },
+      {
+        "verb": "take aback",
+        "meaning": "surprise (usually in passive voice)"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "approval",
+        "example": "show/give (your) approval of/for sth; meet with sb's approval"
+      },
+      {
+        "phrase": "argument",
+        "example": "have an argument (with sb) (about sth/doing); win/lose an argument"
+      },
+      {
+        "phrase": "care",
+        "example": "take care (of sth/sb); care for/about sth/sb"
+      },
+      {
+        "phrase": "courage",
+        "example": "have the courage to do; it takes courage to do"
+      },
+      {
+        "phrase": "disguise",
+        "example": "in disguise; wear a disguise; disguise yourself; disguised as sth/sb"
+      },
+      {
+        "phrase": "dream",
+        "example": "have a dream (about sth/sb/doing); daydream; dream of/about doing"
+      },
+      {
+        "phrase": "family",
+        "example": "have/start a family; nuclear family; extended family"
+      },
+      {
+        "phrase": "favour",
+        "example": "do/owe sb a favour; be in favour of"
+      },
+      {
+        "phrase": "friend",
+        "example": "make/become/be/stay friends (with sb); best friend"
+      },
+      {
+        "phrase": "love",
+        "example": "be/fall in love with sb"
+      },
+      {
+        "phrase": "mood",
+        "example": "in a good/bad mood; in the right/wrong mood; in the mood for sth"
+      },
+      {
+        "phrase": "pity",
+        "example": "pity sb; take pity on sb; feel pity for sb; it's a pity (that)"
+      },
+      {
+        "phrase": "promise",
+        "example": "promise to do; give/make sb a promise; break a/your promise"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "able",
+        "forms": [
+          "unable",
+          "(in)ability",
+          "disabled",
+          "disability"
+        ]
+      },
+      {
+        "root": "achieve",
+        "forms": [
+          "achievement"
+        ]
+      },
+      {
+        "root": "argue",
+        "forms": [
+          "argument",
+          "argumentative"
+        ]
+      },
+      {
+        "root": "care",
+        "forms": [
+          "careful(ly)",
+          "careless(ly)",
+          "(un)caring"
+        ]
+      },
+      {
+        "root": "correspond",
+        "forms": [
+          "correspondence"
+        ]
+      },
+      {
+        "root": "friend",
+        "forms": [
+          "friendship",
+          "(un)friendly"
+        ]
+      },
+      {
+        "root": "happy",
+        "forms": [
+          "unhappy",
+          "(un)happiness",
+          "(un)happily"
+        ]
+      },
+      {
+        "root": "jealous",
+        "forms": [
+          "jealousy",
+          "jealously"
+        ]
+      },
+      {
+        "root": "kind",
+        "forms": [
+          "unkind",
+          "(un)kindness",
+          "kindly"
+        ]
+      },
+      {
+        "root": "marry",
+        "forms": [
+          "marriage",
+          "(un)married"
+        ]
+      },
+      {
+        "root": "nerve",
+        "forms": [
+          "nervous(ly)",
+          "nervousness"
+        ]
+      },
+      {
+        "root": "obey",
+        "forms": [
+          "disobey",
+          "(dis)obedient(ly)",
+          "(dis)obedience"
+        ]
+      },
+      {
+        "root": "person",
+        "forms": [
+          "(im)personal(ly)",
+          "personality"
+        ]
+      },
+      {
+        "root": "polite",
+        "forms": [
+          "impolite",
+          "(im)politely",
+          "(im)politeness"
+        ]
+      },
+      {
+        "root": "relate",
+        "forms": [
+          "relative(ly)",
+          "relation",
+          "relationship"
+        ]
+      },
+      {
+        "root": "willing",
+        "forms": [
+          "unwilling",
+          "(un)willingness",
+          "(un)willingly"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "agree with/on/to sth; agree with sb; agree to do; agree that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "allow sb to do; allow sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "approve of sth/doing; approve sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "ask sb sth; ask sb to do sth (for you); ask about/for sth; ask if/whether"
+      },
+      {
+        "category": "patterns",
+        "pattern": "attack sth; attack sb for sth/doing; an attack on sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "ban sb from sth/doing; ban sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "convince sb (of sth); convince sb to do; convince sb that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "force sb to do sth; force sb into sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "independent of/from sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "let sb do sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "object to sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "pretend to be; pretend to do; pretend that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "rely on sth/sb"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Everyone said they had ___ themselves at the wedding.",
+          "options": [
+            "enjoyed",
+            "impressed",
+            "pleased",
+            "excited"
+          ],
+          "answer": "enjoyed"
+        },
+        {
+          "num": 2,
+          "prompt": "Mary seems to go out with a different ___ of friends almost every night.",
+          "options": [
+            "group",
+            "band",
+            "company",
+            "collection"
+          ],
+          "answer": "group"
+        },
+        {
+          "num": 3,
+          "prompt": "People can become very ___ when they are stuck in traffic for a long time.",
+          "options": [
+            "nervous",
+            "bad-tempered",
+            "stressful",
+            "pressed"
+          ],
+          "answer": "bad-tempered"
+        },
+        {
+          "num": 4,
+          "prompt": "More and more people are living into ___ age and it's a serious social problem.",
+          "options": [
+            "high",
+            "ancient",
+            "far",
+            "old"
+          ],
+          "answer": "old"
+        },
+        {
+          "num": 5,
+          "prompt": "Stephanie seems to be very ___ with her classmates.",
+          "options": [
+            "likeable",
+            "famous",
+            "known",
+            "popular"
+          ],
+          "answer": "popular"
+        },
+        {
+          "num": 6,
+          "prompt": "Most ___ people have no idea what it's like to be famous.",
+          "options": [
+            "usual",
+            "ordinary",
+            "typical",
+            "medium"
+          ],
+          "answer": "ordinary"
+        },
+        {
+          "num": 7,
+          "prompt": "When my parents got divorced, my best friend was very ___ and listened to all my problems.",
+          "options": [
+            "likeable",
+            "amusing",
+            "sympathetic",
+            "enjoyable"
+          ],
+          "answer": "sympathetic"
+        },
+        {
+          "num": 8,
+          "prompt": "Rita's very ___ and easily gets upset when people criticise her.",
+          "options": [
+            "level-headed",
+            "sensitive",
+            "sensible",
+            "open-minded"
+          ],
+          "answer": "sensitive"
+        },
+        {
+          "num": 9,
+          "prompt": "Police were called in when the ___ of people began to get violent.",
+          "options": [
+            "crowd",
+            "company",
+            "audience",
+            "herd"
+          ],
+          "answer": "crowd"
+        },
+        {
+          "num": 10,
+          "prompt": "My dad says he once met Robbie Williams when he was still ___.",
+          "options": [
+            "unknown",
+            "hidden",
+            "infamous",
+            "unrelated"
+          ],
+          "answer": "unknown"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "These days, many parents find it difficult to ___ a large family.",
+          "options": [
+            "assist",
+            "support"
+          ],
+          "answer": "support"
+        },
+        {
+          "num": 2,
+          "prompt": "Forgetting to thank us for dinner is ___ of George.",
+          "options": [
+            "usual",
+            "typical"
+          ],
+          "answer": "typical"
+        },
+        {
+          "num": 3,
+          "prompt": "My grandma doesn't have any ___ family her own age left.",
+          "options": [
+            "close",
+            "near"
+          ],
+          "answer": "close"
+        },
+        {
+          "num": 4,
+          "prompt": "In ___ times, people had a very different view of the world.",
+          "options": [
+            "ancient",
+            "old"
+          ],
+          "answer": "ancient"
+        },
+        {
+          "num": 5,
+          "prompt": "Who was to ___ for the argument?",
+          "options": [
+            "blame",
+            "fault"
+          ],
+          "answer": "blame"
+        },
+        {
+          "num": 6,
+          "prompt": "Don't you know it's ___ to close your mouth when you are eating?",
+          "options": [
+            "kind",
+            "polite"
+          ],
+          "answer": "polite"
+        },
+        {
+          "num": 7,
+          "prompt": "Nathan's parents were very ___ when they saw him in the school play.",
+          "options": [
+            "enjoyed",
+            "pleased"
+          ],
+          "answer": "pleased"
+        },
+        {
+          "num": 8,
+          "prompt": "I have a very good ___ with my mother.",
+          "options": [
+            "connection",
+            "relationship"
+          ],
+          "answer": "relationship"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the words from the box. You need to use one word twice.",
+      "type": "passage-fill",
+      "title": "Personality",
+      "wordBank": [
+        "get",
+        "make",
+        "put",
+        "look",
+        "bring",
+        "fall",
+        "grow"
+      ],
+      "passage": "Some of us seem to be infinitely kind, while others seem to (1) ___ down on everyone around them. Some of us never forget an argument, while others (2) ___ up and forgive easily. As we (3) ___ up, our personality develops and we find that we (4) ___ on with certain people more than others. Who we are seems to have a large genetic element, but is also influenced by those who (5) ___ us up. If we (6) ___ up to our parents or other family members, we may want to be like them. On the other hand, if our parents seem to (7) ___ us down all the time and we (8) ___ out with them a lot, then perhaps we will develop quite different personalities.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "look"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "make"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "grow"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "get"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "bring"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "look"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "put"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "fall"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write a phrasal verb in the correct form to replace the words in italics. Add any other words you need.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The doctor said that the old woman had *died* ___ peacefully in her sleep.",
+          "answers": [
+            [
+              "passed away"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I always *support* ___ my brother when he gets into trouble.",
+          "answers": [
+            [
+              "stand up for"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Tony seems to have really *fallen in love with* ___ Vanessa.",
+          "answers": [
+            [
+              "fallen for"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Mark is such a bully and *treats badly* ___ the younger boys at school.",
+          "answers": [
+            [
+              "picks on"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I was *surprised* ___ when Michaela said I'd hurt her feelings.",
+          "answers": [
+            [
+              "taken aback"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Richard finally met the woman of his dreams and *got married and started to live quietly* ___ in Australia.",
+          "answers": [
+            [
+              "settled down"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I saw Mrs Khan in the centre of town and she *asked for news about* ___ you.",
+          "answers": [
+            [
+              "asked after"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Could you ___ me a favour and ask Oliver to see me in my office?",
+          "answers": [
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I don't have many ambitions, but I'd like to graduate and then ___ a family.",
+          "answers": [
+            [
+              "have",
+              "start"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "As we walked down the street, Helen ___ pity on the beggar and gave him some money.",
+          "answers": [
+            [
+              "took"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Nadia's hair looked awful, but I didn't ___ the courage to tell her.",
+          "answers": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "My dad can't stand ___ an argument and always has to have the last word.",
+          "answers": [
+            [
+              "losing"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The new law seemed to ___ with everyone's approval.",
+          "answers": [
+            [
+              "meet"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Can you ___ care of your little sister for a minute while I go to the shop?",
+          "answers": [
+            [
+              "take"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "When you first ___ in love, the whole world seems a beautiful place.",
+          "answers": [
+            [
+              "fall"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I don't really ___ friends very easily because I'm quite shy.",
+          "answers": [
+            [
+              "make"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I didn't recognise Ed when I saw him because he was ___ disguise.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "You're in a very good ___. Why are you so happy?",
+          "answers": [
+            [
+              "mood"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "If you keep ___ your promises, people won't trust you any more.",
+          "answers": [
+            [
+              "breaking"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I ___ a really strange dream last night about my best friend.",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The government is trying to convince people ___ the need for higher taxes.",
+          "options": [
+            "with",
+            "of",
+            "that",
+            "for"
+          ],
+          "answer": "of"
+        },
+        {
+          "num": 2,
+          "prompt": "I believe that judges should be independent ___ the government.",
+          "options": [
+            "to",
+            "from",
+            "with",
+            "on"
+          ],
+          "answer": "from"
+        },
+        {
+          "num": 3,
+          "prompt": "Local residents object ___ the new power station in their area.",
+          "options": [
+            "to have",
+            "having",
+            "of having",
+            "to having"
+          ],
+          "answer": "to having"
+        },
+        {
+          "num": 4,
+          "prompt": "Do you think they should ban people ___ smoking in public places?",
+          "options": [
+            "from",
+            "that",
+            "in",
+            "of"
+          ],
+          "answer": "from"
+        },
+        {
+          "num": 5,
+          "prompt": "The MP asked ___ the prime minister was aware of the growing social problem.",
+          "options": [
+            "that",
+            "him",
+            "if",
+            "what"
+          ],
+          "answer": "if"
+        },
+        {
+          "num": 6,
+          "prompt": "Most people seem to agree ___ the newspapers' criticism of the government.",
+          "options": [
+            "on",
+            "to",
+            "with",
+            "that"
+          ],
+          "answer": "with"
+        },
+        {
+          "num": 7,
+          "prompt": "I don't think people should rely ___ the state, even if they are unemployed.",
+          "options": [
+            "to",
+            "with",
+            "on",
+            "by"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 8,
+          "prompt": "The mayor was attacked ___ public money.",
+          "options": [
+            "for wasting",
+            "to waste",
+            "he waste",
+            "of wasting"
+          ],
+          "answer": "for wasting"
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Find the extra word in each line.",
+      "type": "passage-error",
+      "passage": "Living together in society\n1 Hell, said Jean-Paul Sartre, is other people, and whether you agree with\n2 or not, we are all have to learn to live together. We may not always\n3 approve of that other people's behaviour, but we do have to live with it.\n4 It is impossible to force other people in to behave exactly how we think\n5 they should behave. Of course, the law bans from all kinds of behaviour\n6 and if you can convince to enough people, you might be able to get the\n7 government to pass a new law. Mostly, though, you have to let off people\n8 live their own lives, in the same way you expect them to allow you for to\n9 live your life. You don't have to pretend it that you like how some other\n10 people live, but letting them to be themselves is often the only choice.",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "Hell, said Jean-Paul Sartre, is other people, and whether you agree with",
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "or not, we are all have to learn to live together. We may not always",
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "approve of that other people's behaviour, but we do have to live with it.",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "It is impossible to force other people in to behave exactly how we think",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "they should behave. Of course, the law bans from all kinds of behaviour",
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "and if you can convince to enough people, you might be able to get the",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "government to pass a new law. Mostly, though, you have to let off people",
+          "answers": [
+            "off"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "live their own lives, in the same way you expect them to allow you for to",
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "live your life. You don't have to pretend it that you like how some other",
+          "answers": [
+            "it"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "people live, but letting them to be themselves is often the only choice.",
+          "answers": [
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "passage": "I had a really stupid (1) ___ with my best friend the other day. It all started because we were talking about (2) ___ and having a family. I said that (3) ___ is important when you are married and she said that she thought that was rubbish and that (4) ___ is much more important. Well, we were (5) ___ to agree and, in the end, she left without saying goodbye. I do hope it doesn't spoil our (6) ___.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "ARGUE",
+          "answers": [
+            "argument"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "MARRY",
+          "answers": [
+            "marriage",
+            "marrying",
+            "getting married"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "POLITE",
+          "answers": [
+            "politeness"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "KIND",
+          "answers": [
+            "kindness"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "ABLE",
+          "answers": [
+            "unable"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "FRIEND",
+          "answers": [
+            "friendship"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My best friend has a great ___ (PERSON) and everyone likes her.",
+          "answers": [
+            [
+              "personality"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I have a good ___ (RELATE) with my mum and I can talk to her about anything.",
+          "answers": [
+            [
+              "relationship"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "They've just published a book of George Bush's ___ (CORRESPOND) and it looks really interesting.",
+          "answers": [
+            [
+              "correspondence"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Jenny seemed ___ (WILLING) to talk about her argument with Nancy but I eventually got the facts.",
+          "answers": [
+            [
+              "unwilling"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "As I waited for Kelly to arrive at the cinema, I bit my nails ___ (NERVE).",
+          "answers": [
+            [
+              "nervously"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Ignore what Sharon says about you. It's just ___ (JEALOUS).",
+          "answers": [
+            [
+              "jealousy"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "In the past, children were expected to be very ___ (OBEY).",
+          "answers": [
+            [
+              "obedient"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Brenda blames her ___ (HAPPY) on being single, but I'm not so sure.",
+          "answers": [
+            [
+              "unhappiness"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Tom knew that being chosen as class president was a real ___ (ACHIEVE).",
+          "answers": [
+            [
+              "achievement"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Kevin's so sensitive that you have to be very ___ (CARE) what you say to him.",
+          "answers": [
+            [
+              "careful"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

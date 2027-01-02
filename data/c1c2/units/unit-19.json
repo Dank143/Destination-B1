@@ -1,0 +1,1140 @@
+{
+  "id": "unit-19",
+  "number": 19,
+  "type": "grammar",
+  "title": "Complex sentences",
+  "bookPages": "154-159",
+  "pdfPages": [
+    154,
+    155,
+    156,
+    157,
+    158,
+    159
+  ],
+  "lessons": [
+    {
+      "heading": "Inversions with negative adverbial words and phrases",
+      "uses": [
+        {
+          "use": "hardly ( ... when)",
+          "example": "**Hardly** had the new law been introduced **when** the mistake was realised."
+        },
+        {
+          "use": "scarcely ( ... when)",
+          "example": "**Scarcely** had I opened the front door **when** I heard a noise from the kitchen."
+        },
+        {
+          "use": "barely ( ... when)",
+          "example": "**Barely** had we solved one problem **when** another one arose."
+        },
+        {
+          "use": "no sooner ( ... than)",
+          "example": "**No sooner** had the alarm gone off **than** the police arrived."
+        },
+        {
+          "use": "only",
+          "example": "**Only** in an emergency should you dial 999."
+        },
+        {
+          "use": "only after",
+          "example": "**Only after** I had checked that the burglars had left did I call the police."
+        },
+        {
+          "use": "only when",
+          "example": "**Only when** we agree what measures are needed will we be able to solve the problem."
+        },
+        {
+          "use": "not until",
+          "example": "**Not until** the next election will we know how the public feel about this news."
+        },
+        {
+          "use": "at no time/point/stage",
+          "example": "**At no point** did I realise that he was the Prime Minister."
+        },
+        {
+          "use": "in no way",
+          "example": "**In no way** does this decision represent a change in government policy."
+        },
+        {
+          "use": "little",
+          "example": "**Little** did Ralph know that the burglar was still inside his house."
+        },
+        {
+          "use": "never",
+          "example": "**Never** have I heard such a ridiculous suggestion!"
+        },
+        {
+          "use": "not",
+          "example": "**Not** one vote did the proposal receive."
+        },
+        {
+          "use": "not only ( ... but also/too)",
+          "example": "**Not only** has this government failed **but** it has **also** stolen ideas from other parties."
+        },
+        {
+          "use": "on no account",
+          "example": "**On no account** should you try to tackle a burglar yourself."
+        },
+        {
+          "use": "rarely",
+          "example": "**Rarely** do the newspapers present a balanced view of current events."
+        },
+        {
+          "use": "seldom",
+          "example": "**Seldom** do people leaving prison stay out of trouble."
+        },
+        {
+          "use": "under no circumstances",
+          "example": "**Under no circumstances** will we accept an increase in working hours."
+        }
+      ],
+      "watchOut": [
+        "With *not until* and *only (when/after)*, you have to be careful to invert the verb and subject in the main clause.\n✓ **Not until** / **Only when** this government realises what a mistake it is making will things change."
+      ]
+    },
+    {
+      "heading": "Inversions with adverbial expressions of place (+ verb of movement/position)",
+      "uses": [
+        {
+          "use": "here",
+          "example": "**Here** comes the Minister now."
+        },
+        {
+          "use": "there",
+          "example": "**There** stood the next king of England."
+        },
+        {
+          "use": "adverbial phrases",
+          "example": "**At the top of society** are the aristocracy.\n**Beside the Town Hall** stood the public library.\n**In this prison** are housed some of the most dangerous criminals.\n**On the corner of the street** sat a homeless man."
+        },
+        {
+          "use": "participle phrases",
+          "example": "**Running down the road** was a young man with a woman's handbag under his arm."
+        }
+      ]
+    },
+    {
+      "heading": "Other inversions",
+      "uses": [
+        {
+          "use": "in short answers using so, neither and nor",
+          "example": "'I voted for Smith.' 'Did you? **So did I.**'\n'I don't believe a word this government says.' 'No, **neither do I.**'"
+        },
+        {
+          "use": "after as, than, so and such",
+          "example": "I am very worried about bullying in the school, **as** are a lot of the parents.\nThe police in this area make more arrests **than** do officers in other parts of the country.\n**So** rare is burglary here that many people don't bother to lock their doors.\n**Such** public interest was there in the story that it was on the front pages of the newspapers."
+        },
+        {
+          "use": "in conditional sentences (see Unit 11)",
+          "example": "**Were** the Foreign Secretary to resign, it would cause serious problems for the Prime Minister.\n**Should** the Foreign Secretary resign, it would cause serious problems for the Prime Minister.\n**Had I known** about the crime problem, I would never have moved here."
+        }
+      ]
+    },
+    {
+      "heading": "Cleft sentences",
+      "uses": [
+        {
+          "use": "all (that)",
+          "example": "**All that** Keith wanted was to get his money back.\nTo get his money back was **all that** Keith wanted."
+        },
+        {
+          "use": "It is/was ... who/which/that",
+          "example": "**It was** Carol **who/that** called the police."
+        },
+        {
+          "use": "the ... thing",
+          "example": "**The first thing** is to check to see what's missing.\nTo check to see what's missing is **the first thing**."
+        },
+        {
+          "use": "the day/etc when/that / the day/etc on/in/at which",
+          "example": "**The year when** this government came to power was 2006.\n2006 was **the year when** this government came to power.\n2006 was **the year in which** this government came to power."
+        },
+        {
+          "use": "the person who/that",
+          "example": "**The person who** stole the money was Thomas.\nThomas was **the person who** stole the money."
+        },
+        {
+          "use": "the place where",
+          "example": "**The place where** the Queen stays in Scotland is Balmoral Castle.\nBalmoral Castle is **the place where** the Queen stays in Scotland."
+        },
+        {
+          "use": "the reason (why)",
+          "example": "**The reason (why)** I joined this political party was to make a difference.\nTo make a difference was **the reason (why)** I joined this political party."
+        },
+        {
+          "use": "the thing that",
+          "example": "**The thing that** annoys me is the boss's attitude.\nThe boss's attitude is **the thing that** annoys me."
+        },
+        {
+          "use": "what",
+          "example": "**What** annoys me is the boss's attitude.\nThe boss's attitude is **what** annoys me."
+        },
+        {
+          "use": "what ... do/did",
+          "example": "**What** Churchill **did** was bring people together."
+        },
+        {
+          "use": "what happens/happened is/was ...",
+          "example": "**What happened was** that a witness saw the man leave the house."
+        }
+      ],
+      "watchOut": [
+        "With *it is/was* ... in cleft sentences, there are two possibilities when the subject is a pronoun. They differ in formality.\n✓ It was **I who** stole the money. (formal)\n✓ It was **me that** stole the money. (informal)"
+      ]
+    },
+    {
+      "heading": "so/such/too/enough",
+      "uses": [
+        {
+          "use": "so",
+          "example": "It all happened **so** quickly **that** I didn't have time to see the man's face.\nThis problem has gone on for **so** long **that** I don't think they'll ever find a solution.\nIt was **so** terrible a crime **that** the judge sentenced him to life in prison.\nThere is **so** much crime around here **that** I'm thinking of moving."
+        },
+        {
+          "use": "such",
+          "example": "This problem has gone on for **such** a long time **that** I don't think they'll ever find a solution.\nIt was **such** a terrible crime **that** the judge sentenced him to life in prison.\nThere is **such** a lot of crime around here **that** I'm thinking of moving."
+        },
+        {
+          "use": "too",
+          "example": "I had **too** little time **to** get a good look at his face.\nThis problem seems to be **too** difficult **for** them to solve.\nThe police responded **too** slowly **to** have any chance of catching the burglar."
+        },
+        {
+          "use": "enough",
+          "example": "There just aren't **enough** police officers on the streets.\nThe police weren't quick **enough to** catch the burglar.\nThe police didn't respond quickly **enough to** catch the burglar."
+        }
+      ],
+      "watchOut": [
+        "*So* and *such* can also be used in various ways without a *that* clause.\n✓ There's **so** much crime around here these days. ✓ Politics is **so** boring! ✓ You're **such** a bully!",
+        "We only use *too* to describe something that is more than necessary and which has a negative effect. It is not the same as *very, really, extremely*, etc.",
+        "It is not necessary to add an extra object in sentences such as the following:\n✗ This problem seems to be too difficult for them to solve it.",
+        "*Enough* usually comes before nouns and after adjectives and adverbs."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If a phrase in bold is correct, put a tick. If it is incorrect, rewrite it correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Hardly **I had sat down** when the doorbell rang.",
+          "answers": [
+            "had I sat down"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Scarcely **had Julian finished** writing when the teacher told the students to put their pens down.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We had barely set off on our journey when **the kids started** asking when we would get there.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "No sooner **the government changes** the tax laws than businesses find a way around them.",
+          "answers": [
+            "does the government change"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Scarcely **they had finished** painting the house when it started to rain.",
+          "answers": [
+            "had they finished"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Hardly **the new computer system had been installed** when it started to go wrong.",
+          "answers": [
+            "had the new computer system been installed"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It's true that no sooner **we had started** eating than we realised we had forgotten the potatoes.",
+          "answers": [
+            "had we started"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Barely had the politician started to speak when **began the crowd** to boo.",
+          "answers": [
+            "the crowd began"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Hardly **the new park was finished** when vandals destroyed the flowerbeds.",
+          "answers": [
+            "was the new park finished",
+            "had the new park been finished"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Scarcely **Keith had arrived** in Argentina when he was arrested.",
+          "answers": [
+            "had Keith arrived"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the words and phrases in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "at no point",
+        "in no way",
+        "little",
+        "never",
+        "not",
+        "not only",
+        "only after",
+        "on no account",
+        "rarely",
+        "under no circumstances"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ were the security guards to blame for what happened.",
+          "answers": [
+            [
+              "In no way"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "___ once did the old woman thank me for helping her.",
+          "answers": [
+            [
+              "Not"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ seeing the doctor was Theresa allowed to leave hospital.",
+          "answers": [
+            [
+              "Only after"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___ will passengers be allowed to carry more than 6 kg of hand luggage.",
+          "answers": [
+            [
+              "On no account",
+              "Under no circumstances"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ were you late, but you also forgot to bring the correct documents.",
+          "answers": [
+            [
+              "Not only"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ during the meeting did anyone mention that the managing director was planning to leave.",
+          "answers": [
+            [
+              "At no point"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ did the passengers know that the driver was really an undercover police officer.",
+          "answers": [
+            [
+              "Little"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ do you meet anyone as charming as Mr Beeching.",
+          "answers": [
+            [
+              "Rarely"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "___ should unaccompanied children be allowed to enter the area.",
+          "answers": [
+            [
+              "Under no circumstances",
+              "On no account"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "___ before has the company found itself facing such stiff competition.",
+          "answers": [
+            [
+              "Never"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete using the words in bold with the verb in the correct form.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Not until the area is made safe ___. (**construction / can continue**)",
+          "answers": [
+            [
+              "can construction continue"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "In no way ___ (**the announcement / affect**) how strongly we felt about the situation.",
+          "answers": [
+            [
+              "did the announcement affect"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Seldom ___ (**you / see**) a vintage car in quite such good condition these days.",
+          "answers": [
+            [
+              "do you see"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Not only ___ (**Jerry / forget**) my birthday, but he also forgot our wedding anniversary.",
+          "answers": [
+            [
+              "did Jerry forget",
+              "has Jerry forgotten"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "At no time ___ (**I / ask**) my opinion on the subject.",
+          "answers": [
+            [
+              "was I asked",
+              "had I been asked"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Only when ___ (**I / checked**) the ticket again did I realise that I had won first prize!",
+          "answers": [
+            [
+              "I checked",
+              "I had checked",
+              "I'd checked"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Little ___ (**Caroline / realise**) that I had a big surprise planned for her.",
+          "answers": [
+            [
+              "did Caroline realise"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Under no circumstances ___ (**you / should sign**) a contract you haven't read thoroughly.",
+          "answers": [
+            [
+              "should you sign"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "At no stage ___ (**it / appear**) likely that Wilkinson would win the championship.",
+          "answers": [
+            [
+              "did it appear"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Only if the weather is clear ___ (**the space shuttle / will allow**) to launch.",
+          "answers": [
+            [
+              "will the space shuttle be allowed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using a verb from the box in the correct form. Try to use each verb at least once.",
+      "type": "passage-fill",
+      "title": "Neighbourhood noise",
+      "wordBank": [
+        "appear",
+        "be",
+        "come",
+        "go",
+        "lie",
+        "sit",
+        "stand"
+      ],
+      "passage": "'There (1) ___ our new neighbour now,' said Joe. I looked up and coming along the path (2) ___ a short, fat man. On his head (3) ___ a bright red baseball cap. He ignored us and went into the house next door. We waited a moment. From an upstairs window (4) ___ the sound of loud rock music. Joe sighed.\n'Every day for the past week has been the same,' he said. 'Well, today's going to be different.' In his hand (5) ___ a letter from the council. 'This'll stop him,' he said.\nWe went next door and knocked. After a moment, the door opened and the music suddenly got louder. There (6) ___ a little old woman, looking up at us, smiling. On the sofa behind her (7) ___ a fat old cat.\n'Erm ... we've come about the noise,' mumbled Joe, confused at finding the old woman.\n'Eh?' she said.\n'About the noise. I've got a letter from the council,' shouted Joe. Suddenly, in the doorway (8) ___ the same fat man I had seen earlier.\n'She's quite deaf. That's why she plays her music so loud. Can I help you?'\nJoe looked at the little old woman. 'Er ... no. No. That's okay.' He screwed the letter up and put it into his pocket.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "is",
+            "goes"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "was",
+            "sat"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "came"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "stood"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "lay",
+            "was",
+            "sat"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "appeared",
+            "was",
+            "stood"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Circle the correct phrase. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Dave doesn't really trust Ian, and I have to say that neither ___.",
+          "options": [
+            "I do",
+            "do I",
+            "both"
+          ],
+          "answer": "do I"
+        },
+        {
+          "num": 2,
+          "prompt": "Such a valuable painting ___ that the public are not allowed to get close to it.",
+          "options": [
+            "it is",
+            "is it",
+            "both"
+          ],
+          "answer": "is it"
+        },
+        {
+          "num": 3,
+          "prompt": "So ___ watch TV while we ate, we moved the television onto the balcony.",
+          "options": [
+            "we could",
+            "could we",
+            "both"
+          ],
+          "answer": "we could"
+        },
+        {
+          "num": 4,
+          "prompt": "My dad's never been abroad, and nor ___.",
+          "options": [
+            "my mum has",
+            "has my mum",
+            "both"
+          ],
+          "answer": "has my mum"
+        },
+        {
+          "num": 5,
+          "prompt": "Such ___ in the wedding that there were over a dozen photographers.",
+          "options": [
+            "the media interest was",
+            "was the media interest",
+            "both"
+          ],
+          "answer": "was the media interest"
+        },
+        {
+          "num": 6,
+          "prompt": "It's been a hard season for the team, as ___.",
+          "options": [
+            "last season was",
+            "was last season",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 7,
+          "prompt": "Russia is a country with vast natural resources, and so ___.",
+          "options": [
+            "China is",
+            "is China",
+            "both"
+          ],
+          "answer": "is China"
+        },
+        {
+          "num": 8,
+          "prompt": "We in this country spend more per person on fuel than ___.",
+          "options": [
+            "the French do",
+            "do the French",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 9,
+          "prompt": "The Minister was forced to resign, such ___ on her.",
+          "options": [
+            "the pressure was",
+            "was the pressure",
+            "both"
+          ],
+          "answer": "was the pressure"
+        },
+        {
+          "num": 10,
+          "prompt": "So nervous ___ that I was almost certain he was lying.",
+          "options": [
+            "he was",
+            "was he",
+            "both"
+          ],
+          "answer": "was he"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Rewrite the sentences, starting with the words given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The window was broken by a cricket ball.\nIt ___.",
+          "answers": [
+            "was a cricket ball which broke the window",
+            "was a cricket ball that broke the window"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I will never forget the day I heard I'd got into my chosen university.\nThe day on ___.",
+          "answers": [
+            "which I heard I'd got into my chosen university is one I will never forget",
+            "which I heard I had got into my chosen university is one I will never forget"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Glynn became a social worker to help people less fortunate than himself.\nThe reason ___.",
+          "answers": [
+            "Glynn became a social worker was to help people less fortunate than himself",
+            "why Glynn became a social worker was to help people less fortunate than himself"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Getting through the summer without getting injured was the only thing the athlete wanted.\nAll ___.",
+          "answers": [
+            "the athlete wanted was to get through the summer without getting injured",
+            "that the athlete wanted was to get through the summer without getting injured"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The driver didn't see the motorcyclist.\nWhat happened ___.",
+          "answers": [
+            "was that the driver didn't see the motorcyclist",
+            "was the driver didn't see the motorcyclist"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Christopher Columbus discovered America.\nThe person ___.",
+          "answers": [
+            "who discovered America was Christopher Columbus",
+            "that discovered America was Christopher Columbus"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Seeing Patricia cry like that made me feel guilty.\nWhat ___.",
+          "answers": [
+            "made me feel guilty was seeing Patricia cry like that"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "What we had to do first was decide where to meet.\nThe first thing ___.",
+          "answers": [
+            "we had to do was decide where to meet",
+            "we had to do was to decide where to meet"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "There are lots of facilities where we go camping.\nThe place ___.",
+          "answers": [
+            "where we go camping has lots of facilities"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Einstein proved that energy and mass are basically the same thing.\nWhat ___.",
+          "answers": [
+            "Einstein proved is that energy and mass are basically the same thing",
+            "Einstein proved was that energy and mass are basically the same thing"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Write so, such, too or enough in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It was ___ good a meal that we left the waiter quite a large tip.",
+          "answers": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's becoming increasingly clear that there just aren't ___ people willing to buy our products online.",
+          "answers": [
+            [
+              "enough"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm quite enjoying my maths degree, but I just find statistics ___ boring!",
+          "answers": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Angela seemed to be having ___ a good time at the party that I decided not to tell her how late it was.",
+          "answers": [
+            [
+              "such"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We've all been working ___ hard on the latest project the manager gave us a couple of extra days off.",
+          "answers": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I worry about my grandparents because they have ___ a lot of health problems.",
+          "answers": [
+            [
+              "such"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It's ___ early to tell whether the business is going to succeed or not.",
+          "answers": [
+            [
+              "too"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Set the alarm or we'll never wake up early ___ to catch the first train.",
+          "answers": [
+            [
+              "enough"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I never knew that Andrew had ___ few friends.",
+          "answers": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Everyone was surprised when Dan failed because he's ___ a good student.",
+          "answers": [
+            [
+              "such"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "A year after losing my job, I had ___ many debts that I was really beginning to panic.",
+          "answers": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I was hoping to have a word with Alan before he left, but it seems to be ___ late now.",
+          "answers": [
+            [
+              "too"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I had to clear the spare room before I could start decorating. **cleared**\nOnly when ___ start decorating.",
+          "answers": [
+            "I had cleared the spare room could I"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The phone rang again as soon as I put it down. **had**\nHardly ___ it rang again.",
+          "answers": [
+            "had I put the phone down when"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The Watsons moved to London and very soon after they decided to get divorced. **had**\nNo sooner ___ they decided to get divorced.",
+          "answers": [
+            "had the Watsons moved to London than"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I had no idea the manager wanted to see me to fire me. **realise**\nLittle ___ the manager wanted to see me to fire me.",
+          "answers": [
+            "did I realise",
+            "did I realise that"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I was told about the website by Charlie. **who**\nIt ___ me about the website.",
+          "answers": [
+            "was Charlie who told"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Buying a plane ticket at the last minute isn't often possible. **to**\nRarely ___ a plane ticket at the last minute.",
+          "answers": [
+            "is it possible to buy"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "They didn't ask me anything about my plans for the summer. **question**\nNot ___ about my plans for the summer.",
+          "answers": [
+            "one question did they ask me",
+            "one single question did they ask me",
+            "a question did they ask me",
+            "a single question did they ask me"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "There is no situation in which we will allow the management to lower wages. **no**\nUnder ___ the management to lower wages.",
+          "answers": [
+            "no circumstances will we allow"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Not until we have no choice ___ the business down.",
+          "options": [
+            "close we",
+            "we will close",
+            "will we close",
+            "we close"
+          ],
+          "answer": "will we close"
+        },
+        {
+          "num": 2,
+          "prompt": "It was ___ a victory that even Smith's fans couldn't believe it.",
+          "options": [
+            "such surprising",
+            "so surprising",
+            "too surprising",
+            "surprising enough"
+          ],
+          "answer": "so surprising"
+        },
+        {
+          "num": 3,
+          "prompt": "At no time ___ I was going to fail the exam.",
+          "options": [
+            "did I think",
+            "thought I",
+            "I thought",
+            "was I thought"
+          ],
+          "answer": "did I think"
+        },
+        {
+          "num": 4,
+          "prompt": "So ___ that they actually finished three weeks early.",
+          "options": [
+            "were the builders fast",
+            "fast the builders were",
+            "the builders were fast",
+            "fast were the builders"
+          ],
+          "answer": "fast were the builders"
+        },
+        {
+          "num": 5,
+          "prompt": "Never ___ complete and utter rubbish!",
+          "options": [
+            "have I heard so",
+            "I heard such",
+            "did I hear so",
+            "have I heard such"
+          ],
+          "answer": "have I heard such"
+        },
+        {
+          "num": 6,
+          "prompt": "In no way ___ that people will be prevented from organising peaceful protests.",
+          "options": [
+            "this law means",
+            "means this law",
+            "does this law mean",
+            "this law does mean"
+          ],
+          "answer": "does this law mean"
+        },
+        {
+          "num": 7,
+          "prompt": "If you don't put the tent up ___, it might blow away!",
+          "options": [
+            "too carefully",
+            "so carefully",
+            "such carefully",
+            "carefully enough"
+          ],
+          "answer": "carefully enough"
+        },
+        {
+          "num": 8,
+          "prompt": "No sooner ___ everyone started to gossip about him.",
+          "options": [
+            "had Mike left than",
+            "did Mike leave when",
+            "left Mike when",
+            "Mike had left than"
+          ],
+          "answer": "had Mike left than"
+        },
+        {
+          "num": 9,
+          "prompt": "'I can't stand this hot weather!'\n'No, ___. Dreadful, isn't it?'",
+          "options": [
+            "so can't I",
+            "neither can I",
+            "so I can't",
+            "nor I can"
+          ],
+          "answer": "neither can I"
+        },
+        {
+          "num": 10,
+          "prompt": "'We were at the Rolling Stones concert last weekend.'\n'Were you? So ___!'",
+          "options": [
+            "I was",
+            "was I being",
+            "I was there",
+            "was I"
+          ],
+          "answer": "was I"
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Problems close to home",
+      "passage": "Rarely (1) ___ neighbours have the best of relationships for any length of time. Of course, some people become close friends, but only if there is a lot of give and take (2) ___ this possible. (3) ___ common are disputes between neighbours that there are many laws to cover arguments over noise, property and rubbish. Before things go (4) ___ far for the relationship to be saved, there are a few simple things you can do. The first is (5) ___ speak to your neighbour. You'd be amazed at how many arguments are avoided by (6) ___ a simple step. Not (7) ___ does it give you the chance to express your complaint, it (8) ___ gives your neighbour the chance to explain and, perhaps, take action.\nSecondly, check your rights. On (9) ___ account should you do anything to damage your neighbours' property, or their overhanging trees if that's the problem, without knowing what your legal rights are. (10) ___ until you are sure you are acting within the law should you do anything. And remember – a little understanding can go a long way.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "do"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "So"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "too"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "such"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "only"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "also"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "no"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "Not"
+          ]
+        }
+      ]
+    }
+  ]
+}

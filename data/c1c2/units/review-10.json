@@ -1,0 +1,409 @@
+{
+  "id": "review-10",
+  "number": 10,
+  "type": "review",
+  "title": "Review 10",
+  "subtitle": "Units 19 and 20",
+  "unitsCovered": [
+    19,
+    20
+  ],
+  "bookPages": "168-169",
+  "pdfPages": [
+    168,
+    169
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Book review",
+      "passage": "Rarely (1) ___ one find as clear an account of social change as Olivia Harris's Changing Britain. Those who prefer to bury their heads in the (2) ___ and imagine that Britain is the same as it was even 20 years ago are in for a shock. Harris convincingly argues that (3) ___ only have those (4) ___ authority increased their power, but ordinary people are also less likely to stand (5) ___ to those in office. At (6) ___ point in the book (7) ___ any of Harris's claims presented without evidence, and neither does she talk (8) ___ to the non-expert. Her main conclusion, that (9) ___ until we all realise that there is a problem and decide to confront the powers that (10) ___ will the situation improve, is powerful and irresistible.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "does",
+            "can",
+            "will"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "sand"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "not"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "no"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "not"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "be"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "The local people then leave the clay to ___ in the sun, creating simple bricks. (HARD)",
+          "answers": [
+            [
+              "harden"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The attack in the city centre last night ___ the kind of behaviour amongst young people that many object to. (EXAMPLE)",
+          "answers": [
+            [
+              "exemplifies",
+              "exemplified"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I was a bit ___ by my performance in the first exam, but I decided to make an extra effort in the ones left. (MORAL)",
+          "answers": [
+            [
+              "demoralised"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "When confronted with a mass of red tape, many people feel a sense of ___. (POWER)",
+          "answers": [
+            [
+              "powerlessness"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I really believe that it would be a major mistake to ___ any drugs that are currently illegal. (CRIME)",
+          "answers": [
+            [
+              "decriminalise"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Local elections can often seem ___, but in fact they send an important signal to the government. (SIGNIFY)",
+          "answers": [
+            [
+              "insignificant"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Suddenly, without ___, the dog sank its teeth into my leg. (PROVOKE)",
+          "answers": [
+            [
+              "provocation"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "There's so much fighting between rival groups that the country has become practically ___. (GOVERN)",
+          "answers": [
+            [
+              "ungovernable"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "I'm in bed by eleven when I've got lectures the next day ___ a rule.",
+          "answers": [
+            [
+              "as"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Am I right ___ saying that you used to live in Saudi Arabia?",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Of course, this decision is subject ___ confirmation by the whole company board.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I've ___ my sentence, but it's not easy fitting back into society.",
+          "answers": [
+            [
+              "served"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "The hotel manager promised to keep my valuables ___ lock and key.",
+          "answers": [
+            [
+              "under"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Politicians should remember that no one is ___ the law.",
+          "answers": [
+            [
+              "above"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "The rebel group in the north of the country have laid ___ their arms and agreed to discuss the situation.",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "The headteacher decided to ___ an example of Richard and exclude him from the school.",
+          "answers": [
+            [
+              "make"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I'd like to remind you that there are no circumstances in which employees are allowed to leave early. **under**\nI'd like to remind you that ___ employees allowed to leave early.",
+          "answers": [
+            "under no circumstances are"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "I wouldn't confront the manager if I were you. **horns**\nI wouldn't ___ the manager if I were you.",
+          "answers": [
+            "lock horns with"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "Passengers can only board the plane when all bags have been checked. **after**\nOnly ___ board the plane.",
+          "answers": [
+            "after all bags have been checked can passengers"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "The website wouldn't allow me to access certain pages. **denied**\nThe website ___ certain pages.",
+          "answers": [
+            "denied me access to"
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "The kids dived straight into the pool when we arrived. **had**\nNo ___ the kids dived into the pool.",
+          "answers": [
+            "sooner had we arrived than"
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "A reliable source told me that the local newspaper is going to shut down. **authority**\nI ___ that the local newspaper is going to shut down.",
+          "answers": [
+            "have it on good authority",
+            "got it on good authority"
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "There was so much concern about the situation that the police were called. **so**\nThe police were called, ___ there.",
+          "answers": [
+            "so much concern about the situation was"
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "Why do you think you are allowed to criticise me like that? **gives**\nWhat do you think ___ to criticise me like that?",
+          "answers": [
+            "gives you the right",
+            "gives the right"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "There has been a lot of ___ surrounding the government's proposed scheme.",
+          "options": [
+            "controversy",
+            "consent",
+            "conformity",
+            "consequence"
+          ],
+          "answer": "controversy"
+        },
+        {
+          "num": 36,
+          "prompt": "Our town has a real problem with youth crime, ___ do many other British towns.",
+          "options": [
+            "so",
+            "nor",
+            "as",
+            "like"
+          ],
+          "answer": "as"
+        },
+        {
+          "num": 37,
+          "prompt": "Warning: anyone caught stealing from these premises will be ___.",
+          "options": [
+            "advocated",
+            "undermined",
+            "prosecuted",
+            "enforced"
+          ],
+          "answer": "prosecuted"
+        },
+        {
+          "num": 38,
+          "prompt": "The local authorities need to ___ down on illegal parking, in my opinion.",
+          "options": [
+            "hit",
+            "force",
+            "move",
+            "crack"
+          ],
+          "answer": "crack"
+        },
+        {
+          "num": 39,
+          "prompt": "If the service isn't up to standard, I think you have ___ right to complain.",
+          "options": [
+            "all",
+            "each",
+            "much",
+            "every"
+          ],
+          "answer": "every"
+        },
+        {
+          "num": 40,
+          "prompt": "Jim's a tough character and certainly won't let anyone push him ___.",
+          "options": [
+            "up",
+            "off",
+            "around",
+            "through"
+          ],
+          "answer": "around"
+        },
+        {
+          "num": 41,
+          "prompt": "The ___ I don't understand is why Emily lets her boyfriend get away with it.",
+          "options": [
+            "reason",
+            "object",
+            "item",
+            "thing"
+          ],
+          "answer": "thing"
+        },
+        {
+          "num": 42,
+          "prompt": "My uncle pulled a few ___ and got me a job in the company where he works.",
+          "options": [
+            "ropes",
+            "strings",
+            "threads",
+            "chords"
+          ],
+          "answer": "strings"
+        }
+      ]
+    }
+  ]
+}

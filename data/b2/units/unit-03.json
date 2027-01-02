@@ -1,0 +1,1220 @@
+{
+  "id": "unit-3",
+  "number": 3,
+  "type": "grammar",
+  "title": "Past time",
+  "bookPages": "18-23",
+  "pdfPages": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "lessons": [
+    {
+      "heading": "Past simple",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I/you/he/she/it/we/they played ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/he/she/it/we/they didn't play ..."
+        },
+        {
+          "label": "question",
+          "text": "Did I/you/he/she/it/we/they play ...?"
+        },
+        {
+          "label": "note",
+          "text": "Irregular verbs do not take 'ed' in the past simple. Learn the past simple form of irregular verbs. See page 194."
+        }
+      ],
+      "uses": [
+        {
+          "use": "Single completed actions",
+          "example": "Tom and I played a game of chess and he won."
+        },
+        {
+          "use": "Habits in the past",
+          "example": "Did you collect stamps when you were younger?"
+        },
+        {
+          "use": "Permanent situations in the past",
+          "example": "A famous footballer lived in our house before we bought it."
+        },
+        {
+          "use": "General truths and facts about the past",
+          "example": "Crosswords didn't become popular until the 1930s."
+        },
+        {
+          "use": "The main events in a story",
+          "example": "The referee blew the whistle and Simon passed the ball to James, who ran towards the goal."
+        }
+      ],
+      "watchOut": [
+        "We can also use *did* in past simple statements for emphasis.\n✓ 'Why didn't you win your match yesterday?' 'I **did win**. Who told you I didn't?'\n✓ We lost 5-0 but at least we **did get** into the final."
+      ]
+    },
+    {
+      "heading": "Past continuous",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I/he/she/it was playing ... | You/we/they were playing ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/he/she/it wasn't playing ... | You/we/they weren't playing ..."
+        },
+        {
+          "label": "question",
+          "text": "Was I/he/she/it playing ...? | Were you/we/they playing ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions happening at a particular moment in the past",
+          "example": "At five o'clock, I was reading my new book."
+        },
+        {
+          "use": "Temporary situations in the past",
+          "example": "Greg was living in London at the time."
+        },
+        {
+          "use": "Annoying past habits (usually with always)",
+          "example": "When we were young, my brother was always borrowing my toys."
+        },
+        {
+          "use": "Actions in progress over a period of time",
+          "example": "Daniel was playing video games all morning yesterday."
+        },
+        {
+          "use": "Two actions in progress at the same time",
+          "example": "Were Ulla and her friends playing Monopoly while we were playing Draughts?"
+        },
+        {
+          "use": "Background information in a story",
+          "example": "The sun was shining and the birds were singing. Lisa opened the window and looked out."
+        }
+      ],
+      "watchOut": [
+        "When one action in the past interrupts another action in progress, we use the past simple and the past continuous together.\n✓ I **was playing** on my computer when it suddenly **crashed**.",
+        "We do **not** use the past continuous for regular or repeated actions in the past.\n✓ When we were on holiday, we **played** volleyball every day.\n✗ ~~When we were on holiday, we were playing volleyball every day.~~",
+        "We do not usually use stative verbs in continuous tenses. See Unit 1, page 7."
+      ]
+    },
+    {
+      "heading": "Past perfect simple",
+      "forms": [
+        {
+          "label": "form",
+          "text": "had + past participle"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Situations and states before the past",
+          "example": "We'd lived next to the gym for a couple of months before I decided to join."
+        },
+        {
+          "use": "Completed actions before a moment in the past",
+          "example": "I'd already bought the computer game when I saw it was cheaper in another shop."
+        },
+        {
+          "use": "Completed actions where the important thing is the result at a moment in the past",
+          "example": "We didn't feel like playing Scrabble because we had just finished a long game of Monopoly."
+        }
+      ],
+      "watchOut": [
+        "There is often little or no difference in meaning between the past perfect simple and the past simple.\n✓ We'd **lived** next to the gym for a couple of months before I decided to join.\n✓ We **lived** next to the gym for a couple of months before I decided to join.",
+        "After we have used the past perfect simple once, we often then use the past simple instead of continuing to use the past perfect. *I **had** already **had** one flying lesson, which **was** great fun, and I **knew** immediately that I **wanted** to get my pilot's licence.*",
+        "Phrases such as *It was the first/second/etc time ...* are followed by the past perfect simple.\n✓ It was the second time **I'd been** on a plane."
+      ]
+    },
+    {
+      "heading": "Past perfect continuous",
+      "forms": [
+        {
+          "label": "statement",
+          "text": "I/you/he/she/it/we/they had been playing ..."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/he/she/it/we/they hadn't been playing ..."
+        },
+        {
+          "label": "question",
+          "text": "Had I/you/he/she/it/we/they been playing ...?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions continuing up to a moment in the past",
+          "example": "When you saw us, we had been running for six miles – and we still had a mile to go!"
+        },
+        {
+          "use": "Actions stopping just before a moment in the past",
+          "example": "Sarah looked tired because she had been exercising all morning."
+        }
+      ]
+    },
+    {
+      "heading": "would",
+      "forms": [
+        {
+          "label": "form",
+          "text": "would + bare infinitive"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Past habits, particularly for the distant past",
+          "example": "When I was very young, my grandfather would take me to the park to play."
+        }
+      ],
+      "watchOut": [
+        "We don't often use *would* in questions or negative statements with this meaning. In negative statements, we can use *would never*.\n✓ We **would never** play games together as a family when I was growing up."
+      ]
+    },
+    {
+      "heading": "used to",
+      "forms": [
+        {
+          "label": "form",
+          "text": "used to + bare infinitive"
+        },
+        {
+          "label": "statement",
+          "text": "I/you/he/she/it/we/they used to train three times a week."
+        },
+        {
+          "label": "negative",
+          "text": "I/you/he/she/it/we/they didn't use to be good at football. | I/you/he/she/it/we/they never used to be so good at football. | I/you/he/she/it/we/they used not to be good at football."
+        },
+        {
+          "label": "question",
+          "text": "Did I/you/he/she/it/we/they use to play hockey here?"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Past habits and states, particularly for the distant past",
+          "example": "My mother used to play a lot of squash before I was born."
+        }
+      ],
+      "watchOut": [
+        "To talk about a past state, we can use *used to*, but **not** *would*.\n✓ We **used to** have a house that was right next to the park.\n✗ ~~We would have a house that was right next to the park.~~"
+      ]
+    },
+    {
+      "heading": "be/get used to",
+      "forms": [
+        {
+          "label": "form",
+          "text": "be/get used to + -ing form / noun"
+        }
+      ],
+      "uses": [
+        {
+          "use": "A situation that is familiar or no longer strange",
+          "example": "I didn't like being the goalkeeper at first but now I'm used to it."
+        }
+      ],
+      "watchOut": [
+        "When we want to talk about the process of becoming familiar with something, we use *get used to*.\n✓ I'm gradually **getting used to** being in a new team."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ Maria for the first time at Ray's birthday party.",
+          "options": [
+            "saw",
+            "was seeing"
+          ],
+          "answer": "saw"
+        },
+        {
+          "num": 2,
+          "prompt": "Richard ___ TV when the phone rang.",
+          "options": [
+            "watched",
+            "was watching"
+          ],
+          "answer": "was watching"
+        },
+        {
+          "num": 3,
+          "prompt": "When we were on holiday, we ___ to the café almost every day.",
+          "options": [
+            "went",
+            "were going"
+          ],
+          "answer": "went"
+        },
+        {
+          "num": 4,
+          "prompt": "Denise ___ the song every day until she could sing it perfectly.",
+          "options": [
+            "practised",
+            "was practising"
+          ],
+          "answer": "practised"
+        },
+        {
+          "num": 5,
+          "prompt": "The phone was engaged when I called. Who ___ to?",
+          "options": [
+            "did you talk",
+            "were you talking"
+          ],
+          "answer": "were you talking"
+        },
+        {
+          "num": 6,
+          "prompt": "Mr Connors ___ two houses and a villa in the south of France.",
+          "options": [
+            "owned",
+            "was owning"
+          ],
+          "answer": "owned"
+        },
+        {
+          "num": 7,
+          "prompt": "I ___ my homework as soon as I got home from school.",
+          "options": [
+            "did",
+            "was doing"
+          ],
+          "answer": "did"
+        },
+        {
+          "num": 8,
+          "prompt": "A car came round the corner and I ___ out of the way.",
+          "options": [
+            "jumped",
+            "was jumping"
+          ],
+          "answer": "jumped"
+        },
+        {
+          "num": 9,
+          "prompt": "When my dad met my mum, he ___ as a bus driver.",
+          "options": [
+            "worked",
+            "was working"
+          ],
+          "answer": "was working"
+        },
+        {
+          "num": 10,
+          "prompt": "I ___ up at six o'clock every morning last week!",
+          "options": [
+            "got",
+            "was getting"
+          ],
+          "answer": "got"
+        },
+        {
+          "num": 11,
+          "prompt": "My cousin and I ___ on the computer when there was a power cut.",
+          "options": [
+            "played",
+            "were playing"
+          ],
+          "answer": "were playing"
+        },
+        {
+          "num": 12,
+          "prompt": "No, that's not right. I ___ the test. I got a B.",
+          "options": [
+            "did pass",
+            "was passing"
+          ],
+          "answer": "did pass"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the correct form of the verb in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Where ___ (you / go) when I saw you on the bus last night?",
+          "answers": [
+            [
+              "were you going"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "___ (you / enjoy) the film?",
+          "answers": [
+            [
+              "Did you enjoy"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "When we shared a room, Zoë ___ (always / take) my things. It was so annoying!",
+          "answers": [
+            [
+              "was always taking"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "When I went to get the tickets, I realised I ___ (not / have) any money.",
+          "answers": [
+            [
+              "did not have",
+              "didn't have"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When I was young, we ___ (go) to France every year on holiday.",
+          "answers": [
+            [
+              "went"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Elvis ___ (become) famous for the song Blue Suede Shoes.",
+          "answers": [
+            [
+              "became"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "When you rang last night, I ___ (work) in the garden so I didn't hear the phone.",
+          "answers": [
+            [
+              "was working"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I ___ (hear) from Davina last night. She says hello.",
+          "answers": [
+            [
+              "heard"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The old man ___ (appear) to be very tired and he slowly sat down.",
+          "answers": [
+            [
+              "appeared"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We ___ (throw) a surprise party for my brother last Saturday.",
+          "answers": [
+            [
+              "threw"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "passage": "Dear Lisa,\nThanks for your letter. I (1) ___ for school when I saw the postman and he (2) ___ it to me. It was really funny! I (3) ___ it during maths and it (4) ___ me laugh. I almost (5) ___ in trouble!\nAnyway, I'm excited because I (6) ___ my first judo lesson yesterday. I (7) ___ late for the lesson because when I (8) ___ there, I suddenly realised I (9) ___ my judo suit at home! So I (10) ___ all the way home and when I (11) ___ back, the lesson (12) ___. The instructor was really nice, though, and I (13) ___ how to do some basic throws. Can't wait till next time!\nWhat about you and your taekwondo? The last time I (14) ___ to you, you (15) ___ about giving it up. What (16) ___?\nI think that's all for now. My mum and I are going shopping shortly, so I'd better post this. Speak to you soon.\nLove,\nCharlotte",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ for school when I saw the postman...",
+          "options": [
+            "just left",
+            "had just left"
+          ],
+          "answer": "had just left"
+        },
+        {
+          "num": 2,
+          "prompt": "...and he ___ it to me.",
+          "options": [
+            "gave",
+            "had given"
+          ],
+          "answer": "gave"
+        },
+        {
+          "num": 3,
+          "prompt": "I ___ it during maths...",
+          "options": [
+            "read",
+            "had read"
+          ],
+          "answer": "read"
+        },
+        {
+          "num": 4,
+          "prompt": "...and it ___ me laugh.",
+          "options": [
+            "made",
+            "had made"
+          ],
+          "answer": "made"
+        },
+        {
+          "num": 5,
+          "prompt": "I almost ___ in trouble!",
+          "options": [
+            "got",
+            "had got"
+          ],
+          "answer": "got"
+        },
+        {
+          "num": 6,
+          "prompt": "Anyway, I'm excited because I ___ my first judo lesson yesterday.",
+          "options": [
+            "had",
+            "had had"
+          ],
+          "answer": "had"
+        },
+        {
+          "num": 7,
+          "prompt": "I ___ late for the lesson...",
+          "options": [
+            "was",
+            "had been"
+          ],
+          "answer": "was"
+        },
+        {
+          "num": 8,
+          "prompt": "...because when I ___ there, I suddenly realised...",
+          "options": [
+            "got",
+            "had got"
+          ],
+          "answer": "got"
+        },
+        {
+          "num": 9,
+          "prompt": "...I ___ my judo suit at home!",
+          "options": [
+            "left",
+            "had left"
+          ],
+          "answer": "had left"
+        },
+        {
+          "num": 10,
+          "prompt": "So I ___ all the way home...",
+          "options": [
+            "went",
+            "had gone"
+          ],
+          "answer": "went"
+        },
+        {
+          "num": 11,
+          "prompt": "...and when I ___ back...",
+          "options": [
+            "got",
+            "had got"
+          ],
+          "answer": "got"
+        },
+        {
+          "num": 12,
+          "prompt": "...the lesson ___.",
+          "options": [
+            "already began",
+            "had already begun"
+          ],
+          "answer": "had already begun"
+        },
+        {
+          "num": 13,
+          "prompt": "The instructor was really nice, though, and I ___ how to do some basic throws.",
+          "options": [
+            "learned",
+            "had learned"
+          ],
+          "answer": "learned"
+        },
+        {
+          "num": 14,
+          "prompt": "The last time I ___ to you...",
+          "options": [
+            "spoke",
+            "had spoken"
+          ],
+          "answer": "spoke"
+        },
+        {
+          "num": 15,
+          "prompt": "...you ___ about giving it up.",
+          "options": [
+            "talked",
+            "had talked"
+          ],
+          "answer": "talked"
+        },
+        {
+          "num": 16,
+          "prompt": "What ___?",
+          "options": [
+            "did you decide",
+            "had you decided"
+          ],
+          "answer": "did you decide"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the past perfect simple or past perfect continuous of the verbs in the box. You may need to use a negative form.",
+      "type": "fill-blank",
+      "wordBank": [
+        "eat",
+        "stay",
+        "wait",
+        "know",
+        "write",
+        "see",
+        "listen",
+        "get",
+        "have",
+        "run"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "By the time he died, Beethoven ___ nine symphonies.",
+          "answers": [
+            [
+              "had written",
+              "'d written"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We chose the Hotel Rio because we ___ there before.",
+          "answers": [
+            [
+              "had stayed",
+              "'d stayed"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We ___ for over an hour when the train finally arrived.",
+          "answers": [
+            [
+              "had been waiting",
+              "'d been waiting"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I was completely out of breath because I ___ .",
+          "answers": [
+            [
+              "had been running",
+              "'d been running"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I ___ the film before, so I knew how it ended.",
+          "answers": [
+            [
+              "had seen",
+              "'d seen"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "When he got married, I ___ Chris for about two years.",
+          "answers": [
+            [
+              "had known",
+              "'d known"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Johnson ___ ready for the race for six months and finally the big moment came.",
+          "answers": [
+            [
+              "had been getting",
+              "'d been getting"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Vivian ___ computer lessons for very long so she wasn't sure how to use the Internet.",
+          "answers": [
+            [
+              "hadn't been having",
+              "had not been having"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Holly ___ oysters before, so she wasn't sure what to do with them.",
+          "answers": [
+            [
+              "hadn't eaten",
+              "had not eaten"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I ___ to my new CD for a few minutes when the CD player started making a funny noise.",
+          "answers": [
+            [
+              "had been listening",
+              "'d been listening"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My brother and I ___ swimming almost every day last summer.",
+          "options": [
+            "went",
+            "had been going",
+            "were going",
+            "had gone"
+          ],
+          "answer": "went"
+        },
+        {
+          "num": 2,
+          "prompt": "We ___ when someone knocked at the door.",
+          "options": [
+            "talked",
+            "had talked",
+            "were talking",
+            "were talked"
+          ],
+          "answer": "were talking"
+        },
+        {
+          "num": 3,
+          "prompt": "When the robbery happened, the security guard ___!",
+          "options": [
+            "slept",
+            "was sleeping",
+            "had slept",
+            "was slept"
+          ],
+          "answer": "was sleeping"
+        },
+        {
+          "num": 4,
+          "prompt": "Jack ___ chess before so I showed him what to do.",
+          "options": [
+            "hadn't been playing",
+            "didn't play",
+            "wasn't playing",
+            "hadn't played"
+          ],
+          "answer": "hadn't played"
+        },
+        {
+          "num": 5,
+          "prompt": "I wasn't sure how Belinda would react because I ___ her long.",
+          "options": [
+            "didn't know",
+            "wasn't knowing",
+            "hadn't been knowing",
+            "hadn't known"
+          ],
+          "answer": "hadn't known"
+        },
+        {
+          "num": 6,
+          "prompt": "Ian ___ at the factory long when he was made a manager.",
+          "options": [
+            "hadn't been working",
+            "wasn't working",
+            "didn't work",
+            "wasn't worked"
+          ],
+          "answer": "hadn't been working"
+        },
+        {
+          "num": 7,
+          "prompt": "I wanted to say goodbye to Jerry, but he ___.",
+          "options": [
+            "was already left",
+            "already left",
+            "had already been leaving",
+            "had already left"
+          ],
+          "answer": "had already left"
+        },
+        {
+          "num": 8,
+          "prompt": "When we got to the airport, I realised I ___ my passport at home!",
+          "options": [
+            "was left",
+            "had left",
+            "left",
+            "had been leaving"
+          ],
+          "answer": "had left"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Circle the incorrect words or phrases and rewrite them correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I had paint on my shoes because I'd painted my bedroom all morning.",
+          "answers": [
+            "I'd been painting",
+            "I had been painting",
+            "had been painting"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I missed the start of the film because I buy popcorn.",
+          "answers": [
+            "I was buying",
+            "I had been buying",
+            "I'd been buying",
+            "was buying",
+            "had been buying"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "It was obvious that Bill has worked because he was very tired when I saw him.",
+          "answers": [
+            "had been working",
+            "'d been working"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We had been tidying the garden for hours and I was needing a rest.",
+          "answers": [
+            "needed"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When the bus was arriving, we missed it because we were talking.",
+          "answers": [
+            "arrived"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "During the Christmas holiday, I was eating too much and watching too much TV!",
+          "answers": [
+            "ate / watched",
+            "ate, watched",
+            "ate and watched"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Julian was learning all about computer games by the time he was six.",
+          "answers": [
+            "had learnt",
+            "had learned",
+            "'d learnt",
+            "'d learned"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "My grandfather was owning a hotel by the beach until he sold it last year.",
+          "answers": [
+            "owned"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "When she was a girl, my mum ___ live in a village.",
+          "options": [
+            "would",
+            "used to"
+          ],
+          "answer": "used to"
+        },
+        {
+          "num": 2,
+          "prompt": "I really can't ___ used to having a new baby brother.",
+          "options": [
+            "be",
+            "get"
+          ],
+          "answer": "get"
+        },
+        {
+          "num": 3,
+          "prompt": "People ___ die of diseases in the past that we can cure today.",
+          "options": [
+            "would",
+            "are used to"
+          ],
+          "answer": "would"
+        },
+        {
+          "num": 4,
+          "prompt": "There ___ be a cinema on this corner, but they knocked it down.",
+          "options": [
+            "would",
+            "used to"
+          ],
+          "answer": "used to"
+        },
+        {
+          "num": 5,
+          "prompt": "It was strange at first, but I'm used to ___ the bagpipes now.",
+          "options": [
+            "play",
+            "playing"
+          ],
+          "answer": "playing"
+        },
+        {
+          "num": 6,
+          "prompt": "Didn't you ___ have blonde hair?",
+          "options": [
+            "use to",
+            "be used to"
+          ],
+          "answer": "use to"
+        },
+        {
+          "num": 7,
+          "prompt": "Christopher was ___ used to the idea of joining the army.",
+          "options": [
+            "being",
+            "getting"
+          ],
+          "answer": "getting"
+        },
+        {
+          "num": 8,
+          "prompt": "People never ___ be so worried about crime in this area.",
+          "options": [
+            "would",
+            "used to"
+          ],
+          "answer": "used to"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "People walked more fifty years ago than they do now.",
+          "keyword": "would",
+          "prefix": "Fifty years ago,",
+          "suffix": "than they do now.",
+          "answers": [
+            "people would walk more"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My parents wouldn't let me stay out late when I was young.",
+          "keyword": "used",
+          "prefix": "My parents",
+          "suffix": "let me stay out late when I was young.",
+          "answers": [
+            "never used to",
+            "used not to"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Did you know that Carol played basketball for her country?",
+          "keyword": "to",
+          "prefix": "Did you know that Carol",
+          "suffix": "basketball for her country?",
+          "answers": [
+            "used to play"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Sending messages around the world instantly is no longer unusual.",
+          "keyword": "got",
+          "prefix": "We",
+          "suffix": "messages around the world instantly.",
+          "answers": [
+            "have got used to sending",
+            "'ve got used to sending"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "When he was a teacher, my dad often used to get home quite late.",
+          "keyword": "would",
+          "prefix": "When he was a teacher, my dad",
+          "suffix": "quite late.",
+          "answers": [
+            "would often get home"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Do you think you could learn to live without your mobile phone?",
+          "keyword": "used",
+          "prefix": "Do you think you could",
+          "suffix": "without your mobile phone?",
+          "answers": [
+            "get used to living"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "In the past, people wouldn't go as far away on holiday as they do today.",
+          "keyword": "use",
+          "prefix": "In the past, people",
+          "suffix": "as far away on holiday as they do today.",
+          "answers": [
+            "did not use to go",
+            "didn't use to go"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "This town has a lot more cinemas than it had in the past.",
+          "keyword": "used",
+          "prefix": "This town",
+          "suffix": "so many cinemas.",
+          "answers": [
+            "never used to have",
+            "used not to have"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Find the extra word in each line.",
+      "type": "passage-error",
+      "title": "Childhood",
+      "passage": "1 Childhood would used to be quite different from what it is today. Young\n2 people didn't use not to have so much leisure time. Today's children may\n3 complain about their schoolwork, but our great-grandparents would to go\n4 out to work at a very young age. They had often been left school by\n5 the time they were fourteen and were found a job. This meant that they\n6 have had little free time for hobbies or leisure activities, especially when\n7 they had been working hard all day. Of course, they got themselves used\n8 to working long hours eventually, but it would meant that they had to\n9 grow up very quickly. Today, we are got used to having some free time to\n10 do things we enjoy, a luxury people in the past rarely were had.",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "Childhood would used to be quite different from what it is today. Young",
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "people didn't use not to have so much leisure time. Today's children may",
+          "answers": [
+            "not"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "complain about their schoolwork, but our great-grandparents would to go",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "out to work at a very young age. They had often been left school by",
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "the time they were fourteen and were found a job. This meant that they",
+          "answers": [
+            "were"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "have had little free time for hobbies or leisure activities, especially when",
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "they had been working hard all day. Of course, they got themselves used",
+          "answers": [
+            "themselves"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "to working long hours eventually, but it would meant that they had to",
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "grow up very quickly. Today, we are got used to having some free time to",
+          "answers": [
+            "got"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "do things we enjoy, a luxury people in the past rarely were had.",
+          "answers": [
+            "were"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "The night before",
+      "passage": "Jane lay awake. She had (1) ___ preparing for the next day (2) ___ a long time and now she couldn't sleep. Her team (3) ___ playing the local champions at water polo in the final and Jane was the captain. She (4) ___ feeling the pressure.\nShe turned over and remembered how she (5) ___ learned to swim. Her father had taught her. They (6) ___ go to the local pool every day after school and her father (7) ___ to show her what to do. She hadn't liked the water at first, but she soon (8) ___ used to it. She learned quickly and joined the water polo team. She had (9) ___ their youngest member!\nShe quickly got used to scoring goals and (10) ___ under pressure, but tomorrow was different. It was the biggest match of her life. She closed her eyes again and tried to get to sleep. 'I (11) ___ used to have problems sleeping,' she thought to herself. 'But then again, I didn't (12) ___ to be the captain of the team.' She watched the clock change slowly and knew that it was going to be a long night.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "was",
+            "were"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "used"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "got"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "being",
+            "swimming"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "never"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "use"
+          ]
+        }
+      ]
+    }
+  ]
+}

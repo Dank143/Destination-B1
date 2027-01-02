@@ -1,0 +1,2267 @@
+{
+  "id": "unit-4",
+  "number": 4,
+  "type": "vocabulary",
+  "title": "Change and technology",
+  "bookPages": "28-35",
+  "pdfPages": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "adapt",
+        "pos": "v",
+        "definition": "to change your ideas or behaviour so that you can deal with a new situation"
+      },
+      {
+        "word": "adjust",
+        "pos": "v",
+        "definition": "to change something slightly in order to make it better, more accurate or more effective"
+      },
+      {
+        "word": "alternate",
+        "pos": "v",
+        "definition": "if one thing alternates with another, it happens after it and keeps being repeated"
+      },
+      {
+        "word": "alternate",
+        "pos": "adj",
+        "definition": "happening on one day, week, etc, but not on the day, week, etc that immediately follows"
+      },
+      {
+        "word": "alternative",
+        "pos": "n",
+        "definition": "something that you can choose instead of something else"
+      },
+      {
+        "word": "alternative",
+        "pos": "adj",
+        "definition": "different from something else and able to be used instead of it"
+      },
+      {
+        "word": "amend",
+        "pos": "v",
+        "definition": "to make changes to a document, law, agreement, etc, especially in order to improve it"
+      },
+      {
+        "word": "conservative",
+        "pos": "adj",
+        "definition": "not willing to accept much change, especially in the traditional values of society"
+      },
+      {
+        "word": "convert",
+        "pos": "v",
+        "definition": "to change from one system, use or method to another, or to make something do this; to change your beliefs, especially your religious beliefs, or to persuade someone to do this"
+      },
+      {
+        "word": "convert",
+        "pos": "n",
+        "definition": "someone who has changed their beliefs in an important way"
+      },
+      {
+        "word": "decay",
+        "pos": "v",
+        "definition": "to be gradually destroyed as a result of a natural process of change, or to destroy something in this way"
+      },
+      {
+        "word": "decay",
+        "pos": "n",
+        "definition": "the gradual destruction of something as a result of a natural process of change"
+      },
+      {
+        "word": "deteriorate",
+        "pos": "v",
+        "definition": "to become worse"
+      },
+      {
+        "word": "distort",
+        "pos": "v",
+        "definition": "to change something such as information so that it is no longer true or accurate"
+      },
+      {
+        "word": "dynamic",
+        "pos": "adj",
+        "definition": "continuously changing, growing or developing"
+      },
+      {
+        "word": "endure",
+        "pos": "v",
+        "definition": "to suffer something unpleasant or difficult in a patient way over a long period; to last for a long time"
+      },
+      {
+        "word": "evolve",
+        "pos": "v",
+        "definition": "when a type of plant or animal evolves, its physical form changes over a long period of time; to gradually change and develop over a period of time"
+      },
+      {
+        "word": "influence",
+        "pos": "v",
+        "definition": "to affect the way someone thinks or behaves or affect the way something happens"
+      },
+      {
+        "word": "influence",
+        "pos": "n",
+        "definition": "the effect that a person or thing has on someone's decisions, opinions or behaviour or on the way something happens"
+      },
+      {
+        "word": "innovation",
+        "pos": "n",
+        "definition": "a new idea, method, piece of equipment, etc"
+      },
+      {
+        "word": "innovative",
+        "pos": "adj",
+        "definition": "new, original and advanced"
+      },
+      {
+        "word": "last",
+        "pos": "v",
+        "definition": "to continue existing or happening for or until a particular time"
+      },
+      {
+        "word": "maintain",
+        "pos": "v",
+        "definition": "to make something stay the same"
+      },
+      {
+        "word": "mature",
+        "pos": "v",
+        "definition": "to start behaving like an adult and become more sensible as you get older"
+      },
+      {
+        "word": "mature",
+        "pos": "adj",
+        "definition": "behaving in the sensible way that you would expect an adult to behave"
+      },
+      {
+        "word": "modify",
+        "pos": "v",
+        "definition": "to change something slightly, especially in order to improve it or to make it less extreme"
+      },
+      {
+        "word": "novel",
+        "pos": "adj",
+        "definition": "new or unusual"
+      },
+      {
+        "word": "persist",
+        "pos": "v",
+        "definition": "to continue to do or say something in a determined way"
+      },
+      {
+        "word": "potential",
+        "pos": "n",
+        "definition": "the possibility to develop or achieve something in the future"
+      },
+      {
+        "word": "potential",
+        "pos": "adj",
+        "definition": "possible or likely in the future"
+      },
+      {
+        "word": "progress",
+        "pos": "v",
+        "definition": "to continue to develop or move forward"
+      },
+      {
+        "word": "progress",
+        "pos": "n",
+        "definition": "the process of developing or improving"
+      },
+      {
+        "word": "radical",
+        "pos": "adj",
+        "definition": "a radical change or way of doing something is new and very different from the usual way"
+      },
+      {
+        "word": "refine",
+        "pos": "v",
+        "definition": "to make some changes to something in order to improve it"
+      },
+      {
+        "word": "reform",
+        "pos": "v",
+        "definition": "to improve a situation by correcting things that are wrong or unfair, or make a system work more effectively"
+      },
+      {
+        "word": "reform",
+        "pos": "n",
+        "definition": "a change intended to correct a situation that is wrong or unfair or make a system work more effectively"
+      },
+      {
+        "word": "remain",
+        "pos": "v",
+        "definition": "to continue to be in a particular situation or condition"
+      },
+      {
+        "word": "revise",
+        "pos": "v",
+        "definition": "to change your opinion or judgment of someone or something; to change, improve or make additions to something such as a book, law or piece of writing"
+      },
+      {
+        "word": "revolution",
+        "pos": "n",
+        "definition": "a sudden or major change, especially in ideas or methods; a situation in which people completely change their government or political system, usually by force"
+      },
+      {
+        "word": "shift",
+        "pos": "v",
+        "definition": "if an idea, attitude or plan shifts or someone shifts it, it changes"
+      },
+      {
+        "word": "shift",
+        "pos": "n",
+        "definition": "a change in something, for example in someone's ideas or opinions"
+      },
+      {
+        "word": "spoil",
+        "pos": "v",
+        "definition": "to affect something in a way that makes it worse, less attractive or less enjoyable"
+      },
+      {
+        "word": "status quo",
+        "pos": "n phr",
+        "definition": "the present situation or the way things usually are"
+      },
+      {
+        "word": "steady",
+        "pos": "v",
+        "definition": "to hold something firmly without shaking or moving it"
+      },
+      {
+        "word": "steady",
+        "pos": "adj",
+        "definition": "firmly held in a particular position without moving or shaking; staying at the same level, speed, value, etc"
+      },
+      {
+        "word": "substitute",
+        "pos": "v",
+        "definition": "to remove one thing and put something else in its place"
+      },
+      {
+        "word": "substitute",
+        "pos": "n",
+        "definition": "something that is used instead of something else"
+      },
+      {
+        "word": "sustain",
+        "pos": "v",
+        "definition": "to provide the conditions in which something can happen or exist"
+      },
+      {
+        "word": "switch",
+        "pos": "v",
+        "definition": "to replace one object with another"
+      },
+      {
+        "word": "switch",
+        "pos": "n",
+        "definition": "a change from one thing to another; something such as a button or key that controls the electrical supply to a light, piece of equipment, machine, etc"
+      },
+      {
+        "word": "transform",
+        "pos": "v",
+        "definition": "to make someone or something completely different, usually in a way that makes them more attractive, easier to use, etc"
+      },
+      {
+        "word": "trend",
+        "pos": "n",
+        "definition": "a gradual change or development that produces a particular result"
+      },
+      {
+        "word": "uniform",
+        "pos": "adj",
+        "definition": "the same everywhere"
+      },
+      {
+        "word": "breakthrough",
+        "pos": "n",
+        "definition": "a discovery or achievement that comes after a lot of hard work"
+      },
+      {
+        "word": "broadband",
+        "pos": "adj",
+        "definition": "able to send different types of communication signals at the same time"
+      },
+      {
+        "word": "broadband",
+        "pos": "n",
+        "definition": "a high-speed Internet connection"
+      },
+      {
+        "word": "click",
+        "pos": "v",
+        "definition": "to make a computer do something by pressing a button on the mouse"
+      },
+      {
+        "word": "complex",
+        "pos": "adj",
+        "definition": "with a lot of details or small parts, which makes something difficult to understand or deal with"
+      },
+      {
+        "word": "consumer electronics",
+        "pos": "n phr",
+        "definition": "electrical equipment, such as digital cameras, etc, which is available for the public to buy"
+      },
+      {
+        "word": "craft",
+        "pos": "v",
+        "definition": "to make or produce something skilfully"
+      },
+      {
+        "word": "craft",
+        "pos": "n",
+        "definition": "a traditional skill of making things by hand, for example furniture or jewellery"
+      },
+      {
+        "word": "data",
+        "pos": "n",
+        "definition": "information in a form that a computer can use"
+      },
+      {
+        "word": "download",
+        "pos": "v",
+        "definition": "to move information to your computer from a computer system or the Internet"
+      },
+      {
+        "word": "download",
+        "pos": "n",
+        "definition": "a downloaded computer file"
+      },
+      {
+        "word": "file",
+        "pos": "n",
+        "definition": "a set of information on a computer"
+      },
+      {
+        "word": "(games) console",
+        "pos": "n phr",
+        "definition": "a small piece of electronic equipment that you connect to a screen, used for playing video games"
+      },
+      {
+        "word": "manual",
+        "pos": "adj",
+        "definition": "operated by people rather than automatically or using computers"
+      },
+      {
+        "word": "manual",
+        "pos": "n",
+        "definition": "a book containing instructions for doing something, especially for operating a machine"
+      },
+      {
+        "word": "network",
+        "pos": "v",
+        "definition": "to connect computers together so that each computer can send and receive information to and from the other computers"
+      },
+      {
+        "word": "network",
+        "pos": "n",
+        "definition": "a set of computers that are connected to each other so that each computer can send and receive information to and from the other computers"
+      },
+      {
+        "word": "nuclear",
+        "pos": "adj",
+        "definition": "relating to energy produced by changing the structure of the central part of an atom"
+      },
+      {
+        "word": "offline",
+        "pos": "adj",
+        "definition": "working on a computer but not connected to the Internet"
+      },
+      {
+        "word": "offline",
+        "pos": "adv",
+        "definition": "working on a computer but not connected to the Internet"
+      },
+      {
+        "word": "online",
+        "pos": "adj",
+        "definition": "connected to or available through a computer or a computer network, especially the Internet"
+      },
+      {
+        "word": "online",
+        "pos": "adv",
+        "definition": "on the Internet"
+      },
+      {
+        "word": "primitive",
+        "pos": "adj",
+        "definition": "at a very simple stage of development, before modern technology"
+      },
+      {
+        "word": "programmer",
+        "pos": "n",
+        "definition": "someone whose job is to create computer programs"
+      },
+      {
+        "word": "resource",
+        "pos": "n",
+        "definition": "something you can use to help you to achieve something, especially in your work or study"
+      },
+      {
+        "word": "technique",
+        "pos": "n",
+        "definition": "a method of doing something using a special skill that you have developed"
+      },
+      {
+        "word": "upload",
+        "pos": "v",
+        "definition": "to send documents or programs from your computer to a larger system using the Internet"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "back up",
+        "meaning": "make a copy of information on your computer; give support to someone by telling other people that you agree with them; backup (n)"
+      },
+      {
+        "verb": "change around",
+        "meaning": "move things so that they are in different places or positions"
+      },
+      {
+        "verb": "change into",
+        "meaning": "stop being in one state, condition or form and start being in another, or make something do this; take off the clothes or a piece of clothing you are wearing and put on different ones"
+      },
+      {
+        "verb": "change out of",
+        "meaning": "take off the clothes or a piece of clothing you are wearing and put on different ones"
+      },
+      {
+        "verb": "do away with",
+        "meaning": "get rid of"
+      },
+      {
+        "verb": "do up",
+        "meaning": "repair, paint and improve an old building, car, boat, etc; fasten (an item of clothing)"
+      },
+      {
+        "verb": "fade away",
+        "meaning": "disappear slowly"
+      },
+      {
+        "verb": "key in",
+        "meaning": "put information into a computer or other electronic machine using keys or a keyboard"
+      },
+      {
+        "verb": "make into",
+        "meaning": "change someone or something so that they become something else"
+      },
+      {
+        "verb": "mix up",
+        "meaning": "put things together without any order; think that one person or thing is another person or thing; mix-up (n)"
+      },
+      {
+        "verb": "switch on/off",
+        "meaning": "start/stop a machine/light/etc working"
+      },
+      {
+        "verb": "take apart",
+        "meaning": "separate an object into pieces"
+      },
+      {
+        "verb": "test out",
+        "meaning": "try using something such as a machine or product to find out whether it works correctly or is satisfactory"
+      },
+      {
+        "verb": "turn into",
+        "meaning": "change or develop into something different; make someone or something change or develop into something different"
+      },
+      {
+        "verb": "use up",
+        "meaning": "use all of a supply of something"
+      },
+      {
+        "verb": "wear out",
+        "meaning": "use something a lot so that it no longer works, or can no longer be used"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "access",
+        "example": "(have/gain/provide) access to, internet access, wheelchair access"
+      },
+      {
+        "phrase": "break",
+        "example": "break a habit, break with tradition, make the break (from), take/have/need a break, a welcome break from, lunch/tea/coffee break"
+      },
+      {
+        "phrase": "change",
+        "example": "change from sth to, change sth into, change sth for, change for the better/worse, change your mind, change the subject, make a change, undergo a change"
+      },
+      {
+        "phrase": "clock",
+        "example": "set a clock, watch the clock, against the clock, around the clock, clockwise, clockwork"
+      },
+      {
+        "phrase": "date",
+        "example": "date from, date back to, keep (sth) up to date, set/fix a date, go on / make a date (with sb), at a later/future date, to date"
+      },
+      {
+        "phrase": "demand",
+        "example": "demand sth from sb, meet/satisfy a demand, make a demand, the demand for, in demand, on demand"
+      },
+      {
+        "phrase": "energy",
+        "example": "have/lack the energy to do, put/throw your energy into, nuclear energy, source of energy, energy needs, energy crisis"
+      },
+      {
+        "phrase": "form",
+        "example": "form an impression of, take/assume the form of, fill in/out a form, in the form of, in good/bad form, application form"
+      },
+      {
+        "phrase": "good",
+        "example": "good (for sb) to do, a good deal, a good many/few, good of sb to do, for sb's own good, no good, it's no good doing"
+      },
+      {
+        "phrase": "know",
+        "example": "know (sth) about, know sb/sth to be/do, know better, get/come to know, let sb know, in the know, know-how"
+      },
+      {
+        "phrase": "lead",
+        "example": "lead sb into, lead the way, lead the world, lead sb to do, lead to/down/through, take/hold the lead, follow sb's lead, in the lead"
+      },
+      {
+        "phrase": "link",
+        "example": "link to, link sth/sb to/with, click on / follow a link, (find/prove/establish) a link between"
+      },
+      {
+        "phrase": "place",
+        "example": "change/swap places with, take the place of, take sb's place, put sth in(to) place, in place of, out of place, place of work, no place for"
+      },
+      {
+        "phrase": "process",
+        "example": "the process of, in the process of doing, peace process, a process of elimination"
+      },
+      {
+        "phrase": "purpose",
+        "example": "serve a purpose, the purpose of doing, sb's purpose in doing, a sense of purpose, on purpose"
+      },
+      {
+        "phrase": "reality",
+        "example": "escape from reality, face (up to) reality, become a reality, in reality, virtual reality, reality TV"
+      },
+      {
+        "phrase": "tool",
+        "example": "a tool for (doing), a tool of, toolbar, tool kit, tool box"
+      },
+      {
+        "phrase": "use",
+        "example": "use sth for (doing), use sth to do, use sth as, use sth properly, have many uses, in use, of (no) use, it's/there's no use doing, what's the use of doing?"
+      },
+      {
+        "phrase": "web",
+        "example": "surf the Web, on the Web, website, web page, webcam, World Wide Web, webmaster, weblog (blog)"
+      },
+      {
+        "phrase": "wheel",
+        "example": "take the wheel, at/behind the wheel, on wheels, wheel of fortune"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "a leopard can't change its spots",
+        "meaning": "used for saying that someone will never change their behaviour or character"
+      },
+      {
+        "idiom": "all mod cons",
+        "meaning": "all modern conveniences, the machines and pieces of equipment in your house that make life easy and comfortable"
+      },
+      {
+        "idiom": "break the mould",
+        "meaning": "change a situation by doing something that is very different from what most people usually do or have done in the past"
+      },
+      {
+        "idiom": "change your tune",
+        "meaning": "change your opinion or attitude"
+      },
+      {
+        "idiom": "have a change of heart",
+        "meaning": "change your opinion about something or decide not to do something you were planning to do"
+      },
+      {
+        "idiom": "know sth inside out",
+        "meaning": "be very familiar with"
+      },
+      {
+        "idiom": "reinvent the wheel",
+        "meaning": "waste time and effort trying to do something that someone else has already done well"
+      },
+      {
+        "idiom": "stick to your guns",
+        "meaning": "refuse to change what you are saying or doing despite the opposition or criticism of other people"
+      },
+      {
+        "idiom": "the tools of the trade",
+        "meaning": "the skills and equipment that you need in order to do your job"
+      },
+      {
+        "idiom": "turn over a new leaf",
+        "meaning": "change your life by starting to be a better person or stopping a bad habit"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "adapt",
+        "forms": [
+          "adaptation",
+          "adaptor",
+          "adaptable"
+        ]
+      },
+      {
+        "root": "adjust",
+        "forms": [
+          "readjust",
+          "adjustment",
+          "adjustable"
+        ]
+      },
+      {
+        "root": "alter",
+        "forms": [
+          "alteration",
+          "unalterable",
+          "unaltered",
+          "alternate",
+          "alternative"
+        ]
+      },
+      {
+        "root": "arrange",
+        "forms": [
+          "rearrange",
+          "(re)arrangement",
+          "arranged"
+        ]
+      },
+      {
+        "root": "capable",
+        "forms": [
+          "capability",
+          "incapable",
+          "capably"
+        ]
+      },
+      {
+        "root": "change",
+        "forms": [
+          "exchange",
+          "changeover",
+          "(un)changing",
+          "(un)changeable",
+          "interchangeable"
+        ]
+      },
+      {
+        "root": "continue",
+        "forms": [
+          "discontinue",
+          "continuity",
+          "continuation",
+          "continual(ly)",
+          "continuous(ly)"
+        ]
+      },
+      {
+        "root": "convert",
+        "forms": [
+          "conversion",
+          "convertible"
+        ]
+      },
+      {
+        "root": "electric",
+        "forms": [
+          "electrify",
+          "electrician",
+          "electricity",
+          "electrified",
+          "electrifying",
+          "electrical(ly)"
+        ]
+      },
+      {
+        "root": "endure",
+        "forms": [
+          "endurance",
+          "(un)endurable",
+          "enduring"
+        ]
+      },
+      {
+        "root": "evolve",
+        "forms": [
+          "evolution",
+          "evolutionary",
+          "evolving"
+        ]
+      },
+      {
+        "root": "flexible",
+        "forms": [
+          "(in)flexibility",
+          "inflexible"
+        ]
+      },
+      {
+        "root": "influence",
+        "forms": [
+          "influential"
+        ]
+      },
+      {
+        "root": "mature",
+        "forms": [
+          "(im)maturity",
+          "maturation",
+          "immature"
+        ]
+      },
+      {
+        "root": "modern",
+        "forms": [
+          "modernise",
+          "modernisation",
+          "modernism",
+          "modernity",
+          "modernist"
+        ]
+      },
+      {
+        "root": "new",
+        "forms": [
+          "renew",
+          "renewal",
+          "newness",
+          "renewable",
+          "newly",
+          "anew"
+        ]
+      },
+      {
+        "root": "persist",
+        "forms": [
+          "persistence",
+          "persistent(ly)"
+        ]
+      },
+      {
+        "root": "place",
+        "forms": [
+          "replace",
+          "placement",
+          "placing",
+          "replacement",
+          "(ir)replaceable"
+        ]
+      },
+      {
+        "root": "process",
+        "forms": [
+          "processor",
+          "processing",
+          "processed"
+        ]
+      },
+      {
+        "root": "revolt",
+        "forms": [
+          "revolutionise",
+          "revolution",
+          "revolutionary",
+          "revolting"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Change",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "decay",
+        "endure",
+        "innovation",
+        "mature",
+        "modify",
+        "potential",
+        "progress",
+        "shift",
+        "substitute",
+        "switch"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sometimes I wonder how many of the changes we see around us will really ___ .",
+          "answers": [
+            [
+              "endure"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "There has been a real ___ in attitudes towards this lately.",
+          "answers": [
+            [
+              "shift"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Mobile phones that receive TV programmes are a real ___ .",
+          "answers": [
+            [
+              "innovation"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Iris has a lot of ___ and should do well in her future career.",
+          "answers": [
+            [
+              "potential"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You have to try to be ___ about the situation and use your experience to find a solution.",
+          "answers": [
+            [
+              "mature"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "This isn't my laptop! Someone must have ___ my bag and theirs.",
+          "answers": [
+            [
+              "switched"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We've made a lot of ___ with the plans, but we still have a long way to go.",
+          "answers": [
+            [
+              "progress"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You might have learnt the theory, but there's no ___ for practical experience.",
+          "answers": [
+            [
+              "substitute"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "When trees fall and start to ___ , they provide a home for many insects.",
+          "answers": [
+            [
+              "decay"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I've ___ the design by giving the car six wheels instead of four.",
+          "answers": [
+            [
+              "modified"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Change",
+      "instruction": "Choose the correct word.",
+      "type": "choice",
+      "title": "The changing face of Britain",
+      "passage": "It seemed to the generation of Britons alive before the Second World War that their way of life would (1) ___ for many years to come. However, the war caused a (2) ___ in British life that completely changed the (3) ___ . What had been a fairly (4) ___ society up to that point, with people sharing many basic beliefs and values, underwent (5) ___ changes after the war. The (6) ___ was away from fixed social roles and towards a more (7) ___ society. Britain began to (8) ___ into its present form and many ideas that are accepted today, such as a large amount of freedom for teenagers, were at the time (9) ___ and exciting. New and (10) ___ music and fashion had a great (11) ___ on young people and the whole of Britain became less (12) ___ .",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "...their way of life would (1) ___ for many years to come.",
+          "options": [
+            "sustain",
+            "maintain",
+            "last",
+            "be"
+          ],
+          "answer": "last"
+        },
+        {
+          "num": 2,
+          "prompt": "However, the war caused a (2) ___ in British life...",
+          "options": [
+            "revolution",
+            "revision",
+            "rotation",
+            "rejection"
+          ],
+          "answer": "revolution"
+        },
+        {
+          "num": 3,
+          "prompt": "...that completely changed the (3) ___ .",
+          "options": [
+            "social status",
+            "status quo",
+            "status symbol",
+            "high status"
+          ],
+          "answer": "status quo"
+        },
+        {
+          "num": 4,
+          "prompt": "What had been a fairly (4) ___ society up to that point...",
+          "options": [
+            "uniform",
+            "same",
+            "similar",
+            "identical"
+          ],
+          "answer": "uniform"
+        },
+        {
+          "num": 5,
+          "prompt": "...underwent (5) ___ changes after the war.",
+          "options": [
+            "refined",
+            "potential",
+            "alternative",
+            "radical"
+          ],
+          "answer": "radical"
+        },
+        {
+          "num": 6,
+          "prompt": "The (6) ___ was away from fixed social roles...",
+          "options": [
+            "reform",
+            "trend",
+            "fashion",
+            "decay"
+          ],
+          "answer": "trend"
+        },
+        {
+          "num": 7,
+          "prompt": "...and towards a more (7) ___ society.",
+          "options": [
+            "revised",
+            "amended",
+            "dynamic",
+            "different"
+          ],
+          "answer": "dynamic"
+        },
+        {
+          "num": 8,
+          "prompt": "Britain began to (8) ___ into its present form...",
+          "options": [
+            "refine",
+            "progress",
+            "substitute",
+            "evolve"
+          ],
+          "answer": "evolve"
+        },
+        {
+          "num": 9,
+          "prompt": "...were at the time (9) ___ and exciting.",
+          "options": [
+            "novel",
+            "mature",
+            "alternate",
+            "steady"
+          ],
+          "answer": "novel"
+        },
+        {
+          "num": 10,
+          "prompt": "New and (10) ___ music and fashion...",
+          "options": [
+            "internal",
+            "incoherent",
+            "innate",
+            "innovative"
+          ],
+          "answer": "innovative"
+        },
+        {
+          "num": 11,
+          "prompt": "...had a great (11) ___ on young people...",
+          "options": [
+            "substitute",
+            "progress",
+            "influence",
+            "innovation"
+          ],
+          "answer": "influence"
+        },
+        {
+          "num": 12,
+          "prompt": "...and the whole of Britain became less (12) ___ .",
+          "options": [
+            "conservative",
+            "concerned",
+            "convinced",
+            "contained"
+          ],
+          "answer": "conservative"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: Change",
+      "instruction": "Complete using the correct form of the words in the boxes.",
+      "type": "fill-blank",
+      "wordBank": [
+        "reform",
+        "revise",
+        "amend",
+        "distort",
+        "maintain",
+        "remain",
+        "adapt",
+        "adjust",
+        "alternate",
+        "alternative",
+        "persist",
+        "sustain",
+        "convert",
+        "transform",
+        "deteriorate",
+        "spoil"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's time we completely ___ the whole prison system. (reform / revise)",
+          "answers": [
+            [
+              "reformed"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'd like you to ___ your report to include more information about costs. (reform / revise)",
+          "answers": [
+            [
+              "revise"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I thought the report in the paper completely ___ the truth. (amend / distort)",
+          "answers": [
+            [
+              "distorted"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I've ___ the contract and it now says that you will receive 15%. (amend / distort)",
+          "answers": [
+            [
+              "amended"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I sometimes find it hard to ___ a balance between work and my home life. (maintain / remain)",
+          "answers": [
+            [
+              "maintain"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The important thing is to ___ calm and try to think logically. (maintain / remain)",
+          "answers": [
+            [
+              "remain"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "You can ___ the chair to make it comfortable by pressing this button. (adapt / adjust)",
+          "answers": [
+            [
+              "adjust"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "This company needs to ___ or we're not going to survive. (adapt / adjust)",
+          "answers": [
+            [
+              "adapt"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Mike and I meet for coffee on ___ Saturdays. (alternate / alternative)",
+          "answers": [
+            [
+              "alternate"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "There's a lot of traffic, so I'm trying to find an ___ route. (alternate / alternative)",
+          "answers": [
+            [
+              "alternative"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "You'll regret it if you ___ in annoying people like that. (persist / sustain)",
+          "answers": [
+            [
+              "persist"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Can the company ___ the kind of growth we've had recently? (persist / sustain)",
+          "answers": [
+            [
+              "sustain"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Many people in Britain ___ to Christianity during the Roman period. (convert / transform)",
+          "answers": [
+            [
+              "converted"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Learning to use the Internet has really ___ my life. (convert / transform)",
+          "answers": [
+            [
+              "transformed"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I hope the bad weather didn't ___ your holiday. (deteriorate / spoil)",
+          "answers": [
+            [
+              "spoil"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: Technology",
+      "instruction": "If the word in bold is correct, put a tick. If it is incorrect, replace it with one of the words in bold from the other sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The Internet is really a vast **console** of computers, all connected together.",
+          "answers": [
+            "network"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Since we got **resource**, we've been watching music videos online.",
+          "answers": [
+            "broadband"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Early computer games seem quite **nuclear** compared to today's games.",
+          "answers": [
+            "primitive"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It seems to me that **primitive** power is far cleaner than oil.",
+          "answers": [
+            "nuclear"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "These ancient tools have been **crafted** with an enormous amount of skill.",
+          "answers": [
+            "✓"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The next generation of games **technique** will have better graphics.",
+          "answers": [
+            "console"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "There's a **network** in computing called 'beta testing', which means you test something to see if it works properly before it becomes official.",
+          "answers": [
+            "technique"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "This latest **breakthrough** will mean cheaper, faster internet access for all.",
+          "answers": [
+            "✓"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The computer has finished analysing all the **broadband**.",
+          "answers": [
+            "data"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The sea is a great natural **data** but we need the right technology to use it.",
+          "answers": [
+            "resource"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Topic vocabulary: Technology",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "passage-fill",
+      "title": "WANTED: COMPUTER GEEK",
+      "wordBank": [
+        "click",
+        "complex",
+        "download",
+        "electronics",
+        "file",
+        "manual",
+        "offline",
+        "online",
+        "programmer",
+        "upload"
+      ],
+      "passage": "Some people think 'geek' is a negative term for someone who spends all their time on computers. Well, we at Compulearn think it's a positive thing! If you're interested in becoming a computer (1) ___ , if you enjoy reading the (2) ___ to find out what's really going on inside consumer (3) ___ like the latest plasma TV, then we want to hear from you.\nOur six-week course covers everything from (4) ___ music (5) ___ from the Internet to writing your own games. You'll learn how to (6) ___ your own website to the Internet and how to solve (7) ___ problems in the latest programming languages. Go (8) ___ now and visit us on the net. (9) ___ on 'Opportunities' and start your future now.\n(If for any reason our website is (10) ___ , or you are unable to connect to the Internet, call us on 0800-COMPULEARN.)",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "programmer"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "manual"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "electronics"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "downloading"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "files"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "upload"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "complex"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "online"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "Click"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "offline"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Write a phrasal verb in the correct form to replace the words in italics. Use the word given in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Why don't you *remove* ___ those wet things and put something dry on? (out)",
+          "answers": [
+            [
+              "change out of"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The image on the screen *slowly disappeared* ___ and I knew it was a computer virus. (away)",
+          "answers": [
+            [
+              "faded away"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Let's *try* ___ your new game and see if it works. (out)",
+          "answers": [
+            [
+              "test out"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You'll regret it if you don't *make a copy of* ___ your important data. (up)",
+          "answers": [
+            [
+              "back up"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Have you *recorded on all of* ___ the blank CDs I gave you, or have you got some left? (up)",
+          "answers": [
+            [
+              "used up"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Did you hear they're thinking of *getting rid of* ___ identity cards? (away)",
+          "answers": [
+            [
+              "doing away with"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "You need to *put in using the keyboard* ___ your details and then press 'enter'. (in)",
+          "answers": [
+            [
+              "key in",
+              "key"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We should *redecorate* ___ Jake's bedroom now he's left home. (up)",
+          "answers": [
+            [
+              "do up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using the correct form of the phrasal verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "change around",
+        "change into",
+        "make into",
+        "mix up",
+        "switch on",
+        "take apart",
+        "turn into",
+        "wear out"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Could you send someone to have a look at my computer, because nothing happens when I ___ it ___ ?",
+          "answers": [
+            [
+              "switch"
+            ],
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I ___ my watch ___ to see what was wrong with it, but I couldn't put it back together again!",
+          "answers": [
+            [
+              "took"
+            ],
+            [
+              "apart"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Your essay would make more sense if you ___ the second and third paragraphs ___ .",
+          "answers": [
+            [
+              "changed"
+            ],
+            [
+              "around"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "One of the miracles of nature is the way a caterpillar ___ a butterfly.",
+          "answers": [
+            [
+              "turns into",
+              "changes into"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I played so much football last season that I ___ two pairs of boots!",
+          "answers": [
+            [
+              "wore out"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "In the story, Cinderella's coach ___ a pumpkin at midnight.",
+          "answers": [
+            [
+              "turns into",
+              "changes into",
+              "turned into",
+              "changed into"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "My CDs were all in order and now someone's ___ them ___ .",
+          "answers": [
+            [
+              "mixed"
+            ],
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I think they've ___ the old library ___ a really nice space for children to read in.",
+          "answers": [
+            [
+              "made",
+              "turned"
+            ],
+            [
+              "into"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrasal verbs",
+      "instruction": "The phrasal verb *do up* means something like 'improve'. Put the following phrasal verbs into the sentences and tick the sentences where the phrasal verb means something like 'improve'.",
+      "type": "fill-blank",
+      "wordBank": [
+        "bring up",
+        "brush up",
+        "cheer up",
+        "dress up",
+        "make up",
+        "take up",
+        "tidy up",
+        "turn up"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Why don't you ___ yoga?",
+          "answers": [
+            [
+              "take up"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I was depressed all day, but I started to ___ when I saw Alec. (✓)",
+          "answers": [
+            [
+              "cheer up",
+              "cheer up ✓"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm going to ___ my French before we go on holiday. (✓)",
+          "answers": [
+            [
+              "brush up",
+              "brush up ✓"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "How could you ___ such a ridiculous excuse?",
+          "answers": [
+            [
+              "make up"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "If you ___ your room, then you'll be able to find things more easily. (✓)",
+          "answers": [
+            [
+              "tidy up",
+              "tidy up ✓"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Why did you have to ___ the fact that Dennis has lost his job?",
+          "answers": [
+            [
+              "bring up"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Let's ___ and go out to that new Italian restaurant tonight. (✓)",
+          "answers": [
+            [
+              "dress up",
+              "dress up ✓"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "What time did Nigel finally ___ at the party, then?",
+          "answers": [
+            [
+              "turn up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The government's decision not to publish this report represents a real ___ with tradition.",
+          "answers": [
+            [
+              "break"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Bill Gates made his money by satisfying the ___ for computer operating systems that were easy to use.",
+          "answers": [
+            [
+              "demand",
+              "need"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You should ___ better than to spend all your time playing computer games when you've got exams next week.",
+          "answers": [
+            [
+              "know"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I was ___ the Web when I came across a site that had lots of information about my favourite band.",
+          "answers": [
+            [
+              "surfing",
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Click on the ___ below to become a member and enjoy everything that *Musiconline* has to offer.",
+          "answers": [
+            [
+              "link"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We've lived in this area for over 20 years, and I can tell you that things have definitely ___ for the worse.",
+          "answers": [
+            [
+              "changed"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "When you're ___ the wheel of the new T4 sports car, it's obvious that there's a lot of computing power under the bonnet, as well as engine power.",
+          "answers": [
+            [
+              "at",
+              "behind"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "People's attitudes to disability are changing and more and more places have wheelchair ___ these days.",
+          "answers": [
+            [
+              "access"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Now, don't complain about having to spend the holidays away from your computer – it's for your own ___ and you'll thank me later.",
+          "answers": [
+            [
+              "good"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Since she changed jobs, Anne has really thrown her ___ into her career.",
+          "answers": [
+            [
+              "energy"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "You should keep your computer system up to ___ , or you might find that some programs won't run.",
+          "answers": [
+            [
+              "date"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The workman said that he needed a spanner and asked me to pass him one from his ___ kit.",
+          "answers": [
+            [
+              "tool"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Changing ambitions",
+      "passage": "It used to be accepted wisdom that higher education provides access (1) ___ better-paid careers. However, the world of work has changed in recent decades, (2) ___ one where few people had university degrees to one where they are very common. A (3) ___ many underpaid teachers, managers and other professionals are considering a career change. Swapping the desk for the (4) ___ box, many are retraining to become skilled manual workers, who are very much (5) ___ demand.\nThose who (6) ___ the change are finding that as plumbers, gas fitters and electricians they can earn a good (7) ___ more than they used to. Workers who (8) ___ something about these vital services can demand high fees (9) ___ customers and often enjoy considerable independence, in (10) ___ of the controlled working environment in a school or office. Of course, those who (11) ___ the break know that if it doesn't work out they can usually go back to their profession (12) ___ a later date.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "good"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "tool"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "make"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "deal"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "know"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "place"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "make"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "at"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "There will be a help and support line when the new computer system is in ___ .\nI'm giving my laptop away because it's of no ___ to me any more.\nWhat's the ___ of trying to keep up with fashions that change too quickly?",
+          "answers": [
+            [
+              "use"
+            ],
+            [
+              "use"
+            ],
+            [
+              "use"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I think it's time Megan faced up to ___ and realised that she's going to have to change her lifestyle.\nThere's a lot of talk about the effects of technology, but I don't think people have really changed that much in ___ .\nIt's amazing how popular ___ TV has become in such a short time.",
+          "answers": [
+            [
+              "reality"
+            ],
+            [
+              "reality"
+            ],
+            [
+              "reality"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Many of today's mobile phones wouldn't look out of ___ in science fiction films.\nVikram's been offered a ___ at Oxford to study computer science.\nNothing will ever take the ___ of my old, reliable transistor radio.",
+          "answers": [
+            [
+              "place"
+            ],
+            [
+              "place"
+            ],
+            [
+              "place"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Do all these lights on the stereo serve a ___ , or are they just for decoration?\nJerry seems to lack a sense of ___ since he retired.\nI can't believe that Alfie would've sent you a computer virus on ___ .",
+          "answers": [
+            [
+              "purpose"
+            ],
+            [
+              "purpose"
+            ],
+            [
+              "purpose"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "In this game, you compete against the ___ to collect as many gold rings as you can.\nPeople in my office waste time surfing the Net and watching the ___ until it's time to leave.\nWe provide full technical support for all our products around the ___ .",
+          "answers": [
+            [
+              "clock"
+            ],
+            [
+              "clock"
+            ],
+            [
+              "clock"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "During the 1970s, computer chips began to appear in people's homes in the ___ of the first games consoles.\nYou need to fill out the ___ online to become a member of the website.\nAll the players have been in good ___ lately, so it should be a good match.",
+          "answers": [
+            [
+              "form"
+            ],
+            [
+              "form"
+            ],
+            [
+              "form"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I was in the ___ of texting Debbie when my phone rang and it was her!\nRecent developments mean that there is a good chance the Middle East peace ___ could be restarted.\nIf the monster isn't behind that door or that door, then it must be behind the third one – it's just a ___ of elimination.",
+          "answers": [
+            [
+              "process"
+            ],
+            [
+              "process"
+            ],
+            [
+              "process"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The path ___ around the side of the building.\nWhat ___ you to come up with the idea of a clockwork radio?\nThe scientist ___ me into the laboratory, where an experiment was going on.",
+          "answers": [
+            [
+              "led"
+            ],
+            [
+              "led"
+            ],
+            [
+              "led"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Idioms",
+      "instruction": "Complete each dialogue using the appropriate form of an idiom in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "a leopard can't change its spots",
+        "all mod cons",
+        "break the mould",
+        "change your tune",
+        "have a change of heart",
+        "know sth inside out",
+        "reinvent the wheel",
+        "stick to your guns",
+        "the tools of the trade",
+        "turn over a new leaf"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'Do you think they might pick Lisa on Thursday?'\n'It would really ___ for them to choose a woman to run the club, but I hope so.'",
+          "answers": [
+            [
+              "break the mould"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'I thought you were going to tell Nigel you were angry with him.'\n'Well, I ___ and decided to just ignore it after all.'",
+          "answers": [
+            [
+              "had a change of heart"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'Your son's behaviour in class has improved this term, Mrs Harris.'\n'Oh, good. Let's hope he's ___ .'",
+          "answers": [
+            [
+              "turned over a new leaf"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'Is your research based on other people's work?'\n'Some of it. Well, there's no point ___ , is there?'",
+          "answers": [
+            [
+              "reinventing the wheel"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'I'm not sure whether to change my mind and let Jenny go to the party.'\n'I think you should ___ and show her you're serious.'",
+          "answers": [
+            [
+              "stick to your guns"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'I wish Terry wouldn't be so thoughtless all the time.'\n'I know, but ___ , you know.'",
+          "answers": [
+            [
+              "a leopard can't change its spots"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "'I'm thinking of asking Felicity out on a date.'\n'You've ___ , haven't you? You said she annoyed you.'",
+          "answers": [
+            [
+              "changed your tune",
+              "had a change of heart"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'You've got lots of books on computing languages.'\n'It's what I do for a living, so they're just ___ , really.'",
+          "answers": [
+            [
+              "the tools of the trade"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "'You moved recently, didn't you? What's your new place like?'\n'Oh, fantastic. It's got ___ and it's handy for the train.'",
+          "answers": [
+            [
+              "all mod cons"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "'Maria came round and fixed my computer yesterday.'\n'Oh, she ___ computers ___ , doesn't she?'",
+          "answers": [
+            [
+              "knows"
+            ],
+            [
+              "inside out"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals to form a word that fits in the space.",
+      "type": "passage-fill",
+      "passage": "We often think of ourselves as living in a time of (1) ___ technological change and development. We tend to believe that we are unique in history in dealing with a constantly (2) ___ world of gadgets, devices and innovations. However, the end of the nineteenth century and the start of the twentieth was also a time that saw many (3) ___ changes.\nPeople had needed to show (4) ___ throughout the nineteenth century, as the effects of the Industrial Revolution meant constantly making (5) ___ to deal with changing working conditions. Towards the end of the century, though, people had to become more (6) ___ than ever before. The typewriter (1873), the telephone (1876), the electric light bulb (1879) and other (7) ___ developments gave people the (8) ___ to live and work in ways their grandparents could not have imagined. Over the next 30 years, little remained (9) ___ as the camera, the cinema, the phonograph, the plane and radio all had an (10) ___ effect on people and society.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "CONTINUE",
+          "answers": [
+            "continual",
+            "continuous",
+            "continuing"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "EVOLVE",
+          "answers": [
+            "evolving"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "REVOLT",
+          "answers": [
+            "revolutionary"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "FLEXIBLE",
+          "answers": [
+            "flexibility"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "ADJUST",
+          "answers": [
+            "adjustments"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "ADAPT",
+          "answers": [
+            "adaptable"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "INFLUENCE",
+          "answers": [
+            "influential"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "CAPABLE",
+          "answers": [
+            "capability"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "ALTER",
+          "answers": [
+            "unaltered"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "ELECTRIC",
+          "answers": [
+            "electrifying"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "Complete the sentences by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The weather's been so ___ today that I don't know what to wear. (CHANGE)",
+          "answers": [
+            [
+              "changeable"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Bonnie showed a lot of ___ in the way she handled the problem with Olivia. (MATURE)",
+          "answers": [
+            [
+              "maturity"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The flats were built in the 1960s, but they were all ___ in the 90s. (MODERN)",
+          "answers": [
+            [
+              "modernised"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Jack got in a lot of trouble for ___ breaking school rules. (PERSIST)",
+          "answers": [
+            [
+              "persistently"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I really don't think I'd have the ___ to finish a marathon! (ENDURE)",
+          "answers": [
+            [
+              "endurance"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I feel a lot better since I decided to stop eating ___ food. (PROCESS)",
+          "answers": [
+            [
+              "processed"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Can we ___ the lesson for next Wednesday? (ARRANGE)",
+          "answers": [
+            [
+              "rearrange"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We need to rely more on wave power, wind power and other ___ sources of energy. (NEW)",
+          "answers": [
+            [
+              "renewable"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I gradually lost touch with Ricardo after his ___ to Islam. (CONVERT)",
+          "answers": [
+            [
+              "conversion"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I'm scanning my gran's photos onto my computer because they'd be ___ if anything happened to them. (PLACE)",
+          "answers": [
+            [
+              "irreplaceable"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

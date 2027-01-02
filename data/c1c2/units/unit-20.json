@@ -1,0 +1,2216 @@
+{
+  "id": "unit-20",
+  "number": 20,
+  "type": "vocabulary",
+  "title": "Power and social issues",
+  "bookPages": "160-167",
+  "pdfPages": [
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "aggression",
+        "pos": "n",
+        "definition": "an angry feeling that makes you want to attack or defeat someone else"
+      },
+      {
+        "word": "authority",
+        "pos": "n",
+        "definition": "the power to make decisions or tell people what to do"
+      },
+      {
+        "word": "benign",
+        "pos": "adj",
+        "definition": "kind and nice"
+      },
+      {
+        "word": "bully",
+        "pos": "v, n",
+        "definition": "(v) to frighten or hurt someone who is smaller or weaker than you; (n) someone who frightens or hurts someone who is smaller or weaker than they are"
+      },
+      {
+        "word": "command",
+        "pos": "v, n",
+        "definition": "(v) to officially order someone to do something; (n) an official order"
+      },
+      {
+        "word": "conquer",
+        "pos": "v",
+        "definition": "to take control of land or people using soldiers; to gain control of a situation or emotion by making a great physical or mental effort"
+      },
+      {
+        "word": "consent",
+        "pos": "v, n",
+        "definition": "(v) to give approval for something; (n) permission to do something"
+      },
+      {
+        "word": "controversy",
+        "pos": "n",
+        "definition": "a disagreement, especially about a public policy or a moral issue that a lot of people have strong feelings about"
+      },
+      {
+        "word": "dictator",
+        "pos": "n",
+        "definition": "someone who uses force to take and keep power in a country"
+      },
+      {
+        "word": "dominate",
+        "pos": "v",
+        "definition": "to control something or someone, often in a negative way, because you have more power or influence"
+      },
+      {
+        "word": "eliminate",
+        "pos": "v",
+        "definition": "to get rid of something that is not wanted or needed"
+      },
+      {
+        "word": "enforce",
+        "pos": "v",
+        "definition": "to make sure that a law or rule is obeyed by people"
+      },
+      {
+        "word": "entitled",
+        "pos": "adj",
+        "definition": "having the right to do something"
+      },
+      {
+        "word": "exempt",
+        "pos": "adj",
+        "definition": "allowed to ignore something such as a rule, obligation or payment"
+      },
+      {
+        "word": "former",
+        "pos": "adj",
+        "definition": "used for describing someone or something that had a particular job, title, status, etc in the past, but not now"
+      },
+      {
+        "word": "impose",
+        "pos": "v",
+        "definition": "to introduce something such as a new law or new system, and force people to accept it"
+      },
+      {
+        "word": "inferior",
+        "pos": "adj",
+        "definition": "not as good as something else"
+      },
+      {
+        "word": "intimidate",
+        "pos": "v",
+        "definition": "to deliberately make someone feel frightened especially so that they will do what you want"
+      },
+      {
+        "word": "label",
+        "pos": "v, n",
+        "definition": "(v) to use a word or phrase to describe someone or something, especially one that is not completely fair or true; (n) a word or phrase that is used to describe someone or something, especially one that is not completely fair or true; a piece of paper or material fastened to an object that gives information about it"
+      },
+      {
+        "word": "liberate",
+        "pos": "v",
+        "definition": "to give someone the freedom to do what they want, for example by taking them out of a situation in which their behaviour is controlled"
+      },
+      {
+        "word": "mainstream",
+        "pos": "n, adj",
+        "definition": "(n) ideas, methods or people that are considered ordinary or normal and accepted by most people; (adj) considered ordinary or normal and accepted or used by most people"
+      },
+      {
+        "word": "master",
+        "pos": "v, n",
+        "definition": "(v) to learn something thoroughly so that you know it or can do it very well; (n) a man who has control over servants or other people who work for him"
+      },
+      {
+        "word": "minister",
+        "pos": "n",
+        "definition": "an official in charge of a government department in the UK and other countries"
+      },
+      {
+        "word": "monarch",
+        "pos": "n",
+        "definition": "a king or queen"
+      },
+      {
+        "word": "prohibit",
+        "pos": "v",
+        "definition": "to officially stop something from being done, especially by making it illegal"
+      },
+      {
+        "word": "reign",
+        "pos": "v, n",
+        "definition": "(v) if a king or queen reigns, they officially rule a country; (n) the period of time when a king or queen rules a country"
+      },
+      {
+        "word": "reinforce",
+        "pos": "v",
+        "definition": "to make an idea, belief or feeling stronger"
+      },
+      {
+        "word": "reluctant",
+        "pos": "adj",
+        "definition": "not willing to do something"
+      },
+      {
+        "word": "resist",
+        "pos": "v",
+        "definition": "to oppose or fight against someone or something; to stop yourself from doing something that you would very much like to do"
+      },
+      {
+        "word": "restrict",
+        "pos": "v",
+        "definition": "to keep something within strict limits"
+      },
+      {
+        "word": "society",
+        "pos": "n",
+        "definition": "people in general living together in organised communities, with laws and traditions controlling the way they behave towards one another"
+      },
+      {
+        "word": "subject",
+        "pos": "v, n",
+        "definition": "(v) to make someone experience something unpleasant; (n) an idea, problem, situation, etc that you discuss or write about; someone who lives in a country that is controlled by a king or queen"
+      },
+      {
+        "word": "subjective",
+        "pos": "adj",
+        "definition": "based on your own feelings and ideas and not on facts"
+      },
+      {
+        "word": "submit",
+        "pos": "v",
+        "definition": "to accept that someone has defeated you or has power over you"
+      },
+      {
+        "word": "summon",
+        "pos": "v",
+        "definition": "to officially order someone to come to a place, especially a court of law"
+      },
+      {
+        "word": "superior",
+        "pos": "adj",
+        "definition": "better than someone or something else in quality or skill"
+      },
+      {
+        "word": "undermine",
+        "pos": "v",
+        "definition": "to make something or someone become gradually less effective, confident or successful"
+      },
+      {
+        "word": "unrest",
+        "pos": "n",
+        "definition": "angry or violent behaviour by people who are protesting against something"
+      },
+      {
+        "word": "victimise",
+        "pos": "v",
+        "definition": "to treat someone in a deliberately unfair way"
+      },
+      {
+        "word": "vulnerable",
+        "pos": "adj",
+        "definition": "someone who is vulnerable is weak or easy to hurt physically or mentally"
+      },
+      {
+        "word": "abolish",
+        "pos": "v",
+        "definition": "to officially get rid of a law, system, practice, etc"
+      },
+      {
+        "word": "advocate",
+        "pos": "v",
+        "definition": "to publicly support a particular policy or way of doing things"
+      },
+      {
+        "word": "alleviate",
+        "pos": "v",
+        "definition": "to make something less painful, severe or serious"
+      },
+      {
+        "word": "bureaucracy",
+        "pos": "n",
+        "definition": "a complicated and annoying system of rules and processes"
+      },
+      {
+        "word": "charity",
+        "pos": "n",
+        "definition": "an organisation to which you give money so that it can give money and help to people who are poor or ill, or who need advice and support"
+      },
+      {
+        "word": "class",
+        "pos": "n",
+        "definition": "one of the groups into which people in a society are divided according to their family background, education, job or income"
+      },
+      {
+        "word": "community",
+        "pos": "n",
+        "definition": "the people who live in an area"
+      },
+      {
+        "word": "convict",
+        "pos": "v, n",
+        "definition": "(v) to prove in a court of law that someone is guilty of a crime; (n) someone who is in prison because they have committed a crime"
+      },
+      {
+        "word": "corruption",
+        "pos": "n",
+        "definition": "dishonest or illegal behaviour by officials or people in positions of power, especially when they accept money in exchange for doing things for someone"
+      },
+      {
+        "word": "deterrent",
+        "pos": "n",
+        "definition": "something that makes people decide not to do something by making them realise that something unpleasant could happen to them"
+      },
+      {
+        "word": "heritage",
+        "pos": "n",
+        "definition": "the art, buildings, traditions and beliefs that a society considers important to its history and culture"
+      },
+      {
+        "word": "immigration",
+        "pos": "n",
+        "definition": "the process in which people enter a country in order to live there permanently"
+      },
+      {
+        "word": "industrial action",
+        "pos": "n phr",
+        "definition": "a protest in which workers show that they disagree with a policy of their employer, for example by striking"
+      },
+      {
+        "word": "institution",
+        "pos": "n",
+        "definition": "a large organisation such as a bank, hospital, university or prison"
+      },
+      {
+        "word": "legislation",
+        "pos": "n",
+        "definition": "a law or set of laws"
+      },
+      {
+        "word": "prejudice",
+        "pos": "n",
+        "definition": "an unreasonable opinion or feeling, especially the feeling of not liking a particular group of people"
+      },
+      {
+        "word": "prison reform",
+        "pos": "n phr",
+        "definition": "changes intended to make the prison system fairer or more effective"
+      },
+      {
+        "word": "privileged",
+        "pos": "adj",
+        "definition": "having advantages and opportunities that other people do not have, because you have a lot of money or high social status"
+      },
+      {
+        "word": "prosecute",
+        "pos": "v",
+        "definition": "to officially accuse someone of a crime and ask a court of law to judge them"
+      },
+      {
+        "word": "state",
+        "pos": "n",
+        "definition": "the government of a country"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "back down",
+        "meaning": "stop asking for something or stop saying that you will do something, because a lot of people oppose you"
+      },
+      {
+        "verb": "blend in",
+        "meaning": "if someone or something blends in, they are similar to the other people, objects, buildings, etc around them, and so they seem appropriate or you do not notice them"
+      },
+      {
+        "verb": "bring about",
+        "meaning": "make something happen, especially to cause changes in a situation"
+      },
+      {
+        "verb": "crack down (on)",
+        "meaning": "start dealing with someone or something much more strictly; crackdown (n)"
+      },
+      {
+        "verb": "get in",
+        "meaning": "be elected for a political job"
+      },
+      {
+        "verb": "get off",
+        "meaning": "not be punished severely or at all for something you have been accused of in court; have a particular period of time as a holiday; send something, for example in the post"
+      },
+      {
+        "verb": "give in",
+        "meaning": "stop competing or arguing and accept that you cannot win; if you give in to something, you can no longer control the feeling of wanting it"
+      },
+      {
+        "verb": "hit back",
+        "meaning": "criticise someone who has criticised you; deliberately hurt someone who has hurt you"
+      },
+      {
+        "verb": "lock up",
+        "meaning": "put someone in a prison; lock all the doors and windows of a building so that no one can get in"
+      },
+      {
+        "verb": "opt out (of)",
+        "meaning": "decide not to take part in something or stop taking part in it"
+      },
+      {
+        "verb": "phase out",
+        "meaning": "gradually stop using something"
+      },
+      {
+        "verb": "push around",
+        "meaning": "keep telling someone what to do in an unfair or unpleasant way"
+      },
+      {
+        "verb": "single out",
+        "meaning": "choose one person from a group for special attention"
+      },
+      {
+        "verb": "stand up to",
+        "meaning": "not allow yourself to be treated badly, especially by someone in authority"
+      },
+      {
+        "verb": "take over",
+        "meaning": "take control of something; begin to do something that someone else was doing"
+      },
+      {
+        "verb": "talk down to",
+        "meaning": "talk to someone as if you think they are not as clever or important as you are"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "arm",
+        "example": "arm sb with, arm yourself against, take up arms (against), lay down (your) arms, up in arms (about), arms control, arms race"
+      },
+      {
+        "phrase": "authority",
+        "example": "have the authority to do, grant sb the authority to do, have authority over, have sth on good authority, in authority, with authority, the authorities, local authority"
+      },
+      {
+        "phrase": "charge",
+        "example": "charge sb with, charge sb for, take charge, (put) in charge (of), overall charge"
+      },
+      {
+        "phrase": "class",
+        "example": "class sb/sth as, social class, working/middle/upper class, ruling class, class system, class differences, class war"
+      },
+      {
+        "phrase": "crime",
+        "example": "commit/report/witness/solve a crime, fight/combat crime, the scene of a crime, organised crime, crime prevention, crime rate, crime wave"
+      },
+      {
+        "phrase": "deny",
+        "example": "deny sb sth, deny a request, deny that, deny doing, deny having done, deny (all) responsibility for"
+      },
+      {
+        "phrase": "example",
+        "example": "make an example of, set an example, follow an example, give an example, an example of, classic/prime example"
+      },
+      {
+        "phrase": "force",
+        "example": "force sb to do, force sth on sb, force your way into/through, force a smile, with force, police force, armed forces"
+      },
+      {
+        "phrase": "grant",
+        "example": "grant sth to, grant sb permission/authority, grant a request, grant sb's wish"
+      },
+      {
+        "phrase": "law",
+        "example": "become law, break/follow/uphold the law, pass/amend/repeal a law, lay down the law, practise law, against the law, above the law, by/under law, law and order"
+      },
+      {
+        "phrase": "lock",
+        "example": "lock sth in, lock horns with, under lock and key, locksmith"
+      },
+      {
+        "phrase": "peer",
+        "example": "peer group, peer pressure"
+      },
+      {
+        "phrase": "power",
+        "example": "take/seize/hold/exercise/exert/wield/abuse power, in power, beyond sb's power, power to do, power struggle, power structure, power base"
+      },
+      {
+        "phrase": "prison",
+        "example": "go to prison, send sb to prison, in prison, prison term, prison sentence, prison reform, prison officer, open prison"
+      },
+      {
+        "phrase": "provoke",
+        "example": "provoke sb into doing, provoke a reaction/protest/response, provoke outrage"
+      },
+      {
+        "phrase": "right",
+        "example": "have a/the/no/every right to do, give sb the right to do, right and wrong, right in saying/thinking/believing, right (of sb) to do, equal rights, human rights, animal rights"
+      },
+      {
+        "phrase": "rule",
+        "example": "break/bend/follow the rules, against the rules, as a rule, rule of law, rule of thumb, rules and regulations"
+      },
+      {
+        "phrase": "sentence",
+        "example": "sentence sb to, pass sentence, serve a sentence (of five years, etc), prison sentence, death sentence"
+      },
+      {
+        "phrase": "social",
+        "example": "social conditions, social contact, social security, social services, social call, social worker, social club, social life"
+      },
+      {
+        "phrase": "subject",
+        "example": "subject sb to, bring up / get onto a subject, drop/change the subject, subject to, the subject of, British subject"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "bury your head in the sand",
+        "meaning": "ignore a problem or an unpleasant situation and hope that it will disappear"
+      },
+      {
+        "idiom": "gain/get/have/take the upper hand",
+        "meaning": "gain/get/have/take control or advantage over a person or situation"
+      },
+      {
+        "idiom": "get/have your way",
+        "meaning": "be allowed to have or do what you want"
+      },
+      {
+        "idiom": "live and let live",
+        "meaning": "used for saying that you should accept other people's beliefs and way of life, even if they are very different from your own"
+      },
+      {
+        "idiom": "pull (a few) strings",
+        "meaning": "use your influence in order to get something you want or to help someone, especially when this is unfair"
+      },
+      {
+        "idiom": "red tape",
+        "meaning": "documents, rules or processes that cause delays"
+      },
+      {
+        "idiom": "take the law into your own hands",
+        "meaning": "punish someone in your own way without involving the police or the courts, often by doing something illegal yourself"
+      },
+      {
+        "idiom": "the powers that be",
+        "meaning": "the people who control a situation"
+      },
+      {
+        "idiom": "throw the book at sb",
+        "meaning": "punish someone very severely"
+      },
+      {
+        "idiom": "under sb's thumb",
+        "meaning": "completely controlled by someone else"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "aggression",
+        "forms": [
+          "aggressiveness",
+          "aggressor",
+          "aggressive(ly)"
+        ]
+      },
+      {
+        "root": "argue",
+        "forms": [
+          "argument",
+          "argumentative(ly)",
+          "(un)arguable",
+          "arguably"
+        ]
+      },
+      {
+        "root": "charity",
+        "forms": [
+          "charitableness",
+          "(un)charitable",
+          "(un)charitably"
+        ]
+      },
+      {
+        "root": "crime",
+        "forms": [
+          "(de)criminalise",
+          "criminal",
+          "criminality",
+          "criminally"
+        ]
+      },
+      {
+        "root": "dominate",
+        "forms": [
+          "domineer",
+          "domination",
+          "(pre)dominance",
+          "dominant",
+          "domineering",
+          "dominating",
+          "predominant(ly)"
+        ]
+      },
+      {
+        "root": "duty",
+        "forms": [
+          "dutiful(ly)"
+        ]
+      },
+      {
+        "root": "example",
+        "forms": [
+          "exemplify",
+          "exemplification",
+          "exemplary"
+        ]
+      },
+      {
+        "root": "govern",
+        "forms": [
+          "misgovern",
+          "government",
+          "governor",
+          "governess",
+          "governing",
+          "governmental",
+          "ungovernable"
+        ]
+      },
+      {
+        "root": "hard",
+        "forms": [
+          "harden",
+          "hardship",
+          "hardness",
+          "hardy",
+          "hardly"
+        ]
+      },
+      {
+        "root": "indicate",
+        "forms": [
+          "indication",
+          "indicator",
+          "indicative"
+        ]
+      },
+      {
+        "root": "institute",
+        "forms": [
+          "institutionalise",
+          "institution",
+          "institutional",
+          "institutionalised"
+        ]
+      },
+      {
+        "root": "might",
+        "forms": [
+          "mighty",
+          "mightily"
+        ]
+      },
+      {
+        "root": "moral",
+        "forms": [
+          "moralise",
+          "demoralise",
+          "(im/a)morality",
+          "moralist",
+          "morale",
+          "(im/a)moral",
+          "(im/a)morally"
+        ]
+      },
+      {
+        "root": "office",
+        "forms": [
+          "officiate",
+          "official(dom)",
+          "officer",
+          "officious",
+          "(un)official(ly)"
+        ]
+      },
+      {
+        "root": "permit",
+        "forms": [
+          "permission",
+          "permissiveness",
+          "permissible",
+          "permissive"
+        ]
+      },
+      {
+        "root": "persuade",
+        "forms": [
+          "dissuade",
+          "persuasion",
+          "persuasiveness",
+          "persuasive(ly)"
+        ]
+      },
+      {
+        "root": "power",
+        "forms": [
+          "empower",
+          "overpower",
+          "empowerment",
+          "powerlessness",
+          "powerful(ly)",
+          "powerless(ly)"
+        ]
+      },
+      {
+        "root": "prejudice",
+        "forms": [
+          "(un)prejudiced",
+          "prejudicial"
+        ]
+      },
+      {
+        "root": "provoke",
+        "forms": [
+          "provocation",
+          "provocative(ly)"
+        ]
+      },
+      {
+        "root": "signify",
+        "forms": [
+          "(in)significance",
+          "(in)significant(ly)"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Power",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The operation can only go ahead if the child's parents ___ to it.",
+          "options": [
+            "consent",
+            "submit"
+          ],
+          "answer": "consent"
+        },
+        {
+          "num": 2,
+          "prompt": "In Britain, prisoners are not ___ to vote in elections, but I think they should be allowed to.",
+          "options": [
+            "entitled",
+            "exempt"
+          ],
+          "answer": "entitled"
+        },
+        {
+          "num": 3,
+          "prompt": "Colonel Wilson ___ over 5,000 men.",
+          "options": [
+            "commands",
+            "intimidates"
+          ],
+          "answer": "commands"
+        },
+        {
+          "num": 4,
+          "prompt": "We need to plan carefully to ___ all risk of failure.",
+          "options": [
+            "eliminate",
+            "prohibit"
+          ],
+          "answer": "eliminate"
+        },
+        {
+          "num": 5,
+          "prompt": "Queen Victoria saw many changes during her time as ___.",
+          "options": [
+            "dictator",
+            "monarch"
+          ],
+          "answer": "monarch"
+        },
+        {
+          "num": 6,
+          "prompt": "It's one thing having this law, but unless the police ___ it, it's useless.",
+          "options": [
+            "enforce",
+            "reinforce"
+          ],
+          "answer": "enforce"
+        },
+        {
+          "num": 7,
+          "prompt": "I don't think I'll ever ___ surfing.",
+          "options": [
+            "master",
+            "reign"
+          ],
+          "answer": "master"
+        },
+        {
+          "num": 8,
+          "prompt": "Our manager at work just tries to ___ us all into doing what she wants.",
+          "options": [
+            "bully",
+            "conquer"
+          ],
+          "answer": "bully"
+        },
+        {
+          "num": 9,
+          "prompt": "But surely the council don't have the ___ to change the law, do they?",
+          "options": [
+            "aggression",
+            "authority"
+          ],
+          "answer": "authority"
+        },
+        {
+          "num": 10,
+          "prompt": "Didn't the government foresee that there would be a lot of ___ in the papers about this latest proposal?",
+          "options": [
+            "controversy",
+            "unrest"
+          ],
+          "answer": "controversy"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Power",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "benign",
+        "former",
+        "inferior",
+        "mainstream",
+        "minister",
+        "reluctant",
+        "society",
+        "subjective",
+        "superior",
+        "vulnerable"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Bill Clinton, ___ President of the United States, arrived in Beijing today.",
+          "answers": [
+            [
+              "former"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "After years in small political parties, I gradually became more interested in ___ politics.",
+          "answers": [
+            [
+              "mainstream"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My boss doesn't know what he's doing, but I can't tell him that because he's ___ to me.",
+          "answers": [
+            [
+              "superior"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I was ___ to help her, but I had no choice.",
+          "answers": [
+            [
+              "reluctant"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You might think people want this law, but that's just your ___ opinion and you don't have any facts to back it up.",
+          "answers": [
+            [
+              "subjective"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "A dictator might appear ___, but you never know when they might start to abuse their power.",
+          "answers": [
+            [
+              "benign"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We must do all we can to help those who are in a ___ position.",
+          "answers": [
+            [
+              "vulnerable"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Each department is controlled by a ___, who is part of the government.",
+          "answers": [
+            [
+              "minister"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Don't think I'm ___ to you. I'm just as good as you are.",
+          "answers": [
+            [
+              "inferior"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I'm sick of worrying about what ___ thinks and I'm just going to do what I want.",
+          "answers": [
+            [
+              "society"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: Power",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "passage-fill",
+      "title": "Power",
+      "wordBank": [
+        "dominate",
+        "impose",
+        "label",
+        "liberate",
+        "resist",
+        "restrict",
+        "subject",
+        "summon",
+        "undermine",
+        "victimise"
+      ],
+      "passage": "We are (1) ___ to many different forms of power. There are those forms of power that exist by law: the right of the government to (2) ___ laws on a country and to (3) ___ what we are allowed to do. There is also the right of courts to (4) ___ people to appear to stand trial or to give evidence. There is also, of course, power on a more personal level.\nPeople are constantly struggling for power and social status. This might take the form of attempting to (5) ___ a conversation, something that is relatively easy to (6) ___ since it is so obvious. It is more difficult to (7) ___ ourselves from other forms of social power. When we are (8) ___ as 'this' or 'that' by other people and put into a category, that too is a form of power. Bosses at work might (9) ___ their employees by making them work long hours. A parent might (10) ___ their child's self-confidence with constant criticism. Power is everywhere and the more you understand it, the more you may be able to control it.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "subject",
+            "subjected"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "impose"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "restrict"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "summon"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "dominate"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "resist"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "liberate"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "labelled"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "victimise"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "undermine"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: Social issues",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "passage-fill",
+      "title": "Crime and punishment",
+      "wordBank": [
+        "bureaucracy",
+        "community",
+        "convict",
+        "corruption",
+        "deterrent",
+        "institution",
+        "legislation",
+        "prejudice",
+        "reform",
+        "state"
+      ],
+      "passage": "The demand for prison (1) ___ has steadily increased as more and more people have come to see that locking people up in (2) ___ simply doesn't reduce crime. Not only does it fail to act as a (3) ___, but it does very little to help (4) ___ readjust to life back in the (5) ___ after they have served their time. Prisons are isolated places, where prisoners learn from other criminals, and where bullying, bribery and other forms of (6) ___ spread. Once outside prison, offenders face (7) ___, which tends to force them back into a life of crime. Even once the (8) ___ recognises the need for change, it is notoriously slow. It usually demands new (9) ___ to change the system, and while the slow processes of (10) ___ go on, more and more lives are affected.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "reform"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "institutions"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "deterrent"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "convicts"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "community"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "corruption"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "prejudice"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "state"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "legislation"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "bureaucracy"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Topic vocabulary: Social issues",
+      "instruction": "If the word in bold is correct, put a tick. If it is incorrect, replace it with one of the words in bold from the other sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's ridiculous to think that we should **advocate** passports and just let everyone go where they like.",
+          "answers": [
+            "abolish"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "What I don't understand is why the government aren't doing the work that this **heritage** is doing.",
+          "answers": [
+            "charity"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Don't you think that our library system is an important part of our national **action**?",
+          "answers": [
+            "heritage"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Unions are threatening industrial **class** unless the pay offer is increased.",
+          "answers": [
+            "action"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Do you **alleviate** capital punishment for very serious offences?",
+          "answers": [
+            "advocate"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Derren came from a working **immigration** background but eventually became a lord.",
+          "answers": [
+            "class"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Warning: We will **abolish** anyone caught shoplifting.",
+          "answers": [
+            "prosecute"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I suppose I was **privileged** to go to private school, but I don't think about it much.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "More must be done to **prosecute** the suffering of the poorest in society.",
+          "answers": [
+            "alleviate"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "High levels of **charity** to Australia from Europe in the nineteenth century meant there was a rapid increase in its population.",
+          "answers": [
+            "immigration"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "No matter what I said, Chris refused to back"
+        },
+        {
+          "num": 2,
+          "text": "Hardly had they locked the shop"
+        },
+        {
+          "num": 3,
+          "text": "Only radical action will bring"
+        },
+        {
+          "num": 4,
+          "text": "What annoys me is that the man got"
+        },
+        {
+          "num": 5,
+          "text": "The Prime Minister hit"
+        },
+        {
+          "num": 6,
+          "text": "Things have certainly improved since you took"
+        },
+        {
+          "num": 7,
+          "text": "The authorities shouldn't give"
+        },
+        {
+          "num": 8,
+          "text": "I don't care who gets"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "in to this kind of blackmail from the workers."
+        },
+        {
+          "key": "B",
+          "text": "off with just 100 hours' community service."
+        },
+        {
+          "key": "C",
+          "text": "in at this election because it doesn't make any difference."
+        },
+        {
+          "key": "D",
+          "text": "down from her position on abortion."
+        },
+        {
+          "key": "E",
+          "text": "over the business and rearranged things."
+        },
+        {
+          "key": "F",
+          "text": "up when the alarm went off."
+        },
+        {
+          "key": "G",
+          "text": "about the changes that we so desperately need."
+        },
+        {
+          "key": "H",
+          "text": "back at her critics and claimed she had done nothing wrong."
+        }
+      ],
+      "answers": {
+        "1": "D",
+        "2": "F",
+        "3": "G",
+        "4": "B",
+        "5": "H",
+        "6": "E",
+        "7": "A",
+        "8": "C"
+      }
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "Write a word in each gap so that each second sentence has a similar meaning to the first sentence.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "They're gradually getting rid of the old-style passports.\nThey're ___ out the old-style passports.",
+          "answers": [
+            [
+              "phasing"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Did you know that you can choose not to pay into the state pension scheme?\nDid you know that you can ___ out of the state pension scheme?",
+          "answers": [
+            [
+              "opt"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The police are making a special effort to deal with illegal parking around here.\nThe police are ___ down on illegal parking around here.",
+          "answers": [
+            [
+              "cracking"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Police officers in plain clothes tried to join the crowd and not be noticed.\nPolice officers in plain clothes tried to ___ in with the crowd.",
+          "answers": [
+            [
+              "blend"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You shouldn't let Stephanie bully you.\nYou should ___ up to Stephanie.",
+          "answers": [
+            [
+              "stand"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The press directed most of their criticism at the Deputy Prime Minister.\nThe Deputy Prime Minister was ___ out for criticism by the press.",
+          "answers": [
+            [
+              "singled"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I wish you wouldn't speak to me as if you were superior.\nI wish you wouldn't ___ down to me.",
+          "answers": [
+            [
+              "talk"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Kyle got in trouble for bullying kids in the playground.\nKyle got in trouble for ___ kids around in the playground.",
+          "answers": [
+            [
+              "pushing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrasal verbs",
+      "instruction": "Some phrasal verbs with up, such as lock up, have meanings connected to 'fastening or restricting'. Tick the sentences where the phrasal verb has a meaning connected to 'fastening or restricting'.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I heard on the news that terrorists have **blown** a train **up** in India.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 2,
+          "prompt": "I think it's cruel to leave a dog **chained up** like that all day.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 3,
+          "prompt": "It's freezing outside. **Do up** your coat before you go out.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 4,
+          "prompt": "Sorry! I didn't mean to **mess** your room **up**, but I was looking for something.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 5,
+          "prompt": "Why don't you **sew up** that hole in your jeans before you go out?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 6,
+          "prompt": "The parcel was **taped up** so I had to use scissors to open it.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 7,
+          "prompt": "I found a rope to **tie** the burglar **up** with and then I called the police.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 8,
+          "prompt": "Can you help me? I can't **zip up** my top.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "The Hoody",
+      "passage": "The hooded top, or 'hoody', has become something of a symbol of youth crime in Britain. It seems to get a mention whenever the newspapers get (1) ___ the subject. Those wearing them are often classed (2) ___ yobs or hooligans, even when they have done nothing (3) ___ the law. The problem is that hoodies can easily hide their identity from CCTV cameras. Those (4) ___ authority in some places such as shopping centres have even gone so far as to ban people wearing hoodies. They claim that the threat of crime (5) ___ them the right to do it, but there is a danger that young people will actually be provoked (6) ___ behaving in antisocial ways through rules like this. They may feel that those (7) ___ power are discriminating against them, and that they refuse to listen when they deny (8) ___ done anything wrong. It seems to be a classic example (9) ___ older people feeling threatened by the fashions of the young. At the end of the day, what the members of their peer (10) ___ think will always be more important to the young than what people running shopping centres think they should or shouldn't wear.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "onto"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "against"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "gives"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "having"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "group"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We don't go out during the week as a ___, but we'll make an exception tonight.\nPeople must be made to respect the ___ of law, or we'll have anarchy.\nA good ___ of thumb is that you should allow 15 minutes per exercise in the exam.",
+          "answers": [
+            "rule"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Did you hear that the guy who lives in the flat upstairs has been ___ with burglary?\nI couldn't believe they ___ me three euros for a bottle of water!\nThe children ran out of the school gate and ___ down the hill.",
+          "answers": [
+            "charged"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We have it on good ___ that they're thinking of closing the local office.\nThe professor spoke with ___ on the subject of young people and crime.\nResponsibility for running the prison has been taken out of the hands of the local ___.",
+          "answers": [
+            "authority"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The headteacher punished Aaron severely in order to make an ___ of him.\nWhy can't you follow your brother's ___ and go to university?\nGive me one ___ of a place round here where young people can go in the evenings.",
+          "answers": [
+            "example"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The politician ___ all responsibility for the prison escape.\nThe authorities ___ the couple's request to be allowed to stay in Britain.\nI didn't believe Abigail when she ___ knowing who had stolen the money.",
+          "answers": [
+            "denied"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "My parents have decided to lay down the ___ so I can't come out this weekend.\nThis government's top priority is ___ and order.\nHave things improved since the Freedom of Information Act became ___?",
+          "answers": [
+            "law"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We all have to follow the rules, and none of us is ___ the law.",
+          "options": [
+            "beyond",
+            "over",
+            "above",
+            "onto"
+          ],
+          "answer": "above"
+        },
+        {
+          "num": 2,
+          "prompt": "Apparently, before the fight some of the youths had ___ themselves with knives.",
+          "options": [
+            "fitted",
+            "installed",
+            "armed",
+            "readied"
+          ],
+          "answer": "armed"
+        },
+        {
+          "num": 3,
+          "prompt": "The woman was convicted and sentenced ___ six months in prison.",
+          "options": [
+            "for",
+            "on",
+            "with",
+            "to"
+          ],
+          "answer": "to"
+        },
+        {
+          "num": 4,
+          "prompt": "Since it was a minor offence, Derek was sent to ___ prison.",
+          "options": [
+            "an open",
+            "an easy",
+            "a soft",
+            "a weak"
+          ],
+          "answer": "an open"
+        },
+        {
+          "num": 5,
+          "prompt": "A middle-aged man was seen running away from the ___ of the crime.",
+          "options": [
+            "place",
+            "scene",
+            "location",
+            "point"
+          ],
+          "answer": "scene"
+        },
+        {
+          "num": 6,
+          "prompt": "I work such long hours that I don't really have time for much of a ___ life.",
+          "options": [
+            "friendly",
+            "outgoing",
+            "social",
+            "free"
+          ],
+          "answer": "social"
+        },
+        {
+          "num": 7,
+          "prompt": "Don't worry – the documents are safely ___ lock and key at my place.",
+          "options": [
+            "under",
+            "in",
+            "on",
+            "within"
+          ],
+          "answer": "under"
+        },
+        {
+          "num": 8,
+          "prompt": "The most powerful force in a teenager's life is probably ___ pressure.",
+          "options": [
+            "friend",
+            "peer",
+            "company",
+            "crowd"
+          ],
+          "answer": "peer"
+        },
+        {
+          "num": 9,
+          "prompt": "We are pleased to inform you that we have decided to ___ your request for British citizenship.",
+          "options": [
+            "give",
+            "grant",
+            "permit",
+            "donate"
+          ],
+          "answer": "grant"
+        },
+        {
+          "num": 10,
+          "prompt": "We finally managed to ___ our way through the crowd and reach the exit.",
+          "options": [
+            "create",
+            "insist",
+            "move",
+            "force"
+          ],
+          "answer": "force"
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Idioms",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "book",
+        "hand",
+        "head",
+        "law",
+        "live",
+        "powers",
+        "strings",
+        "tape",
+        "thumb",
+        "way"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You can't just bury your ___ in the sand and hope that this problem goes away, you know.",
+          "answers": [
+            [
+              "head"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My dad pulled a few ___ and got me the job.",
+          "answers": [
+            [
+              "strings"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You can't just take the ___ into your own hands and attack someone like that.",
+          "answers": [
+            [
+              "law"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Ian's really under his boss's ___ and isn't allowed to make any decisions himself.",
+          "answers": [
+            [
+              "thumb"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It was a difficult game, but I eventually managed to gain the upper ___.",
+          "answers": [
+            [
+              "hand"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Our neighbour's a bit strange, but ___ and let live, I always say.",
+          "answers": [
+            [
+              "live"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The ___ that be have decided to ban skateboarding in the park.",
+          "answers": [
+            [
+              "powers"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I had to get through a lot of red ___, but I finally got the documents I needed.",
+          "answers": [
+            [
+              "tape"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "If you let Vanessa have her own ___ all the time, you'll spoil her.",
+          "answers": [
+            [
+              "way"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "This is the third time Heather's been caught – they're really going to throw the ___ at her this time.",
+          "answers": [
+            [
+              "book"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of the line to form a word that fits in the space in the same line.",
+      "type": "passage-fill",
+      "title": "A Reader Writes ...",
+      "passage": "We have all had the experience, I am sure, of feeling (1) ___ (POWER) in the face of civil servants. All nations need bureaucrats, but too many have become (2) ___ (INSTITUTE) and inflexible. While some carry out their jobs (3) ___ (DUTY), others apply the letter of the law but not the spirit, and behave in an (4) ___ (OFFICE) manner, relying on computers and rules to tell them what is (5) ___ (PERMIT) and what is not. The number of civil servants has increased (6) ___ (SIGNIFY) under this current government, which I believe is a good (7) ___ (INDICATE) of where their priorities lie. I agree with Jack Turner (Letters, 16th May) that it is a (8) ___ (CRIME) waste of taxpayers' money and I find his argument that we only need one third of them very (9) ___ (PERSUADE) indeed. We in this country have (10) ___ (ARGUE) the biggest civil service in this part of the world and it is time something was done about it.\n\nYours sincerely,\nA. P. Kennedy (Mrs)",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "powerless"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "institutionalised"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "dutifully"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "officious"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "permissible"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "significantly"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "indicator",
+            "indication"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "criminal"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "persuasive"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "arguably"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "Each of the words in bold is in an incorrect form. Rewrite them correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The **domineering** view is that it's time this Prime Minister went.",
+          "answers": [
+            "predominant"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Since the factory closed, many people in the area have been living in **hardly**.",
+          "answers": [
+            "hardship"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I find a lot of what is on TV these days offensive and **moralise**.",
+          "answers": [
+            "immoral"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Did you know that you can claim **charity** donations against tax?",
+          "answers": [
+            "charitable"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Peter gave the ball a **mightily** kick and sent it over the wall.",
+          "answers": [
+            "mighty"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "From what she said, I think Katie is **prejudicial** against black people.",
+          "answers": [
+            "prejudiced"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Calm down! There's no need to get so **aggression** about the situation!",
+          "answers": [
+            "aggressive"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Verity won a prize at school for her **example** behaviour.",
+          "answers": [
+            "exemplary"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "It's not often you see such agreement between the opposition and the **governor** party.",
+          "answers": [
+            "governing"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I'm sure Scott wouldn't have hit the other boy if he hadn't had some kind of **provocative**.",
+          "answers": [
+            "provocation"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Lois can be so **arguable** sometimes and never seems to listen to the other person's point of view.",
+          "answers": [
+            "argumentative"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I know I'm successful, but I only got where I am today by working **hardly**.",
+          "answers": [
+            "hard"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I'm only telling you this **officialdom**, but it looks like you are going to be promoted.",
+          "answers": [
+            "unofficially"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "This problem may seem **significance** to you, but I can assure you that the council takes it very seriously.",
+          "answers": [
+            "insignificant"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "After the recent civil war, the country is almost **government** and crime rates have soared.",
+          "answers": [
+            "ungovernable"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I managed to **persuasive** Mike from sacking you, but just be more careful next time.",
+          "answers": [
+            "dissuade"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "section": "Word formation",
+      "instruction": "The prefix mis-, as in misgovern, can be used with some nouns and verbs to mean 'bad/badly' or 'wrong/wrongly'. Tick the words below which can form words using mis-.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "apply",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 2,
+          "prompt": "behave",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 3,
+          "prompt": "calculate",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 4,
+          "prompt": "conduct",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 5,
+          "prompt": "direct",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 6,
+          "prompt": "fire",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 7,
+          "prompt": "fortune",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 8,
+          "prompt": "hear",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 9,
+          "prompt": "inform",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 10,
+          "prompt": "judge",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 11,
+          "prompt": "lead",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 12,
+          "prompt": "listen",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 13,
+          "prompt": "manage",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 14,
+          "prompt": "organise",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 15,
+          "prompt": "place",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 16,
+          "prompt": "print",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 17,
+          "prompt": "read",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 18,
+          "prompt": "satisfy",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 19,
+          "prompt": "spell",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 20,
+          "prompt": "trust",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 21,
+          "prompt": "understand",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 22,
+          "prompt": "use",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "letter": "P",
+      "section": "Word formation",
+      "instruction": "Complete the sentences using words formed in exercise O in the correct form.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Oh, I thought you said Saturday. I must have ___ you.",
+          "answers": [
+            [
+              "misheard",
+              "misunderstood"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I hope I never have the ___ to meet that horrible man ever again!",
+          "answers": [
+            [
+              "misfortune"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The secretary was arrested for ___ the club's money.",
+          "answers": [
+            [
+              "misusing",
+              "mismanaging"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "When I looked at the bill, I realised that they had ___ it by nearly five per cent.",
+          "answers": [
+            [
+              "miscalculated"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Now, be good. I don't want you to ___ while Mrs Charlton is here.",
+          "answers": [
+            [
+              "misbehave"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I always ___ 'potato' because I always think there's an 'e' on the end.",
+          "answers": [
+            [
+              "misspell"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I used to think Molly was unfriendly, but I think I ___ her and she's actually quite nice.",
+          "answers": [
+            [
+              "misjudged"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The gun ___ and injured the soldier.",
+          "answers": [
+            [
+              "misfired"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

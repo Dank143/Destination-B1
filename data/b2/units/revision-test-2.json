@@ -1,0 +1,460 @@
+{
+  "id": "revision-test-2",
+  "number": 2,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 2",
+  "subtitle": "Units 5–8",
+  "unitsCovered": [
+    5,
+    6,
+    7,
+    8
+  ],
+  "bookPages": "215-216",
+  "pdfPages": [
+    217,
+    218
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Space probes behave strangely",
+      "passage": "Is an unknown force having an influence (1) ___ Pioneer 10 and 11, NASA's oldest space probes? The probes have been travelling through space for over thirty years but scientists have now (2) ___ to the conclusion that their current position does not correspond (3) ___ predictions of where they should be. The probes appear to be (4) ___ the control of something other than the sun's gravity. Scientists are unsure of the cause (5) ___ the probes' slowness but have narrowed (6) ___ the possibilities to three main options. They (7) ___ forward their suggestions at a conference this week. It is possible, but unlikely, (8) ___ both probes are malfunctioning in the same way at the same time; our understanding of gravity may be wrong, or an unknown force in the universe is (9) ___ a difference to the speed of the craft. Scientists say they will need to carry (10) ___ more research before they can determine what the cause is.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "come"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "under"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "put"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "making"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "out"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences below by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "No one knows what the real ___ is.",
+          "hint": "EXPLAIN",
+          "answers": [
+            [
+              "explanation"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "From his ___, you would think that Adam is lazy, but he's not.",
+          "hint": "APPEAR",
+          "answers": [
+            [
+              "appearance"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "The prime minister is going to make an ___ this afternoon.",
+          "hint": "ANNOUNCE",
+          "answers": [
+            [
+              "announcement"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Gordon's got a great sense of ___.",
+          "hint": "HUMOUR",
+          "answers": [
+            [
+              "humour",
+              "humor"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Let's have a more detailed ___ about that later.",
+          "hint": "DISCUSS",
+          "answers": [
+            [
+              "discussion"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "We'll have to get a lot more ___ before we make a final decision.",
+          "hint": "INFORM",
+          "answers": [
+            [
+              "information"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "The ___ of the wheel changed the world enormously.",
+          "hint": "INVENT",
+          "answers": [
+            [
+              "invention"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I'm going to write a letter to the ___ about that article.",
+          "hint": "EDIT",
+          "answers": [
+            [
+              "editor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Do you think you'll succeed in persuading Graham?",
+          "keyword": "manage",
+          "prefix": "Do you think you'll",
+          "suffix": "Graham?",
+          "answers": [
+            "manage to persuade"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Mass communication improved when they introduced the postal service.",
+          "keyword": "introduction",
+          "prefix": "Mass communication improved",
+          "suffix": "the postal service.",
+          "answers": [
+            "with the introduction of",
+            "on the introduction of"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "It's a waste of time looking at that website.",
+          "keyword": "point",
+          "prefix": "There",
+          "suffix": "looking at that website.",
+          "answers": [
+            "is no point in",
+            "is no point",
+            "'s no point in",
+            "'s no point"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "They are going to hold the interview in the White House.",
+          "keyword": "place",
+          "prefix": "The interview",
+          "suffix": "in the White House.",
+          "answers": [
+            "is going to take place"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Did you describe the burglar to the police?",
+          "keyword": "description",
+          "prefix": "Did you",
+          "suffix": "the burglar to the police?",
+          "answers": [
+            "give a description of"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I believe that people will live on other planets in the future.",
+          "keyword": "view",
+          "prefix": "It",
+          "suffix": "that people will live on other planets in the future.",
+          "answers": [
+            "is my view"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Could you connect me to the editorial department, please?",
+          "keyword": "through",
+          "prefix": "Could you",
+          "suffix": "to the editorial department, please?",
+          "answers": [
+            "put me through"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "You didn't even try to answer the question.",
+          "keyword": "attempt",
+          "prefix": "You didn't even",
+          "suffix": "answering the question.",
+          "answers": [
+            "make an attempt at"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "I'm going to take the car to the garage as the ___ has been making a funny noise.",
+          "options": [
+            "machine",
+            "engine",
+            "appliance",
+            "device"
+          ],
+          "answer": "engine"
+        },
+        {
+          "num": 28,
+          "prompt": "The politician ___ to admit that he had done anything wrong.",
+          "options": [
+            "denied",
+            "accepted",
+            "refused",
+            "explained"
+          ],
+          "answer": "refused"
+        },
+        {
+          "num": 29,
+          "prompt": "The news caught me completely by ___.",
+          "options": [
+            "disbelief",
+            "amazement",
+            "shock",
+            "surprise"
+          ],
+          "answer": "surprise"
+        },
+        {
+          "num": 30,
+          "prompt": "The country's economy relies heavily on the tourist ___.",
+          "options": [
+            "industry",
+            "factory",
+            "company",
+            "firm"
+          ],
+          "answer": "industry"
+        },
+        {
+          "num": 31,
+          "prompt": "We're really looking ___ to seeing you both next weekend.",
+          "options": [
+            "ahead",
+            "in front",
+            "forward",
+            "in advance"
+          ],
+          "answer": "forward"
+        },
+        {
+          "num": 32,
+          "prompt": "It's quite ___ to feel nervous before a job interview.",
+          "options": [
+            "physical",
+            "real",
+            "natural",
+            "biological"
+          ],
+          "answer": "natural"
+        },
+        {
+          "num": 33,
+          "prompt": "We have five security guards ___ watch every night.",
+          "options": [
+            "keeping",
+            "holding",
+            "taking",
+            "making"
+          ],
+          "answer": "keeping"
+        },
+        {
+          "num": 34,
+          "prompt": "Her new novel is ___ out next month.",
+          "options": [
+            "bringing",
+            "coming",
+            "going",
+            "arriving"
+          ],
+          "answer": "coming"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "'Shall we meet at seven o'clock?' 'No, I'll still ___ then.'",
+          "options": [
+            "work",
+            "have worked",
+            "be working",
+            "have been working"
+          ],
+          "answer": "be working"
+        },
+        {
+          "num": 36,
+          "prompt": "Call me as soon as you ___ your test results.",
+          "options": [
+            "get",
+            "will get",
+            "will have got",
+            "will be getting"
+          ],
+          "answer": "get"
+        },
+        {
+          "num": 37,
+          "prompt": "There are a ___ websites dealing with this issue.",
+          "options": [
+            "lots",
+            "lots of",
+            "lot",
+            "lot of"
+          ],
+          "answer": "lot of"
+        },
+        {
+          "num": 38,
+          "prompt": "I don't believe ___ ghosts!",
+          "options": [
+            "at",
+            "for",
+            "in",
+            "on"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 39,
+          "prompt": "What time ___?",
+          "options": [
+            "the train will leave",
+            "does the train leave",
+            "will the train have been leaving",
+            "is leaving the train"
+          ],
+          "answer": "does the train leave"
+        },
+        {
+          "num": 40,
+          "prompt": "When I ___, I want to be a journalist.",
+          "options": [
+            "grow up",
+            "am growing up",
+            "will grow up",
+            "am going to grow up"
+          ],
+          "answer": "grow up"
+        },
+        {
+          "num": 41,
+          "prompt": "By eight o'clock tonight, ___ computer games for over twelve hours!",
+          "options": [
+            "you'll play",
+            "you'll be playing",
+            "you have played",
+            "you'll have been playing"
+          ],
+          "answer": "you'll have been playing"
+        },
+        {
+          "num": 42,
+          "prompt": "'Are you still taking your exams?' 'Yes, but by this time next week ___ my last one!'",
+          "options": [
+            "I'm finishing",
+            "I'll finish",
+            "I'll have finished",
+            "I'll have been finishing"
+          ],
+          "answer": "I'll have finished"
+        }
+      ]
+    }
+  ]
+}

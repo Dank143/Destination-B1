@@ -1,0 +1,424 @@
+{
+  "id": "review-8",
+  "number": 8,
+  "type": "review",
+  "title": "Review 8",
+  "subtitle": "Units 15 and 16",
+  "unitsCovered": [
+    15,
+    16
+  ],
+  "bookPages": "104-105",
+  "pdfPages": [
+    106,
+    107
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "passage": "Cultural differences at the dinner table\nIn some cultures, when you are invited to (1) ___ a meal at someone's house, you might be considered rude if you don't say how nice the food is. In Britain, for example, it's normal for someone to compliment the cook (2) ___ the tastiness of the meal. You can say something like, 'That was delicious. Do, please, write the recipe down (3) ___ me!'\nIn other cultures, however, people tend not (4) ___ be so full (5) ___ enthusiasm for the meal. You might be regarded (6) ___ being rude, as the cook might associate your praise (7) ___ surprise. He or she might think, 'So, they're shocked I can cook well, are they?'\nIf you're not sure how to react, the best advice is to wait and (8) ___ how other people at the table react. If that doesn't help, be very careful (9) ___ what you say! I would suggest (10) ___ one solution could be to say, 'That was delicious, but then I knew it would be!'",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "have",
+            "eat"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "see"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "My dad never has sugar in coffee or tea but he does sometimes like to add artificial ___ (SWEET).",
+          "answers": [
+            [
+              "sweetener",
+              "sweeteners"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I don't know how anyone could eat eyeballs. That's ___ (DISGUST)!",
+          "answers": [
+            [
+              "disgusting"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Jenny stood ___ (ANXIOUS) in the kitchen, hoping that her soufflé would rise.",
+          "answers": [
+            [
+              "anxiously"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Did you know that tomatoes ___ (ORIGIN) from South America?",
+          "answers": [
+            [
+              "originate",
+              "originated"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Donald is so ___ (CREATE) in the kitchen. I think he should be a professional chef.",
+          "answers": [
+            [
+              "creative"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "There are sandwiches for you in a plastic ___ (CONTAIN) in the fridge.",
+          "answers": [
+            [
+              "container"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "It's important to observe basic health and ___ (SAFE) precautions when you're handling uncooked meat.",
+          "answers": [
+            [
+              "safety"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "That was ___ (THOROUGH) delicious! Thank you!",
+          "answers": [
+            [
+              "thoroughly"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "You have to stir the soup every five minutes or so.",
+          "keyword": "stirred",
+          "prefix": "The soup",
+          "suffix": "every five minutes or so.",
+          "answers": [
+            "has to be stirred"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "A baker delivered the cake for us this morning.",
+          "keyword": "had",
+          "prefix": "We",
+          "suffix": "a baker this morning.",
+          "answers": [
+            "had the cake delivered by"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Elaine tasted the curry for me to see how hot it was.",
+          "keyword": "got",
+          "prefix": "I",
+          "suffix": "the curry for me to see how hot it was.",
+          "answers": [
+            "got Elaine to taste"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Many people say that olive oil is good for the heart.",
+          "keyword": "said",
+          "prefix": "Olive oil",
+          "suffix": "good for the heart.",
+          "answers": [
+            "is said to be"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Some people have said that red wine is good for the heart too.",
+          "keyword": "been",
+          "prefix": "It",
+          "suffix": "that red wine is good for the heart too.",
+          "answers": [
+            "has been said"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "They've been building that new supermarket for months.",
+          "keyword": "construction",
+          "prefix": "That new supermarket",
+          "suffix": "for months.",
+          "answers": [
+            "has been under construction"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "These cucumbers came from our garden!",
+          "keyword": "grown",
+          "prefix": "These cucumbers",
+          "suffix": "our garden!",
+          "answers": [
+            "were grown in"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Why don't you ask an electrician to fit your cooker?",
+          "keyword": "get",
+          "prefix": "Why don't you",
+          "suffix": "an electrician?",
+          "answers": [
+            "get your cooker fitted by"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "I don't think there's enough salt in the sauce.",
+          "keyword": "lacking",
+          "prefix": "I think",
+          "suffix": "salt.",
+          "answers": [
+            "the sauce is lacking in"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Match to make sentences. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 28,
+          "text": "I think this milk has gone ___"
+        },
+        {
+          "num": 29,
+          "text": "I ran ___"
+        },
+        {
+          "num": 30,
+          "text": "We've run out ___"
+        },
+        {
+          "num": 31,
+          "text": "Mum's trying ___"
+        },
+        {
+          "num": 32,
+          "text": "It must be getting ___"
+        },
+        {
+          "num": 33,
+          "text": "We'd love you to come ___"
+        },
+        {
+          "num": 34,
+          "text": "This lasagne hasn't turned ___"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "out a new recipe tonight!"
+        },
+        {
+          "key": "B",
+          "text": "of bread so could you go and get some?"
+        },
+        {
+          "key": "C",
+          "text": "on for dinner time."
+        },
+        {
+          "key": "D",
+          "text": "off so let's throw it away."
+        },
+        {
+          "key": "E",
+          "text": "out quite how I expected."
+        },
+        {
+          "key": "F",
+          "text": "into Bob in the supermarket yesterday."
+        },
+        {
+          "key": "G",
+          "text": "round for dinner sometime."
+        }
+      ],
+      "answers": {
+        "28": "D",
+        "29": "F",
+        "30": "B",
+        "31": "A",
+        "32": "C",
+        "33": "G",
+        "34": "E"
+      }
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "There's a pack of ___ vegetables in the freezer, I think.",
+          "options": [
+            "freezing",
+            "frozen",
+            "iced",
+            "icy"
+          ],
+          "answer": "frozen"
+        },
+        {
+          "num": 36,
+          "prompt": "There are no vegetarian dishes on the ___!",
+          "options": [
+            "leaflet",
+            "brochure",
+            "catalogue",
+            "menu"
+          ],
+          "answer": "menu"
+        },
+        {
+          "num": 37,
+          "prompt": "___ the onions in cooking oil until they're golden brown.",
+          "options": [
+            "Boil",
+            "Bake",
+            "Fry",
+            "Grill"
+          ],
+          "answer": "Fry"
+        },
+        {
+          "num": 38,
+          "prompt": "Pre-heat the ___ to 200°.",
+          "options": [
+            "oven",
+            "kitchen",
+            "cuisine",
+            "cook"
+          ],
+          "answer": "oven"
+        },
+        {
+          "num": 39,
+          "prompt": "I'll ___ the washing-up tonight!",
+          "options": [
+            "make",
+            "take",
+            "do",
+            "have"
+          ],
+          "answer": "do"
+        },
+        {
+          "num": 40,
+          "prompt": "The problem with most fizzy drinks is that they're ___ sugar.",
+          "options": [
+            "full up",
+            "filled up with",
+            "filled with",
+            "full of"
+          ],
+          "answer": "full of"
+        },
+        {
+          "num": 41,
+          "prompt": "Susie and Fran ___ in on us last night, so I had to quickly defrost a pizza.",
+          "options": [
+            "turned",
+            "dropped",
+            "came",
+            "went"
+          ],
+          "answer": "dropped"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+  "id": "review-14",
+  "number": 14,
+  "type": "review",
+  "title": "Review 14",
+  "subtitle": "Units 27 and 28",
+  "unitsCovered": [
+    27,
+    28
+  ],
+  "bookPages": "176-177",
+  "pdfPages": [
+    178,
+    179
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "passage": "Dear Sir,\nI would like to (1) ___ a complaint about an article that appeared in your newspaper last week. In the article, entitled 'Why they are (2) ___ of work', the writer suggested that the unemployed were responsible (3) ___ their own situation. If the writer had (4) ___ their job properly and (5) ___ a little effort to speak to local unemployed people, they might have realised that this is not the case.\nLet me begin (6) ___ saying that most unemployed people want to work. They apply (7) ___ jobs and (8) ___ a great deal of effort into changing their situation.\nThe truth is that local businesses are simply not taking (9) ___ new staff. The government is to blame for the way in which economic growth has (10) ___ down, making life difficult for many businesses.\nI look forward to reading a more balanced article in the future.\nYours faithfully,\nRebecca Winterson",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "make"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "done"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "made"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "by"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "put"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "slowed"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "Dave left the office keys in a pub and he was sacked for being so ___ (RESPONSIBLE).",
+          "answers": [
+            [
+              "irresponsible"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "'Leave it to me. I'll find a solution,' the manager said, ___ (HELP).",
+          "answers": [
+            [
+              "helpfully"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "All ___ (APPLY) are asked to send their CV to Mrs Simpson in the Personnel Department.",
+          "answers": [
+            [
+              "applicants"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "My job is to ___ (SUPERVISE) the telesales workers.",
+          "answers": [
+            [
+              "supervise"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Carol has worked for us for over twenty years with great loyalty and ___ (DEDICATE).",
+          "answers": [
+            [
+              "dedication"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "All our ___ (EMPLOY) receive four weeks paid holiday per year.",
+          "answers": [
+            [
+              "employees"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "The managing director didn't think the suggestion would ever be ___ (WORK), so we had to think of another solution.",
+          "answers": [
+            [
+              "workable"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "It seems that Mr Jones lied about his ___ (QUALIFY) on his application form.",
+          "answers": [
+            [
+              "qualifications"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Yuri qualified and then immediately found a really good job.",
+          "keyword": "than",
+          "prefix": "No",
+          "suffix": "he found a really good job.",
+          "answers": [
+            "sooner had Yuri qualified than"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "Women don't often get promoted in some industries.",
+          "keyword": "do",
+          "prefix": "Rarely",
+          "suffix": "in some industries.",
+          "answers": [
+            "do women get promoted"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "I never realised that Tony was the head of Fizzyco.",
+          "keyword": "realise",
+          "prefix": "Little",
+          "suffix": "that Tony was the head of Fizzyco.",
+          "answers": [
+            "did I realise"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I didn't know about the meeting until Tracy rang.",
+          "keyword": "did",
+          "prefix": "Not until",
+          "suffix": "about the meeting.",
+          "answers": [
+            "Tracy rang did I know"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I think you will benefit from getting a new job.",
+          "keyword": "good",
+          "prefix": "I think it will be",
+          "suffix": "a new job.",
+          "answers": [
+            "good for you to get"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "The two companies finally agreed the deal.",
+          "keyword": "reached",
+          "prefix": "The two companies finally",
+          "suffix": "the deal.",
+          "answers": [
+            "reached an agreement on",
+            "reached an agreement about",
+            "reached agreement on",
+            "reached agreement about"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Customers of the bank are never allowed into the basement area.",
+          "keyword": "circumstances",
+          "prefix": "Under",
+          "suffix": "customers of the bank allowed into the basement area.",
+          "answers": [
+            "no circumstances are"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I didn't think of a good answer to the interviewer's question until later.",
+          "keyword": "did",
+          "prefix": "Only",
+          "suffix": "a good answer to the interviewer's question.",
+          "answers": [
+            "later did I think of"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "It was such a boring job that no one wanted to do it.",
+          "keyword": "was",
+          "prefix": "Such",
+          "suffix": "that no one wanted to do it.",
+          "answers": [
+            "a boring job was it"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Match to make sentences. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 28,
+          "text": "Ironworks Limited has closed"
+        },
+        {
+          "num": 29,
+          "text": "Henry asked Janet to stand"
+        },
+        {
+          "num": 30,
+          "text": "Mr Carter asked me to see"
+        },
+        {
+          "num": 31,
+          "text": "I heard that Bigburger have taken"
+        },
+        {
+          "num": 32,
+          "text": "Roger says he never set"
+        },
+        {
+          "num": 33,
+          "text": "Apparently, Fatfoods are bringing"
+        },
+        {
+          "num": 34,
+          "text": "I'm thinking of setting"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "in for him while he went into town."
+        },
+        {
+          "key": "B",
+          "text": "out a new flavour of ice cream next month."
+        },
+        {
+          "key": "C",
+          "text": "over Cookright and plan to close some branches."
+        },
+        {
+          "key": "D",
+          "text": "down and 400 people have lost their jobs."
+        },
+        {
+          "key": "E",
+          "text": "up a business selling my own jewellery."
+        },
+        {
+          "key": "F",
+          "text": "to the orders while he spoke to a customer."
+        },
+        {
+          "key": "G",
+          "text": "out to become a millionaire – it just happened!"
+        }
+      ],
+      "answers": {
+        "28": "D",
+        "29": "A",
+        "30": "F",
+        "31": "C",
+        "32": "G",
+        "33": "B",
+        "34": "E"
+      }
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "The ___ for this position starts at thirty thousand euros per year.",
+          "options": [
+            "wage",
+            "payment",
+            "salary",
+            "tip"
+          ],
+          "answer": "salary"
+        },
+        {
+          "num": 36,
+          "prompt": "After working at the same factory for thirty years, my grandfather was looking forward to his ___.",
+          "options": [
+            "overtime",
+            "pension",
+            "charity",
+            "allowance"
+          ],
+          "answer": "pension"
+        },
+        {
+          "num": 37,
+          "prompt": "Some people ___ to London every day from as far away as Leeds.",
+          "options": [
+            "connect",
+            "commute",
+            "correspond",
+            "commence"
+          ],
+          "answer": "commute"
+        },
+        {
+          "num": 38,
+          "prompt": "Most governments tax people on the amount they ___ each year.",
+          "options": [
+            "win",
+            "gain",
+            "earn",
+            "benefit"
+          ],
+          "answer": "earn"
+        },
+        {
+          "num": 39,
+          "prompt": "Shelley disagreed with the board's decision and so she ___ and went to work for another company.",
+          "options": [
+            "retired",
+            "fired",
+            "sacked",
+            "resigned"
+          ],
+          "answer": "resigned"
+        },
+        {
+          "num": 40,
+          "prompt": "When the factory closed, over a hundred people were ___ redundant.",
+          "options": [
+            "done",
+            "taken",
+            "given",
+            "made"
+          ],
+          "answer": "made"
+        },
+        {
+          "num": 41,
+          "prompt": "Here at Weatherby's, we provide all our ___ members, from senior management down, with regular training.",
+          "options": [
+            "staff",
+            "crew",
+            "crowd",
+            "firm"
+          ],
+          "answer": "staff"
+        }
+      ]
+    }
+  ]
+}

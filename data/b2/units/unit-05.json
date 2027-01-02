@@ -1,0 +1,1200 @@
+{
+  "id": "unit-5",
+  "number": 5,
+  "type": "grammar",
+  "title": "Future time / present tenses in time clauses / prepositions of time and place",
+  "bookPages": "30-35",
+  "pdfPages": [
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "lessons": [
+    {
+      "heading": "Expressing the future: will/won't and be going to",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "There is sometimes little difference in meaning between **will** and **be going to**. It is often just a matter of formality. **Will** is generally more formal than **be going to**."
+        },
+        {
+          "type": "note",
+          "text": "Sometimes it is more appropriate to use **will** rather than **be going to** (offers and suggestions, requests, most first conditional sentences)."
+        },
+        {
+          "type": "note",
+          "text": "Sometimes it is more appropriate to use **be going to** rather than **will** (plans and intentions which you already have when you speak; predictions based on present evidence)."
+        }
+      ],
+      "uses": [
+        {
+          "use": "Facts about the future (will / be going to)",
+          "example": "The website will come online next week. (more formal) | The website's going to come online next week. (more informal)"
+        },
+        {
+          "use": "Predictions not based on present evidence (will / be going to)",
+          "example": "In the future, everyone will have their own flying car. (more formal) | In the future, everyone is going to have their own flying car. (more informal)"
+        },
+        {
+          "use": "Decisions made at the moment of speaking (will / be going to)",
+          "example": "I've decided! I won't get a new DVD player just yet. (emphasising the decision) | I've decided! I'm not going to get a new DVD player just yet. (emphasising the intention)"
+        },
+        {
+          "use": "Offers and suggestions (will)",
+          "example": "I'll help you with your physics homework, if you like."
+        },
+        {
+          "use": "Requests (will)",
+          "example": "Will you help me with my physics homework?"
+        },
+        {
+          "use": "Most first conditional sentences (will)",
+          "example": "If we get a computer, we'll be able to surf the Internet."
+        },
+        {
+          "use": "Plans and intentions which you already have when you speak (be going to)",
+          "example": "I'm going to be a famous doctor one day!"
+        },
+        {
+          "use": "Predictions based on present evidence (be going to)",
+          "example": "It sounds like the plane's going to take off in a few minutes."
+        }
+      ],
+      "watchOut": [
+        "With offers and suggestions in the question form, we do not use will with I and we. We use shall. ✓ Shall I help you with your physics homework? ✗ Will I help you with your physics homework?"
+      ]
+    },
+    {
+      "heading": "Expressing the future: present continuous",
+      "uses": [
+        {
+          "use": "Arrangements made before the moment of speaking",
+          "example": "Are they installing the new computers next week?"
+        }
+      ]
+    },
+    {
+      "heading": "Expressing the future: present simple",
+      "uses": [
+        {
+          "use": "Timetables, arrangements and fixed events (which the speaker cannot change)",
+          "example": "The bus to the science museum leaves at 8 o'clock tomorrow morning."
+        },
+        {
+          "use": "After if in first conditional and zero conditional sentences",
+          "example": "If technology continues to advance so quickly, what will life be like in a hundred years?"
+        },
+        {
+          "use": "After certain time expressions",
+          "example": "We'll find out as soon as we get to the lab."
+        }
+      ]
+    },
+    {
+      "heading": "Expressing the future: future perfect simple",
+      "forms": [
+        {
+          "label": "form",
+          "text": "will/won't + have + past participle"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions which are completed some time between now and a point in the future",
+          "example": "I'll have finished my chemistry homework by the time you come home."
+        }
+      ]
+    },
+    {
+      "heading": "Expressing the future: future continuous",
+      "forms": [
+        {
+          "label": "form",
+          "text": "will/won't + be + -ing form"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions in progress at a point in the future",
+          "example": "This time next week, I'll be taking my biology exam."
+        },
+        {
+          "use": "Habits or repeated actions at a point in the future",
+          "example": "In the future, we'll all be flying around using jet-packs."
+        }
+      ]
+    },
+    {
+      "heading": "Expressing the future: future perfect continuous",
+      "forms": [
+        {
+          "label": "form",
+          "text": "will/won't + have + been + -ing form"
+        }
+      ],
+      "uses": [
+        {
+          "use": "Actions in progress up to a point in the future",
+          "example": "At seven o'clock, I'll have been doing my chemistry homework for three hours!"
+        }
+      ]
+    },
+    {
+      "heading": "Present tenses in time clauses",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "In time clauses, we do not use **will** or **be going to** immediately after some time words and phrases. We use a present tense (present simple, present continuous or present perfect) to talk about the future."
+        }
+      ],
+      "extraTable": {
+        "headers": [
+          "Time words and phrases",
+          "Example"
+        ],
+        "rows": [
+          [
+            "when",
+            "It'll be wonderful when scientists find / have found a cure for cancer."
+          ],
+          [
+            "as soon as",
+            "Let me know as soon as your new computer arrives / has arrived."
+          ],
+          [
+            "before",
+            "It'll be several years before we send / we've sent a manned mission to Mars."
+          ],
+          [
+            "after",
+            "Let's go for a pizza after we go / have been to the natural history museum."
+          ],
+          [
+            "until / till",
+            "The rocket won't be launched until they do / have done a final check."
+          ],
+          [
+            "while",
+            "Think of me while you travel / are travelling to the Moon!"
+          ],
+          [
+            "once",
+            "We'll stop for petrol once we pass / we've passed Cambridge."
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Prepositions of time and place",
+      "extraTable": {
+        "headers": [
+          "Category",
+          "Expressions"
+        ],
+        "rows": [
+          [
+            "Key prepositions of time",
+            "(from) Monday to Friday, on Monday, on my birthday/Easter Sunday/etc, in July, on September 20th, in 2008, in (the) summer, at three o'clock, in/for an hour, at the moment, in the morning/afternoon/evening, at night, in/on time, just in time for, in the beginning/end, at the beginning/end of, at the age of, at the weekend, next/last week"
+          ],
+          [
+            "Key prepositions of place",
+            "turn right at a place, sit on sth, go in(to) a building, wait in(side) a building, arrive in London/Greece, arrive at the stadium, in/on/at the corner (of), come/go/walk/etc to a place, next to/beside/by the building, at/on the front/back of, in front of/behind the station, go out of a building, go towards the station, between the two buildings, opposite the station"
+          ]
+        ]
+      },
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "**US vs UK Grammar:** Speakers of American English do not always use **on** before days of the week.",
+          "examples": [
+            "US: We've got a biology test Monday/on Monday.",
+            "UK: We've got a biology test **on** Monday."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**US vs UK Grammar:** Speakers of American English often say 'Monday **through** Friday'.",
+          "examples": [
+            "US: I'm going to be on a field trip Monday **through** Friday.",
+            "UK: I'm going to be on a field trip **from** Monday **to** Friday."
+          ]
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If a word or phrase in bold is correct, put a tick (✓). If it is incorrect, rewrite it correctly on the line, including all possibilities.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The universe **is going to** continue to expand for billions of years. ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Look out! **You will** hit the car in front! ___",
+          "answers": [
+            [
+              "You're going to",
+              "You are going to"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "**I'm going to** do the washing-up tonight, if you like. ___",
+          "answers": [
+            [
+              "I'll",
+              "I will"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Do you think that, in the future, people **will** live to be hundreds of years old? ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "**Will** I carry some of those bags for you, or can you manage? ___",
+          "answers": [
+            [
+              "Shall",
+              "Can",
+              "Shall/Can"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I know! **I'm going to** have a barbecue on my birthday! ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "**Are you going to** just hold this door open for me for a minute? Thanks a lot! ___",
+          "answers": [
+            [
+              "Will you",
+              "Would you",
+              "Could you",
+              "Can you",
+              "Will/Would/Could/Can you"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We've decided **we will try** that new restaurant after the play tomorrow night. ___",
+          "answers": [
+            [
+              "✓",
+              "correct",
+              "we're going to try",
+              "we are going to try",
+              "we're trying",
+              "we are trying",
+              "to try"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "**We're going to** fly to Jamaica in the summer. ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "**Shall** we invite Tony and Tim round tonight? ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "**Are we going to** invite Tony and Tim round tonight? ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "**Will you go to** Jason's party next Saturday? ___",
+          "answers": [
+            [
+              "Are you going to",
+              "Are you going to go to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word or phrase. If both options are correct, choose Both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ going to miss the train, are we?",
+          "options": [
+            "We aren't",
+            "We're not",
+            "Both"
+          ],
+          "answer": "Both"
+        },
+        {
+          "num": 2,
+          "prompt": "I think ___ really badly in the English test tomorrow.",
+          "options": [
+            "I'm going to do",
+            "I'm doing",
+            "Both"
+          ],
+          "answer": "I'm going to do"
+        },
+        {
+          "num": 3,
+          "prompt": "Josh ___ a song in the school talent contest next week.",
+          "options": [
+            "is going to sing",
+            "is singing",
+            "Both"
+          ],
+          "answer": "Both"
+        },
+        {
+          "num": 4,
+          "prompt": "I'm ___ a big yacht if I can when I'm older.",
+          "options": [
+            "going to buy",
+            "buying",
+            "Both"
+          ],
+          "answer": "going to buy"
+        },
+        {
+          "num": 5,
+          "prompt": "Sports Day is ___ held on the last day of term.",
+          "options": [
+            "going to be",
+            "being",
+            "Both"
+          ],
+          "answer": "Both"
+        },
+        {
+          "num": 6,
+          "prompt": "___ the concert on Thursday last more than two hours?",
+          "options": [
+            "Does",
+            "Will",
+            "Both"
+          ],
+          "answer": "Both"
+        },
+        {
+          "num": 7,
+          "prompt": "___ the music awards live tomorrow night?",
+          "options": [
+            "Are they going to broadcast",
+            "Will they broadcast",
+            "Both"
+          ],
+          "answer": "Both"
+        },
+        {
+          "num": 8,
+          "prompt": "___ the music awards live tomorrow night?",
+          "options": [
+            "Do they broadcast",
+            "Are they broadcasting",
+            "Both"
+          ],
+          "answer": "Are they broadcasting"
+        },
+        {
+          "num": 9,
+          "prompt": "According to the timetable, the train for Oxford ___ at 10.15.",
+          "options": [
+            "leaves",
+            "is leaving",
+            "Both"
+          ],
+          "answer": "leaves"
+        },
+        {
+          "num": 10,
+          "prompt": "___ next Sunday?",
+          "options": [
+            "Does the restaurant open",
+            "Is the restaurant opening",
+            "Both"
+          ],
+          "answer": "Both"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write a word or short phrase in each gap.",
+      "type": "passage-fill",
+      "passage": "At the end of this month, I'll (1) ___ working on my physics project for about six weeks, but I've still got a lot to do before I hand it in. I'll (2) ___ spending the whole day in the physics lab next Saturday doing experiments, and in fact, I (3) ___ playing football the weekend after either because I've got to go back to the lab then, too. I guess I'll (4) ___ doing lots of similar projects when I'm at university, so it's good practice. Thinking about it, when I leave university in about four years, I will (5) ___ studying physics for over thirteen years, so I should be quite good at it by then!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "have been"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "be"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "will not be",
+            "won't be"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "be"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "have been",
+            "studying"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete using the future perfect simple or future perfect continuous of the verbs in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ (cook) dinner by the time you get home.",
+          "answers": [
+            [
+              "will have cooked",
+              "'ll have cooked"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "In a few minutes, I ___ (wait) here for Craig for over two hours. Where can he be?",
+          "answers": [
+            [
+              "will have been waiting",
+              "'ll have been waiting"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We'll be halfway through the sponsored swim in one hour so we ___ (swim) for forty-eight hours non-stop by then.",
+          "answers": [
+            [
+              "will have been swimming",
+              "'ll have been swimming"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They ___ (not / finish) painting the house by the time we get back from holiday.",
+          "answers": [
+            [
+              "won't have finished",
+              "will not have finished"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "If she's still on the phone at eight o'clock, ___ (Jan / talk) to Melissa for over two hours.",
+          "answers": [
+            [
+              "Jan will have been talking"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "At six o'clock this evening, we ___ (not / climb) for five hours but for seven hours!",
+          "answers": [
+            [
+              "won't have been climbing",
+              "will not have been climbing"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "This time next month, you ___ (probably / pass) your driving test!",
+          "answers": [
+            [
+              "'ll probably have passed",
+              "will probably have passed"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ (you / do) all your homework by bedtime?",
+          "answers": [
+            [
+              "Will you have done"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Tomorrow ___ (Elaine / work) on the project for ten days.",
+          "answers": [
+            [
+              "Elaine will have been working"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We ___ (probably / not / leave) by the time you get home.",
+          "answers": [
+            [
+              "probably won't have left",
+              "probably will not have left"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "We'll get home and then we'll have something to eat.",
+          "keyword": "got",
+          "prefix": "We'll have something to eat",
+          "suffix": "home.",
+          "answers": [
+            "when we've got",
+            "once we've got",
+            "after we've got",
+            "when we have got",
+            "once we have got",
+            "after we have got"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'll finish marking the exams and then I'll tell you your results.",
+          "keyword": "soon",
+          "prefix": "I'll tell you your results",
+          "suffix": "marking the exams.",
+          "answers": [
+            "as soon as I finish"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You'll be travelling across the Sahara next week so remember to wear lots of sunscreen!",
+          "keyword": "while",
+          "prefix": "Remember to wear lots of sunscreen",
+          "suffix": "across the Sahara next week!",
+          "answers": [
+            "while you travel",
+            "while you're travelling",
+            "while you are travelling"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They'll show Titan at the cinema and then they'll release the DVD.",
+          "keyword": "before",
+          "prefix": "They won't release the DVD",
+          "suffix": "at the cinema.",
+          "answers": [
+            "before they show Titan",
+            "before they have shown Titan",
+            "before they've shown Titan"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "My science exam starts at ten tomorrow morning.",
+          "keyword": "taking",
+          "prefix": "At ten past ten tomorrow",
+          "suffix": "my science exam.",
+          "answers": [
+            "I will be taking",
+            "I'll be taking"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Let's watch the space documentary before we have supper.",
+          "keyword": "watched",
+          "prefix": "Let's have supper",
+          "suffix": "the space documentary.",
+          "answers": [
+            "after we have watched",
+            "after we've watched"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'll send out all the invitations before lunchtime.",
+          "keyword": "have",
+          "prefix": "By lunchtime,",
+          "suffix": "all the invitations.",
+          "answers": [
+            "I will have sent out",
+            "I'll have sent out"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Do some revision and then I'll give you a test.",
+          "keyword": "until",
+          "prefix": "I won't give you a test",
+          "suffix": "some revision.",
+          "answers": [
+            "until you do",
+            "until you have done",
+            "until you've done"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "When you visit us, we'll have moved into our new house.",
+          "keyword": "by",
+          "prefix": "We'll have moved into our new house",
+          "suffix": "you visit us.",
+          "answers": [
+            "by the time"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We'll get some more information and then we'll make a decision.",
+          "keyword": "once",
+          "prefix": "Let's make a decision",
+          "suffix": "got some more information.",
+          "answers": [
+            "once we've",
+            "once we have"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Read the information and write a question for each answer given.\n\nWatkins Tours — Isles of Scilly Day Trip – 22nd July\n5.30 am: coach departs from Plymouth Bretonside Bus Station\n8.15 am: arrive Penzance\n9.15 am: ferry (Scillonian III) departs\n12.00 noon: arrive St Mary's\n12-1.30 pm: walk round the town\n1.30-2.30 pm: picnic lunch (on Garrison overlooking harbour)\n2.30-4 pm: swimming or boat trip round island\n4.30 pm: ferry (Scillonian III) departs\n7.15 pm: arrive Penzance\n7.30 pm: coach departs\n10.15 pm: arrive Plymouth Bretonside Bus Station\n\nExample: What time does the coach leave Plymouth? — It leaves at 5.30 am.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ — He'll be driving the coach to Penzance.",
+          "answers": [
+            [
+              "What will the coach driver be doing between 5.30 and 8 am?",
+              "What will the coach driver be doing at 6.30 am?",
+              "What will the coach driver be doing at 7.30 am?",
+              "What will the coach driver be doing at 7 am?"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "___ — It'll arrive at 8.15 am.",
+          "answers": [
+            [
+              "When will the coach arrive in Penzance?",
+              "What time will the coach arrive in Penzance?"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ — It's going to set sail at 9.15 am.",
+          "answers": [
+            [
+              "When is Scillonian III going to set sail?",
+              "What time is Scillonian III going to set sail?",
+              "When is the ferry going to set sail?",
+              "What time is the ferry going to set sail?"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___ — It will have been sailing for two hours.",
+          "answers": [
+            [
+              "How long will Scillonian III have been sailing for at 11.15 am?",
+              "How long will the ferry have been sailing for at 11.15 am?",
+              "How long will Scillonian III have been sailing for at 11.25 am?",
+              "How long will the ferry have been sailing for at 11.25 am?"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "___ — They will just have arrived in St Mary's.",
+          "answers": [
+            [
+              "What will the ferry passengers have done at 12 o'clock?",
+              "What will the ferry passengers have done just after 12 o'clock?",
+              "What will the tourists have done at 12 o'clock?",
+              "What will the tourists have done just after 12 o'clock?",
+              "What will the day trippers have done at 12 o'clock?",
+              "What will the day trippers have done just after 12 o'clock?"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ — They'll be walking round the town.",
+          "answers": [
+            [
+              "What will they be doing between 12 o'clock and 1.30 pm?",
+              "What will they be doing at 12.30 pm?",
+              "What will they be doing at 1 pm?"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ — They'll be having a picnic lunch.",
+          "answers": [
+            [
+              "What will they be doing between 1.30 and 2.30 pm?",
+              "What will they be doing at 2 pm?"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "___ — They'll be leaving the beach at 4 pm.",
+          "answers": [
+            [
+              "When will the tourists who went swimming be leaving the beach?",
+              "What time will the tourists who went swimming be leaving the beach?"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "___ — They'll have just finished a boat trip round the island.",
+          "answers": [
+            [
+              "What will the others have just finished?",
+              "What will the others have done at 4 pm?"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "___ — It's leaving at 4.30 pm.",
+          "answers": [
+            [
+              "When is Scillonian III leaving?",
+              "What time is Scillonian III leaving?",
+              "When is the ferry leaving?",
+              "What time is the ferry leaving?"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "___ — They get back at 10.15 pm.",
+          "answers": [
+            [
+              "When do they get back to Plymouth?",
+              "What time do they get back to Plymouth?"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Write on, in or at in each gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "on",
+        "in",
+        "at"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I'll be 100 years old ___ the year 2095!",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Sasha's not going to have a party ___ her birthday this year.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "See you ___ August!",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "See you ___ Tuesday!",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "See you ___ eight o'clock!",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "See you ___ the morning!",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "See you ___ a couple of hours!",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It's difficult to sleep ___ night ___ the summer because of the heat.",
+          "answers": [
+            [
+              "at"
+            ],
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "My grandfather left home ___ the age of fourteen!",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We got there just ___ time for the movie.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "He's never late, and he's never early; he always arrives right ___ time.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "My birthday's ___ April 1st.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Each of the words in bold is incorrect. Rewrite them correctly.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My Australian cousins are coming **in** Greece next month! ___",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Turn left **on** the post office, then go straight on. ___",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "There weren't any chairs, so we had to sit **at** the floor. ___",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The TV's **on** the corner of the room. ___",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "There's a photo of the author **at** the back cover of the book. ___",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We should arrive **at** Paris at six in the morning. ___",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Could you go out **from** the room for a moment, please? ___",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Walk **in** the station, but turn left a couple of blocks before you get there. ___",
+          "answers": [
+            [
+              "towards"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I'll meet you **in** the corner of your street. ___",
+          "answers": [
+            [
+              "at",
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "There should be a broom **on** the back of the cupboard, somewhere. ___",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "They should arrive **in** the airport in about an hour. ___",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The CD should be next **from** the CD player. ___",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Defining the Age",
+      "passage": "Ages, eras and wars will always be defined (1) ___ they are over, or at least well after they (2) ___ started. (3) ___ the year 1914, for example, no one said: 'Tomorrow I'm going (4) ___ go and fight in the First World War.' Why not? Because it wasn't generally called the First World War until the Second World War had started. Similarly, no one ever said: 'Next year (5) ___ be the start of the Industrial Revolution.' The era now known as the Industrial Revolution only started being called that once it was well under way.\n\n(6) ___ the time we are old, we will all (7) ___ experienced enormous technological advances. We might even (8) ___ walking round with computer chips implanted in our bodies, or perhaps computer chip technology will have (9) ___ replaced by even more advanced technology. There's talk (10) ___ the moment that human skin itself might make an excellent electronic circuit board. We can all make predictions, but nobody knows for sure. And nobody knows what the era we will live in (11) ___ the near future will be called by future historians. If we already live in the Computer Age or the Information Age as some people suggest, the present-day era (12) ___ be referred to by future historians, then who knows what era we're just (13) ___ the beginning of right now?",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "after",
+            "when",
+            "once"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "In"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "will"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "By"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "be"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "will",
+            "may",
+            "might",
+            "could"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "at"
+          ]
+        }
+      ]
+    }
+  ]
+}

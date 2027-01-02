@@ -1,0 +1,432 @@
+{
+  "id": "review-13",
+  "number": 13,
+  "type": "review",
+  "title": "Review 13",
+  "subtitle": "Units 25 and 26",
+  "unitsCovered": [
+    25,
+    26
+  ],
+  "bookPages": "164-165",
+  "pdfPages": [
+    166,
+    167
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Does what we wear matter?",
+      "passage": "In spite of there (1) ___ some truth in the expression 'Never judge a book by its cover', which reminds us that appearances can be deceptive, there (2) ___ to be far more truth in the expression 'You never get a second chance to make a first impression'. There are plenty (3) ___ examples of people who have insisted (4) ___ expressing their individuality through their clothing and have suffered for it.\nIf you are going to wear outrageous clothes, you've got to be prepared (5) ___ the reaction of others. That reaction may not be positive. You may be stared (6) ___, criticised (7) ___ wearing something unusual, or even insulted. On the other hand, you may be complimented (8) ___ your style. Location and situation are very important. At a job interview, for (9) ___, you should probably be more anxious (10) ___ please your potential employers than interested in showing off the latest fashions.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "being"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "seems"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "example",
+            "instance"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "Tracy works as a ___ (STYLE) for a large modelling agency.",
+          "answers": [
+            [
+              "stylist"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "There's a ___ (SIMILAR) between the fashions of the 1980s and the 1960s.",
+          "answers": [
+            [
+              "similarity"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I think you should lower your ___ (EXPECT) a little; it's not easy to become a supermodel, you know.",
+          "answers": [
+            [
+              "expectations"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Let me know when you make a ___ (DECIDE) about what to wear for the wedding.",
+          "answers": [
+            [
+              "decision"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Fashion critics have greeted the new clothing line with ___ (ENTHUSE).",
+          "answers": [
+            [
+              "enthusiasm"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "The factory has increased ___ (PRODUCE) of its shoes in an attempt to keep up with demand.",
+          "answers": [
+            [
+              "production"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "That necklace is ___ (BEAUTY)!",
+          "answers": [
+            [
+              "beautiful"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "All our clothes are designed for men and women ___ (LIKE).",
+          "answers": [
+            [
+              "alike"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "You should get some new sunglasses.",
+          "keyword": "about",
+          "prefix": "It",
+          "suffix": "some new sunglasses.",
+          "answers": [
+            "is about time you got"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I hate it when you wear that silly tie!",
+          "keyword": "wish",
+          "prefix": "I",
+          "suffix": "wear that silly tie!",
+          "answers": [
+            "wish you wouldn't",
+            "wish you would not"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Janice regrets wearing such formal clothes to the party.",
+          "keyword": "had",
+          "prefix": "Janice",
+          "suffix": "such formal clothes to the party.",
+          "answers": [
+            "wishes she had not worn",
+            "wishes she hadn't worn"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I bought the suit although it was second-hand.",
+          "keyword": "despite",
+          "prefix": "I bought the suit",
+          "suffix": "second-hand.",
+          "answers": [
+            "despite its being",
+            "despite it being",
+            "despite the fact that it was",
+            "despite the fact it was"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "It's a shame I can't make it to the sales this weekend!",
+          "keyword": "only",
+          "prefix": "If",
+          "suffix": "make it to the sales this weekend!",
+          "answers": [
+            "only I could",
+            "only I was able to"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "In spite of my begging her for hours, Carol refused to lend me her new jacket.",
+          "keyword": "though",
+          "prefix": "Carol refused to lend me her new jacket",
+          "suffix": "for hours.",
+          "answers": [
+            "even though I begged her",
+            "though I begged her"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I don't want you to buy exactly the same trainers as I've got.",
+          "keyword": "rather",
+          "prefix": "I",
+          "suffix": "buy exactly the same trainers as I've got.",
+          "answers": [
+            "would rather you didn't",
+            "would rather you did not"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I can't go to the party as I don't have anything to wear!",
+          "keyword": "something",
+          "prefix": "I'd go to the party",
+          "suffix": "to wear!",
+          "answers": [
+            "if I had something"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "Despite being a grandmother, Edna still tries to dress fashionably.",
+          "keyword": "fact",
+          "prefix": "In spite",
+          "suffix": "is a grandmother, Edna still tries to dress fashionably.",
+          "answers": [
+            "of the fact that she",
+            "of the fact she"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Match to make sentences. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 28,
+          "text": "I'm just going to pop"
+        },
+        {
+          "num": 29,
+          "text": "I've grown"
+        },
+        {
+          "num": 30,
+          "text": "I'd like to try"
+        },
+        {
+          "num": 31,
+          "text": "I never thought that skirts for men would catch"
+        },
+        {
+          "num": 32,
+          "text": "We all lined"
+        },
+        {
+          "num": 33,
+          "text": "I'd take"
+        },
+        {
+          "num": 34,
+          "text": "Let's all dress"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "on that jacket you've got hanging in the window."
+        },
+        {
+          "key": "B",
+          "text": "off my shoes but I think my feet smell!"
+        },
+        {
+          "key": "C",
+          "text": "into that new boutique for a few minutes."
+        },
+        {
+          "key": "D",
+          "text": "up and they took our measurements."
+        },
+        {
+          "key": "E",
+          "text": "up for the Halloween party!"
+        },
+        {
+          "key": "F",
+          "text": "out of these shoes so my mum's going to get me some new ones."
+        },
+        {
+          "key": "G",
+          "text": "on, but they have!"
+        }
+      ],
+      "answers": {
+        "28": "C",
+        "29": "F",
+        "30": "A",
+        "31": "G",
+        "32": "D",
+        "33": "B",
+        "34": "E"
+      }
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Could you wipe the table with a damp ___, please?",
+          "options": [
+            "clothe",
+            "clothing",
+            "cloth",
+            "clothes"
+          ],
+          "answer": "cloth"
+        },
+        {
+          "num": 36,
+          "prompt": "I've decided to ___ my hair green for the party!",
+          "options": [
+            "dye",
+            "paint",
+            "sketch",
+            "draw"
+          ],
+          "answer": "dye"
+        },
+        {
+          "num": 37,
+          "prompt": "That top doesn't ___ me; it's just not my style.",
+          "options": [
+            "fit",
+            "suit",
+            "match",
+            "go with"
+          ],
+          "answer": "suit"
+        },
+        {
+          "num": 38,
+          "prompt": "That's the most incredible ___ of art I've ever seen!",
+          "options": [
+            "job",
+            "creation",
+            "brand",
+            "work"
+          ],
+          "answer": "work"
+        },
+        {
+          "num": 39,
+          "prompt": "Jeans and T-shirts will never go out of ___.",
+          "options": [
+            "trend",
+            "image",
+            "fashion",
+            "tendency"
+          ],
+          "answer": "fashion"
+        },
+        {
+          "num": 40,
+          "prompt": "I need a funny ___ for the fancy-dress party. Any ideas?",
+          "options": [
+            "dress",
+            "uniform",
+            "suit",
+            "costume"
+          ],
+          "answer": "costume"
+        },
+        {
+          "num": 41,
+          "prompt": "Tim forgot to use clothes ___ and all his clean clothes fell off the line into the mud!",
+          "options": [
+            "pegs",
+            "clips",
+            "hooks",
+            "pins"
+          ],
+          "answer": "pegs"
+        }
+      ]
+    }
+  ]
+}

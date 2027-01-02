@@ -1,0 +1,2117 @@
+{
+  "id": "unit-22",
+  "number": 22,
+  "type": "vocabulary",
+  "title": "Quality and the arts",
+  "bookPages": "176-183",
+  "pdfPages": [
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "aggravate",
+        "pos": "v",
+        "definition": "to make something bad become worse, especially a situation or a medical condition"
+      },
+      {
+        "word": "better",
+        "pos": "v",
+        "definition": "to achieve a better result than someone or something; to improve something"
+      },
+      {
+        "word": "blemish",
+        "pos": "n",
+        "definition": "a mark or spot that spoils the appearance of something"
+      },
+      {
+        "word": "chaos",
+        "pos": "n",
+        "definition": "a situation in which everything is confused and in a mess"
+      },
+      {
+        "word": "cheapen",
+        "pos": "v",
+        "definition": "to make someone or something seem less valuable or respected"
+      },
+      {
+        "word": "contaminate",
+        "pos": "v",
+        "definition": "to make something dirty, polluted or poisonous by adding a chemical, waste or infection"
+      },
+      {
+        "word": "decay",
+        "pos": "v",
+        "definition": "to make or become gradually worse in quality, or weaker in power or influence"
+      },
+      {
+        "word": "decline",
+        "pos": "v",
+        "definition": "to become less or worse"
+      },
+      {
+        "word": "defective",
+        "pos": "adj",
+        "definition": "not made correctly or not working correctly"
+      },
+      {
+        "word": "detrimental",
+        "pos": "adj",
+        "definition": "harmful or damaging"
+      },
+      {
+        "word": "devastate",
+        "pos": "v",
+        "definition": "to seriously damage or completely destroy something; to make someone feel very shocked and upset"
+      },
+      {
+        "word": "enhance",
+        "pos": "v",
+        "definition": "to improve something, or make it more attractive or more valuable"
+      },
+      {
+        "word": "evaluate",
+        "pos": "v",
+        "definition": "to think carefully about something before making a judgment about its value, importance or quality"
+      },
+      {
+        "word": "exacerbate",
+        "pos": "v",
+        "definition": "to make a problem become worse"
+      },
+      {
+        "word": "exquisite",
+        "pos": "adj",
+        "definition": "extremely beautiful and delicate"
+      },
+      {
+        "word": "first-rate",
+        "pos": "adj",
+        "definition": "of the highest quality"
+      },
+      {
+        "word": "flaw",
+        "pos": "n",
+        "definition": "a mistake or fault in something that makes it useless, less effective or less beautiful"
+      },
+      {
+        "word": "ideal",
+        "pos": "adj",
+        "definition": "of the best or most suitable type; as good as you can imagine, and probably too good to be real"
+      },
+      {
+        "word": "inadequate",
+        "pos": "adj",
+        "definition": "not enough or not good enough for a particular purpose"
+      },
+      {
+        "word": "invaluable",
+        "pos": "adj",
+        "definition": "extremely useful"
+      },
+      {
+        "word": "optimum",
+        "pos": "n, adj",
+        "definition": "(adj) best or most suitable within a range of possibilities; (n) the best or most suitable situation, level or amount"
+      },
+      {
+        "word": "outclass",
+        "pos": "v",
+        "definition": "to be much better than someone or something else"
+      },
+      {
+        "word": "prime",
+        "pos": "adj",
+        "definition": "most important, most suitable or of the highest quality"
+      },
+      {
+        "word": "redeeming feature",
+        "pos": "n phr",
+        "definition": "a positive quality which improves something that is not very good by including something that is good"
+      },
+      {
+        "word": "refurbish",
+        "pos": "v",
+        "definition": "to improve a room or a building by cleaning and painting it, adding new furniture or equipment, etc"
+      },
+      {
+        "word": "reinforce",
+        "pos": "v",
+        "definition": "to make an idea, belief or feeling stronger; to make a building, structure or object stronger"
+      },
+      {
+        "word": "renovate",
+        "pos": "v",
+        "definition": "to make something old look new again by repairing and improving it, especially a building"
+      },
+      {
+        "word": "rotten",
+        "pos": "adj",
+        "definition": "something that is rotten has decayed; of a low quality, standard or ability"
+      },
+      {
+        "word": "rusty",
+        "pos": "adj",
+        "definition": "a rusty metal object is covered in rust"
+      },
+      {
+        "word": "satisfactory",
+        "pos": "adj",
+        "definition": "good enough to be accepted in a particular situation; enjoyable and pleasing"
+      },
+      {
+        "word": "shambles",
+        "pos": "n",
+        "definition": "something that is very badly organised and does not operate effectively"
+      },
+      {
+        "word": "shoddy",
+        "pos": "adj",
+        "definition": "shoddy work, services or products are of a very low standard"
+      },
+      {
+        "word": "sound",
+        "pos": "adj",
+        "definition": "involving the use of good judgment, and therefore likely to be effective; thorough"
+      },
+      {
+        "word": "stale",
+        "pos": "adj",
+        "definition": "stale food such as bread is old and no longer fresh"
+      },
+      {
+        "word": "streamline",
+        "pos": "v",
+        "definition": "to improve a business, organisation, process, etc by making it more modern or simple"
+      },
+      {
+        "word": "strengthen",
+        "pos": "v",
+        "definition": "to make something stronger"
+      },
+      {
+        "word": "surpass",
+        "pos": "v",
+        "definition": "to be better or greater than something else, or better than what was expected or hoped for"
+      },
+      {
+        "word": "ultimate",
+        "pos": "adj",
+        "definition": "happening at the end of a process or activity; as good or as bad as possible"
+      },
+      {
+        "word": "worsen",
+        "pos": "v",
+        "definition": "to become worse, or to make something worse"
+      },
+      {
+        "word": "wreck",
+        "pos": "v, n",
+        "definition": "(n) something that has been badly damaged; (v) to severely damage"
+      },
+      {
+        "word": "abstract",
+        "pos": "n, adj",
+        "definition": "(adj) abstract art expresses the artist's ideas or feelings rather than showing the exact appearance of people or things; (n) an abstract painting or design"
+      },
+      {
+        "word": "auction",
+        "pos": "n",
+        "definition": "a public occasion when things are sold to the people who offer the most money for them"
+      },
+      {
+        "word": "audition",
+        "pos": "n",
+        "definition": "a short performance in which you sing, dance or act so that someone can decide if you are good enough to perform in a particular play, concert, etc"
+      },
+      {
+        "word": "bestseller",
+        "pos": "n",
+        "definition": "a book that many people buy"
+      },
+      {
+        "word": "collector's item",
+        "pos": "n phr",
+        "definition": "a rare or valuable object that collectors want to own"
+      },
+      {
+        "word": "curator",
+        "pos": "n",
+        "definition": "someone whose job is to look after the objects in a museum"
+      },
+      {
+        "word": "fine art",
+        "pos": "n phr",
+        "definition": "objects such as paintings that are created to be looked at because they are beautiful or interesting (note: the fine arts = activities in which people create beautiful or interesting objects, for example painting and sculpture)"
+      },
+      {
+        "word": "installation",
+        "pos": "n",
+        "definition": "a piece of art that consists of several different objects or pictures arranged to produce a particular effect"
+      },
+      {
+        "word": "lines",
+        "pos": "n pl",
+        "definition": "the words that an actor says in a performance"
+      },
+      {
+        "word": "lyrics",
+        "pos": "n pl",
+        "definition": "the words of a song"
+      },
+      {
+        "word": "masterpiece",
+        "pos": "n",
+        "definition": "an excellent painting, book, piece of music, etc, or the best work of art that a particular artist, writer, musician, etc has ever produced"
+      },
+      {
+        "word": "paperback",
+        "pos": "n",
+        "definition": "a book with a cover made of thick paper"
+      },
+      {
+        "word": "period",
+        "pos": "n, adj",
+        "definition": "(adj) typical of a particular historical time; (n) a particular time in history"
+      },
+      {
+        "word": "priceless",
+        "pos": "adj",
+        "definition": "very valuable and impossible to replace"
+      },
+      {
+        "word": "recital",
+        "pos": "n",
+        "definition": "a performance of music or poetry"
+      },
+      {
+        "word": "retrospective",
+        "pos": "n, adj",
+        "definition": "(adj) relating to or considering things that happened in the past; (n) an exhibition that includes examples of a particular artist's work from their whole career"
+      },
+      {
+        "word": "score",
+        "pos": "n",
+        "definition": "the music written for a film, play, etc"
+      },
+      {
+        "word": "sketch",
+        "pos": "v, n",
+        "definition": "(n) a drawing made quickly that does not have many details; a short funny scene performed within a longer show; (v) to draw a picture quickly and with few details"
+      },
+      {
+        "word": "work of art",
+        "pos": "n phr",
+        "definition": "something such as a painting or sculpture that is of very high quality; something that is made or done in a skilful or attractive way"
+      },
+      {
+        "word": "worthless",
+        "pos": "adj",
+        "definition": "not having any value or good qualities, or not useful"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "brighten up",
+        "meaning": "start to have more colour or light; give something more colour or light; start looking or feeling happier; if the weather brightens up, it becomes sunnier"
+      },
+      {
+        "verb": "brush up (on)",
+        "meaning": "practise and improve your skills or knowledge of something"
+      },
+      {
+        "verb": "check out",
+        "meaning": "examine someone or something in order to be certain that everything is correct, true or satisfactory; if information checks out, you feel that it is true after examining it"
+      },
+      {
+        "verb": "liven up",
+        "meaning": "make something more interesting or exciting, or become more interesting or exciting; give something a more interesting appearance, taste or other quality"
+      },
+      {
+        "verb": "make over",
+        "meaning": "change or improve the appearance of someone or something (makeover n)"
+      },
+      {
+        "verb": "mess up",
+        "meaning": "make a mistake or do something badly; make something dirty or untidy; be the cause of someone's physical, emotional or mental problems"
+      },
+      {
+        "verb": "paper over",
+        "meaning": "hide a problem or disagreement rather than finding a satisfactory solution to it"
+      },
+      {
+        "verb": "patch up",
+        "meaning": "repair something, often quickly and not very well; become friends with someone again after a disagreement; give basic medical treatment to someone who is injured"
+      },
+      {
+        "verb": "pick up",
+        "meaning": "improve"
+      },
+      {
+        "verb": "run down",
+        "meaning": "if an organisation or area is run down, its size, importance and activity is reduced (run-down adj)"
+      },
+      {
+        "verb": "scrape through",
+        "meaning": "succeed in doing something, but not in a very impressive way"
+      },
+      {
+        "verb": "smarten up",
+        "meaning": "improve the appearance of something, for example by cleaning or painting it; if you smarten up or smarten yourself up, you make yourself look tidy and clean"
+      },
+      {
+        "verb": "stand out",
+        "meaning": "be much more impressive or important than others; be easy to see or notice because of being different (outstanding adj)"
+      },
+      {
+        "verb": "touch up",
+        "meaning": "make a surface look better with small improvements"
+      },
+      {
+        "verb": "waste away",
+        "meaning": "gradually become thinner and weaker over a period of time, usually because of an illness"
+      },
+      {
+        "verb": "write off",
+        "meaning": "damage a vehicle so badly that it is not worth repairing; decide that someone or something will not succeed and stop giving them your attention and energy (write-off n)"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "art",
+        "example": "have/get sth down to a fine art, art of doing, art to doing, art deco, art form, art gallery, art house"
+      },
+      {
+        "phrase": "bad",
+        "example": "go bad, go from bad to worse, feel bad (about), bad for, bad at (doing), in a bad way, (in) bad faith, bad apple, bad blood"
+      },
+      {
+        "phrase": "best",
+        "example": "make the best of, do your best, (all) for the best, at best, at your best, to the best of my knowledge, to the best of sb's ability, the best of both worlds, best friend"
+      },
+      {
+        "phrase": "better",
+        "example": "get better, get the better of, had better, (all) the better for, better than nothing, better luck next time, better off, better yet, for better or (for) worse, better half"
+      },
+      {
+        "phrase": "bottom",
+        "example": "come bottom, get to the bottom of, the bottom drops/falls out of, at the bottom (of), from the bottom of my heart, bottom line"
+      },
+      {
+        "phrase": "clean",
+        "example": "give sth a (good) clean, make a clean break, make a clean breast of, clean and tidy, a clean bill of health, a clean slate/sheet, clean sweep"
+      },
+      {
+        "phrase": "clear",
+        "example": "make/get sth clear, make yourself clear, (have) a clear conscience, clear in your mind (about), clear as a bell, clear as mud, clear case (of), clear evidence/indication"
+      },
+      {
+        "phrase": "dirty",
+        "example": "do the dirty on, do sb's dirty work, get your hands dirty, give sb a dirty look, dirty word, dirty tricks"
+      },
+      {
+        "phrase": "fine",
+        "example": "cut it fine, fine by sb, fine details/points, fine line between, with a fine-tooth(ed) comb, fine print"
+      },
+      {
+        "phrase": "fresh",
+        "example": "fresh from, fresh out of, fresh-faced, freshwater, fresh start, fresh air"
+      },
+      {
+        "phrase": "new",
+        "example": "new to, brand new, whole new, good as new, new-look, new age"
+      },
+      {
+        "phrase": "nice",
+        "example": "nice of sb (to do), nice for sb (to do), nice to sb, nice to meet/see sb, nice and warm/comfortable/clean, nice as pie, nice one"
+      },
+      {
+        "phrase": "old",
+        "example": "get/grow old, poor old, old age, old flame, old folk(s), old hand, old hat, old people's home, the Old Testament"
+      },
+      {
+        "phrase": "quality",
+        "example": "high/good/top quality, poor/bad/low quality, personal qualities, leadership qualities, quality control, quality of life, quality time"
+      },
+      {
+        "phrase": "style",
+        "example": "style sth/yourself as, style of, in style, out of style, with style"
+      },
+      {
+        "phrase": "top",
+        "example": "come out on top, sth gets on top of you, at the top of, on top (of), off the top of your head, on top of the world, top prize, top priority, top secret"
+      },
+      {
+        "phrase": "worse",
+        "example": "get worse, make matters/things worse, (take a turn) for the worse, worse for wear"
+      },
+      {
+        "phrase": "worst",
+        "example": "do your worst, fear the worst, be your own worst enemy, if (the) worst comes to (the) worst, at worst, the worst of all/both worlds"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "a sight for sore eyes",
+        "meaning": "someone or something that you are very pleased to see"
+      },
+      {
+        "idiom": "Achilles' heel",
+        "meaning": "a weak feature of someone or something that could cause failure or be attacked"
+      },
+      {
+        "idiom": "add fuel to the fire",
+        "meaning": "make a bad situation worse"
+      },
+      {
+        "idiom": "below/under par",
+        "meaning": "below the usual or expected standard"
+      },
+      {
+        "idiom": "clean as a whistle",
+        "meaning": "completely honest or legal; extremely clean"
+      },
+      {
+        "idiom": "draw the line (at)",
+        "meaning": "say that you will definitely not allow or accept something"
+      },
+      {
+        "idiom": "last word in",
+        "meaning": "the newest and best type of something"
+      },
+      {
+        "idiom": "out of this world",
+        "meaning": "extremely good or impressive"
+      },
+      {
+        "idiom": "over the top",
+        "meaning": "more than what is considered normal or suitable"
+      },
+      {
+        "idiom": "pride of place",
+        "meaning": "in the place that is most central or important"
+      },
+      {
+        "idiom": "steal the show",
+        "meaning": "receive a lot of attention because you give the best performance in a show or other event"
+      },
+      {
+        "idiom": "the edge over",
+        "meaning": "an advantage that makes someone or something more successful than other people or things"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "adequate",
+        "forms": [
+          "(in)adequacy",
+          "inadequate",
+          "(in)adequately"
+        ]
+      },
+      {
+        "root": "admire",
+        "forms": [
+          "admiration",
+          "admirer",
+          "admirable",
+          "admirably",
+          "admiring(ly)"
+        ]
+      },
+      {
+        "root": "art",
+        "forms": [
+          "arts",
+          "artfulness",
+          "artificiality",
+          "artist",
+          "artiste",
+          "artistry",
+          "artlessness",
+          "artwork",
+          "artifact/artefact",
+          "artifice",
+          "arty",
+          "artistic(ally)",
+          "artificial(ly)",
+          "artful(ly)",
+          "artless(ly)"
+        ]
+      },
+      {
+        "root": "awe",
+        "forms": [
+          "awfulness",
+          "awesomeness",
+          "awestruck",
+          "awful(ly)",
+          "awesome(ly)"
+        ]
+      },
+      {
+        "root": "class",
+        "forms": [
+          "outclass",
+          "(de)classify",
+          "classics",
+          "classifieds",
+          "classification",
+          "classlessness",
+          "classmate",
+          "classroom",
+          "classwork",
+          "classic",
+          "classy",
+          "classless",
+          "(de)classified",
+          "classical(ly)"
+        ]
+      },
+      {
+        "root": "collect",
+        "forms": [
+          "collector",
+          "collection",
+          "collectable",
+          "collected",
+          "collective(ly)"
+        ]
+      },
+      {
+        "root": "destroy",
+        "forms": [
+          "destroyer",
+          "destruction",
+          "indestructible",
+          "destructive(ly)"
+        ]
+      },
+      {
+        "root": "good",
+        "forms": [
+          "goods",
+          "goodness",
+          "goodwill",
+          "goody/goodie"
+        ]
+      },
+      {
+        "root": "ideal",
+        "forms": [
+          "idealise",
+          "idealism",
+          "idealisation",
+          "idealist",
+          "idealistic",
+          "idealised",
+          "ideally"
+        ]
+      },
+      {
+        "root": "imitate",
+        "forms": [
+          "imitation",
+          "imitator",
+          "imitative",
+          "inimitable"
+        ]
+      },
+      {
+        "root": "impress",
+        "forms": [
+          "impression",
+          "(un)impressiveness",
+          "impressionism",
+          "impressionist",
+          "(un)impressed",
+          "impressionable",
+          "impressionistic",
+          "(un)impressive(ly)"
+        ]
+      },
+      {
+        "root": "improve",
+        "forms": [
+          "improvement",
+          "improvable",
+          "improved"
+        ]
+      },
+      {
+        "root": "match",
+        "forms": [
+          "matchmaker",
+          "matchmaking",
+          "matchstick",
+          "matchwood",
+          "matchbook",
+          "matchbox",
+          "matching",
+          "unmatched",
+          "matchless"
+        ]
+      },
+      {
+        "root": "perfect",
+        "forms": [
+          "(im)perfection",
+          "perfectionist",
+          "perfectionism",
+          "perfectible",
+          "perfectly",
+          "imperfect(ly)"
+        ]
+      },
+      {
+        "root": "quality",
+        "forms": [
+          "qualitative(ly)"
+        ]
+      },
+      {
+        "root": "strong",
+        "forms": [
+          "strengthen",
+          "strength",
+          "stronghold",
+          "strongly"
+        ]
+      },
+      {
+        "root": "terror",
+        "forms": [
+          "terrorise",
+          "terrify",
+          "terrorist",
+          "terrorism",
+          "terrible",
+          "terrific",
+          "terrifying",
+          "terrified",
+          "terribly"
+        ]
+      },
+      {
+        "root": "use",
+        "forms": [
+          "abuse",
+          "misuse",
+          "reuse",
+          "overuse",
+          "(ab)user",
+          "usefulness",
+          "usage",
+          "uselessness",
+          "(un)used",
+          "(un)usable",
+          "reusable",
+          "abused",
+          "abusive(ly)",
+          "useful(ly)",
+          "useless(ly)"
+        ]
+      },
+      {
+        "root": "value",
+        "forms": [
+          "revalue",
+          "overvalue",
+          "evaluate",
+          "(re)valuation",
+          "evaluation",
+          "overvaluation",
+          "valuer",
+          "valuables",
+          "(in)valuable",
+          "valueless"
+        ]
+      },
+      {
+        "root": "worth",
+        "forms": [
+          "worthlessness",
+          "worthy",
+          "worthless",
+          "worthwhile"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Quality",
+      "instruction": "Circle the correct word. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The procedure's good, but I think we can ___ it further to make it more efficient.",
+          "options": [
+            "better",
+            "streamline",
+            "both"
+          ],
+          "answer": "streamline"
+        },
+        {
+          "num": 2,
+          "prompt": "The shell of the building has been completely ___ and the interior decorators will be starting inside next week.",
+          "options": [
+            "renovated",
+            "refurbished",
+            "both"
+          ],
+          "answer": "renovated"
+        },
+        {
+          "num": 3,
+          "prompt": "The Minister's inflammatory comments are just ___ an already difficult situation. He should think before he opens his mouth next time.",
+          "options": [
+            "exacerbating",
+            "aggravating",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 4,
+          "prompt": "The inspectors are going to be ___ the performance of every teacher.",
+          "options": [
+            "evaluating",
+            "valuing",
+            "both"
+          ],
+          "answer": "evaluating"
+        },
+        {
+          "num": 5,
+          "prompt": "In Berkshire, a lorry carrying chemicals has crashed into a river and has ___ the local water supply.",
+          "options": [
+            "decayed",
+            "contaminated",
+            "both"
+          ],
+          "answer": "contaminated"
+        },
+        {
+          "num": 6,
+          "prompt": "I set the school record for the 100m over eight years ago and it's never been ___ to this day.",
+          "options": [
+            "strengthened",
+            "bettered",
+            "both"
+          ],
+          "answer": "bettered"
+        },
+        {
+          "num": 7,
+          "prompt": "This new browser should ___ everyone's experience online.",
+          "options": [
+            "enhance",
+            "reinforce",
+            "both"
+          ],
+          "answer": "enhance"
+        },
+        {
+          "num": 8,
+          "prompt": "The number of school-leavers going on to university has ___ since the government introduced tuition fees.",
+          "options": [
+            "declined",
+            "devastated",
+            "both"
+          ],
+          "answer": "declined"
+        },
+        {
+          "num": 9,
+          "prompt": "We must never let inflation ___ the three per cent mark again.",
+          "options": [
+            "surpass",
+            "outclass",
+            "both"
+          ],
+          "answer": "surpass"
+        },
+        {
+          "num": 10,
+          "prompt": "This accident has ___ Dagli's chances of competing in the final.",
+          "options": [
+            "wrecked",
+            "worsened",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 11,
+          "prompt": "Pop songs have ___ the word 'love' so that it's meaningless nowadays.",
+          "options": [
+            "cheapened",
+            "worsened",
+            "both"
+          ],
+          "answer": "cheapened"
+        },
+        {
+          "num": 12,
+          "prompt": "The rock festival was fun, but it was marred by the organisation, which was a ___.",
+          "options": [
+            "chaos",
+            "shambles",
+            "both"
+          ],
+          "answer": "shambles"
+        },
+        {
+          "num": 13,
+          "prompt": "The face in the picture is angelic, except for that tiny ___ just below the eye – can you see it? – that seems to be some kind of scar or birthmark.",
+          "options": [
+            "blemish",
+            "flaw",
+            "both"
+          ],
+          "answer": "blemish"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Quality",
+      "instruction": "Circle the word which best matches each statement.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'I've never seen a more beautiful diamond!'",
+          "options": [
+            "exquisite",
+            "sound"
+          ],
+          "answer": "exquisite"
+        },
+        {
+          "num": 2,
+          "prompt": "'His honesty is the only feature about him that's positive.'",
+          "options": [
+            "redeeming",
+            "ultimate"
+          ],
+          "answer": "redeeming"
+        },
+        {
+          "num": 3,
+          "prompt": "'These metal railings are really old and brown.'",
+          "options": [
+            "stale",
+            "rusty"
+          ],
+          "answer": "rusty"
+        },
+        {
+          "num": 4,
+          "prompt": "'It's just not good enough.'",
+          "options": [
+            "invaluable",
+            "inadequate"
+          ],
+          "answer": "inadequate"
+        },
+        {
+          "num": 5,
+          "prompt": "'The workmanship on this cabinet isn't very good.'",
+          "options": [
+            "detrimental",
+            "shoddy"
+          ],
+          "answer": "shoddy"
+        },
+        {
+          "num": 6,
+          "prompt": "'This CD-ROM drive isn't working properly.'",
+          "options": [
+            "defective",
+            "detrimental"
+          ],
+          "answer": "defective"
+        },
+        {
+          "num": 7,
+          "prompt": "'This apple's completely black.'",
+          "options": [
+            "rotten",
+            "stale"
+          ],
+          "answer": "rotten"
+        },
+        {
+          "num": 8,
+          "prompt": "'This was the most important reason for us.'",
+          "options": [
+            "optimum",
+            "prime"
+          ],
+          "answer": "prime"
+        },
+        {
+          "num": 9,
+          "prompt": "'The job couldn't have been done without your help.'",
+          "options": [
+            "exquisite",
+            "invaluable"
+          ],
+          "answer": "invaluable"
+        },
+        {
+          "num": 10,
+          "prompt": "'The price seems reasonable to me. I'll take it.'",
+          "options": [
+            "ultimate",
+            "satisfactory"
+          ],
+          "answer": "satisfactory"
+        },
+        {
+          "num": 11,
+          "prompt": "'This bread's not very fresh.'",
+          "options": [
+            "rotten",
+            "stale"
+          ],
+          "answer": "stale"
+        },
+        {
+          "num": 12,
+          "prompt": "'I think the government's measures are going to do quite a lot of damage.'",
+          "options": [
+            "detrimental",
+            "defective"
+          ],
+          "answer": "detrimental"
+        },
+        {
+          "num": 13,
+          "prompt": "'It's the most exciting experience you'll ever have!'",
+          "options": [
+            "ultimate",
+            "optimum"
+          ],
+          "answer": "ultimate"
+        },
+        {
+          "num": 14,
+          "prompt": "'I think it was a sensible decision.'",
+          "options": [
+            "prime",
+            "sound"
+          ],
+          "answer": "sound"
+        },
+        {
+          "num": 15,
+          "prompt": "'This is exactly what I need.'",
+          "options": [
+            "ideal",
+            "prime"
+          ],
+          "answer": "ideal"
+        },
+        {
+          "num": 16,
+          "prompt": "'Excellent work. Well done!'",
+          "options": [
+            "satisfactory",
+            "first-rate"
+          ],
+          "answer": "first-rate"
+        },
+        {
+          "num": 17,
+          "prompt": "'Four is the right number of people for this project.'",
+          "options": [
+            "ultimate",
+            "optimum"
+          ],
+          "answer": "optimum"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: The arts",
+      "instruction": "Write a word from the boxes in each gap.",
+      "type": "passage-fill",
+      "passage": "I haven't read Susan Bashworth's latest yet but I've heard it's very good. It became a (1) ___ within weeks of being published. I'm actually waiting for it to come out in (2) ___ before I get it. [bestseller • paperback]\n\nI've learnt all my (3) ___ for the play, which was easy, but we have to sing a song at the end and I'm just no good at remembering (4) ___. [lines • lyrics]\n\nThe school orchestra's giving a (5) ___ tonight which sounds quite interesting. They've got a guest conductor who's quite famous. Apparently, he's written the (6) ___ for a number of movies. [recital • score]\n\nWe went to that (7) ___ of Lewis' paintings at the Granchester Museum last week. It was very good. We got chatting to the (8) ___, who told us a very interesting story about one picture ... [curator • retrospective]\n\nHe told us that someone had found it in their attic, thought it was (9) ___ and so gave it to a neighbour. In fact, it turned out to be (10) ___! [priceless • worthless]\n\nOne of the (11) ___ I'd love to do is restoring damaged or faded (12) ___ of art. It must be really satisfying seeing an old painting come to life again. [jobs • works]",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "bestseller"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "paperback"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "lines"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "lyrics"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "recital"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "score"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "retrospective"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "curator"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "worthless"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "priceless"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "jobs"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "works"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: The arts",
+      "instruction": "Complete using the words in the box in the correct form. There is one word you will not need.",
+      "type": "passage-fill",
+      "title": "An alternative to galleries",
+      "wordBank": [
+        "abstract",
+        "auction",
+        "audition",
+        "fine",
+        "installation",
+        "item",
+        "masterpiece",
+        "period",
+        "sketch"
+      ],
+      "passage": "When most of us think of works of art, we tend to think of pieces in galleries, whether they be famous (1) ___ (such as da Vinci's *Mona Lisa*) hanging on the wall, or bizarre (2) ___ (such as a pile of bricks with a red shoe on top).\nCertainly, galleries are one of the main ways in which people can view art. Another way is to go to a/an (3) ___. You don't have to be rich to attend (entrance is usually free), although if you're going to bid for a Van Gogh, you'd better take your bank details with you.\nThey're actually a great way to learn about art, because the catalogue gives detailed information about each piece, and there's often more variety than in a gallery. On any one day, there may be (4) ___ in pencil (artists generally do these before painting the actual picture), (5) ___ art (which includes sculptures and ceramics as well as paintings), collector's (6) ___ (anything from broomsticks to postcards), (7) ___ paintings (the catalogue will help you work out what the artist was trying to express) and even (8) ___ furniture.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "masterpieces"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "installations"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "auction"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "sketches"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "fine"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "items"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "abstract"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "period"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap so the second sentence has a similar meaning to the first sentence.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You'll have to improve your general knowledge before you go on that quiz show.\nYou'll have to ___ up on your general knowledge before you go on that quiz show.",
+          "answers": [
+            [
+              "brush"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The car was so badly damaged it had to be destroyed.\nThe car was so badly damaged it had to be ___ off.",
+          "answers": [
+            [
+              "written"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "One of the poems is particularly noteworthy due to its interesting use of imagery.\nOne of the poems particularly ___ out due to its interesting use of imagery.",
+          "answers": [
+            [
+              "stands"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "If attendance doesn't improve soon, the play will probably have to close.\nIf attendance doesn't ___ up soon, the play will probably have to close.",
+          "answers": [
+            [
+              "pick"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I've heard a new gallery has opened in St Ives, so I'm going to see what it's like.\nI've heard a new gallery has opened in St Ives, so I'm going to ___ it out.",
+          "answers": [
+            [
+              "check"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Susan only just passed her history of art course.\nSusan ___ through her history of art course.",
+          "answers": [
+            [
+              "scraped"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The photo's got a couple of marks on it, so I'll scan it and make it look better with some software I've got.\nThe photo's got a couple of marks on it, so I'll scan it and ___ it up with some software I've got.",
+          "answers": [
+            [
+              "touch"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "On the show today, we're going to completely change the look of the Simpsons' spare bedroom.\nOn the show today, we're going to completely ___ over the Simpsons' spare bedroom.",
+          "answers": [
+            [
+              "make"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "If a word is in the wrong sentence, write the correct word on the line. If it is correct, put a tick.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The party was a bit boring to start with but everyone **livened** up when Rod got out his guitar.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm not very pleased with this drawing actually as I think I've **papered** up the perspective a little.",
+          "answers": [
+            "messed"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I've only **wasted** this up for now – I won't be able to fix it properly until we get home.",
+          "answers": [
+            "patched"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Julie and Simone have **messed** over their differences while they get their business set up, but I'm sure they'll start arguing again pretty soon.",
+          "answers": [
+            "papered"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The Prime Minister responded that it was the previous administration which had **patched** the film industry down.",
+          "answers": [
+            "run"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Luckily, the weather **brightened** up in the afternoon so we were able to hold the reception outside after all.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "As kids, we always **ran** ourselves up when our grandparents came to visit.",
+          "answers": [
+            "smartened"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "The holiday at the health farm was awful. They only gave us a few vegetables every evening – I almost **smartened** away!",
+          "answers": [
+            "wasted"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I want this mess cleared up right now. Did I ___ myself clear?",
+          "options": [
+            "make",
+            "do"
+          ],
+          "answer": "make"
+        },
+        {
+          "num": 2,
+          "prompt": "It's ___ and warm in here.",
+          "options": [
+            "nice",
+            "good"
+          ],
+          "answer": "nice"
+        },
+        {
+          "num": 3,
+          "prompt": "Off the top of my ___, I'd say this diamond's worth at least a million euros.",
+          "options": [
+            "brain",
+            "head"
+          ],
+          "answer": "head"
+        },
+        {
+          "num": 4,
+          "prompt": "You're cutting it ___. The meeting starts in about two minutes.",
+          "options": [
+            "fine",
+            "well"
+          ],
+          "answer": "fine"
+        },
+        {
+          "num": 5,
+          "prompt": "To the ___ of my knowledge, there aren't any Picassos on the market at the moment.",
+          "options": [
+            "top",
+            "best"
+          ],
+          "answer": "best"
+        },
+        {
+          "num": 6,
+          "prompt": "That Ferrari Craig's just bought is ___ new. It must have cost him a fortune!",
+          "options": [
+            "brand",
+            "model"
+          ],
+          "answer": "brand"
+        },
+        {
+          "num": 7,
+          "prompt": "Lee's his own worst ___. He complains he hasn't sold any of his paintings, but he won't show them to anyone.",
+          "options": [
+            "friend",
+            "enemy"
+          ],
+          "answer": "enemy"
+        },
+        {
+          "num": 8,
+          "prompt": "There's been bad ___ between them ever since Trevor accused Charlton of sabotaging his opening night.",
+          "options": [
+            "blood",
+            "mood"
+          ],
+          "answer": "blood"
+        },
+        {
+          "num": 9,
+          "prompt": "That's the last time I lie to a client for Mrs Richards. I'm not going to do her dirty ___ for her any more.",
+          "options": [
+            "job",
+            "work"
+          ],
+          "answer": "work"
+        },
+        {
+          "num": 10,
+          "prompt": "My mum's got organising her Christmas card list ___ to a fine art.",
+          "options": [
+            "round",
+            "down"
+          ],
+          "answer": "down"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The caterers didn't turn up and the guest of honour was late so we had to make the ___ of a rather disastrous situation.\nI know you're not very keen on art, but just do your ___ in the exam.\nI didn't get the job in the end, but it's probably for the ___.",
+          "answers": [
+            [
+              "best"
+            ],
+            [
+              "best"
+            ],
+            [
+              "best"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm afraid we're ___ out of that CD.\nAs soon as I get out of prison, I'm determined to make a ___ start.\nAnd now, ___ from their blockbuster tour of the USA, here's ... *The Goldsmiths*!",
+          "answers": [
+            [
+              "fresh"
+            ],
+            [
+              "fresh"
+            ],
+            [
+              "fresh"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "She wants to make a ___ break and leave the publishing industry completely.\nThe doctors have given me a completely ___ bill of health.\nThis term, you all start again with a ___ sheet, so I won't hold anything you did wrong last term against you.",
+          "answers": [
+            [
+              "clean"
+            ],
+            [
+              "clean"
+            ],
+            [
+              "clean"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Is long hair back in ___?\nI actually don't know much about that ___ of architecture.\nIf I was a rock star, I'd make sure I was treated with ___ wherever I went.",
+          "answers": [
+            [
+              "style"
+            ],
+            [
+              "style"
+            ],
+            [
+              "style"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I bumped into an ___ flame of mine in Woolworth's this morning.\nDave's an ___ hand when it comes to doing the carnival disco – he's been doing it for years.\nI'm afraid we're going to have to consider putting Mum in an ___ people's home.",
+          "answers": [
+            [
+              "old"
+            ],
+            [
+              "old"
+            ],
+            [
+              "old"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "They think I'm stupid but I'm not going to let them get the ___ of me.\nWe could stay at a hotel near the festival or, ___ yet, camp in the grounds.\nYes, I'm certainly all the ___ for two weeks in the sun.",
+          "answers": [
+            [
+              "better"
+            ],
+            [
+              "better"
+            ],
+            [
+              "better"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Contemporary Art",
+      "passage": "There is a widely held view that artistic standards have got (1) ___ over the last 100 years or so and that contemporary art is (2) ___ a bad way, the clichéd response being 'my three-year-old child could have done better than that'. Yet many pieces sell for millions of dollars within the art world. How can we get to the (3) ___ of this seeming contradiction?\nThose new (4) ___ contemporary art should be forgiven for this kind of response, but it is largely a matter of their ignorance rather than the reality. What needs to be (5) ___ clear is that contemporary art is at the cutting edge; painting a lifelike picture of a racehorse is no longer an option for an artist attempting to break new ground. Were contemporary artists to produce pictures like this, we would actually have the (6) ___ of all worlds – a stagnant and backward-looking artistic tradition.\nHaving said that, some contemporary art is of poor (7) ___, but that's true of every art (8) ___ at any point in history. We can only decide that novels are great, for example, by having mediocre or bad novels to compare them to.\nHowever, those (9) ___ the top of the contemporary art world are producing innovative and challenging pieces. At (10) ___ best, contemporary art is as exciting and productive as it's possible for art to be.\nThere is, of course, a (11) ___ line between quality contemporary art and pseudo-art. Abstract pictures produced by cats, for example, have no real place in the contemporary art world. They merely relieve the gullible and the ignorant of their money.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "worse"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "bottom",
+            "heart"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "made"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "worst"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "quality"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "form"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "its"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "fine"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Idioms",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "edge",
+        "fuel",
+        "heel",
+        "line",
+        "par",
+        "pride",
+        "show",
+        "sight",
+        "top",
+        "whistle",
+        "word",
+        "world"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "*Soccer Maestro* is undoubtedly the last ___ in online football simulation games at the moment.",
+          "answers": [
+            [
+              "word"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The picture that takes ___ of place on our mantelpiece, though, is the one of our granddaughter graduating.",
+          "answers": [
+            [
+              "pride"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You're a ___ for sore eyes, Claire! Thank goodness you're here – we desperately need your input.",
+          "answers": [
+            [
+              "sight"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Jean Paul is clearly a very talented designer. His one Achilles' ___, however, may be his lack of business sense.",
+          "answers": [
+            [
+              "heel"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The buffet at the party was out of this ___! I've never tasted such exquisite strawberries.",
+          "answers": [
+            [
+              "world"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Amis' new novel is slightly below ___ for a writer of his stature; I was a little disappointed.",
+          "answers": [
+            [
+              "par"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "All the bands were fantastic, but *The Editors* and *Franz Ferdinand* really stole the ___.",
+          "answers": [
+            [
+              "show"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I'm happy to simplify things for the readers, but I draw the ___ at telling them blatant untruths.",
+          "answers": [
+            [
+              "line"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I think the media's response has been a little over the ___ – it's only a TV programme, after all.",
+          "answers": [
+            [
+              "top"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Recent allegations in the press about price-fixing at the auction house have only added ___ to the fire regarding speculation about Dotheby's future.",
+          "answers": [
+            [
+              "fuel"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I've spent the whole morning vacuuming the inside of the car. It's now clean as a ___.",
+          "answers": [
+            [
+              "whistle"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The Gordon Gallery clearly has the ___ over other modern art galleries; they have the largest collection, and the largest budget to spend on acquiring new pieces.",
+          "answers": [
+            [
+              "edge"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals to form a word that fits in the space.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Well, she did study ___ at Oxford, so it's hardly surprising she knows Latin and Ancient Greek. (CLASS)",
+          "answers": [
+            [
+              "classics"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "*The Pet Shop Boys'* sound is ___ and unique. (IMITATE)",
+          "answers": [
+            [
+              "inimitable"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "What this painting says to me is that we live in a world of ___ and despair. (DESTROY)",
+          "answers": [
+            [
+              "destruction"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I've got enormous ___ for Ben; he's achieved such a lot in such a short space of time. (ADMIRE)",
+          "answers": [
+            [
+              "admiration"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The main reason I believe children shouldn't be exposed to violence on TV is that they're so ___ at that age. (IMPRESS)",
+          "answers": [
+            [
+              "impressionable"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I'm a bit of a ___, so I can spend all day agonising over which choice of two words to use. (PERFECT)",
+          "answers": [
+            [
+              "perfectionist"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Maybe I am an ___; but what's wrong with wanting every human being to have access to clean drinking water? (IDEAL)",
+          "answers": [
+            [
+              "idealist"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I've read that many performers suffered feelings of ___ as children. (ADEQUATE)",
+          "answers": [
+            [
+              "inadequacy"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I don't know how ___ it would be to get some of these old postcards valued. (WORTH)",
+          "answers": [
+            [
+              "worthwhile"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We'll find out how much the jewellery's worth at the ___ next Thursday. (VALUE)",
+          "answers": [
+            [
+              "valuation"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Now the government's ___ the papers, we can find out what really happened. (CLASS)",
+          "answers": [
+            [
+              "declassified"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Being director of the National Gallery is an ___ responsibility but thankfully I have a number of highly experienced experts to help me. (AWE)",
+          "answers": [
+            [
+              "awesome"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "With her experience as both an actor and a director, Tabitha is a very ___ successor to Albert Weeks as Chairperson of the National Theatre. (WORTH)",
+          "answers": [
+            [
+              "worthy"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "There were some very interesting clay ___ dating from the third century BC at the museum. (ART)",
+          "answers": [
+            [
+              "artefacts",
+              "artifacts",
+              "artworks"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Stage fright is an understatement! Performing on stage for the first time was the most ___ experience I've ever had. (TERROR)",
+          "answers": [
+            [
+              "terrifying"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "Don't throw away consumer packaging. Most of it's ___ if you use a little creativity. (USE)",
+          "answers": [
+            [
+              "reusable"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "There's a ___ difference between photography and still-life drawing. (QUALITY)",
+          "answers": [
+            [
+              "qualitative"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals to form a word that fits in the space.",
+      "type": "passage-fill",
+      "title": "The working world of: Jacob Lawson",
+      "passage": "*This week we look at the working life of Jacob Lawson, who buys and sells items on Internet auction sites.*\nIn the old days, before the Internet, I had to trawl through hundreds of (1) ___ (CLASS) ads each week and go to car boot sales at the weekend. Auction sites like eBay, though, are extremely (2) ___ (IMPRESS) and a great (3) ___ (IMPROVE). It's just (4) ___ (TERROR) what you can do at the click of a button. I love it!\nI generally buy and sell (5) ___ (COLLECT) items. These could be anything – from carriage clocks to knives and forks to plastic (6) ___ (ART) flowers. (7) ___ (COLLECT) are interested in the strangest things – and there's always money to be made. The best money comes from items that are in very good condition – often because they're (8) ___ (USE) and still in their packaging, but there's also a market for things like second-hand pottery or glassware that might have (9) ___ (PERFECT).\nI'm quite successful. One of my (10) ___ (STRONG) is that I've got a very good rating on most of these sites – people I've sold to have given me very good reviews, so new customers trust me. I'm also good at spotting what's (11) ___ (VALUE) and what's completely (12) ___ (WORTH). For example, here's a pair of (13) ___ (MATCH) earrings. The description says they're diamond, but if you click on the picture, a trained eye like mine can tell immediately they're (14) ___ (IMITATE). Diamond's basically (15) ___ (DESTROY), you see, and these have got damage marks on them. So I won't be buying them. Ideally, it's better to actually see the (16) ___ (GOOD) you're buying before you purchase them, but these auction sites have pretty good policies if you're not satisfied with your purchase, and I've never had any problems.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "classified"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "impressive"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "improvement"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "terrific"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "collector's",
+            "collectable"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "artificial"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "Collectors"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "unused"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "imperfections"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "strengths"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "valuable"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "worthless"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "matching"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "imitation",
+            "imitations"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "indestructible"
+          ]
+        },
+        {
+          "num": 16,
+          "answers": [
+            "goods"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "The prefix *in-* can often mean 'not' or 'no'. However, in words such as *invaluable*, *in-* does not mean 'not' or 'no'. Tick the words where it means 'not' or 'no'. Put a cross next to the words where it doesn't.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The **inbound** flight from Chicago has been delayed due to bad weather.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 2,
+          "prompt": "I really do value my **independence**.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 3,
+          "prompt": "The whole family was **infamous** round here for their antisocial behaviour.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 4,
+          "prompt": "I left the organisation eventually because of all the **infighting**.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 5,
+          "prompt": "This material is **inflammable**, isn't it?",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 6,
+          "prompt": "What an **ingenious** idea.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 7,
+          "prompt": "The place will soon be **inhabitable**, won't it?",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 8,
+          "prompt": "The whole area feels very **inhospitable**.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 9,
+          "prompt": "The situation is **intolerable**.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 10,
+          "prompt": "She was charged with being disorderly and **intoxicated**.",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        }
+      ]
+    }
+  ]
+}

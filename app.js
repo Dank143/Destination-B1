@@ -79,27 +79,56 @@
   };
 
   const IRREGULAR_VERBS = [
-    ["be", "was / were", "been"], ["beat", "beat", "beaten"], ["become", "became", "become"], ["begin", "began", "begun"],
-    ["bite", "bit", "bitten"], ["blow", "blew", "blown"], ["break", "broke", "broken"], ["bring", "brought", "brought"],
-    ["build", "built", "built"], ["burn", "burnt / burned", "burnt / burned"], ["buy", "bought", "bought"], ["catch", "caught", "caught"],
-    ["choose", "chose", "chosen"], ["come", "came", "come"], ["cost", "cost", "cost"], ["cut", "cut", "cut"], ["deal", "dealt", "dealt"],
-    ["dig", "dug", "dug"], ["do", "did", "done"], ["draw", "drew", "drawn"], ["dream", "dreamt / dreamed", "dreamt / dreamed"],
-    ["drink", "drank", "drunk"], ["drive", "drove", "driven"], ["eat", "ate", "eaten"], ["fall", "fell", "fallen"], ["feed", "fed", "fed"],
-    ["feel", "felt", "felt"], ["fight", "fought", "fought"], ["find", "found", "found"], ["fly", "flew", "flown"], ["forget", "forgot", "forgotten"],
-    ["forgive", "forgave", "forgiven"], ["freeze", "froze", "frozen"], ["get", "got", "got"], ["give", "gave", "given"], ["go", "went", "gone / been"],
-    ["grow", "grew", "grown"], ["hang", "hung", "hung"], ["have", "had", "had"], ["hear", "heard", "heard"], ["hide", "hid", "hidden"],
-    ["hit", "hit", "hit"], ["hold", "held", "held"], ["hurt", "hurt", "hurt"], ["keep", "kept", "kept"], ["know", "knew", "known"],
-    ["lead", "led", "led"], ["learn", "learnt / learned", "learnt / learned"], ["leave", "left", "left"], ["lend", "lent", "lent"],
-    ["let", "let", "let"], ["lie", "lay", "lain"], ["light", "lit", "lit"], ["lose", "lost", "lost"], ["make", "made", "made"],
-    ["mean", "meant", "meant"], ["meet", "met", "met"], ["pay", "paid", "paid"], ["put", "put", "put"], ["read", "read", "read"],
-    ["ride", "rode", "ridden"], ["ring", "rang", "rung"], ["rise", "rose", "risen"], ["run", "ran", "run"], ["say", "said", "said"],
-    ["see", "saw", "seen"], ["sell", "sold", "sold"], ["send", "sent", "sent"], ["set", "set", "set"], ["shake", "shook", "shaken"],
-    ["shine", "shone", "shone"], ["shoot", "shot", "shot"], ["show", "showed", "shown"], ["shut", "shut", "shut"], ["sing", "sang", "sung"],
-    ["sink", "sank", "sunk"], ["sit", "sat", "sat"], ["sleep", "slept", "slept"], ["speak", "spoke", "spoken"], ["spend", "spent", "spent"],
-    ["split", "split", "split"], ["stand", "stood", "stood"], ["steal", "stole", "stolen"], ["stick", "stuck", "stuck"], ["sweep", "swept", "swept"],
-    ["swim", "swam", "swum"], ["take", "took", "taken"], ["teach", "taught", "taught"], ["tear", "tore", "torn"], ["tell", "told", "told"],
-    ["think", "thought", "thought"], ["throw", "threw", "thrown"], ["understand", "understood", "understood"], ["wake", "woke", "woken"],
-    ["wear", "wore", "worn"], ["win", "won", "won"], ["write", "wrote", "written"],
+    ["arise", "arose", "arisen"], ["awake", "awoke", "awoken"], ["be", "was / were", "been"], ["bear", "bore", "borne / born"],
+    ["beat", "beat", "beaten"], ["become", "became", "become"], ["begin", "began", "begun"], ["bend", "bent", "bent"],
+    ["bet", "bet", "bet"], ["bid", "bid / bade", "bid / bidden"], ["bind", "bound", "bound"], ["bite", "bit", "bitten"],
+    ["bleed", "bled", "bled"], ["blow", "blew", "blown"], ["break", "broke", "broken"], ["breed", "bred", "bred"],
+    ["bring", "brought", "brought"], ["broadcast", "broadcast", "broadcast"], ["build", "built", "built"], ["burn", "burnt / burned", "burnt / burned"],
+    ["burst", "burst", "burst"], ["buy", "bought", "bought"], ["cast", "cast", "cast"], ["catch", "caught", "caught"],
+    ["choose", "chose", "chosen"], ["cling", "clung", "clung"], ["clothe", "clad", "clad"], ["come", "came", "come"],
+    ["cost", "cost", "cost"], ["creep", "crept", "crept"], ["cut", "cut", "cut"], ["deal", "dealt", "dealt"],
+    ["dig", "dug", "dug"], ["dive", "dove / dived", "dived"], ["do", "did", "done"], ["draw", "drew", "drawn"],
+    ["dream", "dreamt / dreamed", "dreamt / dreamed"], ["drink", "drank", "drunk"], ["drive", "drove", "driven"], ["dwell", "dwelt", "dwelt"],
+    ["eat", "ate", "eaten"], ["fall", "fell", "fallen"], ["feed", "fed", "fed"], ["feel", "felt", "felt"],
+    ["fight", "fought", "fought"], ["find", "found", "found"], ["flee", "fled", "fled"], ["fling", "flung", "flung"],
+    ["fly", "flew", "flown"], ["forbid", "forbade", "forbidden"], ["forecast", "forecast", "forecast"], ["foresee", "foresaw", "foreseen"],
+    ["foretell", "foretold", "foretold"], ["forget", "forgot", "forgotten"], ["forgive", "forgave", "forgiven"], ["freeze", "froze", "frozen"],
+    ["get", "got", "got"], ["give", "gave", "given"], ["go", "went", "gone / been"], ["grind", "ground", "ground"],
+    ["grow", "grew", "grown"], ["hang", "hung", "hung"], ["have", "had", "had"], ["hear", "heard", "heard"],
+    ["hide", "hid", "hidden"], ["hit", "hit", "hit"], ["hold", "held", "held"], ["hurt", "hurt", "hurt"],
+    ["keep", "kept", "kept"], ["kneel", "knelt", "knelt"], ["knit", "knit", "knit"], ["know", "knew", "known"],
+    ["lay", "laid", "laid"], ["lead", "led", "led"], ["lean", "leant / leaned", "leant / leaned"], ["leap", "leapt / leaped", "leapt / leaped"],
+    ["learn", "learnt / learned", "learnt / learned"], ["leave", "left", "left"], ["lend", "lent", "lent"], ["let", "let", "let"],
+    ["lie", "lay", "lain"], ["light", "lit", "lit"], ["lose", "lost", "lost"], ["make", "made", "made"],
+    ["mean", "meant", "meant"], ["meet", "met", "met"], ["mow", "mowed", "mown"], ["offset", "offset", "offset"],
+    ["outbid", "outbid", "outbid"], ["outdo", "outdid", "outdone"], ["outgrow", "outgrew", "outgrown"], ["outrun", "outran", "outrun"],
+    ["outsell", "outsold", "outsold"], ["outshine", "outshone", "outshone"], ["overcome", "overcame", "overcome"], ["overdo", "overdid", "overdone"],
+    ["overdraw", "overdrew", "overdrawn"], ["overeat", "overate", "overeaten"], ["overhang", "overhung", "overhung"], ["overhear", "overheard", "overheard"],
+    ["overlay", "overlaid", "overlaid"], ["overpay", "overpaid", "overpaid"], ["override", "overrode", "overridden"], ["overrun", "overran", "overrun"],
+    ["oversee", "oversaw", "overseen"], ["oversell", "oversold", "oversold"], ["overshoot", "overshot", "overshot"], ["oversleep", "overslept", "overslept"],
+    ["overtake", "overtook", "overtaken"], ["overthrow", "overthrew", "overthrown"], ["partake", "partook", "partaken"], ["pay", "paid", "paid"],
+    ["plead", "pled / pleaded", "pled / pleaded"], ["preset", "preset", "preset"], ["prove", "proved", "proven / proved"], ["put", "put", "put"],
+    ["quit", "quit", "quit"], ["read", "read", "read"], ["rebuild", "rebuilt", "rebuilt"], ["redo", "redid", "redone"],
+    ["relay", "relaid", "relaid"], ["remake", "remade", "remade"], ["repay", "repaid", "repaid"], ["reset", "reset", "reset"],
+    ["rewind", "rewound", "rewound"], ["rewrite", "rewrote", "rewritten"], ["rid", "rid", "rid"], ["ride", "rode", "ridden"],
+    ["ring", "rang", "rung"], ["rise", "rose", "risen"], ["run", "ran", "run"], ["saw", "sawed", "sawn"],
+    ["say", "said", "said"], ["see", "saw", "seen"], ["seek", "sought", "sought"], ["sell", "sold", "sold"],
+    ["send", "sent", "sent"], ["set", "set", "set"], ["sew", "sewed", "sewn"], ["shake", "shook", "shaken"],
+    ["shed", "shed", "shed"], ["shine", "shone", "shone"], ["shoot", "shot", "shot"], ["show", "showed", "shown"],
+    ["shrink", "shrank", "shrunk"], ["shut", "shut", "shut"], ["sing", "sang", "sung"], ["sink", "sank", "sunk"],
+    ["sit", "sat", "sat"], ["sleep", "slept", "slept"], ["slide", "slid", "slid"], ["slit", "slit", "slit"],
+    ["smell", "smelt / smelled", "smelt / smelled"], ["sow", "sowed", "sown"], ["speak", "spoke", "spoken"], ["speed", "sped", "sped"],
+    ["spell", "spelt / spelled", "spelt / spelled"], ["spend", "spent", "spent"], ["spill", "spilt / spilled", "spilt / spilled"], ["spin", "spun", "spun"],
+    ["spit", "spat", "spat"], ["split", "split", "split"], ["spoil", "spoilt / spoiled", "spoilt / spoiled"], ["spread", "spread", "spread"],
+    ["spring", "sprang", "sprung"], ["stand", "stood", "stood"], ["steal", "stole", "stolen"], ["stick", "stuck", "stuck"],
+    ["sting", "stung", "stung"], ["stink", "stank", "stunk"], ["stride", "strode", "stridden"], ["strike", "struck", "struck / stricken"],
+    ["string", "strung", "strung"], ["strive", "strove", "striven"], ["swear", "swore", "sworn"], ["sweat", "sweat / sweated", "sweat / sweated"],
+    ["sweep", "swept", "swept"], ["swell", "swelled", "swollen"], ["swim", "swam", "swum"], ["swing", "swung", "swung"],
+    ["take", "took", "taken"], ["teach", "taught", "taught"], ["tear", "tore", "torn"], ["tell", "told", "told"],
+    ["think", "thought", "thought"], ["thrive", "throve / thrived", "thriven / thrived"], ["throw", "threw", "thrown"], ["thrust", "thrust", "thrust"],
+    ["tread", "trod", "trodden"], ["understand", "understood", "understood"], ["undertake", "undertook", "undertaken"], ["undo", "undid", "undone"],
+    ["upset", "upset", "upset"], ["wake", "woke", "woken"], ["wear", "wore", "worn"], ["weave", "wove", "woven"],
+    ["wed", "wed", "wed"], ["weep", "wept", "wept"], ["win", "won", "won"], ["write", "wrote", "written"],
   ];
 
   const DRILLS = [
@@ -350,7 +379,7 @@
       const s = unitStats(u);
       Object.keys(s).forEach((k) => (g[k] += s[k]));
       const v = u.vocabulary;
-      if (v) g.vocab += (v.topicVocabulary || []).length + (v.phrasalVerbs || []).length + (v.prepositionalPhrases || []).length;
+      if (v) g.vocab += (v.topicVocabulary || []).length + (v.phrasalVerbs || []).length + (v.prepositionalPhrases || []).length + (v.idioms || []).length;
     });
     return g;
   }
@@ -591,6 +620,10 @@
       if (!tabs.some((t) => t.id === r.tab)) r.tab = u.type === "review" ? "exercises" : "lesson";
       if (prevUnit !== r.unitId) state.split = "none";
       state.prefs.lastUnit = u.id;
+      if (activeBook) {
+        state.prefs.lastUnits = state.prefs.lastUnits || {};
+        state.prefs.lastUnits[activeBook.id] = u.id;
+      }
       savePrefs();
       state.openModules.add(MODULE_OF[u.id]);
       renderUnit(u, r.tab);
@@ -691,22 +724,104 @@
   /* ---------------------------------------------------------------------- */
   /* Home                                                                   */
   /* ---------------------------------------------------------------------- */
+  const STREAK_KEY = "destination_streak_v1";
+  const todayISO = () => {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  };
+  function loadStreak() {
+    try {
+      const s = JSON.parse(localStorage.getItem(STREAK_KEY) || "null");
+      if (s && typeof s === "object") return { count: s.count || 0, last: s.last || "", today: s.today || 0 };
+    } catch (_) {}
+    return { count: 0, last: "", today: 0 };
+  }
+  function bumpStreak() {
+    const t = todayISO();
+    const s = loadStreak();
+    if (s.last === t) {
+      s.today = (s.today || 0) + 1;
+    } else {
+      const y = new Date();
+      y.setDate(y.getDate() - 1);
+      const yIso = `${y.getFullYear()}-${String(y.getMonth() + 1).padStart(2, "0")}-${String(y.getDate()).padStart(2, "0")}`;
+      s.count = s.last === yIso ? (s.count || 0) + 1 : 1;
+      s.last = t;
+      s.today = 1;
+    }
+    try { localStorage.setItem(STREAK_KEY, JSON.stringify(s)); } catch (_) {}
+    return s;
+  }
+  function bookSavedCount(book) {
+    try {
+      const raw = localStorage.getItem(book.storageKey) || (book.legacyStorageKey && localStorage.getItem(book.legacyStorageKey));
+      if (!raw) return 0;
+      const p = JSON.parse(raw);
+      return Object.values((p && p.exercises) || {}).filter((e) => e && e.checked).length;
+    } catch (_) {
+      return 0;
+    }
+  }
+
+  const GREETINGS = {
+    morning: [
+      "Good morning",
+      "Rise and shine",
+      "Fresh start this morning",
+      "Happy morning",
+      "Morning",
+    ],
+    afternoon: [
+      "Good afternoon",
+      "Hope your afternoon's going well",
+      "Welcome back this afternoon",
+      "Great time to practice",
+      "Afternoon",
+    ],
+    evening: [
+      "Good evening",
+      "Winding down",
+      "Evening session",
+      "Nice to see you tonight",
+      "Evening",
+    ],
+    night: [
+      "Burning the midnight oil",
+      "Late-night study",
+      "Quiet night for practice",
+      "Welcome back",
+      "Good night",
+    ],
+  };
+  const GUEST_NAMES = ["friend", "scholar", "learner", "champ", "mate"];
+  const _greetPick = { phraseIdx: Math.floor(Math.random() * 5), guestIdx: Math.floor(Math.random() * GUEST_NAMES.length) };
+  function getGreeting() {
+    const h = new Date().getHours();
+    const bucket = h < 5 ? "night" : h < 12 ? "morning" : h < 18 ? "afternoon" : "evening";
+    const phrase = GREETINGS[bucket][_greetPick.phraseIdx % GREETINGS[bucket].length];
+    const user = window.DB1_CLOUD && window.DB1_CLOUD.getUser && window.DB1_CLOUD.getUser();
+    const rawName = user && (user.displayName || "").trim();
+    const name = rawName ? rawName.split(/\s+/)[0] : GUEST_NAMES[_greetPick.guestIdx];
+    return `${phrase}, ${name}!`;
+  }
+
   function renderHome() {
     const g = globalStats();
     const overall = pct(g.doneEx, g.totalEx);
     const acc = pct(g.correct, g.checkedItems);
-    const h = new Date().getHours();
-    const greet = h < 5 ? "Good night" : h < 12 ? "Good morning" : h < 18 ? "Good afternoon" : "Good evening";
+    const greet = getGreeting();
 
+    const curBookId = (activeBook && activeBook.id) || "b1";
+    const lastUnitId = (state.prefs.lastUnits && state.prefs.lastUnits[curBookId]) || (curBookId === "b1" ? state.prefs.lastUnit : null);
     const cont =
-      BY_ID[state.prefs.lastUnit] ||
+      BY_ID[lastUnitId] ||
       UNITS.find((u) => {
         const s = unitStats(u);
         return s.totalEx && s.doneEx < s.totalEx;
       }) ||
       UNITS[0];
     const cs = cont ? unitStats(cont) : null;
-    const started = !!BY_ID[state.prefs.lastUnit];
+    const started = !!BY_ID[lastUnitId];
 
     const f = state.homeFilter;
     const counts = {
@@ -754,32 +869,72 @@
     const main = $("#main");
     const existingSeg = $("#homeFilterSeg", main);
     const existingMods = $(".modules", main);
-    if (existingSeg && existingMods) {
+    if (existingSeg && existingMods && main.dataset.bookId === curBookId) {
       $$("[data-filter]", existingSeg).forEach((b) => b.classList.toggle("active", b.dataset.filter === f));
       syncSegThumbs(existingSeg.parentElement);
       existingMods.innerHTML = modulesHtml;
       return;
     }
+    main.dataset.bookId = curBookId;
+    main.dataset.unitId = "";
+
+    const streak = loadStreak();
+    const streakActive = streak.last === todayISO() || (() => {
+      const y = new Date();
+      y.setDate(y.getDate() - 1);
+      return streak.last === `${y.getFullYear()}-${String(y.getMonth() + 1).padStart(2, "0")}-${String(y.getDate()).padStart(2, "0")}`;
+    })();
+    const streakDays = streakActive ? streak.count : 0;
+    const todayDone = streak.last === todayISO() ? streak.today : 0;
+
+    const booksStripHtml = BOOKS.length > 1 ? `<section class="book-strip" aria-label="Books">${BOOKS.map((b) => {
+      const isCur = b.id === curBookId;
+      const done = isCur ? g.doneEx : bookSavedCount(b);
+      const total = isCur ? g.totalEx : (b.modules || []).reduce((n, m) => n + (m.ids || []).length, 0);
+      const label = isCur ? `${done} / ${total} exercises` : (done ? `${done} exercises checked` : (total ? `${total} units & tests` : "Ready"));
+      const barPct = isCur ? pct(done, total) : 0;
+      return `<button type="button" class="card book-card ${isCur ? "active" : ""}" data-switch-book="${esc(b.id)}" ${b.available ? "" : "disabled"}>
+        <div class="book-card-top">
+          <span class="book-code">${esc(b.code)}</span>
+          <span class="book-level">${esc(b.level || "")}</span>
+        </div>
+        <strong>${esc(b.title)}</strong>
+        ${isCur ? `<div class="bar thin"><i style="width:${barPct}%"></i></div>` : ""}
+        <span class="book-meta">${esc(label)}${isCur ? ` · ${barPct} %` : ""}</span>
+      </button>`;
+    }).join("")}</section>` : "";
 
     main.innerHTML = `
-      <section class="page-head">
-        <div class="eyebrow">${esc((activeBook && activeBook.title) || "Destination B1")} · ${esc((activeBook && activeBook.subtitle) || "Grammar & Vocabulary")}</div>
-        <h1>${greet}.</h1>
-        <p class="lead">${UNITS.length} units, reviews and tests — every exercise checkable, with flashcards and progress tracking.</p>
+      <section class="page-head page-head-row">
+        <div>
+          <h1 id="homeGreeting">${esc(greet)}</h1>
+          <p class="lead">${UNITS.length} units, reviews and tests — every exercise checkable, with flashcards and progress tracking.</p>
+        </div>
+        <div class="streak-pill ${streakDays ? "on" : ""}" title="Check an exercise or finish a quiz daily to build your streak">
+          <span class="streak-dot">${streakDays ? "●" : "○"}</span>
+          <span><strong>${streakDays}</strong>-day streak${todayDone ? ` · ${todayDone} today` : ""}</span>
+        </div>
       </section>
 
+      ${booksStripHtml}
+
       <section class="home-top">
-        ${cont ? `<article class="card continue-card">
+        ${cont ? (() => {
+          const bookInfo = activeBook ? `${activeBook.title}${activeBook.level ? ` · ${activeBook.level}` : ""}` : "";
+          const cPct = pct(cs.doneEx, cs.totalEx);
+          const progNote = `${cs.doneEx}/${cs.totalEx} exercises (${cPct} %)`;
+          return `<article class="card continue-card">
           <div class="eyebrow">${started ? "Continue where you left off" : "Start here"}${vi("ui", started ? "Continue where you left off" : "Start here", "vi-inline")}</div>
-          <div class="continue-meta"><span class="tag tag-${cont.type}">${esc(unitLabel(cont))} · ${typeName(cont)}</span><span>p. ${esc(cont.bookPages || "—")}</span></div>
+          <div class="continue-meta"><span class="tag tag-${cont.type}">${esc(unitLabel(cont))} · ${typeName(cont)}</span><span>p. ${esc(cont.bookPages || "—")}</span>${bookInfo ? `<span class="tag">${esc(bookInfo)}</span>` : ""}</div>
           <h2>${esc(cont.title)}${vi("titles", cont.title)}</h2>
-          <div class="continue-prog"><div class="bar"><i style="width:${pct(cs.doneEx, cs.totalEx)}%"></i></div><span>${cs.doneEx}/${cs.totalEx} exercises</span></div>
+          <div class="continue-prog"><div class="bar"><i style="width:${cPct}%"></i></div><span>${progNote}</span></div>
           <div class="continue-actions">
             <a class="btn btn-primary" href="#/unit/${cont.id}">${started ? "Resume" : "Start unit"} ${ic("arrowR", 16)}</a>
             <a class="btn btn-secondary" href="#/quiz">${ic("zap", 16)} Quiz Lab</a>
             <a class="btn btn-ghost" href="#/vocab">${ic("cards", 16)} Flashcards</a>
           </div>
-        </article>` : ""}
+        </article>`;
+        })() : ""}
         <div class="stat-grid">
           <div class="card stat"><span class="stat-label">${ic("trophy", 14)} Progress${vi("ui", "Progress", "vi-inline")}</span><span class="stat-value">${overall}<small> %</small></span><div class="bar thin"><i style="width:${overall}%"></i></div><span class="stat-foot">${g.doneEx} / ${g.totalEx} exercises checked</span></div>
           <div class="card stat"><span class="stat-label">${ic("check", 14)} Accuracy${vi("ui", "Accuracy", "vi-inline")}</span><span class="stat-value">${g.checkedItems ? acc : "—"}${g.checkedItems ? "<small> %</small>" : ""}</span><div class="bar thin"><i style="width:${g.checkedItems ? acc : 0}%"></i></div><span class="stat-foot">${g.correct} / ${g.checkedItems} answers correct</span></div>
@@ -1059,8 +1214,13 @@
     const cols = [];
     if (v.phrasalVerbs && v.phrasalVerbs.length)
       cols.push(table("Phrasal verbs", ["Phrasal verb", "Meaning"], v.phrasalVerbs.map((p) => `<tr><td><span class="inline-term">${esc(p.verb)}${speakBtn(p.verb)}</span></td><td>${esc(p.meaning)}${vi("phrasals", p.verb)}</td></tr>`)));
-    if (v.prepositionalPhrases && v.prepositionalPhrases.length)
-      cols.push(table("Prepositional phrases", ["Phrase", "Example"], v.prepositionalPhrases.map((p) => `<tr><td><span class="inline-term">${esc(p.phrase)}${speakBtn(p.phrase)}</span>${vi("preps", p.phrase)}</td><td>${esc(p.example || "")}${vi("prepExamples", p.example || "")}</td></tr>`)));
+    if (v.prepositionalPhrases && v.prepositionalPhrases.length) {
+      const ppTitle = activeBook && activeBook.id === "b1" ? "Prepositional phrases" : "Phrases and collocations";
+      const ppCol2 = activeBook && activeBook.id === "b1" ? "Example" : "Collocations";
+      cols.push(table(ppTitle, ["Phrase", ppCol2], v.prepositionalPhrases.map((p) => `<tr><td><span class="inline-term">${esc(p.phrase)}${speakBtn(p.phrase)}</span>${vi("preps", p.phrase)}</td><td>${esc(p.example || "")}${vi("prepExamples", p.example || "")}</td></tr>`)));
+    }
+    if (v.idioms && v.idioms.length)
+      cols.push(table("Idioms", ["Idiom", "Meaning"], v.idioms.map((p) => `<tr><td><span class="inline-term">${esc(p.idiom)}${speakBtn(p.idiom)}</span></td><td>${esc(p.meaning || "")}${vi("idioms", p.idiom)}</td></tr>`)));
     if (v.wordFormation && v.wordFormation.length)
       cols.push(table("Word formation", ["Root", "Derived forms"], v.wordFormation.map((w) => `<tr><td>${esc(w.root)}${vi("wfRoots", w.root)}</td><td><div class="word-chips">${(w.forms || []).map((f) => `<span class="word-chip wp-chip">${esc(f)}${vi("wfForms", f, "vi-inline")}</span>`).join("")}</div></td></tr>`)));
     if (v.wordPatterns && v.wordPatterns.length) {
@@ -1100,7 +1260,9 @@
       if (cat === "all" || cat === "phrasal")
         (v.phrasalVerbs || []).forEach((i) => cards.push({ id: `${u.id}:phrasal:${i.verb}`, unit: ut, cat: "Phrasal verb", front: i.verb, sub: "phrasal verb", back: i.meaning || "", viBucket: "phrasals", viKey: i.verb }));
       if (cat === "all" || cat === "prepositional")
-        (v.prepositionalPhrases || []).forEach((i) => cards.push({ id: `${u.id}:prep:${i.phrase}`, unit: ut, cat: "Prepositional phrase", front: i.phrase, sub: "prepositional phrase", back: i.example || "Use it in a sentence", viBucket: "preps", viKey: i.phrase }));
+        (v.prepositionalPhrases || []).forEach((i) => cards.push({ id: `${u.id}:prep:${i.phrase}`, unit: ut, cat: activeBook && activeBook.id === "b1" ? "Prepositional phrase" : "Phrase / collocation", front: i.phrase, sub: activeBook && activeBook.id === "b1" ? "prepositional phrase" : "collocation", back: i.example || "Use it in a sentence", viBucket: "preps", viKey: i.phrase }));
+      if (cat === "all" || cat === "idiom")
+        (v.idioms || []).forEach((i) => cards.push({ id: `${u.id}:idiom:${i.idiom}`, unit: ut, cat: "Idiom", front: i.idiom, sub: "idiom", back: i.meaning || "", viBucket: "idioms", viKey: i.idiom }));
       if (cat === "all" || cat === "formation")
         (v.wordFormation || []).forEach((i) => cards.push({ id: `${u.id}:form:${i.root}`, unit: ut, cat: "Word formation", front: i.root.toUpperCase(), sub: "root word", back: (i.forms || []).join(", "), viBucket: "wfRoots", viKey: i.root }));
     });
@@ -1115,7 +1277,8 @@
     const card = fc.cards[fc.index];
     const mastered = fc.cards.filter((c) => state.progress.masteredCards[c.id]).length;
     const isM = card && state.progress.masteredCards[card.id];
-    const cats = [["all", "All"], ["topic", "Topic"], ["phrasal", "Phrasal verbs"], ["prepositional", "Prepositional"], ["formation", "Word formation"]];
+    const hasIdioms = (fc.units || []).some((u) => u.vocabulary && u.vocabulary.idioms && u.vocabulary.idioms.length);
+    const cats = [["all", "All"], ["topic", "Topic"], ["phrasal", "Phrasal verbs"], ["prepositional", activeBook && activeBook.id === "b1" ? "Prepositional" : "Collocations"], ...(hasIdioms ? [["idiom", "Idioms"]] : []), ["formation", "Word formation"]];
 
     let stage = `<div class="card empty" style="width:100%;max-width:720px"><p>No cards in this category.</p></div>`;
     if (card && fc.mode === "flip") {
@@ -1930,6 +2093,7 @@
         s.checked = true;
         s.revealed = false;
         s.score = score;
+        bumpStreak();
         save();
         rerenderCard(card);
         afterProgress();
@@ -2701,10 +2865,50 @@
   function renderVerbs(query) {
     const q = (query || "").trim().toLowerCase();
     const rows = q ? IRREGULAR_VERBS.filter((r) => r.some((c) => c.toLowerCase().includes(q))) : IRREGULAR_VERBS;
-    $("#verbsCount").textContent = `${rows.length} of ${IRREGULAR_VERBS.length}`;
-    $("#verbsHost").innerHTML = rows.length
-      ? `<table class="table"><thead><tr><th>Base form</th><th>Past simple</th><th>Past participle</th><th style="width:48px"></th></tr></thead><tbody>${rows.map(([a, b, c]) => `<tr><td>${hl(a, q)}${vi("irregularVerbs", a)}</td><td>${hl(b, q)}</td><td>${hl(c, q)}</td><td>${speakBtn(`${a}, ${b.split("/")[0].trim()}, ${c.split("/")[0].trim()}`, `Pronounce ${a} – ${b} – ${c}`)}</td></tr>`).join("")}</tbody></table>`
-      : `<div class="palette-empty">No irregular verbs match “${esc(query)}”.</div>`;
+    const host = $("#verbsHost");
+    const jump = $("#verbsJump");
+    $("#verbsCount").textContent = `${rows.length} / ${IRREGULAR_VERBS.length}`;
+    if (!rows.length) {
+      if (jump) { jump.innerHTML = ""; jump.hidden = true; }
+      host.innerHTML = `<div class="palette-empty">No irregular verbs match “${esc(query)}”.</div>`;
+      return;
+    }
+    const groups = new Map();
+    for (const row of rows) {
+      const letter = (row[0][0] || "").toUpperCase();
+      if (!groups.has(letter)) groups.set(letter, []);
+      groups.get(letter).push(row);
+    }
+    const letters = [...groups.keys()];
+    const head = `<div class="verbs-cols" aria-hidden="true"><span></span><span>Base form</span><span>Past simple</span><span>Past participle</span><span></span></div>`;
+    const body = letters.map((letter) => {
+      const items = groups.get(letter).map(([a, b, c]) => {
+        const say = `${a}, ${b.split("/")[0].trim()}, ${c.split("/")[0].trim()}`;
+        return `<div class="verb-row" role="button" tabindex="0" data-verb-say="${esc(say)}" title="Click to hear UK pronunciation"><span class="verb-cell-base"><span class="verb-base">${hl(a, q)}</span>${vi("irregularVerbs", a)}</span><span>${hl(b, q)}</span><span>${hl(c, q)}</span><span class="verb-spk-cell">${speakBtn(say, `Pronounce ${a} – ${b} – ${c}`)}</span></div>`;
+      }).join("");
+      return `<section class="verb-group" id="verb-sec-${esc(letter)}" data-letter="${esc(letter)}"><div class="vg-letter" aria-hidden="true">${esc(letter)}</div><div class="vg-list">${items}</div></section>`;
+    }).join("");
+    if (jump) {
+      jump.hidden = letters.length <= 1;
+      jump.innerHTML = letters.map((l, i) => `<button type="button" class="vj-btn${i === 0 ? " active" : ""}" data-jump-letter="${esc(l)}">${esc(l)}</button>`).join("");
+    }
+    host.innerHTML = `${head}<div class="verbs-groups">${body}</div>`;
+    host.scrollTop = 0;
+  }
+  function updateActiveVerbLetter() {
+    const host = $("#verbsHost");
+    const jump = $("#verbsJump");
+    if (!host || !jump || jump.hidden) return;
+    const cols = host.querySelector(".verbs-cols");
+    const offset = (cols ? cols.offsetHeight : 0) + 18;
+    const sections = host.querySelectorAll(".verb-group");
+    let current = sections[0]?.dataset.letter || "";
+    const hostTop = host.getBoundingClientRect().top + offset;
+    for (const sec of sections) {
+      if (sec.getBoundingClientRect().top <= hostTop) current = sec.dataset.letter;
+      else break;
+    }
+    jump.querySelectorAll(".vj-btn").forEach((b) => b.classList.toggle("active", b.dataset.jumpLetter === current));
   }
 
   function openSettings() {
@@ -2761,6 +2965,7 @@
       const outSt = $("#cloudOutStatus");
       const st = $("#cloudStatus");
       if (!out || !inn) return;
+      const sbAv = $("#sbCloudAv"), sbInit = $("#sbCloudInit"), sbName = $("#sbCloudName"), sbSub = $("#sbCloudSub"), sbDot = $("#sbCloudDot");
       if (user) {
         out.hidden = true;
         inn.hidden = false;
@@ -2774,20 +2979,38 @@
           st.className = `cloud-status ${status === "syncing" ? "syncing" : status === "error" ? "error" : ""}`;
           st.textContent = msg || "Synced to cloud";
         }
+        const label = user.displayName || (user.email ? user.email.split("@")[0] : "Account");
+        const initials = label.replace(/[^a-zA-Z0-9\s]/g, "").trim().split(/\s+/).slice(0, 2).map((p) => p[0] || "").join("").toUpperCase() || "G";
+        if (sbAv) { sbAv.src = user.photoURL || ""; sbAv.hidden = !user.photoURL; }
+        if (sbInit) { sbInit.classList.remove("sb-av-google"); sbInit.textContent = initials; sbInit.hidden = !!user.photoURL; }
+        if (sbName) sbName.textContent = label;
+        if (sbDot) sbDot.className = `cloud-dot ${status === "syncing" ? "syncing" : status === "error" ? "error" : "synced"}`;
+        if (sbSub) sbSub.textContent = status === "syncing" ? "Saving…" : status === "error" ? "Offline" : "Synced live";
       } else {
         out.hidden = false;
         inn.hidden = true;
+        if (sbAv) { sbAv.src = ""; sbAv.hidden = true; }
+        if (sbInit) {
+          sbInit.classList.add("sb-av-google");
+          sbInit.innerHTML = `<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/><path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/></svg>`;
+          sbInit.hidden = false;
+        }
+        if (sbName) sbName.textContent = "Sign in with Google";
+        if (sbDot) sbDot.className = `cloud-dot ${status === "error" ? "error" : ""}`;
+        if (sbSub) sbSub.textContent = "Sync across devices";
         if (outSt) {
           outSt.className = `cloud-status ${status === "signing-in" ? "syncing" : status === "error" ? "error" : ""}`;
           outSt.textContent = msg || "";
         }
       }
+      const hg = $("#homeGreeting");
+      if (hg) hg.textContent = getGreeting();
     };
     const updateBookBrand = () => {
       if (!activeBook) return;
       document.title = `${activeBook.title} — ${activeBook.subtitle}`;
       const bt = $("#brandTitle"), bs = $("#brandSub");
-      if (bt) bt.textContent = activeBook.title;
+      if (bt) bt.textContent = "Destination";
       if (bs) bs.textContent = activeBook.subtitle;
       const sw = $("#bookSwitcher");
       if (sw) sw.value = activeBook.id;
@@ -2817,6 +3040,8 @@
       state.quiz.selected = [];
       state.mistakesUi.unitFilter = "all";
       state.mistakesUi.index = 0;
+      const mainEl = $("#main");
+      if (mainEl) { mainEl.dataset.bookId = ""; mainEl.dataset.unitId = ""; }
       if (window.DB1_CLOUD && window.DB1_CLOUD.setBook) window.DB1_CLOUD.setBook(book.id);
       updateBookBrand();
       renderSidebar();
@@ -2859,6 +3084,13 @@
     });
     const gOut = $("#btnGoogleSignOut");
     if (gOut) gOut.addEventListener("click", () => window.DB1_CLOUD && window.DB1_CLOUD.signOut());
+    const sbAcc = $("#sbAccountBtn");
+    if (sbAcc) sbAcc.addEventListener("click", () => {
+      const user = window.DB1_CLOUD && window.DB1_CLOUD.getUser && window.DB1_CLOUD.getUser();
+      if (user) { closeDrawer(); openSettings(); }
+      else if (window.DB1_CLOUD) window.DB1_CLOUD.signIn();
+      else toast("Cloud sync is unavailable offline.");
+    });
     if (window.DB1_CLOUD) bindCloud();
     else window.addEventListener("db1-cloud-ready", bindCloud, { once: true });
 
@@ -2898,6 +3130,25 @@
         closeDrawer();
         return openVerbs();
       }
+      const ab = e.target.closest("[data-open-about]");
+      if (ab) {
+        e.preventDefault();
+        closeDrawer();
+        const m = $("#aboutModal");
+        if (m) m.hidden = false;
+        return;
+      }
+      const sb = e.target.closest("[data-switch-book]");
+      if (sb && !sb.disabled) {
+        e.preventDefault();
+        return switchBook(sb.dataset.switchBook);
+      }
+      const os = e.target.closest("[data-open-settings]");
+      if (os) {
+        e.preventDefault();
+        closeDrawer();
+        return openSettings();
+      }
       if (e.target.closest("[data-close]")) return (e.target.closest(".overlay").hidden = true);
       if (e.target.classList.contains("overlay")) e.target.hidden = true;
     });
@@ -2922,8 +3173,33 @@
       }
     });
 
-    // Verbs search
+    // Verbs search & A–Z quick-jump
     $("#verbsInput").addEventListener("input", (e) => renderVerbs(e.target.value));
+    $("#verbsJump")?.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-jump-letter]");
+      if (!btn) return;
+      const host = $("#verbsHost");
+      const target = host.querySelector(`.verb-group[data-letter="${btn.dataset.jumpLetter}"]`);
+      if (!target) return;
+      const cols = host.querySelector(".verbs-cols");
+      const top = Math.max(0, target.offsetTop - (cols ? cols.offsetHeight : 0));
+      host.scrollTo({ top, behavior: "smooth" });
+      $$("#verbsJump .vj-btn").forEach((b) => b.classList.toggle("active", b === btn));
+    });
+    $("#verbsHost")?.addEventListener("scroll", updateActiveVerbLetter, { passive: true });
+    $("#verbsHost")?.addEventListener("click", (e) => {
+      if (e.target.closest("[data-speak]")) return;
+      const row = e.target.closest(".verb-row[data-verb-say]");
+      if (row) speak(row.dataset.verbSay);
+    });
+    $("#verbsHost")?.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      if (e.target.closest("[data-speak]")) return;
+      const row = e.target.closest(".verb-row[data-verb-say]");
+      if (!row) return;
+      e.preventDefault();
+      speak(row.dataset.verbSay);
+    });
 
     // Settings
     $("#topSettings").addEventListener("click", () => (closeDrawer(), openSettings()));
@@ -3046,6 +3322,9 @@
 
     window.addEventListener("hashchange", render);
     render();
+    if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
+      navigator.serviceWorker.register("sw.js").catch(() => {});
+    }
   }
 
   document.addEventListener("DOMContentLoaded", init);

@@ -1,0 +1,468 @@
+{
+  "id": "revision-test-4",
+  "number": 4,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 4",
+  "subtitle": "Units 13–16",
+  "unitsCovered": [
+    13,
+    14,
+    15,
+    16
+  ],
+  "bookPages": "271-272",
+  "pdfPages": [
+    271,
+    272
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Don't spill your drink on my new tablecloth because it'll never come ___.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The accusation that we have wasted public money on this project is entirely ___ foundation.",
+          "answers": [
+            [
+              "without"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Mrs Gallagher looked ___ if she'd had some really bad news.",
+          "answers": [
+            [
+              "as"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "After being unemployed for over a year, Jordan found a job at ___ last.",
+          "answers": [
+            [
+              "long"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Our new car is ___ near as economical as our last one.",
+          "answers": [
+            [
+              "nowhere"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I think we should set the tent ___ over there, in the shade.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Don't worry – we'll be there on the fifth, no ___ what.",
+          "answers": [
+            [
+              "matter"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I didn't make any money on my investment, but at least I just about ___ even.",
+          "answers": [
+            [
+              "broke"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "It was very satisfying to watch our house being built and see it ___ shape.",
+          "answers": [
+            [
+              "take"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "This area is rich ___ minerals and oil.",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "For each question, write one word which can be used in all three sentences. (1 mark per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "If you're going to roll pastry, you need a flat ___ to do it on.\nThe formula for finding the ___ area of a cube is 6x², where x is the length of one side.\nKelly seems calm on the ___, but I think she's actually quite upset.",
+          "answers": [
+            "surface"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I don't like parties because I've never been very good at ___ talk.\nI wish you wouldn't try to make me look ___ in front of other people.\nWe sat up chatting into the ___ hours.",
+          "answers": [
+            "small"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "The sofa we ordered is too ___ to get into the living room.\nThe escaped prisoner is still at ___ and the public are advised not to approach him.\nThe company's success is due, in ___ part, to providing a high-quality service.",
+          "answers": [
+            "large"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Something has left a ___ on the car.\nYou'll have to be quick off the ___ in the sales if you want the real bargains.\nAt the halfway ___, Richardson was in the lead.",
+          "answers": [
+            "mark"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I've got quite a ___ on at work at the moment.\nGetting married obviously just wasn't my ___ in life.\nI paid £10 for the ___ at that boot sale last Sunday.",
+          "answers": [
+            "lot"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "I'm planning to go to the funeral, just to ___ my last respects.\nI was surprised when Caleb said I looked nice because he doesn't usually ___ me compliments.\nI might not have a lot of money, but I always make sure I ___ my way.",
+          "answers": [
+            "pay"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 17,
+          "prompt": "The form should be completed by the head of the ___.",
+          "hint": "HOUSE",
+          "answers": [
+            [
+              "household"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "This incident could have done ___ damage to relations between the two countries.",
+          "hint": "REPAIR",
+          "answers": [
+            [
+              "irreparable"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "Get the juice I like that doesn't have any artificial ___.",
+          "hint": "ADD",
+          "answers": [
+            [
+              "additives"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I always seem to be ___ at the bank at the end of the month.",
+          "hint": "DRAW",
+          "answers": [
+            [
+              "overdrawn"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "It's important that journalists try to remain ___ when reporting a story.",
+          "hint": "OBJECT",
+          "answers": [
+            [
+              "objective"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "The ___ of Professor Ogden's knowledge impresses everyone who meets him.",
+          "hint": "BROAD",
+          "answers": [
+            [
+              "breadth"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I don't know if people today are more ___ than people were in the past.",
+          "hint": "MATERIAL",
+          "answers": [
+            [
+              "materialistic"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "The interviewer asked the 107-year-old man what the secret of his ___ was.",
+          "hint": "LONG",
+          "answers": [
+            [
+              "longevity"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "The next step is to soak the leather in water to ___ it.",
+          "hint": "SOFT",
+          "answers": [
+            [
+              "soften"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "It's a shame when a ___ of football hooligans spoil the game for the rest of us.",
+          "hint": "MINOR",
+          "answers": [
+            [
+              "minority"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "You should have told me you were having problems with the homework.",
+          "keyword": "rather",
+          "prefix": "I",
+          "suffix": "you were having problems with the homework.",
+          "answers": [
+            "would rather you had told me",
+            "'d rather you had told me",
+            "would rather you'd told me",
+            "'d rather you'd told me"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "Dickens is a much better writer than Trollope.",
+          "keyword": "like",
+          "prefix": "Trollope is",
+          "suffix": "Dickens.",
+          "answers": [
+            "nothing like as good a writer as"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "I have tried very hard to learn how to play chess but I can't.",
+          "keyword": "matter",
+          "prefix": "It seems that",
+          "suffix": "I still can't learn how to play chess.",
+          "answers": [
+            "no matter how hard I try",
+            "no matter how hard I try,"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "Please don't tell anyone about this for the time being.",
+          "keyword": "sooner",
+          "prefix": "I",
+          "suffix": "let anyone know about this for the time being.",
+          "answers": [
+            "would sooner you didn't",
+            "'d sooner you didn't",
+            "would sooner you did not"
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "The amount we've saved is very small compared to how much we owe.",
+          "keyword": "ocean",
+          "prefix": "The amount we've saved is",
+          "suffix": "compared to how much we owe.",
+          "answers": [
+            "a drop in the ocean"
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "It's a shame we can't get more people to support our campaign.",
+          "keyword": "drum",
+          "prefix": "I wish",
+          "suffix": "support for our campaign.",
+          "answers": [
+            "we were able to drum up more",
+            "we could drum up more"
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "The number of violent crimes around here has risen dramatically recently.",
+          "keyword": "sharp",
+          "prefix": "There",
+          "suffix": "the number of violent crimes around here recently.",
+          "answers": [
+            "has been a sharp rise in",
+            "has been a sharp increase in",
+            "'s been a sharp rise in",
+            "'s been a sharp increase in"
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "My new job is much more satisfying than any job I've ever had.",
+          "keyword": "away",
+          "prefix": "My new job is",
+          "suffix": "one I've ever had.",
+          "answers": [
+            "by far and away the most satisfying",
+            "far and away the most satisfying"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Let's go to the beach – it's ___ a day to sit indoors.",
+          "options": [
+            "nice enough",
+            "too nice",
+            "so nice",
+            "such nice"
+          ],
+          "answer": "too nice"
+        },
+        {
+          "num": 36,
+          "prompt": "Old Mrs Duckworth was coming down the road, weighed ___ with bags of shopping.",
+          "options": [
+            "down",
+            "out",
+            "on",
+            "off"
+          ],
+          "answer": "down"
+        },
+        {
+          "num": 37,
+          "prompt": "Everyone in our street seems to think that it's very important to ___ up with the Joneses.",
+          "options": [
+            "get",
+            "set",
+            "keep",
+            "stay"
+          ],
+          "answer": "keep"
+        },
+        {
+          "num": 38,
+          "prompt": "When we were in Athens, I bought a ___ statuette.",
+          "options": [
+            "white, beautiful, marble, little",
+            "marble, beautiful, little, white",
+            "beautiful, little, marble, white",
+            "beautiful, little, white, marble"
+          ],
+          "answer": "beautiful, little, white, marble"
+        },
+        {
+          "num": 39,
+          "prompt": "Can you get those aspirin that ___ in water, because I can't take the others?",
+          "options": [
+            "dilute",
+            "dissolve",
+            "diminish",
+            "dispense"
+          ],
+          "answer": "dissolve"
+        },
+        {
+          "num": 40,
+          "prompt": "The house I was born in was ___ some time ago.",
+          "options": [
+            "evicted",
+            "smashed",
+            "ground",
+            "demolished"
+          ],
+          "answer": "demolished"
+        },
+        {
+          "num": 41,
+          "prompt": "I wish I ___ there to see Gabriel's face when you told him!",
+          "options": [
+            "can be",
+            "would have been",
+            "would be",
+            "could have been"
+          ],
+          "answer": "could have been"
+        },
+        {
+          "num": 42,
+          "prompt": "I'll just ___ some ice to go in our drinks.",
+          "options": [
+            "crush",
+            "squeeze",
+            "squash",
+            "compact"
+          ],
+          "answer": "crush"
+        }
+      ]
+    }
+  ]
+}

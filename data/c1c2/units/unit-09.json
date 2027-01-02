@@ -1,0 +1,1298 @@
+{
+  "id": "unit-9",
+  "number": 9,
+  "type": "grammar",
+  "title": "Modals and semi-modals",
+  "bookPages": "70-75",
+  "pdfPages": [
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "lessons": [
+    {
+      "heading": "Modals and semi-modals overview",
+      "uses": [],
+      "helpfulHints": [
+        "The nine main modals (will, would, can, could, may, might, shall, should, must) have only one form (ie they do not change tense or person) and are followed by a simple or continuous bare infinitive (eg could + do, be doing, have done, have been doing). They can also be followed by a bare infinitive in the passive (eg could + be done, have been done).",
+        "Semi-modals have similar meanings to modals. They include: need (to), ought to, had better and have (got) to.",
+        "Some semi-modals, such as had better, do not change tense or person. Others, such as have (got) to, do.",
+        "Some semi-modals can be used in combination with modals, producing phrases such as might have to."
+      ]
+    },
+    {
+      "heading": "Ability",
+      "uses": [
+        {
+          "use": "Real ability: Current or general ability (can, can't)",
+          "example": "You can't really speak seven languages fluently, can you?"
+        },
+        {
+          "use": "Real ability: Past ability (could, couldn't)",
+          "example": "There's no way you could read when you were two!"
+        },
+        {
+          "use": "Real ability: Decisions made now about future ability (can, can't, could, couldn't)",
+          "example": "I can get you a paper when I go to the shop, if you like."
+        },
+        {
+          "use": "Real ability: Future ability (will/won't be able to)",
+          "example": "One day, maybe, all adults will be able to read and write."
+        },
+        {
+          "use": "Hypothetical ability: Current or general hypothetical ability (could, couldn't)",
+          "example": "I couldn't go on a quiz show. I'd be too scared!"
+        },
+        {
+          "use": "Hypothetical ability: Future hypothetical ability (could, couldn't)",
+          "example": "I could go with them to the cinema tomorrow but I won't because I've already seen the film."
+        },
+        {
+          "use": "Hypothetical ability: Past hypothetical ability (could have, couldn't have)",
+          "example": "They could have asked the Prime Minister much more searching questions. I wonder why they didn't."
+        }
+      ],
+      "watchOut": [
+        "The full negative form of modals is written as two words, eg *could not*. The exception is *cannot*, which is one word.",
+        "*Can* and *could* cannot be used as infinitives. We can use *to be able to* instead.\n✓ I'd love **to be able to** come with you to the cinema tomorrow but I just can't.",
+        "We don't usually use *could* for past ability on one occasion. We use *was/were able to*, *managed* or *succeeded*, etc.\n✓ Luckily, she **was able to** finish the article in time.\nHowever, with verbs such as *see, hear, feel*, etc we can use *could* for past ability on one occasion.\n✓ **I could see** that she was tired."
+      ]
+    },
+    {
+      "heading": "Permission",
+      "uses": [
+        {
+          "use": "Asking for permission (may, could, couldn't, can, can't)",
+          "example": "Can I finish watching this before I go to bed?"
+        },
+        {
+          "use": "Giving/refusing permission (may, may not, could, couldn't, can, can't)",
+          "example": "No, you can't."
+        }
+      ],
+      "watchOut": [
+        "*May* is more polite and formal than *could*, and *could* is more polite and formal than *can*.",
+        "We don't usually use modals to talk about past permission. We can use *was/were allowed to*.\n✓ We **were allowed to** buy one comic each.",
+        "However, we do use *could* to talk about past permission in reported speech. (see Unit 25 for more information)\n✓ Mum said we **could** buy one comic each."
+      ]
+    },
+    {
+      "heading": "Advice",
+      "uses": [
+        {
+          "use": "Asking for and giving advice (should, shouldn't, ought to, oughtn't to, had better)",
+          "example": "You should try to get that poem published."
+        }
+      ],
+      "watchOut": [
+        "We can only use *hadn't better* in questions.\n✓ **Hadn't** you **better** check that these facts are actually true?",
+        "We can also use *might/may as well* to give advice and make suggestions. This suggests that, although the suggestion is not perfect, there is no better option.\n✓ We **may as well** watch this as there's nothing else on."
+      ]
+    },
+    {
+      "heading": "Criticism",
+      "uses": [
+        {
+          "use": "Criticising past behaviour (should have, shouldn't have, ought to have, oughtn't to have)",
+          "example": "You shouldn't have spoken to Mrs Todd like that."
+        },
+        {
+          "use": "Expressing annoyance at past behaviour (could have, might have)",
+          "example": "You could/might have told me you were going to be late!"
+        },
+        {
+          "use": "Criticising general behaviour (will)",
+          "example": "He will slam the door every time he goes out."
+        },
+        {
+          "use": "Criticising a specific example of someone's general behaviour (would)",
+          "example": "You would take the car just when I wanted to go out."
+        }
+      ],
+      "watchOut": [
+        "We can also use *might as well* to suggest criticism.\n✓ I **might as well** be dead for all you care."
+      ]
+    },
+    {
+      "heading": "Obligation",
+      "uses": [
+        {
+          "use": "Current or general obligation (must, mustn't, have (got) to, need (to))",
+          "example": "You have to be a good communicator to be a press spokesperson."
+        },
+        {
+          "use": "A lack of current or general obligation (don't have to, haven't got to, needn't, don't need (to))",
+          "example": "You don't always need to have a degree to become a journalist."
+        },
+        {
+          "use": "Future obligation (will have to, must, mustn't, have (got) to, (will) need (to))",
+          "example": "You'll have to do quite a lot of research before you write this report."
+        },
+        {
+          "use": "A lack of future obligation (don't/won't have to, haven't got to, needn't, don't/won't need (to))",
+          "example": "I'm glad we won't have to write any more essays on this course."
+        },
+        {
+          "use": "Past obligation (had to, needed (to))",
+          "example": "We had to come up with three questions each."
+        },
+        {
+          "use": "A lack of past obligation (didn't have to, didn't need (to), needn't have)",
+          "example": "In the past, politicians didn't have to deal with being in a 24-hour media spotlight."
+        }
+      ],
+      "watchOut": [
+        "We are more likely to use *must* for personal obligation (making our own decision about what we must do) and *have to* for external obligation (someone else making a decision about what we must do).",
+        "Using *must* for questions is extremely formal. We usually use *have to*.\n✓ **Do** you **have to** have a degree to be a journalist?",
+        "*Mustn't* is used for prohibition. *Don't have to* is used for a lack of obligation.",
+        "We can use *didn't have to* and *didn't need to* for things that we did or didn't actually do. However, we only use *needn't have done* for things that we actually did but weren't obliged to do."
+      ]
+    },
+    {
+      "heading": "Degrees of certainty",
+      "uses": [
+        {
+          "use": "Certainty (or near certainty) about now, the future or generally (will, would, must, can, can't, could, couldn't)",
+          "example": "'There's someone at the door.' 'That'll be the postman.' 'It can't be. He's already been.'"
+        },
+        {
+          "use": "Certainty (or near certainty) about the past (will have, won't have, would have, wouldn't have, must have, can't have, couldn't have)",
+          "example": "'They won't have heard the news, will they?' 'They must have heard by now, surely.'"
+        },
+        {
+          "use": "Probability about now, the future or generally (should, shouldn't, ought to, oughtn't to, may/might well (not), could well, might easily)",
+          "example": "'The weather should be good tomorrow, shouldn't it?' 'Actually, the forecast said it may well rain.'"
+        },
+        {
+          "use": "Probability about the past (should have, shouldn't have, ought to have, oughtn't to have, may/might well (not) have, might easily (not) have)",
+          "example": "'Jan should have finished writing her article by now, shouldn't she?' 'She may well have done, but I haven't seen it yet.'"
+        },
+        {
+          "use": "Possibility about now, the future or generally (could, may (not), might, mightn't, may/might/could just)",
+          "example": "I might (just) have time to get to the library before it closes."
+        },
+        {
+          "use": "Possibility about the real past (could have, may (not) have, might have, mightn't have)",
+          "example": "Jim might not have checked his e-mail yet."
+        }
+      ],
+      "watchOut": [
+        "*should* and *should have* can be used in *that* clauses after words expressing importance and reactions.\n✓ It's strange that you **should** say that. ✓ Was it necessary that Alan **should have been invited** to the meeting?"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct word or phrase. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You ___ really talk when you were one year old, ___ you?",
+          "options": [
+            "can't / can",
+            "couldn't / could",
+            "can't / could",
+            "couldn't / can"
+          ],
+          "answer": "couldn't / could"
+        },
+        {
+          "num": 2,
+          "prompt": "We ___ give you a lift home tonight, if you want.",
+          "options": [
+            "can",
+            "could",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 3,
+          "prompt": "I wish I ___ speak Russian, then ___ read Tolstoy in the original.",
+          "options": [
+            "can / I'd be able to",
+            "could / I'd be able to",
+            "could / I could",
+            "could / both"
+          ],
+          "answer": "could / both"
+        },
+        {
+          "num": 4,
+          "prompt": "Excuse me, ___ you tell me how to get to the leisure centre from here?",
+          "options": [
+            "could",
+            "may",
+            "both"
+          ],
+          "answer": "could"
+        },
+        {
+          "num": 5,
+          "prompt": "I'm afraid we ___ come to the wedding after all.",
+          "options": [
+            "can't",
+            "won't be able to",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 6,
+          "prompt": "Thankfully, we ___ get to the airport just in time so we didn't miss the plane.",
+          "options": [
+            "could",
+            "managed to",
+            "both"
+          ],
+          "answer": "managed to"
+        },
+        {
+          "num": 7,
+          "prompt": "Dawn couldn't ___ to the barbecue as she had to work.",
+          "options": [
+            "go",
+            "have gone",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 8,
+          "prompt": "Would you like to ___ buy the flat you're renting?",
+          "options": [
+            "could",
+            "be able to",
+            "both"
+          ],
+          "answer": "be able to"
+        },
+        {
+          "num": 9,
+          "prompt": "In a thousand years, ___ travel faster than the speed of light?",
+          "options": [
+            "can humans",
+            "will humans be able to",
+            "both"
+          ],
+          "answer": "will humans be able to"
+        },
+        {
+          "num": 10,
+          "prompt": "'Mum, can I watch TV and do my homework later?'\n'No, you ___ not!'",
+          "options": [
+            "may",
+            "might",
+            "both"
+          ],
+          "answer": "may"
+        },
+        {
+          "num": 11,
+          "prompt": "We could ___ the last train after all, but of course we didn't know that at the time.",
+          "options": [
+            "catch",
+            "have caught",
+            "both"
+          ],
+          "answer": "have caught"
+        },
+        {
+          "num": 12,
+          "prompt": "___ I at least stay up till the end of the film?",
+          "options": [
+            "Mayn't",
+            "Can't",
+            "both"
+          ],
+          "answer": "Can't"
+        },
+        {
+          "num": 13,
+          "prompt": "Everyone ___ tell that Julie was upset about something.",
+          "options": [
+            "could",
+            "was able to",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 14,
+          "prompt": "___ I open the window, please? It's a little stuffy in here.",
+          "options": [
+            "May",
+            "Can",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 15,
+          "prompt": "Because we had guests last Saturday, the kids ___ stay up till midnight.",
+          "options": [
+            "could",
+            "were allowed to",
+            "both"
+          ],
+          "answer": "were allowed to"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write a verb from the box in the correct form in each gap.",
+      "type": "fill-blank",
+      "wordBank": [
+        "do",
+        "eat",
+        "feel",
+        "go",
+        "have",
+        "invite",
+        "provide",
+        "recover",
+        "sit",
+        "speak",
+        "stand",
+        "work"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It seems there's nothing anybody can ___ to stop the conflict escalating further.",
+          "answers": [
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "She couldn't ___ anything in her left arm for about two hours. She said it was completely numb.",
+          "answers": [
+            [
+              "feel"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I don't think the Prime Minister will ever manage ___ from this scandal.",
+          "answers": [
+            [
+              "to recover"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Can I ___ Tracy round after tea? We want to play my new computer game.",
+          "answers": [
+            [
+              "invite"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Liz has had another ice cream so why can't I ___ one? It's not fair!",
+          "answers": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "When I was a child, my brothers and sisters and I weren't allowed ___ with the grown-ups except on special occasions.",
+          "answers": [
+            [
+              "to sit",
+              "to eat"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Darren's allergic to wheat, so he can't ___ bread under any circumstances.",
+          "answers": [
+            [
+              "eat",
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Dominic had said he spoke German, but when we got there it turned out he couldn't ___ a word!",
+          "answers": [
+            [
+              "speak"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I'd love to be able ___ from home, but in my job it's just not possible.",
+          "answers": [
+            [
+              "to work"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "James could ___ for Parliament at the last election – he had enough support – but he wasn't willing to sacrifice his privacy.",
+          "answers": [
+            [
+              "have stood"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "A small cot for babies can ___ if you ask at reception.",
+          "answers": [
+            [
+              "be provided"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "We couldn't ___ to the concert anyway as Jamie wasn't very well.",
+          "answers": [
+            [
+              "have gone"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "If the word in bold is correct, put a tick. If it is incorrect, rewrite it correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Shouldn't you **getting** planning permission before you start building?",
+          "answers": [
+            "get"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Gavin really ought not to **be** worn casual clothes to the interview last week.",
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "She might have **gave** us a call to let us know she was all right.",
+          "answers": [
+            "given"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You **should** better get a second opinion before you do anything drastic like knock down a supporting wall.",
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I don't think you **must** go to school today if you're not feeling well.",
+          "answers": [
+            "should"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We definitely **should** not judge Karen until we know exactly what happened.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I probably won't get the job but I **should** as well apply for it, I suppose.",
+          "answers": [
+            "might",
+            "may"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You **could** have told us you'd changed your mind about the holiday. How are we going to find a fourth person at this late stage?",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "We had **rather** book the tickets now, hadn't we? They might have sold out on the day.",
+          "answers": [
+            "better"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Terry **would** leave his bedroom in such a mess all the time. It's just not good enough.",
+          "answers": [
+            "will"
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Michael was late, but then again he **will** be.",
+          "answers": [
+            "would"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "You **may** have asked me if I wanted to come with you! You know I need to go to the bank!",
+          "answers": [
+            "might",
+            "could",
+            "should"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write a word or short phrase in each gap so that the second sentence has a similar meaning to the first sentence.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I would suggest seeing a doctor if it doesn't clear up.\nYou had ___ a doctor if it doesn't clear up.",
+          "answers": [
+            [
+              "better see"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It was typical of Jerry to forget to feed the cat, wasn't it?\nJerry ___ to feed the cat, ___ he?",
+          "answers": [
+            [
+              "would forget"
+            ],
+            [
+              "wouldn't"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm annoyed Diana didn't invite us to her engagement party.\nDiana ___ us to her engagement party.",
+          "answers": [
+            [
+              "might have invited",
+              "could have invited",
+              "ought to have invited",
+              "should have invited"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Buying a yellow car was a mistake – everyone thinks I drive a taxi!\nI ___ a yellow car – everyone thinks I drive a taxi!",
+          "answers": [
+            [
+              "oughtn't to have bought",
+              "shouldn't have bought"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Teenagers are noisy, aren't they?\nTeenagers ___ make so much noise, ___ they?",
+          "answers": [
+            [
+              "will",
+              "do"
+            ],
+            [
+              "won't",
+              "don't"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It won't harm us to see what special offers are on at the moment.\nWe ___ what special offers are on at the moment.",
+          "answers": [
+            [
+              "might as well see",
+              "may as well see"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Don't you think you should type that essay, rather than write it in pen?\n___ better type that essay, rather than write it in pen?",
+          "answers": [
+            [
+              "Hadn't you"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It would probably have been a good idea if you'd asked Dad what he thought.\nYou ___ to ___ Dad what he thought.",
+          "answers": [
+            [
+              "probably ought"
+            ],
+            [
+              "have asked"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Write a word from the box in each gap. You will need two of the words twice.",
+      "type": "fill-blank",
+      "wordBank": [
+        "doesn't",
+        "got",
+        "had",
+        "has",
+        "have",
+        "must",
+        "needn't",
+        "will"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ have bothered preparing so much food; nobody ate anything anyway.",
+          "answers": [
+            [
+              "needn't"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Do you ___ to have that music on so loud? I can't concentrate!",
+          "answers": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You ___ call before you come round, as we'll definitely be in.",
+          "answers": [
+            [
+              "needn't"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It was difficult, but I knew I ___ to apologise.",
+          "answers": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Trisha ___ need to get a summer job as her parents are quite well-off.",
+          "answers": [
+            [
+              "doesn't"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ you have to be there in court yourself, or can a lawyer represent you?",
+          "answers": [
+            [
+              "Will"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We didn't ___ to wear a uniform to school today, so I went in jeans and a T-shirt.",
+          "answers": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I think Damien ___ to stay in hospital for the next four or five weeks.",
+          "answers": [
+            [
+              "has"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Children ___ not be left unattended under any circumstances.",
+          "answers": [
+            [
+              "must"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "We haven't ___ to move out for another six months, but we've started looking for a new place anyway.",
+          "answers": [
+            [
+              "got"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete using must, have to, need or need to in the correct form and the correct form of the words in brackets.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "You ___ (pay) me back now, but of course you can if you like!",
+          "answers": [
+            [
+              "don't have to pay",
+              "don't need to pay",
+              "needn't pay"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Dogs ___ (keep) on a leash at all times.",
+          "answers": [
+            [
+              "have to be kept",
+              "need to be kept",
+              "must be kept"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "If Linda ___ (pick up) from school tomorrow, maybe we could spend the afternoon in town.",
+          "answers": [
+            [
+              "doesn't have to be picked up",
+              "doesn't need to be picked up",
+              "needn't be picked up",
+              "doesn't need picking up"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We ___ (rely) on phone lines in the future as we'll all have mobile phones which connect to the Internet.",
+          "answers": [
+            [
+              "won't have to rely",
+              "won't need to rely"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The invitations ___ (send off) soon otherwise they won't get there in time.",
+          "answers": [
+            [
+              "must be sent off",
+              "will have to be sent off",
+              "need to be sent off",
+              "need sending off"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Sorry I'm late. I ___ (get) a few things from the supermarket on my way here.",
+          "answers": [
+            [
+              "had to get",
+              "needed to get"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "___ (you / make) a fuss to get your money back, or was the manager quite reasonable?",
+          "answers": [
+            [
+              "Did you have to make",
+              "Did you need to make"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You ___ (believe) everything Graham tells you. He's lied to me before.",
+          "answers": [
+            [
+              "mustn't believe"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Thankfully we ___ (put) Flossie in a cattery as our neighbours offered to feed her.",
+          "answers": [
+            [
+              "didn't have to put",
+              "didn't need to put"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "What time ___ (farmers / get up) every morning?",
+          "answers": [
+            [
+              "do farmers have to get up",
+              "do farmers need to get up",
+              "must farmers get up"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I'd hate ___ (commute) to work every morning and evening, wouldn't you?",
+          "answers": [
+            [
+              "to have to commute"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Although we took CDs with us we actually ___ (do) as there was no CD player to play them on.",
+          "answers": [
+            [
+              "needn't have done"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "passage": "**A tabloid editor speaks**\nAs editor of the most popular British tabloid, I need (1) ___ make sure we give our readers what they want. And what do they want? Scandal. It is my job to tell the readers when a celebrity has done something they should not have (2) ___, or when a politician (3) ___ to have done something but didn't. One accusation that is often levelled at tabloids is that we think we (4) ___ not need to worry about the truth, but that is just not true. I have (5) ___ be shown proof from at least two sources before I run a story. As a newspaper, you have (6) ___ to get your facts right and you (7) ___ not print a story just because you want it to be true. There are times when, in retrospect, we (8) ___ not have been so careful and could have broken a story days before we did, but we (9) ___ to have absolute proof first.\nI often get asked why so many celebrities sell their stories to us. The truth is that we tell them we are going to run a story about them anyway, so they realise they might as (10) ___ put their side of the story across. They know they (11) ___ definitely have to speak out at some point, so why wait? And, let's face it, celebrities need to (12) ___ talked about constantly or they stop being famous, so they (13) ___ not complain, in my view.\nWhat I would say to celebrities and politicians that do criticise tabloids is that you (14) ___ not fear us if you haven't done anything wrong. But if you have, you (15) ___ better look out, because we are going to catch you.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "done"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "ought",
+            "claims"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "do"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "got"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "must",
+            "should",
+            "dare"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "need",
+            "might"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "had",
+            "needed",
+            "wanted"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "well"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "will"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "be"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "should"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "should",
+            "need"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "had"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Circle the correct word or phrase. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'Did you hear a noise?'\n'___ probably be the cat.'",
+          "options": [
+            "That'll",
+            "That must",
+            "both"
+          ],
+          "answer": "That'll"
+        },
+        {
+          "num": 2,
+          "prompt": "'I had to walk all the way here.'\n'You must ___ exhausted. Put your feet up. I'll make us a nice cup of tea.'",
+          "options": [
+            "be",
+            "have been",
+            "both"
+          ],
+          "answer": "be"
+        },
+        {
+          "num": 3,
+          "prompt": "'Your favourite programme's on.'\n'It ___ be. It's only half past five.'",
+          "options": [
+            "mustn't",
+            "can't",
+            "both"
+          ],
+          "answer": "can't"
+        },
+        {
+          "num": 4,
+          "prompt": "'Andy made me redo every single one of the reports.'\n'You ___ have been furious.'",
+          "options": [
+            "must",
+            "can",
+            "both"
+          ],
+          "answer": "must"
+        },
+        {
+          "num": 5,
+          "prompt": "'Laura walked right past me in the street without saying a word.'\n'She ___ have seen you.'",
+          "options": [
+            "can't",
+            "couldn't",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 6,
+          "prompt": "'I can't believe I got the final question in the pop quiz wrong.'\n'Don't worry. I ___ have known the answer either.'",
+          "options": [
+            "wouldn't",
+            "won't",
+            "both"
+          ],
+          "answer": "wouldn't"
+        },
+        {
+          "num": 7,
+          "prompt": "'I can't wait to get that blue top tomorrow.'\n'I wouldn't get too excited. They only had one left, so they ___ well have sold out.'",
+          "options": [
+            "may",
+            "might",
+            "both"
+          ],
+          "answer": "both"
+        },
+        {
+          "num": 8,
+          "prompt": "'It's got very cold.'\n'Yes, I think it ___ easily snow tonight.'",
+          "options": [
+            "must",
+            "might",
+            "both"
+          ],
+          "answer": "might"
+        },
+        {
+          "num": 9,
+          "prompt": "'I can't wait till Roger gets here!'\n'He should ___ by now, so he'll be here in about an hour.'",
+          "options": [
+            "land",
+            "have landed",
+            "both"
+          ],
+          "answer": "have landed"
+        },
+        {
+          "num": 10,
+          "prompt": "'I hope they've got some tickets left.'\n'We ___ just be lucky and get the last two.'",
+          "options": [
+            "should",
+            "might",
+            "both"
+          ],
+          "answer": "might"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's possible that Greg didn't go to Swansea after all. **not**\nGreg ___ to Swansea after all.",
+          "answers": [
+            "may not have been",
+            "may not have gone",
+            "might not have been",
+            "might not have gone"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's quite likely that Sasha was lying about what Doug said. **well**\nSasha ___ about what Doug said.",
+          "answers": [
+            "may well have been lying",
+            "might well have been lying"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The most likely situation is that they awarded Grandpa the medal during the war. **must**\nGrandpa ___ during the war.",
+          "answers": [
+            "must have been awarded the medal"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'd be surprised if Derek has already arrived. **ought**\nDerek ___ yet.",
+          "answers": [
+            "ought not to have arrived"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Jake, is it definite that they haven't announced the winner yet? **will**\nJake, ___ announced yet?",
+          "answers": [
+            "will the winner definitely not have been"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It's highly likely that Stephen was listening. **may**\nStephen ___ listening.",
+          "answers": [
+            "may well have been"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It's not possible that Andrew is half Spanish. **be**\nAndrew ___ half Spanish.",
+          "answers": [
+            "couldn't be",
+            "can't be"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Even in a million years, we ___ go back in time.",
+          "options": [
+            "A couldn't",
+            "B can't",
+            "C won't be able to",
+            "D aren't able to"
+          ],
+          "answer": "C won't be able to"
+        },
+        {
+          "num": 2,
+          "prompt": "I ___ at the exam paper lying on Mr Gregson's desk, but I didn't want to risk it.",
+          "options": [
+            "A could look",
+            "B can look",
+            "C can have looked",
+            "D could have looked"
+          ],
+          "answer": "D could have looked"
+        },
+        {
+          "num": 3,
+          "prompt": "___ Eliot better tell his mum what happened?",
+          "options": [
+            "A Mustn't",
+            "B Oughtn't",
+            "C Shouldn't",
+            "D Hadn't"
+          ],
+          "answer": "D Hadn't"
+        },
+        {
+          "num": 4,
+          "prompt": "You ___ have let us know you'd changed your phone number.",
+          "options": [
+            "A may",
+            "B could",
+            "C would",
+            "D will"
+          ],
+          "answer": "B could"
+        },
+        {
+          "num": 5,
+          "prompt": "___ lectures at your university?",
+          "options": [
+            "A Haven't students got to have attended",
+            "B Needn't students have attended",
+            "C Mustn't students to attend",
+            "D Don't students have to attend"
+          ],
+          "answer": "D Don't students have to attend"
+        },
+        {
+          "num": 6,
+          "prompt": "We ___ as well try to sell this old sofa before throwing it out.",
+          "options": [
+            "A could",
+            "B should",
+            "C might",
+            "D can"
+          ],
+          "answer": "C might"
+        },
+        {
+          "num": 7,
+          "prompt": "Jeremy may well not ___ about the accident yet.",
+          "options": [
+            "A tell",
+            "B to tell",
+            "C have told",
+            "D have been told"
+          ],
+          "answer": "D have been told"
+        },
+        {
+          "num": 8,
+          "prompt": "It's essential that the documents ___ be destroyed immediately.",
+          "options": [
+            "A should",
+            "B would",
+            "C ought to",
+            "D had better"
+          ],
+          "answer": "A should"
+        },
+        {
+          "num": 9,
+          "prompt": "Luckily I ___ a new pair of sunglasses as I found mine at the bottom of a bag.",
+          "options": [
+            "A needn't have bought",
+            "B didn't need to buy",
+            "C needed not to buy",
+            "D hadn't to buy"
+          ],
+          "answer": "B didn't need to buy"
+        },
+        {
+          "num": 10,
+          "prompt": "I'm thinking of going on *Million Euro Spender*; I'd love to ___ spend a million euros in one day!",
+          "options": [
+            "A have to",
+            "B must",
+            "C can",
+            "D be able"
+          ],
+          "answer": "A have to"
+        }
+      ]
+    }
+  ]
+}

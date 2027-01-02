@@ -1,0 +1,2351 @@
+{
+  "id": "unit-26",
+  "number": 26,
+  "type": "vocabulary",
+  "title": "Preference and leisure activities",
+  "bookPages": "208-215",
+  "pdfPages": [
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "addiction",
+        "pos": "n",
+        "definition": "a strong need that someone feels to regularly take an illegal or harmful drug"
+      },
+      {
+        "word": "adore",
+        "pos": "v",
+        "definition": "to love someone/something very much"
+      },
+      {
+        "word": "anticipation",
+        "pos": "n",
+        "definition": "a feeling of excitement about something enjoyable that is going to happen soon"
+      },
+      {
+        "word": "appeal",
+        "pos": "v, n",
+        "definition": "(v) to ask people to do something or to behave in a particular way, especially in a difficult situation; if something appeals to you, you like it or want it; (n) a quality that something has that makes people like it or want it; a request for people to do something or to behave in a particular way"
+      },
+      {
+        "word": "arbitrary",
+        "pos": "adj",
+        "definition": "not based on any particular plan or done for any particular reason"
+      },
+      {
+        "word": "aspiration",
+        "pos": "n",
+        "definition": "something that you want to achieve, or the wish to achieve something"
+      },
+      {
+        "word": "bear",
+        "pos": "v",
+        "definition": "if you cannot bear something, you cannot accept or do it because it makes you very unhappy"
+      },
+      {
+        "word": "compulsory",
+        "pos": "adj",
+        "definition": "something that is compulsory must be done because of a rule or law"
+      },
+      {
+        "word": "content",
+        "pos": "adj",
+        "definition": "happy and satisfied with your life"
+      },
+      {
+        "word": "craving",
+        "pos": "n",
+        "definition": "a very strong feeling of wanting something"
+      },
+      {
+        "word": "decline",
+        "pos": "v",
+        "definition": "to say politely that you will not accept something or do something; to become less or worse"
+      },
+      {
+        "word": "dedicated",
+        "pos": "adj",
+        "definition": "spending all your time and effort on something"
+      },
+      {
+        "word": "delight",
+        "pos": "v",
+        "definition": "to give someone a lot of enjoyment or pleasure"
+      },
+      {
+        "word": "desire",
+        "pos": "v, n",
+        "definition": "(v) to want something; (n) a strong feeling of wanting to have or do something"
+      },
+      {
+        "word": "devote",
+        "pos": "v",
+        "definition": "to spend a lot of time or effort doing something; to use something such as money for a particular purpose"
+      },
+      {
+        "word": "differentiate",
+        "pos": "v",
+        "definition": "to see or show a difference between things"
+      },
+      {
+        "word": "envy",
+        "pos": "v, n",
+        "definition": "(v) to have the unhappy feeling of wanting to be like someone else or have what they have; (n) the unhappy feeling you have when you want very much to do something that someone else does or have something that they have"
+      },
+      {
+        "word": "fancy",
+        "pos": "v",
+        "definition": "to want to have or do something"
+      },
+      {
+        "word": "fascination",
+        "pos": "n",
+        "definition": "the state of being very interested in something or attracted by something"
+      },
+      {
+        "word": "favour",
+        "pos": "v, n",
+        "definition": "(v) to support an idea and believe that it is better than other ideas that have been suggested; to help someone and give them an advantage in an unfair way; (n) something that you do for someone in order to help them"
+      },
+      {
+        "word": "greedy",
+        "pos": "adj",
+        "definition": "wanting more money, things or power than you need"
+      },
+      {
+        "word": "impulse",
+        "pos": "n",
+        "definition": "a sudden strong feeling that you must do something"
+      },
+      {
+        "word": "inclined",
+        "pos": "adj",
+        "definition": "feeling that you want to do something"
+      },
+      {
+        "word": "liking",
+        "pos": "n",
+        "definition": "a feeling of enjoying or liking something"
+      },
+      {
+        "word": "mediocre",
+        "pos": "adj",
+        "definition": "average or below average in quality"
+      },
+      {
+        "word": "motive",
+        "pos": "n",
+        "definition": "the reason you do something"
+      },
+      {
+        "word": "mundane",
+        "pos": "adj",
+        "definition": "ordinary and not interesting or exciting, especially because it happens too regularly"
+      },
+      {
+        "word": "obsessed",
+        "pos": "adj",
+        "definition": "considering someone or something as so important that you are always thinking about them, in a way that seems extreme to other people"
+      },
+      {
+        "word": "optional",
+        "pos": "adj",
+        "definition": "something that is optional is available or possible if you want it, but you do not have to have it or do it"
+      },
+      {
+        "word": "passion",
+        "pos": "n",
+        "definition": "a strong enthusiasm or interest"
+      },
+      {
+        "word": "praise",
+        "pos": "v, n",
+        "definition": "(v) to express strong approval or admiration for someone or something, especially in public; (n) an expression of strong approval or admiration"
+      },
+      {
+        "word": "resolve",
+        "pos": "v",
+        "definition": "to make a formal decision, usually after a discussion and a vote at a meeting"
+      },
+      {
+        "word": "sacrifice",
+        "pos": "v, n",
+        "definition": "(v) to give up something important or valuable so that you or other people can do or have something else; (n) the act of giving up something important or valuable so that you or other people can do or have something else"
+      },
+      {
+        "word": "strive",
+        "pos": "v",
+        "definition": "to make a lot of effort to achieve something"
+      },
+      {
+        "word": "taste",
+        "pos": "n",
+        "definition": "the ability to judge if something is good or bad in things like art, fashion and social behaviour"
+      },
+      {
+        "word": "tempting",
+        "pos": "adj",
+        "definition": "used for describing something that makes you feel you would like to have it or do it"
+      },
+      {
+        "word": "urge",
+        "pos": "v, n",
+        "definition": "(v) to advise someone very strongly about what action or attitude they should take; (n) a strong feeling of wanting or needing to do something"
+      },
+      {
+        "word": "welcome",
+        "pos": "v, adj",
+        "definition": "(v) to say that you are pleased to accept or consider something such as an opportunity or a question; (adj) if you are welcome or a welcome visitor at a place, people are pleased that you are there"
+      },
+      {
+        "word": "worthwhile",
+        "pos": "adj",
+        "definition": "if something is worthwhile, it is worth the time, money or effort that you spend on it"
+      },
+      {
+        "word": "yearn",
+        "pos": "v",
+        "definition": "to want something a lot, especially something that you know you may not be able to have"
+      },
+      {
+        "word": "absorbing",
+        "pos": "adj",
+        "definition": "something absorbing is so entertaining that you give it all your attention"
+      },
+      {
+        "word": "casual",
+        "pos": "adj",
+        "definition": "relaxed and informal"
+      },
+      {
+        "word": "exhilarating",
+        "pos": "adj",
+        "definition": "making you feel extremely happy, excited and full of energy"
+      },
+      {
+        "word": "fatigue",
+        "pos": "n",
+        "definition": "a feeling of being extremely tired, either physically or mentally"
+      },
+      {
+        "word": "idle",
+        "pos": "adj",
+        "definition": "not doing anything, when there are things that you should do; workers who are idle have no work"
+      },
+      {
+        "word": "indulge",
+        "pos": "v",
+        "definition": "to allow yourself to have or do something that you enjoy"
+      },
+      {
+        "word": "lifestyle",
+        "pos": "n",
+        "definition": "the type of life you have, for example the type of job or house you have or the type of activity you like doing"
+      },
+      {
+        "word": "leave",
+        "pos": "n",
+        "definition": "a period of time away from your job or the armed forces"
+      },
+      {
+        "word": "outing",
+        "pos": "n",
+        "definition": "a short journey that you take for enjoyment"
+      },
+      {
+        "word": "pastime",
+        "pos": "n",
+        "definition": "something that you do regularly for fun in your free time"
+      },
+      {
+        "word": "pursue",
+        "pos": "v",
+        "definition": "to follow a course of activity"
+      },
+      {
+        "word": "recreation",
+        "pos": "n",
+        "definition": "things that you do to enjoy yourself"
+      },
+      {
+        "word": "respite",
+        "pos": "n",
+        "definition": "a short period of rest from having to deal with a difficult or unpleasant situation"
+      },
+      {
+        "word": "sedentary",
+        "pos": "adj",
+        "definition": "involving a lot of sitting and not much exercise"
+      },
+      {
+        "word": "socialise",
+        "pos": "v",
+        "definition": "to spend time with other people socially, for example at a party"
+      },
+      {
+        "word": "solitude",
+        "pos": "n",
+        "definition": "the state of being completely alone, especially when this is pleasant or relaxing"
+      },
+      {
+        "word": "tedious",
+        "pos": "adj",
+        "definition": "boring and continuing for too long"
+      },
+      {
+        "word": "trivial",
+        "pos": "adj",
+        "definition": "not very interesting, serious or valuable"
+      },
+      {
+        "word": "unwind",
+        "pos": "v",
+        "definition": "to begin to relax after you have been working hard or feeling nervous"
+      },
+      {
+        "word": "venue",
+        "pos": "n",
+        "definition": "the place where an activity or event happens"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "centre around",
+        "meaning": "if something centres around someone or something, or you centre something around them, they are its main subject of attention or interest"
+      },
+      {
+        "verb": "get into",
+        "meaning": "start enjoying something or become enthusiastic about it; if a train, plane, etc gets into a place, it arrives there; become involved in a bad situation"
+      },
+      {
+        "verb": "go in for",
+        "meaning": "enjoy a particular thing or activity; choose something as a subject of study or as your career"
+      },
+      {
+        "verb": "go off",
+        "meaning": "stop liking someone or something; explode or be fired; leave a place, especially for a particular purpose; if food or drink goes off, it is no longer fresh"
+      },
+      {
+        "verb": "grow on",
+        "meaning": "if something or someone grows on you, you start to like them more"
+      },
+      {
+        "verb": "hang out",
+        "meaning": "spend time in a particular place or with particular people; lean out of a window so that the top part of your body is outside; hang-out (n)"
+      },
+      {
+        "verb": "keep up",
+        "meaning": "continue to do something; move at the same speed as someone or something"
+      },
+      {
+        "verb": "laze around",
+        "meaning": "relax and enjoy yourself, doing no work"
+      },
+      {
+        "verb": "mess about/around",
+        "meaning": "spend time doing things in a relaxed way; behave in a silly way"
+      },
+      {
+        "verb": "pick up",
+        "meaning": "learn a new skill or start a habit without intending to; go and meet someone or something that you have arranged to take somewhere in a vehicle"
+      },
+      {
+        "verb": "put in",
+        "meaning": "spend a particular amount of time doing something, or make a particular amount of effort in order to do something; input (n)"
+      },
+      {
+        "verb": "seek out",
+        "meaning": "find someone or something by looking for them in a determined way"
+      },
+      {
+        "verb": "take in",
+        "meaning": "include something"
+      },
+      {
+        "verb": "take off",
+        "meaning": "have a particular amount of time away from work; become successful or popular very fast; take-off (n)"
+      },
+      {
+        "verb": "take out",
+        "meaning": "take someone to a place like a cinema or a restaurant and usually pay for them"
+      },
+      {
+        "verb": "warm up",
+        "meaning": "prepare for a sport or activity by doing gentle exercises or practising just before it starts; warm-up (n)"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "choice",
+        "example": "make a choice, exercise choice, have no choice, choice between, choice of, personal/parental/consumer choice, informed choice, wide choice, obvious choice"
+      },
+      {
+        "phrase": "choose",
+        "example": "choose from, choose between, choose sb/sth as, choose sb/sth out of, choose to do, pick and choose, nothing/little to choose between"
+      },
+      {
+        "phrase": "decide",
+        "example": "decide to do, decide against/in favour of, decide that, decide between, decide for yourself, decide on"
+      },
+      {
+        "phrase": "delight",
+        "example": "delight in doing, take (great) delight in doing, to sb's delight, with/in delight"
+      },
+      {
+        "phrase": "eager",
+        "example": "eager to do, eager for, only too eager to do"
+      },
+      {
+        "phrase": "free",
+        "example": "set sb free, let sb go free, free sb from, walk free, free to do, free from, free and easy, free time"
+      },
+      {
+        "phrase": "impulse",
+        "example": "act on impulse, do sth on impulse, control/resist an impulse, an impulse to do"
+      },
+      {
+        "phrase": "keen",
+        "example": "keen (for sb) to do, keen on, keen interest in"
+      },
+      {
+        "phrase": "leisure",
+        "example": "have the leisure to do, at your leisure, leisure centre, leisure pursuits, leisure time"
+      },
+      {
+        "phrase": "like",
+        "example": "like (sb) to do, like doing, like it when, just like, anything/nothing like, it's not like sb to do, like crazy/mad, like so, something like"
+      },
+      {
+        "phrase": "need",
+        "example": "need (sb) to do, need do, need doing, meet a need, have no need of, in need (of)"
+      },
+      {
+        "phrase": "off",
+        "example": "have / take / be given the day off, have / take / be given time off, off work/college, off sick"
+      },
+      {
+        "phrase": "opt",
+        "example": "opt for, opt to do"
+      },
+      {
+        "phrase": "option",
+        "example": "have no option (but to do), consider your options, the option of doing, the option to do, keep/leave your options open"
+      },
+      {
+        "phrase": "play",
+        "example": "play against/for, play at, play by yourself, play for time, play the fool, play sth by ear, at play"
+      },
+      {
+        "phrase": "praise",
+        "example": "praise sb for doing, win/earn/deserve praise, full of praise for, in praise of"
+      },
+      {
+        "phrase": "prefer",
+        "example": "prefer sth to, prefer (sb) to do, prefer doing, would prefer (that), would prefer it if"
+      },
+      {
+        "phrase": "rest",
+        "example": "rest sth on/against, rest assured that, take/have a rest (from), get some rest, come to rest, at rest"
+      },
+      {
+        "phrase": "taste",
+        "example": "develop/have a taste for, in good/bad taste, sense of taste, acquired taste"
+      },
+      {
+        "phrase": "want",
+        "example": "want (sb) to do, want sth done, for want of"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "at a loose end",
+        "meaning": "with nothing in particular to do"
+      },
+      {
+        "idiom": "couch potato",
+        "meaning": "someone who spends a lot of time sitting at home watching television"
+      },
+      {
+        "idiom": "do sth on a whim",
+        "meaning": "do because of a sudden feeling that you must have or do something"
+      },
+      {
+        "idiom": "have time on your hands",
+        "meaning": "have more time available than you need"
+      },
+      {
+        "idiom": "let your hair down",
+        "meaning": "relax and enjoy yourself because you are in a comfortable environment"
+      },
+      {
+        "idiom": "life and soul of the party",
+        "meaning": "someone who is very lively at social events"
+      },
+      {
+        "idiom": "put your feet up",
+        "meaning": "sit down and relax, especially with your feet raised off the ground"
+      },
+      {
+        "idiom": "recharge your batteries",
+        "meaning": "rest after being very busy, so that you will be ready to start working again"
+      },
+      {
+        "idiom": "set your heart on",
+        "meaning": "decide that you want something very much"
+      },
+      {
+        "idiom": "variety is the spice of life",
+        "meaning": "used for saying that different experiences and situations make life enjoyable or interesting"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "available",
+        "forms": [
+          "(un)availability",
+          "unavailable"
+        ]
+      },
+      {
+        "root": "choose",
+        "forms": [
+          "chose",
+          "chosen",
+          "choice",
+          "choosy"
+        ]
+      },
+      {
+        "root": "desire",
+        "forms": [
+          "(un)desirable",
+          "desirous",
+          "desired",
+          "(un)desirably"
+        ]
+      },
+      {
+        "root": "do",
+        "forms": [
+          "overdo",
+          "outdo",
+          "redo",
+          "undo",
+          "(over/out/re/un)did",
+          "(over/out/re/un)done",
+          "doing",
+          "doings"
+        ]
+      },
+      {
+        "root": "envy",
+        "forms": [
+          "(un)enviable",
+          "(un)enviably",
+          "envious(ly)"
+        ]
+      },
+      {
+        "root": "leisure",
+        "forms": [
+          "leisured",
+          "leisurely"
+        ]
+      },
+      {
+        "root": "motive",
+        "forms": [
+          "(de)motivated",
+          "(de)motivator",
+          "(de)motivation",
+          "(de)motivating",
+          "motivational"
+        ]
+      },
+      {
+        "root": "obsess",
+        "forms": [
+          "obsession",
+          "obsessed",
+          "obsessive(ly)"
+        ]
+      },
+      {
+        "root": "play",
+        "forms": [
+          "replay",
+          "overplay",
+          "downplay",
+          "player",
+          "playful(ly)"
+        ]
+      },
+      {
+        "root": "prefer",
+        "forms": [
+          "preference",
+          "preferable",
+          "preferred",
+          "preferential",
+          "preferably"
+        ]
+      },
+      {
+        "root": "pursue",
+        "forms": [
+          "pursuit",
+          "pursuer"
+        ]
+      },
+      {
+        "root": "relax",
+        "forms": [
+          "relaxation",
+          "relaxing",
+          "relaxed"
+        ]
+      },
+      {
+        "root": "rest",
+        "forms": [
+          "restlessness",
+          "unrest",
+          "restive",
+          "restful(ly)",
+          "restless(ly)"
+        ]
+      },
+      {
+        "root": "rhythm",
+        "forms": [
+          "rhythmic(al)",
+          "rhythmically"
+        ]
+      },
+      {
+        "root": "satisfy",
+        "forms": [
+          "dissatisfy",
+          "(un)satisfactory",
+          "(dis)satisfied",
+          "(un)satisfying(ly)",
+          "satisfactorily"
+        ]
+      },
+      {
+        "root": "select",
+        "forms": [
+          "deselect",
+          "selection",
+          "selective(ly)"
+        ]
+      },
+      {
+        "root": "sport",
+        "forms": [
+          "sportsman/woman/person",
+          "sportsmanship",
+          "sports",
+          "sporting",
+          "sporty"
+        ]
+      },
+      {
+        "root": "stimulate",
+        "forms": [
+          "stimulation",
+          "stimulant",
+          "stimulus",
+          "stimuli",
+          "stimulating",
+          "stimulated"
+        ]
+      },
+      {
+        "root": "tend",
+        "forms": [
+          "tendency"
+        ]
+      },
+      {
+        "root": "zeal",
+        "forms": [
+          "zealot",
+          "zealous(ly)"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Preference",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Although she would have preferred to carry on working, my mum ___ her career in order to have children.",
+          "options": [
+            "devoted",
+            "repealed",
+            "sacrificed",
+            "abolished"
+          ],
+          "answer": "sacrificed"
+        },
+        {
+          "num": 2,
+          "prompt": "I find the offer quite ___, but I think I'd rather study at Oxford.",
+          "options": [
+            "tempting",
+            "desirous",
+            "inclined",
+            "envious"
+          ],
+          "answer": "tempting"
+        },
+        {
+          "num": 3,
+          "prompt": "I don't normally like noisy clubs, but I had a sudden ___ to see what the Blue Parrot was like.",
+          "options": [
+            "force",
+            "motive",
+            "pressure",
+            "impulse"
+          ],
+          "answer": "impulse"
+        },
+        {
+          "num": 4,
+          "prompt": "Jerry loves snowboarding so much that it's almost like a drug ___.",
+          "options": [
+            "passion",
+            "obsession",
+            "addiction",
+            "requirement"
+          ],
+          "answer": "addiction"
+        },
+        {
+          "num": 5,
+          "prompt": "I don't want to do the course in applied statistics, but it's ___.",
+          "options": [
+            "compulsory",
+            "inevitable",
+            "bound",
+            "indecisive"
+          ],
+          "answer": "compulsory"
+        },
+        {
+          "num": 6,
+          "prompt": "Don't worry about me – I'm quite ___ to sit here and wait for you to come back.",
+          "options": [
+            "ecstatic",
+            "delighted",
+            "joyful",
+            "content"
+          ],
+          "answer": "content"
+        },
+        {
+          "num": 7,
+          "prompt": "When I was pregnant, I often got a sudden ___ for tinned sardines.",
+          "options": [
+            "preference",
+            "craving",
+            "envy",
+            "greed"
+          ],
+          "answer": "craving"
+        },
+        {
+          "num": 8,
+          "prompt": "Thank you for thinking of us, but I'm afraid we're going to have to ___ your kind invitation.",
+          "options": [
+            "decline",
+            "deny",
+            "condemn",
+            "reject"
+          ],
+          "answer": "decline"
+        },
+        {
+          "num": 9,
+          "prompt": "I've never seen anyone so ___ to their job as Philip is.",
+          "options": [
+            "eager",
+            "keen",
+            "dedicated",
+            "interested"
+          ],
+          "answer": "dedicated"
+        },
+        {
+          "num": 10,
+          "prompt": "Why do you have such a ___ with model railways?",
+          "options": [
+            "desire",
+            "fascination",
+            "love",
+            "preference"
+          ],
+          "answer": "fascination"
+        },
+        {
+          "num": 11,
+          "prompt": "I wish you would stop wasting so much time on computer games and do something a little more ___.",
+          "options": [
+            "welcome",
+            "enviable",
+            "feasible",
+            "worthwhile"
+          ],
+          "answer": "worthwhile"
+        },
+        {
+          "num": 12,
+          "prompt": "Olivia has always ___ to return to the country she was born in.",
+          "options": [
+            "favoured",
+            "yearned",
+            "urged",
+            "inclined"
+          ],
+          "answer": "yearned"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Preference",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "adore",
+        "appeal",
+        "bear",
+        "delight",
+        "differentiate",
+        "fancy",
+        "favour",
+        "praise",
+        "resolve",
+        "strive",
+        "urge",
+        "welcome"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Trisha suggested going to Indonesia, but the idea didn't really ___ to me.",
+          "answers": [
+            [
+              "appeal"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Young children seem to ___ in showing things they've made at school to their parents.",
+          "answers": [
+            [
+              "delight"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Francis obviously ___ his three children and will do anything for them.",
+          "answers": [
+            [
+              "adores"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I think I just ___ getting a DVD and staying in tonight.",
+          "answers": [
+            [
+              "fancy"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The firefighters ___ Mrs Collins for her quick thinking when the fire broke out.",
+          "answers": [
+            [
+              "praised"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We would ___ anyone who values personal freedom to vote against this proposal.",
+          "answers": [
+            [
+              "urge"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The Prime Minister ___ the suggestion from the leader of the opposition and said that the government would consider it carefully.",
+          "answers": [
+            [
+              "welcomed"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I don't know how Liz can ___ to work at that place.",
+          "answers": [
+            [
+              "bear"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "It's important to have clear goals to ___ towards.",
+          "answers": [
+            [
+              "strive"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Parents should try to treat all their children equally and not ___ one over another.",
+          "answers": [
+            [
+              "favour"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "It's quite easy to ___ between margarine and butter because butter has a creamier taste.",
+          "answers": [
+            [
+              "differentiate"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "The Board of Directors has ___ to increase sales by at least 20% over the coming year.",
+          "answers": [
+            [
+              "resolved"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: Preference",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Share your chocolate with your brother and don't be so ___.",
+          "options": [
+            "greedy",
+            "obsessed"
+          ],
+          "answer": "greedy"
+        },
+        {
+          "num": 2,
+          "prompt": "Claudia's completely ___ with Jack and doesn't talk about anything else these days.",
+          "options": [
+            "greedy",
+            "obsessed"
+          ],
+          "answer": "obsessed"
+        },
+        {
+          "num": 3,
+          "prompt": "I smiled in ___ as the waiter brought the desserts to our table.",
+          "options": [
+            "anticipation",
+            "aspiration"
+          ],
+          "answer": "anticipation"
+        },
+        {
+          "num": 4,
+          "prompt": "Joining the Air Force has always been an ___ of mine.",
+          "options": [
+            "anticipation",
+            "aspiration"
+          ],
+          "answer": "aspiration"
+        },
+        {
+          "num": 5,
+          "prompt": "These two day trips are included in the price of the tour, while the third is ___ and costs 50 euros extra.",
+          "options": [
+            "arbitrary",
+            "optional"
+          ],
+          "answer": "optional"
+        },
+        {
+          "num": 6,
+          "prompt": "We don't have any information about the hotels, so we'll just have to make an ___ decision.",
+          "options": [
+            "arbitrary",
+            "optional"
+          ],
+          "answer": "arbitrary"
+        },
+        {
+          "num": 7,
+          "prompt": "If you look at Madeleine's house, it's obvious she has a lot of ___.",
+          "options": [
+            "liking",
+            "taste"
+          ],
+          "answer": "taste"
+        },
+        {
+          "num": 8,
+          "prompt": "I've always had a ___ for Naomi, ever since she moved in next door.",
+          "options": [
+            "liking",
+            "taste"
+          ],
+          "answer": "liking"
+        },
+        {
+          "num": 9,
+          "prompt": "Life in this small town is really quite ___ and I can't wait to move to the big city.",
+          "options": [
+            "mediocre",
+            "mundane"
+          ],
+          "answer": "mundane"
+        },
+        {
+          "num": 10,
+          "prompt": "I thought her latest book was ___ compared to the others, which I really enjoyed.",
+          "options": [
+            "mediocre",
+            "mundane"
+          ],
+          "answer": "mediocre"
+        },
+        {
+          "num": 11,
+          "prompt": "Eva got everything she had ever ___ when she married a rich businessman.",
+          "options": [
+            "envied",
+            "desired"
+          ],
+          "answer": "desired"
+        },
+        {
+          "num": 12,
+          "prompt": "I ___ people who can just walk into a room full of strangers and feel at home.",
+          "options": [
+            "envy",
+            "desire"
+          ],
+          "answer": "envy"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: Leisure activities",
+      "instruction": "If the word in bold is correct, put a tick. If it is incorrect, replace it with one of the words in bold from the other sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It should be quite a **sedentary** event, so don't dress up too much.",
+          "answers": [
+            "casual"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Without enough leisure time, people begin to suffer from stress and **solitude**.",
+          "answers": [
+            "fatigue"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I get 25 days a year **venue**, which is probably about average.",
+          "answers": [
+            "leave"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The new Arts Centre should be a great **outing** for concerts.",
+          "answers": [
+            "venue"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Last time I had a day off, we went on a family **lifestyle** to the beach.",
+          "answers": [
+            "outing"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Kids just wouldn't fit in with my **fatigue**, so I don't plan to have any at the moment.",
+          "answers": [
+            "lifestyle"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I like to be quite active when I've got time off because my job is quite **absorbing**.",
+          "answers": [
+            "sedentary"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I find nothing so relaxing as reading a really **casual** book.",
+          "answers": [
+            "absorbing"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Work's so **tedious** that I can't wait to meet my friends in the evening.",
+          "answers": [
+            "✓"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The most relaxing things about getting away to the mountains are the peace and **leave**.",
+          "answers": [
+            "solitude"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Topic vocabulary: Leisure activities",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "passage-fill",
+      "title": "The beginnings of modern leisure",
+      "wordBank": [
+        "exhilarating",
+        "idle",
+        "indulge",
+        "pastime",
+        "pursue",
+        "recreation",
+        "respite",
+        "socialise",
+        "trivial",
+        "unwind"
+      ],
+      "passage": "During the first half of the nineteenth century, more and more people were employed in factories, working 14- or 15-hour days that left them little time for hobbies, sport or any other form of (1) ___ and meant they weren't able to (2) ___ with friends. A key breakthrough in Britain came with the Ten Hour Act (1847), which limited the working day and ensured that workers got some (3) ___ from their jobs. People now had at least some time to (4) ___ from work at the end of the day and (5) ___ themselves.\nNot everyone approved. Many members of the middle class hated the idea of the workers being (6) ___ and believed that they would waste their time on (7) ___ matters instead of (8) ___ productive activities, such as education or going to church. The workers, however, found the new freedom (9) ___ and threw themselves into new (10) ___ with enthusiasm.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "recreation"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "socialise"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "respite"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "unwind"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "indulge"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "idle"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "trivial"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "pursuing"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "exhilarating"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "pastimes"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "I suppose I spend a lot of time just hanging"
+        },
+        {
+          "num": 2,
+          "text": "The best thing about camping is just messing"
+        },
+        {
+          "num": 3,
+          "text": "Since I'm self-employed, I'm able to take"
+        },
+        {
+          "num": 4,
+          "text": "Drew spends a lot of time seeking"
+        },
+        {
+          "num": 5,
+          "text": "Most of my leisure time seems to centre"
+        },
+        {
+          "num": 6,
+          "text": "The tour we're going on next week takes"
+        },
+        {
+          "num": 7,
+          "text": "I'm not one of those people who go in"
+        },
+        {
+          "num": 8,
+          "text": "With a bit of practice, I picked"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "in some fantastic areas of natural beauty."
+        },
+        {
+          "key": "B",
+          "text": "for active pastimes; I much prefer reading."
+        },
+        {
+          "key": "C",
+          "text": "about with all the equipment all day."
+        },
+        {
+          "key": "D",
+          "text": "a whole month off and just travel."
+        },
+        {
+          "key": "E",
+          "text": "out with friends in the town centre."
+        },
+        {
+          "key": "F",
+          "text": "out good spots to go windsurfing."
+        },
+        {
+          "key": "G",
+          "text": "around fishing or my other main hobby, water polo."
+        },
+        {
+          "key": "H",
+          "text": "up a few songs after just a couple of lessons on the guitar."
+        }
+      ],
+      "answers": {
+        "1": "E",
+        "2": "C",
+        "3": "D",
+        "4": "F",
+        "5": "G",
+        "6": "A",
+        "7": "B",
+        "8": "H"
+      }
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using a phrasal verb with a word from box A in the right form and a word from box B. You need to use one word from box B more than once.",
+      "type": "fill-blank",
+      "wordBank": [
+        "A: get, go, grow, keep, laze, put, take, warm",
+        "B: around, in, into, off, on, out, up"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't have much money these days, so it's hard to ___ my music collection.",
+          "answers": [
+            [
+              "keep up"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "If you're ___ Amanda ___ this weekend, why don't you go to the Popwave festival?",
+          "answers": [
+            [
+              "taking"
+            ],
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I didn't like this CD at first, but now I'm really ___ it.",
+          "answers": [
+            [
+              "getting into"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Carl and I just spent the whole day ___ listening to music.",
+          "answers": [
+            [
+              "lazing around"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'm still not sure about this track, but I think it's starting to ___ me.",
+          "answers": [
+            [
+              "grow on"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Before the concert started, we could hear the band ___ off stage.",
+          "answers": [
+            [
+              "warming up"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I used to love this band, but I've ___ them since the lead singer left.",
+          "answers": [
+            [
+              "gone off"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "You can tell they've ___ a lot of hard work when you listen to their latest album.",
+          "answers": [
+            [
+              "put in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrasal verbs",
+      "instruction": "The phrasal verb get into has a meaning connected to the idea of becoming involved in an activity or situation. Tick the sentences where the phrasal verb has a meaning connected to a similar idea.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I love watching TV, but it does **bite into** my free time.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 2,
+          "prompt": "Jordan was relieved when she finally **broke into** the music business.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 3,
+          "prompt": "When you're flying a model aeroplane, the important thing is not to **crash into** anything!",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 4,
+          "prompt": "The council have **entered into** discussions on building a new sports centre in town.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 5,
+          "prompt": "To access the online games network, **key** your username and password **into** the box below.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "No"
+        },
+        {
+          "num": 6,
+          "prompt": "Think carefully before you **rush into** such a long-term agreement.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 7,
+          "prompt": "Kelly **launched into** a detailed account of her plans for the summer.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        },
+        {
+          "num": 8,
+          "prompt": "Pete is always taking up new hobbies and he really **throws** himself **into** them.",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": "Yes"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "One word in each sentence is incorrect. Underline the incorrect word and write the correct word.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It's the boss's birthday next Wednesday, and there's a rumour we might be taken the day off.",
+          "answers": [
+            "given"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I know you'd rather I took up a sport, but it's not your choice to do.",
+          "answers": [
+            "make"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Some of the courses are compulsory, so we can't just pick and select whatever we like.",
+          "answers": [
+            "choose"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "If you won't give me a pay rise, then I shall have to think my options.",
+          "answers": [
+            "consider"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The council said they had no option apart to close the sports centre.",
+          "answers": [
+            "but",
+            "except"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Angela travels a lot and is only very eager to experience new places.",
+          "answers": [
+            "too"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Jake's been practising as mad to impress the others in the band.",
+          "answers": [
+            "like"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I can't believe the judge just let the accused be free like that.",
+          "answers": [
+            "go"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I've decided in favour for joining the local swimming team.",
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "You should plan things more carefully and not just act with impulse all the time.",
+          "answers": [
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Circle the correct word.",
+      "type": "passage-fill",
+      "title": "The future of leisure",
+      "passage": "There is no doubt technology and shorter working hours have (1) ___ (got / let / set) people free to enjoy their leisure time more than ever before. Many people (2) ___ (do / have / make) the leisure to pursue hobbies and other activities they (3) ___ (like / prefer / want) to the work routine. What leisure activities will people (4) ___ (choose / decide / opt) for in the future?\nWe can expect to see increased personal (5) ___ (choice / decision / option). The range of leisure (6) ___ (actions / hobbies / pursuits) will expand and people will have the (7) ___ (decision / option / preference) of following up an interest in almost any activity. Whether at home or at (8) ___ (enjoyment / leisure / relaxation) centres, there will be an ever-increasing need to provide for people at (9) ___ (play / recreation / rest). If the future is not one of increased leisure, then it won't be for (10) ___ (need / desire / want) of demand.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "set"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "prefer"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "opt"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "choice"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "pursuits"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "option"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "leisure"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "play"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "want"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "To our ___, the boss said that we could have an extra day off work.\nMartin always takes great ___ in talking to anyone about fishing.\nWhen Erin finally started to move downhill on the skis for the first time, she laughed in ___.",
+          "answers": [
+            "delight"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "It's important that people feel they can exercise ___ over their leisure activities.\nYour fee is so late that I'm afraid we have no ___ but to cancel your membership.\nThe college offers a wide ___ of evening and weekend classes.",
+          "answers": [
+            "choice"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The local council should start a building programme to meet the ___ for leisure facilities.\nThe Mayor said he had no ___ of advice from people who didn't understand the situation.\nThis area is badly in ___ of financial investment.",
+          "answers": [
+            "need"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I had dried frog when I was in Korea, and I would describe the ___ as unforgettable.\nI thought that what you said to Erica was in very bad ___.\nYou might not like sushi the first time you try it – it's a bit of an acquired ___.",
+          "answers": [
+            "taste"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We're quite ___ for our son to go to Cambridge University when he finishes school.\nI enjoy team sports, like basketball and volleyball, and I'm especially ___ on football.\nMy parents have always taken a ___ interest in my hobbies.",
+          "answers": [
+            "keen"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I was a bit of a loner when I was younger and I spent a lot of time ___ by myself.\nThe government has been accused of ___ for time because it doesn't know what to do.\nLiam never learnt to read music, but he's capable of ___ practically anything by ear.",
+          "answers": [
+            "playing"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The headmaster was full of ___ for the school cricket team, who had won six matches in a row.\nThe police officers involved deserve ___ for their bravery in such a difficult situation.\nIf I read one more newspaper editorial in ___ of the Prime Minister I shall scream.",
+          "answers": [
+            "praise"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "When we finally made it out of the forest, we decided to ___ before moving on.\nJust ___ your bike against the gate and come inside.\nYou can ___ assured that I will not stop until I find the person who damaged the school gym.",
+          "answers": [
+            "rest"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Idioms",
+      "instruction": "Complete using the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "batteries",
+        "end",
+        "feet",
+        "hair",
+        "heart",
+        "party",
+        "potato",
+        "spice",
+        "time",
+        "whim"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'Oh! I'm exhausted! I've been doing housework all day.'\n'Come and put your ___ up for five minutes and I'll make a cup of tea.'",
+          "answers": [
+            [
+              "feet"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "'Do you fancy going to that new jazz club in town?'\n'Yes, let's go and let our ___ down a bit, shall we?'",
+          "answers": [
+            [
+              "hair"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "'Jamie is so much fun!'\n'Yes, he really is the life and soul of the ___.'",
+          "answers": [
+            [
+              "party"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "'You're not changing jobs again already, are you?'\n'Well, they do say that variety is the ___ of life.'",
+          "answers": [
+            [
+              "spice"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "'Roger wasn't pleased to get rejected by the team, was he?'\n'No. He really had his ___ set on playing for them.'",
+          "answers": [
+            [
+              "heart"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "'You look a bit bored.'\n'Well, I've been at a loose ___ since I finished the book I was reading.'",
+          "answers": [
+            [
+              "end"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "'You weren't planning to go to Singapore on holiday, were you?'\n'No. I got to the travel agent's and just decided to go there on a ___.'",
+          "answers": [
+            [
+              "whim"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "'I can't believe you built the Eiffel Tower out of matchsticks!'\n'I guess I must have had a lot of ___ on my hands.'",
+          "answers": [
+            [
+              "time"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "'Does Jenny ever move from in front of the TV?'\n'I think she's in danger of becoming a bit of a couch ___.'",
+          "answers": [
+            [
+              "potato"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "'You've got a great suntan!'\n'I went away for a few days to recharge my ___.'",
+          "answers": [
+            [
+              "batteries"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "Complete the sentences by changing the form of the word in capitals.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The cricket ground and the theatre make this a very ___ area to live in. (DESIRE)",
+          "answers": [
+            [
+              "desirable"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My family have always gone in for traditional country ___, such as hunting, shooting and fishing. (PURSUE)",
+          "answers": [
+            [
+              "pursuits"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "What I like about Stravinsky's music is the ___ complexity, which has a powerful effect on the listener. (RHYTHM)",
+          "answers": [
+            [
+              "rhythmic",
+              "rhythmical"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "After ten matches, we had the ___ record of played ten, won none, lost ten. (ENVY)",
+          "answers": [
+            [
+              "unenviable"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I know you'd rather take your holiday in August, but when the boss is offering you extra days off, I don't think you can afford to be so ___. (CHOOSE)",
+          "answers": [
+            [
+              "choosy"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You don't need to be quite so ___ in your work, and you might find you enjoy it more if you take a little time off. (ZEAL)",
+          "answers": [
+            [
+              "zealous"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "You don't have time to do all the sports you'd like to, so you're going to have to be a bit ___. (SELECT)",
+          "answers": [
+            [
+              "selective"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "After dinner, we went for a ___ stroll along the seafront. (LEISURE)",
+          "answers": [
+            [
+              "leisurely"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "We're only two weeks into the school holidays and already my children are ___. (REST)",
+          "answers": [
+            [
+              "restless",
+              "restive"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I don't mind Annabel spending time on her computer, but playing this latest game has become almost an ___. (OBSESS)",
+          "answers": [
+            [
+              "obsession"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "Write a word formed from the words in the box in each gap.",
+      "type": "passage-fill",
+      "title": "Get Active with Marlston Council",
+      "wordBank": [
+        "available",
+        "do",
+        "motive",
+        "play",
+        "prefer",
+        "relax",
+        "satisfy",
+        "sport",
+        "stimulate",
+        "tend"
+      ],
+      "passage": "As a local resident, you may already be aware of Marlston Council's 'Get Active' campaign. We'd like to take this opportunity to remind you of the campaign and to give you some simple tips to help you and your family get active.\n* It's impossible to (1) ___ the importance of getting active as a family. We all have a (2) ___ to start off with good intentions and then lose our (3) ___. Playing and exercising together as a family can help you through those moments when you are (4) ___ with your progress.\n* Don't (5) ___ it. Start with gentle exercise and work up to something more strenuous. Whatever your (6) ___ activity, make sure that you're all comfortable doing it at that level. If necessary, switch to a more (7) ___ activity until you're all in better shape.\n* Children these days get a lot of (8) ___ from the fast-moving worlds of television, the Internet and computer games. Make sure you find an activity that they'll find fun. Contact Marlston Council to find out about the (9) ___ of facilities where you live.\n* Playing a sport together will teach your children about fair play, (10) ___ and working with others. But remember that it has to be fun or they'll soon lose interest.\nFor further information, contact Marlston Council and ask to speak to someone from the 'Get Active' campaign.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "overplay"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "tendency"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "motivation"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "dissatisfied"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "overdo"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "preferred"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "relaxing"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "stimulation"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "availability"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "sportsmanship"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "section": "Word formation",
+      "instruction": "Some verbs form nouns using -ence, as in preference. Some form nouns using -ance. Form the noun from each of the following words.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "accept → ___",
+          "answers": [
+            [
+              "acceptance"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "allow → ___",
+          "answers": [
+            [
+              "allowance"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "annoy → ___",
+          "answers": [
+            [
+              "annoyance"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "appear → ___",
+          "answers": [
+            [
+              "appearance"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "assist → ___",
+          "answers": [
+            [
+              "assistance"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "attend → ___",
+          "answers": [
+            [
+              "attendance"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "avoid → ___",
+          "answers": [
+            [
+              "avoidance"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "clear → ___",
+          "answers": [
+            [
+              "clearance"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "correspond → ___",
+          "answers": [
+            [
+              "correspondence"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "depend → ___",
+          "answers": [
+            [
+              "dependence"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "differ → ___",
+          "answers": [
+            [
+              "difference"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "disturb → ___",
+          "answers": [
+            [
+              "disturbance"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "endure → ___",
+          "answers": [
+            [
+              "endurance"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "exist → ___",
+          "answers": [
+            [
+              "existence"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "guide → ___",
+          "answers": [
+            [
+              "guidance"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "ignore → ___",
+          "answers": [
+            [
+              "ignorance"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "inherit → ___",
+          "answers": [
+            [
+              "inheritance"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "insist → ___",
+          "answers": [
+            [
+              "insistence"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "insure → ___",
+          "answers": [
+            [
+              "insurance"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "interfere → ___",
+          "answers": [
+            [
+              "interference"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "occur → ___",
+          "answers": [
+            [
+              "occurrence"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "perform → ___",
+          "answers": [
+            [
+              "performance"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "persist → ___",
+          "answers": [
+            [
+              "persistence"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "reassure → ___",
+          "answers": [
+            [
+              "reassurance"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "refer → ___",
+          "answers": [
+            [
+              "reference"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "rely → ___",
+          "answers": [
+            [
+              "reliance"
+            ]
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "resemble → ___",
+          "answers": [
+            [
+              "resemblance"
+            ]
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "resist → ___",
+          "answers": [
+            [
+              "resistance"
+            ]
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "tolerate → ___",
+          "answers": [
+            [
+              "tolerance"
+            ]
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "utter → ___",
+          "answers": [
+            [
+              "utterance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "P",
+      "section": "Word formation",
+      "instruction": "Complete the sentences using words formed in exercise O.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Do you think you could help me? I'm having real problems with this and I think I need some ___.",
+          "answers": [
+            [
+              "assistance",
+              "guidance"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "There's such a close ___ between Mikey and his father, don't you think?",
+          "answers": [
+            [
+              "resemblance"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I use the Internet quite a bit now for looking up information and I don't really use the ___ books on my shelves.",
+          "answers": [
+            [
+              "reference"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The head teacher was walking past the classroom door when she heard a loud ___ coming from inside.",
+          "answers": [
+            [
+              "disturbance"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You need to be really fit to be able to complete an ___ race like the marathon.",
+          "answers": [
+            [
+              "endurance"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You might feel like giving up, but keep practising and you'll be amazed at what a little ___ can achieve.",
+          "answers": [
+            [
+              "persistence"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "This football team has a proud tradition and has been in ___ since 1890.",
+          "answers": [
+            [
+              "existence"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "There was a lot of ___ from local people to the government's plans to knock down the stadium.",
+          "answers": [
+            [
+              "resistance"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2247 @@
+{
+  "id": "unit-8",
+  "number": 8,
+  "type": "vocabulary",
+  "title": "Movement and transport",
+  "bookPages": "60-67",
+  "pdfPages": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "accelerate",
+        "pos": "v",
+        "definition": "to happen or make something happen at a faster rate"
+      },
+      {
+        "word": "approach",
+        "pos": "v, n",
+        "definition": "(v) to move closer to someone or something; to speak to someone about something for the first time, especially in order to ask for help or make an offer; (n) a particular way of thinking about or dealing with something; the fact of coming closer in time or in distance"
+      },
+      {
+        "word": "ascend",
+        "pos": "v",
+        "definition": "to climb a mountain, stairs, etc"
+      },
+      {
+        "word": "bounce",
+        "pos": "v, n",
+        "definition": "(v) if a ball or other object bounces, or if you bounce it, it hits a surface then immediately moves away from it; (n) the movement of a ball or other object when it hits a surface and moves away again"
+      },
+      {
+        "word": "clamber",
+        "pos": "v",
+        "definition": "to climb something with difficulty, using your hands and feet"
+      },
+      {
+        "word": "clench",
+        "pos": "v",
+        "definition": "if you clench a part of your body such as your hand or your mouth, or if it clenches, you close it tightly, especially because you are angry or upset"
+      },
+      {
+        "word": "clutch",
+        "pos": "v",
+        "definition": "to hold someone or something firmly, for example because you are afraid or in pain, or do not want to lose them"
+      },
+      {
+        "word": "crawl",
+        "pos": "v",
+        "definition": "to move along the ground on your hands and knees or with your body close to the ground"
+      },
+      {
+        "word": "creep",
+        "pos": "v",
+        "definition": "if someone creeps somewhere, they move there quietly and slowly"
+      },
+      {
+        "word": "dash",
+        "pos": "v",
+        "definition": "to run or go somewhere very quickly because you are in a hurry"
+      },
+      {
+        "word": "descend",
+        "pos": "v",
+        "definition": "to go down a mountain or slope, or to go downstairs"
+      },
+      {
+        "word": "drift",
+        "pos": "v, n",
+        "definition": "(v) to be pushed along very slowly by the movement of air or water; (n) a slow and gradual change from one situation or opinion to another; the meaning that someone is trying to express"
+      },
+      {
+        "word": "emigrate",
+        "pos": "v",
+        "definition": "to leave your country in order to live in another country, on a permanent basis"
+      },
+      {
+        "word": "float",
+        "pos": "v",
+        "definition": "to rest or move slowly on the surface of a liquid and not sink"
+      },
+      {
+        "word": "flow",
+        "pos": "v, n",
+        "definition": "(v) if a liquid flows, it moves smoothly and continuously in one direction; (n) the continuous movement of a liquid in one direction"
+      },
+      {
+        "word": "fumble",
+        "pos": "v",
+        "definition": "to try to hold, move or find something using your hands in a way that is not skilful or graceful"
+      },
+      {
+        "word": "gesture",
+        "pos": "v, n",
+        "definition": "(v) to make a movement with your hands or head in order to show or tell someone something; (n) a movement that communicates a feeling or instruction"
+      },
+      {
+        "word": "glide",
+        "pos": "v",
+        "definition": "to move in a smooth and easy way with no noise"
+      },
+      {
+        "word": "grab",
+        "pos": "v",
+        "definition": "to take hold of something in a rough or rude way"
+      },
+      {
+        "word": "grasp",
+        "pos": "v",
+        "definition": "to take and hold something or someone very tightly"
+      },
+      {
+        "word": "hop",
+        "pos": "v, n",
+        "definition": "(v) to move forward by jumping on one foot; (n) a quick jump on one foot"
+      },
+      {
+        "word": "immigrant",
+        "pos": "n",
+        "definition": "someone who comes to live in a country from another country"
+      },
+      {
+        "word": "jog",
+        "pos": "v, n",
+        "definition": "(v) to run at a slow steady speed, usually for exercise or pleasure; (n) a run for exercise or pleasure at a slow steady speed"
+      },
+      {
+        "word": "leap",
+        "pos": "v, n",
+        "definition": "(v) to jump over something; (n) a jump, especially a long or high one"
+      },
+      {
+        "word": "march",
+        "pos": "v, n",
+        "definition": "(v) if soldiers march, they walk in a group with each person matching the speed and movements of the others; (n) a walk by a group of soldiers in which each person matches the speed and movements of the others"
+      },
+      {
+        "word": "migrate",
+        "pos": "v",
+        "definition": "if a bird or animal migrates, it travels to another part of the world for warmer weather at a particular time of the year"
+      },
+      {
+        "word": "point",
+        "pos": "v",
+        "definition": "to show something by holding out your finger or a long thin object"
+      },
+      {
+        "word": "punch",
+        "pos": "v",
+        "definition": "to hit someone or something with your fist, usually as hard as you can"
+      },
+      {
+        "word": "refugee",
+        "pos": "n",
+        "definition": "someone who leaves their country, especially during a war or other threatening event"
+      },
+      {
+        "word": "roam",
+        "pos": "v",
+        "definition": "to move or travel with no particular purpose"
+      },
+      {
+        "word": "roll",
+        "pos": "v",
+        "definition": "to move forward while turning over and over"
+      },
+      {
+        "word": "rotate",
+        "pos": "v",
+        "definition": "to move in a circle around a fixed central point, or to move something in this way"
+      },
+      {
+        "word": "route",
+        "pos": "n",
+        "definition": "the roads or paths that you use when you go from one place to another"
+      },
+      {
+        "word": "sink",
+        "pos": "v",
+        "definition": "to disappear below the surface of the water"
+      },
+      {
+        "word": "skid",
+        "pos": "v, n",
+        "definition": "(v) to slide across the ground in an uncontrolled way; (n) a sudden uncontrolled slide across the ground, especially by a vehicle"
+      },
+      {
+        "word": "skip",
+        "pos": "v",
+        "definition": "to move forwards by jumping first on one foot and then the other"
+      },
+      {
+        "word": "slide",
+        "pos": "v, n",
+        "definition": "(v) to move smoothly and quickly across a surface; (n) a structure that children play on by climbing up steps and sliding down a slope on the other side"
+      },
+      {
+        "word": "slip",
+        "pos": "v",
+        "definition": "if you slip, your feet slide accidentally and you lose your balance or fall over"
+      },
+      {
+        "word": "step",
+        "pos": "v, n",
+        "definition": "(v) to move by putting one foot down in front of the other; (n) a short movement made by putting one foot in front of the other; one of a series of actions you do in order to achieve a particular aim"
+      },
+      {
+        "word": "stride",
+        "pos": "v, n",
+        "definition": "(v) to walk with energy and confidence; (n) a long confident step"
+      },
+      {
+        "word": "trip",
+        "pos": "v",
+        "definition": "to hit your foot on something and fall down"
+      },
+      {
+        "word": "velocity",
+        "pos": "n",
+        "definition": "the speed that something moves at in one direction"
+      },
+      {
+        "word": "wander",
+        "pos": "v",
+        "definition": "to travel from place to place, especially on foot, without a particular direction or purpose"
+      },
+      {
+        "word": "wave",
+        "pos": "v, n",
+        "definition": "(v) to move your hand to say hello or goodbye or as a signal; (n) a movement of your hand used for saying hello or goodbye to someone or for giving a signal"
+      },
+      {
+        "word": "airline",
+        "pos": "n",
+        "definition": "a company that owns aircraft and takes people or goods by plane from one place to another"
+      },
+      {
+        "word": "cargo",
+        "pos": "n",
+        "definition": "things that are being sent by ship, plane, train or truck"
+      },
+      {
+        "word": "carriage",
+        "pos": "n",
+        "definition": "one of the vehicles that are joined together to make a train"
+      },
+      {
+        "word": "charter",
+        "pos": "v",
+        "definition": "to hire a boat, plane or bus, especially for use by a group of people"
+      },
+      {
+        "word": "commute",
+        "pos": "v",
+        "definition": "to travel regularly to and from work"
+      },
+      {
+        "word": "destination",
+        "pos": "n",
+        "definition": "the place where someone or something is going"
+      },
+      {
+        "word": "hiker",
+        "pos": "n",
+        "definition": "someone who walks for long distances in the countryside for pleasure"
+      },
+      {
+        "word": "hitchhiker",
+        "pos": "n",
+        "definition": "someone who travels by asking other people to take them in their car, by standing at the side of a road and holding out their thumb or a sign"
+      },
+      {
+        "word": "jet lag",
+        "pos": "n",
+        "definition": "the feeling of being very tired and sometimes confused because you have travelled quickly on a plane across parts of the world where the time is different"
+      },
+      {
+        "word": "legroom",
+        "pos": "n",
+        "definition": "the amount of space in front of your seat in which you can stretch your legs"
+      },
+      {
+        "word": "load",
+        "pos": "v, n",
+        "definition": "(v) to put a load onto or into something such as a vehicle or container; (n) the goods that a vehicle carries"
+      },
+      {
+        "word": "passerby",
+        "pos": "n",
+        "definition": "someone who is walking past a place, especially when an accident or violent event happens"
+      },
+      {
+        "word": "pedestrian",
+        "pos": "n",
+        "definition": "someone who is walking, especially in a town or city, instead of driving or riding"
+      },
+      {
+        "word": "pier",
+        "pos": "n",
+        "definition": "a structure built out from the land over water and used for getting on and off boats"
+      },
+      {
+        "word": "pilot",
+        "pos": "v, n",
+        "definition": "(v) to fly an aircraft; (n) someone who flies an aircraft"
+      },
+      {
+        "word": "quay",
+        "pos": "n",
+        "definition": "a hard surface next to a sea or river, where boats can stop"
+      },
+      {
+        "word": "return fare",
+        "pos": "n phr",
+        "definition": "the money you pay for a journey to and from a place"
+      },
+      {
+        "word": "round trip",
+        "pos": "n phr",
+        "definition": "an occasion when you go somewhere and come back to your starting point again"
+      },
+      {
+        "word": "steer",
+        "pos": "v",
+        "definition": "to control the direction in which a vehicle moves"
+      },
+      {
+        "word": "steward",
+        "pos": "n",
+        "definition": "a man whose job is to look after the passengers on a plane, train or ship, especially serving them with food and drink"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "cordon off",
+        "meaning": "stop people from entering an area by putting something such as a rope around it"
+      },
+      {
+        "verb": "creep up on",
+        "meaning": "move towards someone quietly and slowly, especially because you want to surprise them"
+      },
+      {
+        "verb": "fall behind",
+        "meaning": "move more slowly than other people so that you are behind them; make less progress or be less successful than other people who are doing a similar job or activity"
+      },
+      {
+        "verb": "go astray",
+        "meaning": "become lost or go to the wrong place"
+      },
+      {
+        "verb": "head off",
+        "meaning": "prevent someone from going somewhere by getting in front of them; prevent something from taking place"
+      },
+      {
+        "verb": "hold back",
+        "meaning": "stop someone or something from moving forwards"
+      },
+      {
+        "verb": "move in (with)",
+        "meaning": "start living in a different house or flat (with)"
+      },
+      {
+        "verb": "move on",
+        "meaning": "leave one place and travel to another; stop discussing or doing something and begin discussing or doing something different"
+      },
+      {
+        "verb": "move out",
+        "meaning": "permanently leave the house or flat where you live or the place where you have your business"
+      },
+      {
+        "verb": "move over",
+        "meaning": "change your position in order to make space for someone or something"
+      },
+      {
+        "verb": "pull over",
+        "meaning": "stop by the side of the road in a car or other vehicle"
+      },
+      {
+        "verb": "slip away",
+        "meaning": "leave secretly"
+      },
+      {
+        "verb": "step aside",
+        "meaning": "move so that sb can pass you; leave a job so that sb else can take over"
+      },
+      {
+        "verb": "stop off",
+        "meaning": "visit somewhere before continuing to another place"
+      },
+      {
+        "verb": "tip up",
+        "meaning": "(of an object) have one end move upwards, especially because something heavy has been put at the other end; turn a container upside down so that the things inside it come out"
+      },
+      {
+        "verb": "walk out",
+        "meaning": "leave a meeting, performance, etc before the end, usually because you are angry or bored; suddenly leave a relationship, your family, your job, etc"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "back",
+        "example": "back into sth, back onto sth, back sb (to do)"
+      },
+      {
+        "phrase": "come",
+        "example": "come to a conclusion/decision/etc, come to power, come into view, come as a shock/etc, come to do sth, come true"
+      },
+      {
+        "phrase": "drive",
+        "example": "drive (your point) home, drive sb crazy/mad, drive sb to do sth, drive at sth"
+      },
+      {
+        "phrase": "drop",
+        "example": "drop sth off sth, drop sth into/onto sth, drop sb at, drop a hint, drop sb (from a team)"
+      },
+      {
+        "phrase": "fall",
+        "example": "fall ill, fall into (a category), fall in love, fall into place, fall short, fall to pieces"
+      },
+      {
+        "phrase": "fly",
+        "example": "fly a flag/kite, fly by, fly open, fly at"
+      },
+      {
+        "phrase": "follow",
+        "example": "follow sb's argument/etc, follow suit, follow sb's lead, follow sb's advice, as follows"
+      },
+      {
+        "phrase": "get",
+        "example": "get going, get somewhere, get ill/angry/upset/etc, get sth wet/dirty/etc, get to do sth, get sb sth, get sth done, get sth doing"
+      },
+      {
+        "phrase": "go",
+        "example": "go and do sth, go deaf/grey/crazy/bad/etc, go for days/weeks/etc (without sth), go hungry, go without, go to do sth"
+      },
+      {
+        "phrase": "head",
+        "example": "head towards/for (a place), head a ball, head a committee/etc, head a list"
+      },
+      {
+        "phrase": "jump",
+        "example": "jump at the chance (to do), jump the queue, jump to conclusions, jump the gun"
+      },
+      {
+        "phrase": "move",
+        "example": "move it, get a move on, follow sb's every move, make a move, on the move"
+      },
+      {
+        "phrase": "point",
+        "example": "point at/to/towards sth, get to the point, make a point of doing sth, make your point, miss the point, at some point, beside the point, up to a point, a sore point"
+      },
+      {
+        "phrase": "raise",
+        "example": "raise your hand, raise sth with sb, raise a child/family, raise sb's hopes/expectations, raise a smile, raise your voice, raise an army"
+      },
+      {
+        "phrase": "run",
+        "example": "run a business/campaign/etc, run riot, run on petrol/electricity/etc, run sb a bath, run through sth, run the risk of doing, run into problems"
+      },
+      {
+        "phrase": "rush",
+        "example": "rush to conclusions, do sth in a rush, in a rush (to do sth), mad rush, rush hour, the Christmas/etc rush"
+      },
+      {
+        "phrase": "steady",
+        "example": "steady yourself, steady your nerves, hold sth steady, steady relationship, steady growth, steady look, steady pace"
+      },
+      {
+        "phrase": "track",
+        "example": "keep track of, lose track of time/etc, on the wrong track, on track (to do)"
+      },
+      {
+        "phrase": "turn",
+        "example": "turn to do sth, turn a gun/etc on sb, turn to sb, turn cold/nasty/etc, turn 40/etc"
+      },
+      {
+        "phrase": "way",
+        "example": "get in sb's way, know the way, lose your way, get sth out of the way, make way for, in the way, on the way, in this way, a way of doing, by the way"
+      }
+    ],
+    "idioms": [
+      {
+        "idiom": "a stone's throw (away/from)",
+        "meaning": "very close (to)"
+      },
+      {
+        "idiom": "as the crow flies",
+        "meaning": "in a straight line (used for measuring distance)"
+      },
+      {
+        "idiom": "follow your nose",
+        "meaning": "go straight forward, without turning; do what you feel is right in a particular situation, although you are not certain"
+      },
+      {
+        "idiom": "in the middle of nowhere",
+        "meaning": "a long way from any town or city"
+      },
+      {
+        "idiom": "lose your bearings",
+        "meaning": "become confused about where you are and where other things are"
+      },
+      {
+        "idiom": "make a beeline for",
+        "meaning": "go towards someone or something in the quickest and most direct way"
+      },
+      {
+        "idiom": "off the beaten track",
+        "meaning": "away from populated areas or areas popular with tourists"
+      },
+      {
+        "idiom": "stop dead in your tracks",
+        "meaning": "suddenly stop, for example because you are surprised"
+      },
+      {
+        "idiom": "take a short cut to",
+        "meaning": "follow a path that is quicker and shorter than the usual way"
+      },
+      {
+        "idiom": "take the scenic route",
+        "meaning": "follow a longer path than the usual one because it is more attractive"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "access",
+        "forms": [
+          "accessibility",
+          "(in)accessible"
+        ]
+      },
+      {
+        "root": "come",
+        "forms": [
+          "overcome",
+          "comeback",
+          "newcomer",
+          "outcome",
+          "income",
+          "coming",
+          "oncoming",
+          "incoming"
+        ]
+      },
+      {
+        "root": "go",
+        "forms": [
+          "undergo",
+          "underwent",
+          "undergone",
+          "for(e)go",
+          "for(e)went",
+          "for(e)gone",
+          "ongoing",
+          "outgoing"
+        ]
+      },
+      {
+        "root": "land",
+        "forms": [
+          "landing",
+          "landed",
+          "landless"
+        ]
+      },
+      {
+        "root": "mobile",
+        "forms": [
+          "(im)mobilise",
+          "(im)mobility",
+          "mobilisation",
+          "immobile"
+        ]
+      },
+      {
+        "root": "motion",
+        "forms": [
+          "motionless"
+        ]
+      },
+      {
+        "root": "move",
+        "forms": [
+          "mover",
+          "movement",
+          "(im)movable",
+          "moving"
+        ]
+      },
+      {
+        "root": "pass",
+        "forms": [
+          "passage",
+          "(im)passable",
+          "passing"
+        ]
+      },
+      {
+        "root": "progress",
+        "forms": [
+          "progression",
+          "progressive(ly)"
+        ]
+      },
+      {
+        "root": "rapid",
+        "forms": [
+          "rapidity",
+          "rapidly"
+        ]
+      },
+      {
+        "root": "speed",
+        "forms": [
+          "sped",
+          "speeding",
+          "speedy",
+          "speedily"
+        ]
+      },
+      {
+        "root": "stable",
+        "forms": [
+          "(de)stabilise",
+          "(in)stability",
+          "destabilisation",
+          "stabiliser",
+          "(de)stabilising",
+          "unstable"
+        ]
+      },
+      {
+        "root": "stand",
+        "forms": [
+          "withstand",
+          "withstood",
+          "standing",
+          "upstanding",
+          "outstanding",
+          "notwithstanding"
+        ]
+      },
+      {
+        "root": "steady",
+        "forms": [
+          "unsteady",
+          "(un)steadily"
+        ]
+      },
+      {
+        "root": "transit",
+        "forms": [
+          "transition",
+          "transitory",
+          "transitional",
+          "transitionally"
+        ]
+      },
+      {
+        "root": "up",
+        "forms": [
+          "upper",
+          "uppermost",
+          "upright",
+          "upward(s)",
+          "upwardly"
+        ]
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary: Movement",
+      "instruction": "Complete using the correct form of the words in the boxes.",
+      "type": "fill-blank",
+      "wordBank": [
+        "clench",
+        "clutch",
+        "fumble",
+        "gesture",
+        "grab",
+        "grasp",
+        "point",
+        "punch",
+        "wave",
+        "crawl",
+        "creep",
+        "dash",
+        "hop",
+        "jog",
+        "leap",
+        "march",
+        "skip",
+        "step",
+        "stride",
+        "drift",
+        "roam",
+        "wander",
+        "skid",
+        "slide",
+        "slip",
+        "trip"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ my school bag from the table and rushed out of the house.",
+          "answers": [
+            [
+              "grabbed"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Grace ___ in her bag for her car keys and finally found them.",
+          "answers": [
+            [
+              "fumbled"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "A man ran from the burning house, ___ a baby in his arms.",
+          "answers": [
+            [
+              "clutching"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The old man ___ his finger straight at me and I felt a chill go down my spine.",
+          "answers": [
+            [
+              "pointed"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "As the train left the station, Charlie ___ goodbye.",
+          "answers": [
+            [
+              "waved"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Jamie came home from school with a black eye because someone had ___ him.",
+          "answers": [
+            [
+              "punched"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I asked Karen where the phone was and without taking her eyes off the TV she ___ lazily in the direction of the kitchen.",
+          "answers": [
+            [
+              "gestured",
+              "pointed"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Lina ___ her fists tightly in anger but managed to control herself.",
+          "answers": [
+            [
+              "clenched"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "He ___ my hand firmly and I could see that he was trying to thank me.",
+          "answers": [
+            [
+              "grasped"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The burglar ___ very quietly along the corridor, trying not to wake anybody.",
+          "answers": [
+            [
+              "crept"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "How long do you think you could ___ on one leg?",
+          "answers": [
+            [
+              "hop"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I ___ in the park most mornings because I like to keep myself in shape.",
+          "answers": [
+            [
+              "jog"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Just ___ this way, sir, and the customer services manager will be with you in a moment.",
+          "answers": [
+            [
+              "step"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "When we heard the noise, we quickly ___ round the corner to see what had happened.",
+          "answers": [
+            [
+              "dashed"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "Before he learnt to walk, my younger brother used to ___ everywhere on all fours.",
+          "answers": [
+            [
+              "crawl"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "The army ___ for two days before they came to the outskirts of the city.",
+          "answers": [
+            [
+              "marched"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "The speaker ___ onto the stage and smiled confidently at the audience.",
+          "answers": [
+            [
+              "strode",
+              "stepped"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "When he saw me coming, our dog ___ over the gate and came to greet me.",
+          "answers": [
+            [
+              "leapt"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "Polly was so happy she ___ along the pavement to school, jumping from one foot to the other.",
+          "answers": [
+            [
+              "skipped"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "When the men were finally found, they had been ___ at sea in a tiny boat for days.",
+          "answers": [
+            [
+              "drifting"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Wolves used to ___ this whole area, looking for food.",
+          "answers": [
+            [
+              "roam"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I was bored so I ___ into the centre of town and did a bit of window shopping.",
+          "answers": [
+            [
+              "wandered"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "I didn't see the oil on the floor and I ___ on it.",
+          "answers": [
+            [
+              "slipped"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "This wardrobe is really heavy, but maybe we can ___ it along the ground.",
+          "answers": [
+            [
+              "slide"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I didn't see the step and I ___ over it.",
+          "answers": [
+            [
+              "tripped"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "The road was wet, so when I pressed the brakes the car ___.",
+          "answers": [
+            [
+              "skidded"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Topic vocabulary: Movement",
+      "instruction": "Complete using the words in bold in the correct form.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I ___ over a rock and looked down into the valley below us. We had ___ to 6,000 metres above sea level and the air was getting thin. Nick was injured, and I knew we would have to ___ soon to get medical treatment. (**ascend, clamber, descend**)",
+          "answers": [
+            [
+              "clambered"
+            ],
+            [
+              "ascended"
+            ],
+            [
+              "descend"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The pilot held the controls. The engines were dead and the plane was ___ towards the airfield. She knew that if she didn't have the ___ to reach the runway, there was no way she could ___. She just hoped that the air would continue to ___ over the wings and stop her from ___ too low. She ___ the runway with her heart in her throat. (**accelerate, approach, flow, glide, sink, velocity**)",
+          "answers": [
+            [
+              "gliding"
+            ],
+            [
+              "velocity"
+            ],
+            [
+              "accelerate"
+            ],
+            [
+              "flow"
+            ],
+            [
+              "sinking"
+            ],
+            [
+              "approached"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The arctic tern is an incredible bird. It ___ thousands of miles each year, stopping occasionally to ___ on the ocean to rest. How it remembers the ___ is still not fully understood. (**float, migrate, route**)",
+          "answers": [
+            [
+              "migrates"
+            ],
+            [
+              "float"
+            ],
+            [
+              "route"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "In basketball, you must ___ the ball when you are moving with it. When you take a shot, you should let the ball ___ off your fingers so that it ___ in the air. That makes it more accurate. (**bounce, roll, rotate**)",
+          "answers": [
+            [
+              "bounce"
+            ],
+            [
+              "roll"
+            ],
+            [
+              "rotates"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "In the 1950s, many people ___ from the West Indies to England. Life was often hard for these ___, but they eventually became part of British life. Today, Britain also welcomes ___ from parts of the world that are affected by war. (**emigrate, immigrant, refugee**)",
+          "answers": [
+            [
+              "emigrated"
+            ],
+            [
+              "immigrants"
+            ],
+            [
+              "refugees"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Topic vocabulary: Transport",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "passage-fill",
+      "title": "LET THE PLANE TAKE THE STRAIN",
+      "wordBank": [
+        "airline",
+        "carriage",
+        "charter",
+        "commute",
+        "destination",
+        "jet lag",
+        "legroom",
+        "steward"
+      ],
+      "passage": "The railways changed the way we live and work. People started to (1) ___ to work, travelling home in a crowded train (2) ___ each day. Now a new (3) ___, Officeways, plans to extend the idea and hopes to get more of us taking the plane to work!\nIn the past, getting to work by air was only for the very wealthy, who could afford to (4) ___ a plane or helicopter even if they didn't have their own private jet. Now, Officeways, which travels to (5) ___ throughout Europe, is offering special deals on short trips to business travellers. You might have less (6) ___ than on the train, but Officeways claims their (7) ___ are specially trained to help you relax on the way to work. And with such short journey times, there's no risk of (8) ___! So what are you waiting for? Turn to page 37 for our Officeways competition!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "commute"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "carriage"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "airline"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "charter"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "destinations"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "legroom"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "stewards"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "jet lag"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Topic vocabulary: Transport",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Running along the seafront, there was a short concrete ___, where a dozen fishing boats bobbed in the afternoon sun.",
+          "options": [
+            "pier",
+            "quay"
+          ],
+          "answer": "quay"
+        },
+        {
+          "num": 2,
+          "prompt": "Quite a few resorts in Britain have long ___, which stick out into the sea, and which often have shows or other forms of entertainment on them.",
+          "options": [
+            "piers",
+            "quays"
+          ],
+          "answer": "piers"
+        },
+        {
+          "num": 3,
+          "prompt": "This area is for ___ only and is closed to all traffic.",
+          "options": [
+            "passersby",
+            "pedestrians"
+          ],
+          "answer": "pedestrians"
+        },
+        {
+          "num": 4,
+          "prompt": "After the accident, ___ described the driver as a middle-aged man with a beard.",
+          "options": [
+            "passersby",
+            "pedestrians"
+          ],
+          "answer": "passersby"
+        },
+        {
+          "num": 5,
+          "prompt": "Keep both hands on the wheel and you'll find it easier to ___ the car.",
+          "options": [
+            "pilot",
+            "steer"
+          ],
+          "answer": "steer"
+        },
+        {
+          "num": 6,
+          "prompt": "I'm hoping to train so that I can ___ commercial aircraft.",
+          "options": [
+            "pilot",
+            "steer"
+          ],
+          "answer": "pilot"
+        },
+        {
+          "num": 7,
+          "prompt": "As I came out of the petrol station, I saw a ___ with his thumb out, trying to get a lift.",
+          "options": [
+            "hiker",
+            "hitchhiker"
+          ],
+          "answer": "hitchhiker"
+        },
+        {
+          "num": 8,
+          "prompt": "Local ___ insist that they have the right to walk across the field, although the farmer who owns the land disagrees.",
+          "options": [
+            "hikers",
+            "hitchhikers"
+          ],
+          "answer": "hikers"
+        },
+        {
+          "num": 9,
+          "prompt": "It's three and a half hours each way, so the ___ takes seven hours.",
+          "options": [
+            "return fare",
+            "round trip"
+          ],
+          "answer": "round trip"
+        },
+        {
+          "num": 10,
+          "prompt": "A single is €40, but the ___ is actually only €55.",
+          "options": [
+            "return fare",
+            "round trip"
+          ],
+          "answer": "return fare"
+        },
+        {
+          "num": 11,
+          "prompt": "A lorry lost its ___ on the motorway and there's white paint everywhere.",
+          "options": [
+            "cargo",
+            "load"
+          ],
+          "answer": "load"
+        },
+        {
+          "num": 12,
+          "prompt": "The area where the ___ is stored on a plane can actually get extremely cold during a flight.",
+          "options": [
+            "cargo",
+            "load"
+          ],
+          "answer": "cargo"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The police officer told the homeless man to move ___ and he walked slowly and painfully down the road.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Len has already left on foot, but if we take the car then maybe we can still head him ___ before he gets home.",
+          "answers": [
+            [
+              "off"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Would you mind moving ___ so that I can sit here?",
+          "answers": [
+            [
+              "over"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "A young man was riding his motorbike on the pavement and everyone was forced to step ___ to let him go past.",
+          "answers": [
+            [
+              "aside"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The area has been cordoned ___ following a bomb threat.",
+          "answers": [
+            [
+              "off"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "As I leant on the table, it tipped ___ and I fell over.",
+          "answers": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "My mum's a bit upset because my sister's moving ___ to go to university next week.",
+          "answers": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Daryl managed to keep up with the leader for most of the race, but eventually he started to fall ___.",
+          "answers": [
+            [
+              "behind"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using a phrasal verb with a word from box A in the right form and a word from box B.",
+      "type": "fill-blank",
+      "wordBank": [
+        "creep",
+        "go",
+        "hold",
+        "move",
+        "pull",
+        "slip",
+        "stop",
+        "walk",
+        "astray",
+        "away",
+        "back",
+        "in",
+        "off",
+        "out",
+        "over",
+        "up"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Dimitri thought he heard a funny noise coming from the car engine, so he ___ to investigate.",
+          "answers": [
+            [
+              "pulled over"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The police ___ the crowd ___ so that the ambulances could get to the scene more quickly.",
+          "answers": [
+            [
+              "held"
+            ],
+            [
+              "back"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "The show was so boring that we ___ after half an hour.",
+          "answers": [
+            [
+              "walked out"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Remind me to ___ on the way to your grandma's to get her a birthday card.",
+          "answers": [
+            [
+              "stop off"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I wish you wouldn't ___ on me like that! You frightened me to death!",
+          "answers": [
+            [
+              "creep up"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Martha didn't want to interrupt the party, so she just ___ quietly without anyone noticing.",
+          "answers": [
+            [
+              "slipped away"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Are you really thinking of ___ with Josie? What about your own flat?",
+          "answers": [
+            [
+              "moving in"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It seems that the explorers ___ after losing their map and wandered in the jungle for days.",
+          "answers": [
+            [
+              "went astray"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Phrasal verbs",
+      "instruction": "The phrasal verb *cordon off* means something like 'prevent people entering'. Tick the words which could be used to complete this sentence to form phrasal verbs with a similar meaning.\n*The area has been ___ off by police.*",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "block",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 2,
+          "prompt": "close",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 3,
+          "prompt": "line",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 4,
+          "prompt": "fence",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 5,
+          "prompt": "put",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 6,
+          "prompt": "rope",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 7,
+          "prompt": "seal",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 8,
+          "prompt": "take",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Complete using the phrases in the box in the correct form. Change *sb*, *sth* or *do* into something appropriate.",
+      "type": "fill-blank",
+      "wordBank": [
+        "back onto",
+        "do sth in a rush",
+        "drop sb at",
+        "fall in love",
+        "fly at",
+        "get a move on",
+        "get sth out of the way",
+        "get sth wet",
+        "go and do",
+        "jump at the chance",
+        "keep track of",
+        "raise sb's hopes"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Look at the time! We'd better ___ or we're going to be late.",
+          "answers": [
+            [
+              "get a move on"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My parents say they ___ when they met on holiday in Turkey.",
+          "answers": [
+            [
+              "fell in love"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Your essay isn't good enough. It's obvious to me that you ___, rather than taking your time.",
+          "answers": [
+            [
+              "did it in a rush",
+              "wrote it in a rush"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I've always wanted to fly and I would ___ to visit the pilot in the cockpit.",
+          "answers": [
+            [
+              "jump at the chance"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "One of the things I love about this house is that it ___ the river.",
+          "answers": [
+            [
+              "backs onto"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I don't want to ___, but there's a chance we might be flying to America!",
+          "answers": [
+            [
+              "raise your hopes"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I can't believe you ___ Ben what I said about him.",
+          "answers": [
+            [
+              "went and told"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "There's no need to ___ me – I wasn't the one who crashed the car!",
+          "answers": [
+            [
+              "fly at"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I've got a lot of homework, so let me ___ first and then I'll call you.",
+          "answers": [
+            [
+              "get it out of the way",
+              "get that out of the way"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "You travel so much! I can't ___ all the countries you've been to.",
+          "answers": [
+            [
+              "keep track of"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Since you're going that way, do you think you could ___ my house?",
+          "answers": [
+            [
+              "drop me at"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Those sunglasses were expensive – take them off in the pool or you'll ___.",
+          "answers": [
+            [
+              "get them wet"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "In the distance, a steam train ___ slowly into view.",
+          "answers": [
+            [
+              "came"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Don't ___ your voice at me! I haven't done anything wrong!",
+          "answers": [
+            [
+              "raise"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We need to book our ferry tickets ___ some point, so remind me later.",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Suddenly, the door flew ___ and there stood Mrs Singh.",
+          "answers": [
+            [
+              "open"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's the ___ hour, so there'll be a lot of traffic on the roads.",
+          "answers": [
+            [
+              "rush"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "My dad's beginning to ___ grey, and he's only 35.",
+          "answers": [
+            [
+              "go"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Even when his flight was cancelled, Jake still managed to ___ a smile.",
+          "answers": [
+            [
+              "raise"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Do you know the ___ to Ed's house from here?",
+          "answers": [
+            [
+              "way"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Sam's not coming, but Isabelle's ___ the way, so she should be here soon.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I can't believe that woman just tried to ___ the queue and get to the front first.",
+          "answers": [
+            [
+              "jump"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "section": "Phrases, patterns and collocations",
+      "instruction": "For each question, write one word which can be used in all three sentences.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I don't understand what ___ Michael to leave his family like that.\nThe kids almost ___ me crazy when we were on holiday.\nI thought the journalist ___ his point home well, and the politician didn't know what to say.",
+          "answers": [
+            [
+              "drove"
+            ],
+            [
+              "drove"
+            ],
+            [
+              "drove"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "We decided to ___ towards the small town we could see in the distance.\nJoshua Reed has been appointed to ___ the committee responsible for promoting local tourism.\nWhich places would you say ___ the list of most popular tourist destinations in Britain?",
+          "answers": [
+            [
+              "head"
+            ],
+            [
+              "head"
+            ],
+            [
+              "head"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm starting to ___ to the conclusion that you don't want to go on holiday with me.\nHow did you ___ to lose your passport?\nI know it's going to ___ as a bit of a shock to you, but I've decided to walk round the world.",
+          "answers": [
+            [
+              "come"
+            ],
+            [
+              "come"
+            ],
+            [
+              "come"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We need to keep up a ___ pace if we're going to get there before it gets dark.\nCorey and Angela seem to have a very ___ relationship, and I can't imagine them splitting up, can you?\nKelly gave me a ___ look as if to say, 'I know where you've been.'",
+          "answers": [
+            [
+              "steady"
+            ],
+            [
+              "steady"
+            ],
+            [
+              "steady"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We always make a ___ of inviting the old woman next door to join us for Christmas dinner.\nDon't mention the fact that Chris failed his driving test – it's a bit of a sore ___ with him.\nI know she's your best friend, but that's beside the ___ – you had no right to invite her on the trip without asking me.",
+          "answers": [
+            [
+              "point"
+            ],
+            [
+              "point"
+            ],
+            [
+              "point"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It's hard to believe that Sandra ___ 50 this year, isn't it?\nThe police officer ___ her gun on the man and told him to lie down on the floor.\nI ___ to say something to Connor, but he had already left.",
+          "answers": [
+            [
+              "turned"
+            ],
+            [
+              "turned"
+            ],
+            [
+              "turned"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Jacob ___ his doctor's advice and went away for a few days.\nHannah decided to start wearing earrings and her friends soon ___ suit.\nI ___ the speaker's argument up to the final point, but I don't understand where his conclusions came from.",
+          "answers": [
+            [
+              "followed"
+            ],
+            [
+              "followed"
+            ],
+            [
+              "followed"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "My dad's involved in ___ a campaign to stop them building the new motorway near here.\nThese vehicles have the advantage of ___ on electricity, rather than petrol.\nYou won't be able to avoid ___ into problems, so just deal with them when they arise.",
+          "answers": [
+            [
+              "running"
+            ],
+            [
+              "running"
+            ],
+            [
+              "running"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "section": "Idioms",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "From our house to the centre of town is about four miles as the ___ flies.",
+          "answers": [
+            [
+              "crow"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I know the brochure said the villa was 'peaceful', but it was actually in the ___ of nowhere.",
+          "answers": [
+            [
+              "middle"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "As soon as we got to the pool, the kids made a ___ for the shop selling ice creams.",
+          "answers": [
+            [
+              "beeline"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The soldier shouted 'Halt!' and I stopped dead in my ___.",
+          "answers": [
+            [
+              "tracks"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Cambodia? That's a bit off the beaten ___, isn't it?",
+          "answers": [
+            [
+              "track"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Take the next left, then first right, and just follow your ___ until you see the stadium on your left.",
+          "answers": [
+            [
+              "nose"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Wandering the streets of Prague, I lost my ___, so I had to ask the way to the castle.",
+          "answers": [
+            [
+              "bearings"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We were quite lucky because our hotel was only a ___ throw away from the beach.",
+          "answers": [
+            [
+              "stone's"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "It's about 20 minutes longer, but if we take the scenic ___ you'll be able to take some photos.",
+          "answers": [
+            [
+              "route"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Turn right here and we'll ___ a short cut through the side roads.",
+          "answers": [
+            [
+              "take"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "L",
+      "section": "Word formation",
+      "instruction": "Use the word given in capitals at the end of the line to form a word that fits in the space in the same line.",
+      "type": "passage-fill",
+      "title": "The stairlift",
+      "passage": "It's ironic that the very things that are supposed to provide access to the (1) ___ (UP) floors of buildings – stairs – often, in fact, make them (2) ___ (ACCESS). For many elderly people and others with limited (3) ___ (MOBILE), getting upstairs can be a daily problem to be (4) ___ (COME). However, stairlifts have been helping people solve that problem since they first appeared in the US in the 1930s. Designs have (5) ___ (GO) many changes over the years and stairlifts have become (6) ___ (PROGRESS) safer and easier to use. Most consist of a seat which moves along rails that run along the wall.\nThe user controls how (7) ___ (RAPID) the seat moves along the rails as it travels from the bottom of the stairs to the (8) ___ (LAND) at the top. In today's models, the (9) ___ (MOVE) is controlled by computers to give a smooth ride and the components are designed to (10) ___ (STAND) constant use. Many people have been given a new lease of life by the stairlift.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "upper"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "inaccessible"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "mobility"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "overcome"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "undergone"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "progressively"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "rapidly"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "landing"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "movement"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "withstand"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "M",
+      "section": "Word formation",
+      "instruction": "Each of the words in bold is in an incorrect form. Rewrite them correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The situation has been getting **unsteady** worse for many years now.",
+          "answers": [
+            "steadily"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The heavy snow meant that the mountain roads were **passage** for over a week.",
+          "answers": [
+            "impassable"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "People are being advised not to travel to the area because of the **outgoing** conflict.",
+          "answers": [
+            "ongoing"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Luckily, Tyrone made a very **sped** recovery after the car accident.",
+          "answers": [
+            "speedy"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The service at the hotel was **upstanding**, and I'd definitely recommend it.",
+          "answers": [
+            "outstanding"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Every child needs security and **unstable** in their life.",
+          "answers": [
+            "stability"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "It's not always easy to make the **transitional** from primary school to secondary school.",
+          "answers": [
+            "transition"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I sat completely **motion** as the spider crawled along my arm.",
+          "answers": [
+            "motionless"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "N",
+      "section": "Word formation",
+      "instruction": "The prefix *de-*, as in *destabilise*, can be added to some verbs, nouns and adjectives in order to give them a negative meaning. Tick the words which can be made negative by adding *de-*.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "caffeinated",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 2,
+          "prompt": "direct",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 3,
+          "prompt": "form",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 4,
+          "prompt": "hydrate",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 5,
+          "prompt": "motivate",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 6,
+          "prompt": "regulate",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 7,
+          "prompt": "satisfy",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 8,
+          "prompt": "sensitise",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 9,
+          "prompt": "understand",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 10,
+          "prompt": "value",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        }
+      ]
+    },
+    {
+      "letter": "O",
+      "section": "Word formation",
+      "instruction": "Complete the sentences using words formed in exercise N.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Drinking alcohol when it's very hot can ___ you.",
+          "answers": [
+            [
+              "dehydrate"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The government should ___ this industry.",
+          "answers": [
+            [
+              "deregulate"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I have to drink ___ coffee or I can't sleep.",
+          "answers": [
+            [
+              "decaffeinated"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "If you don't tell staff how well they're doing, it can ___ them.",
+          "answers": [
+            [
+              "demotivate"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Don't you think violent films ___ people to violence in real life?",
+          "answers": [
+            [
+              "desensitise"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You'll ___ your feet if you don't get shoes that fit you properly.",
+          "answers": [
+            [
+              "deform"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "They've decided to ___ the currency, so it'll be worth a lot less.",
+          "answers": [
+            [
+              "devalue"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1098 @@
+{
+  "id": "unit-23",
+  "number": 23,
+  "type": "grammar",
+  "title": "Relative clauses / participles",
+  "bookPages": "142-147",
+  "pdfPages": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149
+  ],
+  "lessons": [
+    {
+      "heading": "Relative clauses",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "Relative clauses give us extra information about something/someone or identify which particular thing/person we are talking about. They are often introduced by the following words."
+        }
+      ],
+      "uses": [
+        {
+          "use": "which (for things and animals)",
+          "example": "Did you see the film which was on TV last night?"
+        },
+        {
+          "use": "who (for people, and animals when we want to give them a personality)",
+          "example": "Tom Davies, who is appearing in concert in Reading this week, is with me in the studio."
+        },
+        {
+          "use": "when (for times)",
+          "example": "Do you remember the day when we met?"
+        },
+        {
+          "use": "where (for places)",
+          "example": "This is the place where they filmed Citizen Kane."
+        },
+        {
+          "use": "why (for reasons)",
+          "example": "That's the reason why he's so popular."
+        },
+        {
+          "use": "whom (for people as the object of the relative clause)",
+          "example": "Is that the man whom we saw at the cinema yesterday?"
+        },
+        {
+          "use": "whose (for possession)",
+          "example": "My next guest on the show is John Travolta, whose career goes back to the early seventies."
+        }
+      ],
+      "watchOut": [
+        "When the relative pronoun (who, which, etc) is the subject of the relative clause, you do not need another subject. ✓ I admire Jude Law, who always works hard on his films. ✗ I admire Jude Law, who he always works hard on his films.",
+        "Whom is quite formal. It is natural in informal English to use who instead of whom, even when it is the object of the relative clause. After a preposition, however, we always use whom. Informally, we usually put the preposition at the end of the clause and use who. ✓ Is that the man who we saw at the cinema yesterday? ✓ Charlie Chaplin was a comic genius to whom all comedians owe a great deal. ✓ Charlie Chaplin was a comic genius who all comedians owe a great deal to.",
+        "Where can be replaced by a preposition + which. Less formally, we can put the preposition at the end of the clause. ✓ The theatre where / in which I first acted is somewhere around here. ✓ The theatre which I first acted in is somewhere around here.",
+        "We can do the same thing with when. ✓ Do you know the year when / in which the first western was made? ✓ Do you know the year which the first western was made in?"
+      ]
+    },
+    {
+      "heading": "Non-defining relative clauses",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "Non-defining relative clauses simply give us more information about something/someone. The sentence makes complete sense without the relative clause."
+        }
+      ],
+      "uses": [
+        {
+          "use": "To give extra information about something/someone",
+          "example": "Ray Watson, who starred in Bandits, is considering making a film based on the life of Einstein."
+        }
+      ],
+      "watchOut": [
+        "Non-defining relative clauses are separated from the rest of the sentence by commas. ✓ Megamonsters, which was filmed in New York, is a very disappointing film.",
+        "We cannot leave out the word which introduces the relative clause and we cannot use the word that instead. ✗ Megamonsters, was filmed in New York, is a very disappointing film. ✗ Megamonsters, that was filmed in New York, is a very disappointing film.",
+        "Which can refer back to the whole of the sentence. ✓ We finally got tickets for the concert, which was very lucky. (It doesn't mean the concert was lucky. It means getting tickets for the concert was lucky.)"
+      ]
+    },
+    {
+      "heading": "Defining relative clauses",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "Defining relative clauses tell us which one of a group of things/people we are talking about. The sentence doesn't usually make complete sense without the relative clause."
+        }
+      ],
+      "uses": [
+        {
+          "use": "To tell us which one of a group of things/people we are talking about",
+          "example": "The book which I've read was the best of all. / The one who is wearing a blue shirt is Justin Timberlake, isn't it?"
+        }
+      ],
+      "watchOut": [
+        "Defining relative clauses are not separated from the rest of the sentence by commas. ✓ This is the DVD which I told you about the other day.",
+        "We can also use that to introduce the relative clause. ✓ This is the DVD that I told you about the other day.",
+        "We can often leave out the word which introduces the relative clause when it is the object of the clause. ✓ This is the DVD I told you about the other day.",
+        "Notice that we do not need a preposition when we use where or when. ✓ The theatre where I first acted is somewhere around here. ✗ The theatre where I first acted in is somewhere around here. ✓ Do you know the year when the first western was made? ✗ Do you know the year when the first western was made in?"
+      ]
+    },
+    {
+      "heading": "Participles",
+      "helpfulHints": [
+        {
+          "type": "note",
+          "text": "Present participles end in -ing. Past participles usually end in -ed, although there are many irregular verbs. Perfect participles are formed using having + past participle."
+        }
+      ],
+      "uses": [
+        {
+          "use": "To follow prepositions and conjunctions (present and perfect participles)",
+          "example": "By appearing in that cigarette advert, he damaged his acting career. / After playing / having played video games all morning, I was really tired."
+        },
+        {
+          "use": "To explain the reason for something (present and perfect participles)",
+          "example": "Being quite good looking, Ralph decided to make a career as a model. / Having seen the film before, I knew what was going to happen."
+        },
+        {
+          "use": "To talk about actions happening at the same time (present participles)",
+          "example": "Waiting for the show to begin, I felt really nervous."
+        },
+        {
+          "use": "To replace some relative clauses (present and past participles)",
+          "example": "Imagine being the person directing a big budget film! (= Imagine being the person who is directing a big budget film!) / The person chosen for the part will be contacted by phone. (= The person who is chosen for the part will be contacted by phone.)"
+        },
+        {
+          "use": "To talk about past actions happening in sequence (perfect participles)",
+          "example": "Having finished my homework, I decided to go to the cinema."
+        },
+        {
+          "use": "As an alternative passive form (past participles)",
+          "example": "Made to wait, the actor began to get very annoyed."
+        }
+      ],
+      "watchOut": [
+        "You have to be careful that the participle and the rest of the sentence both refer to the same subject. ✓ Watching TV, I saw a news report about Hollywood. ✗ Watching TV, a news report came on about Hollywood."
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The minister, ___ was appointed just last week, made no comment on the situation.",
+          "options": [
+            "which",
+            "who"
+          ],
+          "answer": "who"
+        },
+        {
+          "num": 2,
+          "prompt": "Isn't that the spot ___ the accident happened last night?",
+          "options": [
+            "which",
+            "where"
+          ],
+          "answer": "where"
+        },
+        {
+          "num": 3,
+          "prompt": "The human brain, ___ weighs about 1400 grammes, is ten times the size of a baboon's.",
+          "options": [
+            "which",
+            "who"
+          ],
+          "answer": "which"
+        },
+        {
+          "num": 4,
+          "prompt": "There are several reasons ___ I don't want to see Michael tonight.",
+          "options": [
+            "which",
+            "why"
+          ],
+          "answer": "why"
+        },
+        {
+          "num": 5,
+          "prompt": "This is the office ___ I work.",
+          "options": [
+            "which",
+            "where"
+          ],
+          "answer": "where"
+        },
+        {
+          "num": 6,
+          "prompt": "The new girl in our class, ___ name is Alexandra, seems really nice.",
+          "options": [
+            "who's",
+            "whose"
+          ],
+          "answer": "whose"
+        },
+        {
+          "num": 7,
+          "prompt": "The Titanic, ___ people said was unsinkable, sank on her maiden voyage.",
+          "options": [
+            "which",
+            "that"
+          ],
+          "answer": "which"
+        },
+        {
+          "num": 8,
+          "prompt": "All the people to ___ the e-mail was sent replied.",
+          "options": [
+            "who",
+            "whom"
+          ],
+          "answer": "whom"
+        },
+        {
+          "num": 9,
+          "prompt": "April 1st, ___ we play tricks on people, is known as April Fools' Day.",
+          "options": [
+            "which",
+            "when"
+          ],
+          "answer": "when"
+        },
+        {
+          "num": 10,
+          "prompt": "Harry Hill, ___ new series starts next week, is one of my favourite comedians.",
+          "options": [
+            "who",
+            "whose"
+          ],
+          "answer": "whose"
+        },
+        {
+          "num": 11,
+          "prompt": "A very popular breed of dog is the German Shepherd, ___ is often used as a guard dog.",
+          "options": [
+            "which",
+            "who"
+          ],
+          "answer": "which"
+        },
+        {
+          "num": 12,
+          "prompt": "Blackpool Tower, ___ was modelled on the Eiffel Tower, is a very well-known landmark.",
+          "options": [
+            "which",
+            "that"
+          ],
+          "answer": "which"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "If a word in bold is correct, put a tick (✓). If it is incorrect, rewrite it correctly.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "November 5th was the day **which** Guy Fawkes tried to blow up Parliament. → ___",
+          "answers": [
+            [
+              "when"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "There were none of my favourite biscuits left when I had a cup of tea, **that** was really annoying. → ___",
+          "answers": [
+            [
+              "which"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I've just got a new webcam **that** takes really clear pictures. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The Godfather was made by Francis Ford Coppola, **who's** daughter is also a film director. → ___",
+          "answers": [
+            [
+              "whose"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Can you think of any reason **which** Cathy should be angry with me? → ___",
+          "answers": [
+            [
+              "why"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Here's a photo of the hotel **where** we stayed in when we were in Beijing. → ___",
+          "answers": [
+            [
+              "which"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "How do you think the first man **whom** walked on the moon felt? → ___",
+          "answers": [
+            [
+              "who"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "This is the first occasion on **which** the leaders of these two countries have met. → ___",
+          "answers": [
+            [
+              "✓",
+              "correct"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "He is a person for **who** very few people feel much sympathy. → ___",
+          "answers": [
+            [
+              "whom"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "The moment **which** the hero suddenly appears from behind a tree is the best moment in the whole film. → ___",
+          "answers": [
+            [
+              "when"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "I met a man **which** had a dog with only three legs. → ___",
+          "answers": [
+            [
+              "who"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "My new school, **who** I moved to about a month ago, seems like quite a friendly place. → ___",
+          "answers": [
+            [
+              "which"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Rewrite as one sentence using a relative clause.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My friend, Simon, plays the guitar. He has just released a CD.",
+          "answers": [
+            "My friend, Simon, who has just released a CD, plays the guitar."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Prince Charles is heir to the throne of England. His wife was Princess Diana.",
+          "answers": [
+            "Prince Charles, whose wife was Princess Diana, is heir to the throne of England."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Microsoft has a lot of power in the world of computers. That annoys some people.",
+          "answers": [
+            "Microsoft has a lot of power in the world of computers, which annoys some people."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "The euro replaced a number of national currencies. It was introduced in January 2002.",
+          "answers": [
+            "The euro, which was introduced in January 2002, replaced a number of national currencies."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Friends ran for ten years. It is one of my favourite series.",
+          "answers": [
+            "Friends, which is one of my favourite series, ran for ten years."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Venus is a very hot place. It is much closer to the Sun than the Earth is.",
+          "answers": [
+            "Venus, which is much closer to the Sun than the Earth is, is a very hot place."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Cricket is popular in many countries around the world. It is played between two teams of eleven.",
+          "answers": [
+            "Cricket, which is played between two teams of eleven, is popular in many countries of the world.",
+            "Cricket, which is played between two teams of eleven, is popular in many countries around the world."
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Parts of Buckingham Palace are open to the public. It is where the queen lives.",
+          "answers": [
+            "Parts of Buckingham Palace, where the queen lives, are open to the public."
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The greyhound is the fastest dog. It can reach speeds of over 65 kilometres an hour.",
+          "answers": [
+            "The greyhound, which can reach speeds of over 65 kilometres an hour, is the fastest dog."
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "1984 was written by George Orwell. His real name was Eric Blair.",
+          "answers": [
+            "1984 was written by George Orwell, whose real name was Eric Blair."
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write one word in each gap. Do not write that and do not leave any gaps blank.",
+      "type": "passage-fill",
+      "title": "Find me a show that works (by our TV reviewer, Jeremy Platt)",
+      "passage": "I'm sure there was a reason (1) ___ I became a TV reviewer. Maybe it was my love of classic shows (2) ___ kept me entertained as a child. Or maybe it was the presenters (3) ___ seemed to promise an exciting world of glamour and showbiz. To be honest, I've watched so many shows lately (4) ___ have bored me to tears that I've forgotten. Take Kid Swap, for example, the new show (5) ___ Channel 7 hopes will revive their viewing figures. The show takes kids (6) ___ parents have had enough and swaps them with kids from other families for two weeks. The problem with this show is that I'm just not sure at (7) ___ it's aimed – parents or teenagers. Parents (8) ___ watch this show will find it childish, particularly at the moment (9) ___ one of the teenagers does nothing but complain. Teenage viewers (10) ___ watch more than the first five minutes will soon get bored of the parents, (11) ___ blame anybody but themselves for the situation. This is definitely one idea (12) ___ should be put exactly where it belongs – in the bin!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "why"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "which"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "who"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "which"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "which"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "whose"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "whom"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "who"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "when"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "who"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "who"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "which"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Tick (✓) the gaps in Exercise D which could be completed using that. Put a cross (✗) where that could not be used.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Gap 1 (reason ___ I became a TV reviewer)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 2,
+          "prompt": "Gap 2 (classic shows ___ kept me entertained)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 3,
+          "prompt": "Gap 3 (the presenters ___ seemed to promise)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 4,
+          "prompt": "Gap 4 (so many shows lately ___ have bored me)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 5,
+          "prompt": "Gap 5 (the new show ___ Channel 7 hopes will revive)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 6,
+          "prompt": "Gap 6 (kids ___ parents have had enough)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 7,
+          "prompt": "Gap 7 (at ___ it's aimed)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 8,
+          "prompt": "Gap 8 (Parents ___ watch this show)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 9,
+          "prompt": "Gap 9 (at the moment ___ one of the teenagers)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 10,
+          "prompt": "Gap 10 (Teenage viewers ___ watch more than the first five minutes)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        },
+        {
+          "num": 11,
+          "prompt": "Gap 11 (of the parents, ___ blame anybody but themselves)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✗"
+        },
+        {
+          "num": 12,
+          "prompt": "Gap 12 (one idea ___ should be put)",
+          "options": [
+            "✓",
+            "✗"
+          ],
+          "answer": "✓"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "'Who's that over there?' 'Oh, it's our new teacher, ___ just started work today.'",
+          "options": [
+            "that",
+            "who he",
+            "which he",
+            "who"
+          ],
+          "answer": "who"
+        },
+        {
+          "num": 2,
+          "prompt": "'Which CD did you get Marcus in the end?' 'I got him the one ___ said he really wanted to hear.'",
+          "options": [
+            "that",
+            "who he",
+            "which",
+            "which he"
+          ],
+          "answer": "which he"
+        },
+        {
+          "num": 3,
+          "prompt": "'Who did you send a Valentine's card to?' 'I'm not telling you, but it was someone ___ name begins with \"B\".'",
+          "options": [
+            "which",
+            "who her",
+            "whose",
+            "whose her"
+          ],
+          "answer": "whose"
+        },
+        {
+          "num": 4,
+          "prompt": "'Have you seen Jason Green's latest film?' 'Is that the one in ___ joins the FBI?'",
+          "options": [
+            "which he",
+            "that he",
+            "whom he",
+            "which"
+          ],
+          "answer": "which he"
+        },
+        {
+          "num": 5,
+          "prompt": "'Why do you like Tania so much?' 'Well, she's one of the few people to ___ I can really talk.'",
+          "options": [
+            "which",
+            "whom",
+            "that",
+            "who"
+          ],
+          "answer": "whom"
+        },
+        {
+          "num": 6,
+          "prompt": "'Why don't we go to Lionel's for dinner tonight?' 'Is that the new restaurant ___ has just opened on the other side of town?'",
+          "options": [
+            "which",
+            "that it",
+            "where",
+            "which it"
+          ],
+          "answer": "which"
+        },
+        {
+          "num": 7,
+          "prompt": "'Could you lend me some money?' 'I'd like you to give me one good reason ___ I should.'",
+          "options": [
+            "that",
+            "why",
+            "which",
+            "who"
+          ],
+          "answer": "why"
+        },
+        {
+          "num": 8,
+          "prompt": "'What do you want to do this summer?' 'I think we should go somewhere ___ has plenty of sun and sand.'",
+          "options": [
+            "who",
+            "where",
+            "when",
+            "that"
+          ],
+          "answer": "that"
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Circle the words in bold which are not necessary.",
+      "type": "passage-error",
+      "passage": "The number of options (1) that are available to us with (2) which to fill our leisure time is increasing all the time. While previous generations, (3) who lived before the electronic age, had musical instruments and card games (4) that they played to pass the time, we have PlayStations, computers, televisions and stereos. Although parents (5) whose teenagers spend a lot of time on these activities might worry about the effect (6) which it is having on them, for most of us they provide harmless fun, (7) which is becoming more important as life becomes more stressful. The television programmes (8) which we watch and the computer games (9) that we play all entertain us and, although there will always be people to (10) whom they seem a complete waste of time, the effect (11) that they have on society cannot be ignored. Entertainment is something (12) which we all need and, as long as we're willing to pay, there will always be someone (13) who is willing to provide it.",
+      "items": [
+        {
+          "num": 4,
+          "wrong": "card games (4) that they played to pass the time",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "the effect (6) which it is having on them",
+          "answers": [
+            "which"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "The television programmes (8) which we watch",
+          "answers": [
+            "which"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "the computer games (9) that we play",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 11,
+          "wrong": "the effect (11) that they have on society",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 12,
+          "wrong": "Entertainment is something (12) which we all need",
+          "answers": [
+            "which"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Before ___ Harriet, I never knew what real love was.",
+          "options": [
+            "meeting",
+            "met"
+          ],
+          "answer": "meeting"
+        },
+        {
+          "num": 2,
+          "prompt": "I'm sure that after ___ your exam, you'll feel a lot better.",
+          "options": [
+            "passing",
+            "passed"
+          ],
+          "answer": "passing"
+        },
+        {
+          "num": 3,
+          "prompt": "Having ___ the letter, Peter printed it out.",
+          "options": [
+            "finishing",
+            "finished"
+          ],
+          "answer": "finished"
+        },
+        {
+          "num": 4,
+          "prompt": "___ through the window, I saw a strange man at the door.",
+          "options": [
+            "Looking",
+            "Looked"
+          ],
+          "answer": "Looking"
+        },
+        {
+          "num": 5,
+          "prompt": "I cooked dinner and, ___ that, I sat down to watch TV.",
+          "options": [
+            "doing",
+            "having done"
+          ],
+          "answer": "having done"
+        },
+        {
+          "num": 6,
+          "prompt": "___ a noise outside, Janice went to investigate.",
+          "options": [
+            "Hearing",
+            "Heard"
+          ],
+          "answer": "Hearing"
+        },
+        {
+          "num": 7,
+          "prompt": "___ my notes, I couldn't revise properly for the test.",
+          "options": [
+            "Having lost",
+            "Losing"
+          ],
+          "answer": "Having lost"
+        },
+        {
+          "num": 8,
+          "prompt": "___ quite intelligent, Matt hopes to get into a good university.",
+          "options": [
+            "Having been",
+            "Being"
+          ],
+          "answer": "Being"
+        },
+        {
+          "num": 9,
+          "prompt": "___ the start of the film, I decided not to bother watching the rest of it.",
+          "options": [
+            "Having missed",
+            "Missing"
+          ],
+          "answer": "Having missed"
+        },
+        {
+          "num": 10,
+          "prompt": "After ___ her bed, Cherie had a shower.",
+          "options": [
+            "making",
+            "made"
+          ],
+          "answer": "making"
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Complete the sentences so that the meaning remains the same.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I suddenly remembered where I'd left my keys when I was waiting for the bus.",
+          "prefix": "Waiting",
+          "answers": [
+            "for the bus, I suddenly remembered where I'd left my keys."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I slipped because I was trying to run in the rain.",
+          "prefix": "Trying",
+          "answers": [
+            "to run in the rain, I slipped."
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I felt quite sorry for Tim when I saw him cry.",
+          "prefix": "Seeing",
+          "answers": [
+            "Tim cry, I felt quite sorry for him."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "John was depressed because he knew he was going to fail the exam.",
+          "prefix": "Knowing",
+          "answers": [
+            "that he was going to fail the exam, John was depressed.",
+            "he was going to fail the exam, John was depressed."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "The reason I'm quite good at basketball is that I'm quite tall.",
+          "prefix": "Being",
+          "answers": [
+            "quite tall, I'm quite good at basketball."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Georgia didn't know any Japanese so she used a phrase book when she was there.",
+          "prefix": "Not",
+          "answers": [
+            "knowing any Japanese, Georgia used a phrase book when she was there."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Ed can afford three holidays abroad each year because he has a lot of money.",
+          "prefix": "Having",
+          "answers": [
+            "a lot of money, Ed can afford three holidays abroad every year.",
+            "a lot of money, Ed can afford three holidays abroad each year."
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Maria began to worry when she realised she was lost.",
+          "prefix": "Realising",
+          "answers": [
+            "that she was lost, Maria began to worry.",
+            "she was lost, Maria began to worry."
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Tick (✓) the correct sentences. If a sentence is incorrect, rewrite it correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Looking through the window, a plane was passing overhead.",
+          "answers": [
+            "Looking through the window, I saw a plane passing overhead."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Realising that it was late, I ran all the way home.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Having examined me, I was given a prescription by the doctor.",
+          "answers": [
+            "Having examined me, the doctor gave me a prescription."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Turning on the television, the newsreader said there had been an explosion.",
+          "answers": [
+            "Turning on the television, I heard the newsreader say there had been an explosion."
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Dropping the shopping bags on the kitchen floor, Mrs Moorcroft sighed and sat down heavily.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Having practised the piano, I decided to call one of my friends.",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "K",
+      "instruction": "If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number.",
+      "type": "passage-error",
+      "passage": "1 'Hello, viewers, and welcome to Easy Money, the game show who you\n2 voted the best on TV! Now, remember yesterday when our current champion,\n3 Pat Barber, having been won ten thousand euros, decided to carry on? Well,\n4 she's here tonight and she's going for the star prize, which it is a brand new\n5 sports car! That's right. Having got her this far, if Pat can answer three more\n6 questions correctly, then she could be driving home in this car, ladies and\n7 gentlemen. Having not seen the programme before, you will know just how\n8 difficult which it can be. I know Pat's a little nervous, but I'm sure she'll be\n9 fine and there's one person for whom tonight is very special and that's Pat's\n10 husband, Frank, who he is sitting in the audience. So, let's play Easy Money!",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "'Hello, viewers, and welcome to Easy Money, the game show who you",
+          "answers": [
+            "who"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "voted the best on TV! Now, remember yesterday when our current champion,",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "Pat Barber, having been won ten thousand euros, decided to carry on? Well,",
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "she's here tonight and she's going for the star prize, which it is a brand new",
+          "answers": [
+            "it"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "sports car! That's right. Having got her this far, if Pat can answer three more",
+          "answers": [
+            "her"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "questions correctly, then she could be driving home in this car, ladies and",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "gentlemen. Having not seen the programme before, you will know just how",
+          "answers": [
+            "not"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "difficult which it can be. I know Pat's a little nervous, but I'm sure she'll be",
+          "answers": [
+            "which"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "fine and there's one person for whom tonight is very special and that's Pat's",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "husband, Frank, who he is sitting in the audience. So, let's play Easy Money!",
+          "answers": [
+            "he"
+          ]
+        }
+      ]
+    }
+  ]
+}

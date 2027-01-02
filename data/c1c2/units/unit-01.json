@@ -1,0 +1,1554 @@
+{
+  "id": "unit-1",
+  "number": 1,
+  "type": "grammar",
+  "title": "Present time",
+  "bookPages": "6-11",
+  "pdfPages": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "lessons": [
+    {
+      "heading": "Present simple",
+      "uses": [
+        {
+          "use": "General truths",
+          "example": "The left-hand side of the brain controls the right-hand side of the body."
+        },
+        {
+          "use": "Current habits",
+          "example": "I don't always go to lectures that are early in the morning!"
+        },
+        {
+          "use": "Permanent situations and states",
+          "example": "Angie teaches French at a local adult education centre."
+        },
+        {
+          "use": "Telling jokes and other informal stories",
+          "example": "So, a man goes to see his psychiatrist ..."
+        },
+        {
+          "use": "Live sports commentary",
+          "example": "Adams passes to Kareshi. It's a goal!"
+        },
+        {
+          "use": "Newspaper headlines",
+          "example": "HAWKING WINS NOBEL PRIZE"
+        },
+        {
+          "use": "Reviews and summaries",
+          "example": "The film ends with us not knowing whether they have been successful or not."
+        },
+        {
+          "use": "Instructions and directions",
+          "example": "You turn left at the end of the road and the school is up ahead."
+        },
+        {
+          "use": "Proverbs and sayings",
+          "example": "Too many cooks spoil the broth."
+        },
+        {
+          "use": "The future (for fixed events) (see Unit 5 for more information)",
+          "example": "Term ends on 21st December."
+        },
+        {
+          "use": "The future (in time clauses) (see Unit 5 for more information)",
+          "example": "I'll be so relieved when I finish this crossword."
+        }
+      ],
+      "helpfulHints": [
+        "Words and phrases often used with the present simple: always / usually / generally / often / sometimes / rarely / seldom / never / whenever / nowadays / these days / from time to time / every now and then / most/much of the time / It's/That's the last time"
+      ]
+    },
+    {
+      "heading": "Emphatic present simple",
+      "uses": [
+        {
+          "use": "To emphasise contrast",
+          "example": "Adam doesn't know much about psychiatry but he does know quite a lot about psychology."
+        },
+        {
+          "use": "To emphasise strong feeling",
+          "example": "I do like playing word games!"
+        }
+      ]
+    },
+    {
+      "heading": "Present continuous",
+      "uses": [
+        {
+          "use": "Actions happening now",
+          "example": "The boys are doing their homework right now."
+        },
+        {
+          "use": "Actions happening around now",
+          "example": "What book are you doing in English at the moment?"
+        },
+        {
+          "use": "Temporary situations and series of actions",
+          "example": "We aren't having any exams while the lecturers are still on strike."
+        },
+        {
+          "use": "Changing and developing situations",
+          "example": "More and more people are recognising the advantages of being able to speak a foreign language."
+        },
+        {
+          "use": "Annoying or amusing habits (usually with always)",
+          "example": "Dan's always coming up with the craziest ideas!"
+        },
+        {
+          "use": "Background information in jokes and other informal stories",
+          "example": "A man goes to see his psychiatrist. He's carrying a bag full of honey ..."
+        },
+        {
+          "use": "The future (for arrangements) (see Unit 5 for more information)",
+          "example": "When are you taking your driving test?"
+        },
+        {
+          "use": "The future (in time clauses) (see Unit 5 for more information)",
+          "example": "I'll probably be a bit scared when I'm waiting outside for the exam to start."
+        }
+      ],
+      "helpfulHints": [
+        "Words and phrases often used with the present continuous: now / right now / for now / currently / at the moment / for the time being / at present / today / this week/etc / It's/That's the last time"
+      ]
+    },
+    {
+      "heading": "Present perfect simple",
+      "uses": [
+        {
+          "use": "Situations and states that started in the past and are still true",
+          "example": "I've been a member of MENSA for over five years."
+        },
+        {
+          "use": "A series of actions continuing up to now",
+          "example": "She's done a BA, an MA and a PhD so far."
+        },
+        {
+          "use": "Completed actions at a time in the past which is not important or relevant",
+          "example": "Have you ever read any books by Edward De Bono?"
+        },
+        {
+          "use": "Completed actions where the important thing is the present result",
+          "example": "She's been awarded a scholarship to study at Harvard."
+        },
+        {
+          "use": "Actions completed recently",
+          "example": "I've just received my exam results."
+        },
+        {
+          "use": "The future (in time clauses) (see Unit 5 for more information)",
+          "example": "Tell me when you've finished the report."
+        }
+      ],
+      "helpfulHints": [
+        "Words and phrases often used with the present perfect simple: since / for / It's the first/second/etc time / before / already / yet / ever / just / still / recently / up to now / (up) until now / so far",
+        "US vs UK Grammar: In American English, the past simple is often used instead of the present perfect simple (US: Did you find the answer yet? / I already found the answer. UK: Have you found the answer yet? / I've already found the answer.). In informal American English, gotten is sometimes used as a past participle instead of got when it means 'obtain', 'become' or 'move' (US: I haven't gotten the books yet. UK: I haven't got the books yet.)."
+      ]
+    },
+    {
+      "heading": "Present perfect continuous",
+      "uses": [
+        {
+          "use": "Actions and situations continuing up to the present (or just before the present)",
+          "example": "We've all been wondering what to get Tony for his birthday and we just can't decide."
+        },
+        {
+          "use": "The future (in time clauses) (see Unit 5 for more information)",
+          "example": "I won't take my driving test until I've been having lessons for at least two months."
+        }
+      ],
+      "watchOut": [
+        "We usually use the present perfect simple to specify a particular number of times/things.\n✓ **I've written** two essays this week.",
+        "We usually use the present perfect continuous to emphasise the duration of an action/situation.\n✓ **I've worked** here for five years. (no emphasis) ✓ **I've been working** here for five years. (emphasises the duration)"
+      ],
+      "helpfulHints": [
+        "Words and phrases often used with the present perfect continuous: since / for / just / all day/week/etc"
+      ]
+    },
+    {
+      "heading": "Stative and non-stative uses of verbs",
+      "uses": [
+        {
+          "use": "Communication",
+          "example": "agree, deny, disagree"
+        },
+        {
+          "use": "Thinking",
+          "example": "believe, consider, doubt, expect, imagine, know, mean, realise, suppose, suspect, think, understand"
+        },
+        {
+          "use": "Existence",
+          "example": "be, exist"
+        },
+        {
+          "use": "Emotions",
+          "example": "adore, appeal, appreciate, desire, despise, detest, dislike, envy, fear, feel, forgive, hate, like, love, mind, need, pity, prefer, satisfy, trust, want, wish"
+        },
+        {
+          "use": "Perception",
+          "example": "appear, hear, look, notice, recognise, resemble, see, seem, smell, sound, taste"
+        },
+        {
+          "use": "Possession and relationships between things",
+          "example": "belong, concern, consist, contain, cost, depend, equal, fit, have, include, involve, lack, measure, owe, own, possess, suit, weigh"
+        },
+        {
+          "use": "Other",
+          "example": "deserve, matter"
+        }
+      ],
+      "watchOut": [
+        "Many of the verbs above can also be used in continuous tenses when they describe actions rather than states. These verbs include: *appeal, be, consider, depend, feel, have, include, look, mean, mind, see, smell, taste, think, weigh*\n✓ I **think** it's important to know how to use a computer. (state: think = believe)\n✓ I'**m thinking** about going on a computer course. (action: think = consider)"
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write the verb in brackets in the correct form, present simple or present continuous, in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My brother ___ (do) a degree at university so I ___ (see) him very often, unfortunately.",
+          "answers": [
+            [
+              "is doing",
+              "'s doing"
+            ],
+            [
+              "don't see",
+              "do not see"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Darren ___ usually ___ (get) home until about eight o'clock.",
+          "answers": [
+            [
+              "doesn't",
+              "does not"
+            ],
+            [
+              "get"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I'm sorry to hear that your parents ___ (get) divorced.",
+          "answers": [
+            [
+              "are getting",
+              "'re getting"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "You ___ (go) to the end of the street and ___ (turn) right.",
+          "answers": [
+            [
+              "go"
+            ],
+            [
+              "turn"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Why ___ ice ___ (float)?",
+          "answers": [
+            [
+              "does"
+            ],
+            [
+              "float"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "It's lovely now the evenings ___ (get) longer, isn't it?",
+          "answers": [
+            [
+              "are getting",
+              "'re getting"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "My dad ___ (eat) meat at all – he's a vegetarian.",
+          "answers": [
+            [
+              "doesn't eat",
+              "does not eat"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Actually, we ___ (listen) to The Libertines at all – this is Pete Docherty's second band, Babyshambles.",
+          "answers": [
+            [
+              "aren't listening",
+              "'re not listening",
+              "are not listening"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "A man ___ (walk) into a bar. Ouch! Not a good idea to walk into an iron bar!",
+          "answers": [
+            [
+              "walks"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "___ you ___ (phone) me from your mobile? The line's not very good.",
+          "answers": [
+            [
+              "Are"
+            ],
+            [
+              "phoning"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "___ you often ___ (order) things online?",
+          "answers": [
+            [
+              "Do"
+            ],
+            [
+              "order"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "There's an Englishman, an Irishman and a Scotsman. They ___ (walk) across the desert when one of them ___ (spot) a camel in the distance ...",
+          "answers": [
+            [
+              "are walking",
+              "'re walking"
+            ],
+            [
+              "spots"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Beckham ___ (have) control of the ball ... It's Beckham ... And he ___ (score)!",
+          "answers": [
+            [
+              "has"
+            ],
+            [
+              "scores"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "WOMAN ___ (give) €500 MILLION LOTTERY WIN TO CHARITY",
+          "answers": [
+            [
+              "GIVES",
+              "gives"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "My dad ___ (always / tell) jokes! They're usually rubbish, though.",
+          "answers": [
+            [
+              "is always telling",
+              "'s always telling"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "'Phil ___ (wear) ties, does he?'\n'Actually, he ___ (wear) a tie to work most days.'",
+          "answers": [
+            [
+              "doesn't wear",
+              "does not wear"
+            ],
+            [
+              "does wear",
+              "wears"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Why do you ___ leave the light on when you go out of the room? You wait till you start paying the electricity bill!",
+          "answers": [
+            [
+              "always"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Fifteen teachers are teaching here full-time at ___.",
+          "answers": [
+            [
+              "present"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "My sister's revising for her GCSEs at the ___.",
+          "answers": [
+            [
+              "moment"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I'm quite happy living at home for the time ___, but I guess I'll have to get my own place eventually.",
+          "answers": [
+            [
+              "being"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's true that Ralph calls us quite ___, but most students only call their parents when they need something, don't they?",
+          "answers": [
+            [
+              "rarely"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We go to the cinema ___ now and then, but only if there's something good on.",
+          "answers": [
+            [
+              "every"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "I'm alone in my study bedroom reading ___ of the time.",
+          "answers": [
+            [
+              "most",
+              "much",
+              "some"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Tim ___ goes out to play until he's done all his homework. I just don't allow it!",
+          "answers": [
+            [
+              "never"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "I see Lucinda from ___ to time, but not on a regular basis.",
+          "answers": [
+            [
+              "time"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "I'm sitting in the garden ___ now talking to you on my mobile.",
+          "answers": [
+            [
+              "right"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "That's the last ___ we're inviting Dave to one of our parties!",
+          "answers": [
+            [
+              "time"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Do young people these ___ have more free time than they did in the past?",
+          "answers": [
+            [
+              "days"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "My mum fills up with petrol ___ she goes to the supermarket.",
+          "answers": [
+            [
+              "whenever",
+              "when",
+              "if"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I'm staying in ___ now, but I might go out a bit later on.",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "___ is the last time I ever order from that pizzeria. It was disgusting!",
+          "answers": [
+            [
+              "It",
+              "That"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write a verb from the box in the correct form, present simple or present continuous, in each gap. Use the words in brackets with the verb. Use contractions where possible. You can use the verbs more than once.",
+      "type": "passage-fill",
+      "wordBank": [
+        "contact",
+        "do",
+        "drive",
+        "focus",
+        "go",
+        "happen",
+        "have",
+        "like",
+        "look",
+        "need",
+        "say",
+        "sound",
+        "take",
+        "think",
+        "try",
+        "work"
+      ],
+      "passage": "Sandy: Hey, George! How's things? What (1) ___ (you)?\nGeorge: Hi, Sandy! Fine! (2) ___ (I / just) some research for that history project.\nSandy: (3) ___ (how / it)?\nGeorge: Yeah, (4) ___ (it / well), thanks. The website (5) ___ (I) at now is very good. It's got loads of useful information.\nSandy: Great! Listen, the reason (6) ___ (I) you is that my (7) ___ (mum) past the library every morning on the way to work, and (8) ___ (she) she can give you a lift tomorrow morning, if you like.\nGeorge: Wow, that's really kind of her, but actually (9) ___ (it) long to walk there from here, so (10) ___ (she) to worry. Can you thank her for me, though?\nSandy: Sure!\nGeorge: (11) ___ (what) with your project? (12) ___ (you) a title yet?\nSandy: No! (13) ___ (I / even) a topic yet! (14) ___ (I / really) on it at the moment, though. (15) ___ (I) to finish my physics project first.\nGeorge: Why (16) ___ (you) something on the Second World War? That's interesting.\nSandy: No, (17) ___ (I) wars! I'd rather do something (18) ___ (that) more on social history.\nGeorge: Like what?\nSandy: Like the role of women in the Industrial Revolution.\nGeorge: (19) ___ (that) good.\nSandy: (20) ___ (you) so? Okay. Maybe I'll do that, then.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "are you doing"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "I'm just doing",
+            "I am just doing"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "How's it going",
+            "How is it going"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "it's going well",
+            "it is going well"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "I'm looking",
+            "I am looking"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "I'm contacting",
+            "I am contacting"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "mum drives"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "she says"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "it doesn't take",
+            "it doesn't",
+            "it does not take"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "she doesn't need",
+            "she does not need"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "What's happening",
+            "What is happening"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "Do you have"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "I don't even have",
+            "I do not even have"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "I'm not really working",
+            "I am not really working"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "I'm trying",
+            "I am trying"
+          ]
+        },
+        {
+          "num": 16,
+          "answers": [
+            "don't you do",
+            "do you not do"
+          ]
+        },
+        {
+          "num": 17,
+          "answers": [
+            "I don't like",
+            "I do not like"
+          ]
+        },
+        {
+          "num": 18,
+          "answers": [
+            "that focuses"
+          ]
+        },
+        {
+          "num": 19,
+          "answers": [
+            "That sounds"
+          ]
+        },
+        {
+          "num": 20,
+          "answers": [
+            "Do you think"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the correct word or phrase.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Could you explain what 'antidisestablishmentarianism' ___, please?",
+          "options": [
+            "means",
+            "is meaning"
+          ],
+          "answer": "means"
+        },
+        {
+          "num": 2,
+          "prompt": "Each song ___ 50 cents at the moment because they're on special offer.",
+          "options": [
+            "only costs",
+            "is only costing"
+          ],
+          "answer": "only costs"
+        },
+        {
+          "num": 3,
+          "prompt": "It ___ which of the books we've studied this term you do your essay on.",
+          "options": [
+            "doesn't matter",
+            "isn't mattering"
+          ],
+          "answer": "doesn't matter"
+        },
+        {
+          "num": 4,
+          "prompt": "It's only a quick call as ___ from my mobile.",
+          "options": [
+            "I ring",
+            "I'm ringing"
+          ],
+          "answer": "I'm ringing"
+        },
+        {
+          "num": 5,
+          "prompt": "I think ___ that woman over there. Wasn't she on that quiz show last night?",
+          "options": [
+            "I recognise",
+            "I'm recognising"
+          ],
+          "answer": "I recognise"
+        },
+        {
+          "num": 6,
+          "prompt": "Excuse me, ___ walnuts? I'm allergic to them.",
+          "options": [
+            "does the nut cake contain",
+            "is the nut cake containing"
+          ],
+          "answer": "does the nut cake contain"
+        },
+        {
+          "num": 7,
+          "prompt": "___ that capital punishment deters people from committing murder.",
+          "options": [
+            "I really don't agree",
+            "I'm really not agreeing"
+          ],
+          "answer": "I really don't agree"
+        },
+        {
+          "num": 8,
+          "prompt": "Why ___ football, Mark? I thought you had a match this afternoon.",
+          "options": [
+            "don't you play",
+            "aren't you playing"
+          ],
+          "answer": "aren't you playing"
+        },
+        {
+          "num": 9,
+          "prompt": "Stay out of this, Simon, it ___ you at all.",
+          "options": [
+            "doesn't concern",
+            "isn't concerning"
+          ],
+          "answer": "doesn't concern"
+        },
+        {
+          "num": 10,
+          "prompt": "You really ___ your father when you frown like that.",
+          "options": [
+            "resemble",
+            "are resembling"
+          ],
+          "answer": "resemble"
+        },
+        {
+          "num": 11,
+          "prompt": "If ___ TV, turn it off!",
+          "options": [
+            "you're not watching",
+            "you don't watch"
+          ],
+          "answer": "you're not watching"
+        },
+        {
+          "num": 12,
+          "prompt": "The number you have dialled ___. Please try again.",
+          "options": [
+            "does not exist",
+            "is not existing"
+          ],
+          "answer": "does not exist"
+        },
+        {
+          "num": 13,
+          "prompt": "I want everyone to do exercise H, and that ___ you too, Anne!",
+          "options": [
+            "includes",
+            "is including"
+          ],
+          "answer": "includes"
+        },
+        {
+          "num": 14,
+          "prompt": "___ the living room repainted so it's probably best if we go into the kitchen.",
+          "options": [
+            "We're having",
+            "We have"
+          ],
+          "answer": "We're having"
+        },
+        {
+          "num": 15,
+          "prompt": "Right now, my job ___ a huge amount of foreign travel.",
+          "options": [
+            "involves",
+            "is involving"
+          ],
+          "answer": "involves"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Write a verb from the box in the correct form, present simple or present continuous, in each pair of sentences.",
+      "type": "fill-blank",
+      "wordBank": [
+        "appeal",
+        "be",
+        "consider",
+        "depend",
+        "feel",
+        "have",
+        "look",
+        "see",
+        "smell",
+        "think"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "A I ___ for a book on fly fishing. Do you have any in stock?\nB Stan ___ like he's in a bad mood this morning.",
+          "answers": [
+            [
+              "am looking",
+              "'m looking"
+            ],
+            [
+              "looks"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "A How ___ you ___ about inviting Jackie to come with us on Saturday?\nB Britney ___ very well, so I've told her she can go home.",
+          "answers": [
+            [
+              "do"
+            ],
+            [
+              "feel"
+            ],
+            [
+              "doesn't feel",
+              "isn't feeling",
+              "does not feel",
+              "is not feeling"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "A Jan and I ___ buying a new flat.\nB Why ___ you ___ Ray Davis to be a better songwriter than Paul McCartney?",
+          "answers": [
+            [
+              "are considering",
+              "'re considering"
+            ],
+            [
+              "do"
+            ],
+            [
+              "consider"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "A We ___ a barbecue right now, so can I call you back this evening?\nB ___ the Deacons ___ a swimming pool?",
+          "answers": [
+            [
+              "are having",
+              "'re having"
+            ],
+            [
+              "Do"
+            ],
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "A The idea of going to a Greek island really ___ to me.\nB Police ___ for witnesses to the attack.",
+          "answers": [
+            [
+              "appeals"
+            ],
+            [
+              "are appealing"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "A This chicken ___ very fresh. I think I'll throw it away just to be on the safe side.\nB Why ___ you ___ that chicken, Mum?",
+          "answers": [
+            [
+              "doesn't smell",
+              "does not smell"
+            ],
+            [
+              "are"
+            ],
+            [
+              "smelling"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "A I ___ on you, James. Don't let me down!\nB Whether we get there by six ___ on the traffic.",
+          "answers": [
+            [
+              "am depending",
+              "'m depending"
+            ],
+            [
+              "depends"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "A Julian ___ a bit busy at the moment, actually.\nB Guys, you ___ too noisy! Can't you keep it down, please?",
+          "answers": [
+            [
+              "is",
+              "'s"
+            ],
+            [
+              "are being",
+              "are",
+              "'re being",
+              "'re"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "A ___ you ___ Bob would like a CD for his birthday?\nB Oliver said he ___ about moving out of the city.",
+          "answers": [
+            [
+              "Do"
+            ],
+            [
+              "think"
+            ],
+            [
+              "is thinking",
+              "'s thinking"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "A I hear that Doug ___ quite a lot of Katy these days. Is that true?\nB I ___ Manchester United lost again.",
+          "answers": [
+            [
+              "is seeing",
+              "'s seeing"
+            ],
+            [
+              "see"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Each of the words or phrases in bold is incorrect. Rewrite them correctly.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Tammy **been** able to swim since she was one year old.",
+          "answers": [
+            "has been",
+            "'s been",
+            "Tammy has been able to swim since she was one year old."
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "How many articles has Greg **wrote** for Newsweek?",
+          "answers": [
+            "written",
+            "How many articles has Greg written for Newsweek?"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Tina and Phil still **not** managed to sell their flat.",
+          "answers": [
+            "haven't",
+            "have not",
+            "Tina and Phil still haven't managed to sell their flat."
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "**I'm** never been to China – what's it like?",
+          "answers": [
+            "I've",
+            "I have",
+            "I've never been to China – what's it like?"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Have you heard? Carol's **breaking** her leg again.",
+          "answers": [
+            "broken",
+            "Have you heard? Carol's broken her leg again."
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "You're lucky you caught me – I've just **came** through the front door.",
+          "answers": [
+            "come",
+            "You're lucky you caught me – I've just come through the front door."
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Why **you haven't tell** Sue yet that you're thinking of dropping out of the course?",
+          "answers": [
+            "haven't you told",
+            "Why haven't you told Sue yet that you're thinking of dropping out of the course?"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Our family **is living** in this village for over two hundred years and we're not leaving now!",
+          "answers": [
+            "has lived",
+            "has been living",
+            "Our family has lived in this village for over two hundred years and we're not leaving now!",
+            "Our family has been living in this village for over two hundred years and we're not leaving now!"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Circle the correct word or phrase. If both are correct, circle both.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "They've ___ over six bags with rubbish from the beach already.",
+          "options": [
+            "filled",
+            "been filling",
+            "both"
+          ],
+          "answer": "filled"
+        },
+        {
+          "num": 2,
+          "prompt": "Have you ___ that story in the papers about the elephant that escaped from the zoo? Apparently, they've just ___ it.",
+          "options": [
+            "followed / caught",
+            "been following / caught",
+            "followed / been catching",
+            "been following / been catching"
+          ],
+          "answer": "been following / caught"
+        },
+        {
+          "num": 3,
+          "prompt": "We've ___ the Tower of London, Buckingham Palace and Oxford Street, and we've only been in London for three hours!",
+          "options": [
+            "seen",
+            "been seeing",
+            "both"
+          ],
+          "answer": "seen"
+        },
+        {
+          "num": 4,
+          "prompt": "It's the first time I've ___ The Editors play live.",
+          "options": [
+            "heard",
+            "been hearing",
+            "both"
+          ],
+          "answer": "heard"
+        },
+        {
+          "num": 5,
+          "prompt": "Jake and I have ___ about where to go on holiday for weeks but we just can't decide.",
+          "options": [
+            "thought",
+            "been thinking",
+            "both"
+          ],
+          "answer": "been thinking"
+        },
+        {
+          "num": 6,
+          "prompt": "You can't want to go to the toilet already – we've only ___ for about ten minutes so far!",
+          "options": [
+            "driven",
+            "been driving",
+            "both"
+          ],
+          "answer": "been driving"
+        },
+        {
+          "num": 7,
+          "prompt": "I've ___ up all day and my feet are killing me!",
+          "options": [
+            "stood",
+            "been standing",
+            "both"
+          ],
+          "answer": "been standing"
+        },
+        {
+          "num": 8,
+          "prompt": "Has Jan ___ for the company since it started?",
+          "options": [
+            "worked",
+            "been working",
+            "both"
+          ],
+          "answer": "both"
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Write the verb in brackets in the correct form, present perfect simple or present perfect continuous. Use contractions where possible.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "___ (I / send off) over 18 press releases this morning so far.",
+          "answers": [
+            [
+              "I've sent off",
+              "I have sent off"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Is it the first time ___ (you / ever / eat) squid?",
+          "answers": [
+            [
+              "you've ever eaten",
+              "you have ever eaten"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "___ (we / wait) for you for the past two hours. Where ___ (you / be)?",
+          "answers": [
+            [
+              "We've been waiting",
+              "We have been waiting"
+            ],
+            [
+              "have you been"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "___ (you / just / receive) an e-mail from Ruth?",
+          "answers": [
+            [
+              "Have you just received"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I'm afraid ___ (we / get) any milk. ___ (we / expect) a delivery for the past four hours but ___ (they / show up) yet.",
+          "answers": [
+            [
+              "we haven't got",
+              "we have not got"
+            ],
+            [
+              "We've been expecting",
+              "We have been expecting"
+            ],
+            [
+              "they haven't shown up",
+              "they have not shown up"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "___ (I / draw up) a list of people to invite to the wedding but ___ (I / get) very far so far. ___ (you / have) any thoughts about it?",
+          "answers": [
+            [
+              "I've been drawing up",
+              "I have been drawing up"
+            ],
+            [
+              "I haven't got",
+              "I have not got"
+            ],
+            [
+              "Have you had"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Oh, Clair, my ___ (mum / mean) to ask you for a while. Would you like to come with us to Wimbledon?",
+          "answers": [
+            [
+              "mum's been meaning",
+              "mum has been meaning"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Write a word from the box in each gap. You can use each word more than once.",
+      "type": "fill-blank",
+      "wordBank": [
+        "already",
+        "before",
+        "ever",
+        "for",
+        "just",
+        "recently",
+        "since",
+        "so",
+        "still",
+        "until",
+        "yet"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "I've ___ realised what's different! You've changed your hair.",
+          "answers": [
+            [
+              "just"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My grandmother's been quite ill ___, so she's coming to stay with us for a week or two.",
+          "answers": [
+            [
+              "recently"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We've had broadband at home ___ about 2005.",
+          "answers": [
+            [
+              "since"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Have you really finished your homework ___? Okay, you can watch TV, then.",
+          "answers": [
+            [
+              "already"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "We've won every match we've played ___ far this season.",
+          "answers": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I've always lived in a big house ___ now, so it's taking some time to get used to being in a small flat.",
+          "answers": [
+            [
+              "until"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We can't cancel the party now – I've ___ invited everyone!",
+          "answers": [
+            [
+              "already",
+              "just"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "How long has Sue gone abroad ___?",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Don't get Matthew that game; I'm pretty sure he's got it ___.",
+          "answers": [
+            [
+              "already"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Have you ___ thought of going into business on your own?",
+          "answers": [
+            [
+              "ever"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "We haven't started ___ so you can join in if you like.",
+          "answers": [
+            [
+              "yet"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "We've never been to New York ___, so we're both really looking forward to it.",
+          "answers": [
+            [
+              "before"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Have they been living in the neighbourhood ___ you moved in?",
+          "answers": [
+            [
+              "since"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "I ___ haven't found my sunglasses.",
+          "answers": [
+            [
+              "still"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I've been looking for a website like this ___ ages!",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "It's strange you should ring now. We've ___ been talking about you.",
+          "answers": [
+            [
+              "just"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Michael, haven't you done your homework ___? I think it's time you started, isn't it?",
+          "answers": [
+            [
+              "yet"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "J",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "Humans and other life forms",
+      "passage": "Humans (1) ___ much in common with other life forms on Earth. (2) ___ the very first life forms appeared, all living things have (3) ___ desperately struggling to survive the harsh and changing conditions of our planet. This has (4) ___ adapting to new situations and, in many cases, has (5) ___ to either evolution or extinction. We are (6) ___ alone in making use of the world around us (birds use twigs to build nests, for example) or in being particularly skilful (spiders make intricate webs). Where we (7) ___ differ from other life forms, however, (8) ___ in our ability to record, and learn from, our collective history. In this, it (9) ___ that we (10) ___ unique. (11) ___ is still much mankind (12) ___ not know about the earliest humans, of course, but we are increasingly (13) ___ a species with detailed knowledge about our past. The more we learn, the better (14) ___ our chances of survival in the future. It must also be recognised, however, that we are also the only species on Earth which (15) ___ managed to create the means to destroy the planet we live on.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "have"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "Since"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "meant",
+            "involved"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "led"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "not"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "do"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "appears",
+            "seems"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "There"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "does"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "becoming"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "are"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "has"
+          ]
+        }
+      ]
+    }
+  ]
+}

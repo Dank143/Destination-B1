@@ -1,0 +1,913 @@
+{
+  "id": "progress-test-2",
+  "number": 2,
+  "type": "review",
+  "isProgressTest": true,
+  "title": "Progress Test 2",
+  "subtitle": "Units 15–28",
+  "unitsCovered": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "bookPages": "178-181",
+  "pdfPages": [
+    180,
+    181,
+    182,
+    183
+  ],
+  "totalMarks": 100,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "title": "Criticism",
+      "passage": "It can (1) ___ a long time to become successful in your chosen field, however (2) ___ you are. One thing you have to be (3) ___ of is that you will face criticism along the way. The world is (4) ___ of people who would rather say something negative than positive. If you've made up your (5) ___ to achieve a certain goal, such as writing a novel, don't let the negative criticism of others (6) ___ you from reaching your target, and let constructive criticism have a positive (7) ___ on your work. If someone says you're totally (8) ___ in talent, ignore them. That's negative criticism. If, however, someone (9) ___ you to revise your work and gives you good reasons for doing so, you should (10) ___ their suggestions carefully. There are many film stars who were once out of (11) ___. There are many famous novelists who made a complete (12) ___ of their first novel – or who didn't, but had to (13) ___ approaching hundreds of publishers before they could get it published. Being successful does (14) ___ on luck, to a certain extent. But things are more likely to (15) ___ well if you persevere and stay positive.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "It can ___ a long time to become successful in your chosen field...",
+          "options": [
+            "be",
+            "have",
+            "take",
+            "do"
+          ],
+          "answer": "take"
+        },
+        {
+          "num": 2,
+          "prompt": "...however ___ you are.",
+          "options": [
+            "talented",
+            "invested",
+            "mixed",
+            "workable"
+          ],
+          "answer": "talented"
+        },
+        {
+          "num": 3,
+          "prompt": "One thing you have to be ___ of is that you will face criticism along the way.",
+          "options": [
+            "alert",
+            "clever",
+            "intelligent",
+            "aware"
+          ],
+          "answer": "aware"
+        },
+        {
+          "num": 4,
+          "prompt": "The world is ___ of people who would rather say something negative than positive.",
+          "options": [
+            "overflowing",
+            "full",
+            "filled",
+            "packed"
+          ],
+          "answer": "full"
+        },
+        {
+          "num": 5,
+          "prompt": "If you've made up your ___ to achieve a certain goal, such as writing a novel...",
+          "options": [
+            "mind",
+            "brain",
+            "thought",
+            "idea"
+          ],
+          "answer": "mind"
+        },
+        {
+          "num": 6,
+          "prompt": "...don't let the negative criticism of others ___ you from reaching your target...",
+          "options": [
+            "cease",
+            "remove",
+            "avoid",
+            "prevent"
+          ],
+          "answer": "prevent"
+        },
+        {
+          "num": 7,
+          "prompt": "...and let constructive criticism have a positive ___ on your work.",
+          "options": [
+            "outcome",
+            "result",
+            "effect",
+            "consequence"
+          ],
+          "answer": "effect"
+        },
+        {
+          "num": 8,
+          "prompt": "If someone says you're totally ___ in talent, ignore them.",
+          "options": [
+            "lacking",
+            "short",
+            "missing",
+            "absent"
+          ],
+          "answer": "lacking"
+        },
+        {
+          "num": 9,
+          "prompt": "If, however, someone ___ you to revise your work and gives you good reasons for doing so...",
+          "options": [
+            "suggests",
+            "advises",
+            "proposes",
+            "explains"
+          ],
+          "answer": "advises"
+        },
+        {
+          "num": 10,
+          "prompt": "...you should ___ their suggestions carefully.",
+          "options": [
+            "think",
+            "consider",
+            "look round",
+            "take"
+          ],
+          "answer": "consider"
+        },
+        {
+          "num": 11,
+          "prompt": "There are many film stars who were once out of ___.",
+          "options": [
+            "career",
+            "business",
+            "job",
+            "work"
+          ],
+          "answer": "work"
+        },
+        {
+          "num": 12,
+          "prompt": "There are many famous novelists who made a complete ___ of their first novel...",
+          "options": [
+            "mess",
+            "rubbish",
+            "trash",
+            "garbage"
+          ],
+          "answer": "mess"
+        },
+        {
+          "num": 13,
+          "prompt": "...or who didn't, but had to ___ approaching hundreds of publishers before they could get it published.",
+          "options": [
+            "put off",
+            "bank on",
+            "keep on",
+            "drop in on"
+          ],
+          "answer": "keep on"
+        },
+        {
+          "num": 14,
+          "prompt": "Being successful does ___ on luck, to a certain extent.",
+          "options": [
+            "require",
+            "need",
+            "depend",
+            "trust"
+          ],
+          "answer": "depend"
+        },
+        {
+          "num": 15,
+          "prompt": "But things are more likely to ___ well if you persevere and stay positive.",
+          "options": [
+            "turn out",
+            "come into",
+            "deal with",
+            "sail through"
+          ],
+          "answer": "turn out"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 16,
+          "prompt": "Ed ___ at the clock and realised he was late for the meeting.",
+          "options": [
+            "glimpsed",
+            "observed",
+            "glanced",
+            "watched"
+          ],
+          "answer": "glanced"
+        },
+        {
+          "num": 17,
+          "prompt": "What's the entrance ___ for the outdoor music festival?",
+          "options": [
+            "ticket",
+            "fare",
+            "price",
+            "fee"
+          ],
+          "answer": "fee"
+        },
+        {
+          "num": 18,
+          "prompt": "Don't ___ the potatoes in oil; that's so unhealthy!",
+          "options": [
+            "fry",
+            "boil",
+            "bake",
+            "grill"
+          ],
+          "answer": "fry"
+        },
+        {
+          "num": 19,
+          "prompt": "I want to take these jeans back because they're too small but I can't find the ___ anywhere.",
+          "options": [
+            "recipe",
+            "receipt",
+            "receiver",
+            "reception"
+          ],
+          "answer": "receipt"
+        },
+        {
+          "num": 20,
+          "prompt": "I'll pick up a ___ on the way home and then we won't have to cook.",
+          "options": [
+            "takeaway",
+            "fast food",
+            "delivery",
+            "microwave"
+          ],
+          "answer": "takeaway"
+        },
+        {
+          "num": 21,
+          "prompt": "Certificates provide proof of your ___.",
+          "options": [
+            "qualities",
+            "diplomas",
+            "qualifications",
+            "ambitions"
+          ],
+          "answer": "qualifications"
+        },
+        {
+          "num": 22,
+          "prompt": "Living on a farm in the middle of nowhere, ours is about the most ___ lifestyle you can have!",
+          "options": [
+            "urban",
+            "suburban",
+            "rural",
+            "municipal"
+          ],
+          "answer": "rural"
+        },
+        {
+          "num": 23,
+          "prompt": "Will was made ___ three months ago and is still looking for a job.",
+          "options": [
+            "sacked",
+            "fired",
+            "retired",
+            "redundant"
+          ],
+          "answer": "redundant"
+        },
+        {
+          "num": 24,
+          "prompt": "The audience showed their ___ by giving the orchestra a standing ovation.",
+          "options": [
+            "entertainment",
+            "review",
+            "appreciation",
+            "audition"
+          ],
+          "answer": "appreciation"
+        },
+        {
+          "num": 25,
+          "prompt": "I'd like to speak to the person in ___, please.",
+          "options": [
+            "charge",
+            "responsibility",
+            "duty",
+            "obligation"
+          ],
+          "answer": "charge"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Lack of faith in politicians",
+      "passage": "A recent survey has shown an increase (26) ___ distrust for politicians. They've always been regarded (27) ___ untrustworthy, but now politicians are below estate agents and even lawyers in the public's estimations. A majority of the people who (28) ___ questioned associate politicians (29) ___ an inability to tell (30) ___ truth. They believe they're responsible (31) ___ most of the country's problems, have had a negative effect (32) ___ the country's image abroad, refuse to face (33) ___ to the fact that they cause more problems than they solve and never apologise for (34) ___ made mistakes. The survey, (35) ___ was carried out over a period of three months, also shows that politicians often give the impression (36) ___ being arrogant and only (37) ___ note of what the electorate believe at election time. In (38) ___ of these disturbing findings, people do not believe that (39) ___ is no point in voting at elections. (40) ___ least politicians can take some comfort in that!",
+      "blanks": [
+        {
+          "num": 26,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 27,
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "num": 28,
+          "answers": [
+            "were"
+          ]
+        },
+        {
+          "num": 29,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 30,
+          "answers": [
+            "the"
+          ]
+        },
+        {
+          "num": 31,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 32,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 33,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 34,
+          "answers": [
+            "having"
+          ]
+        },
+        {
+          "num": 35,
+          "answers": [
+            "which"
+          ]
+        },
+        {
+          "num": 36,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 37,
+          "answers": [
+            "taking"
+          ]
+        },
+        {
+          "num": 38,
+          "answers": [
+            "spite"
+          ]
+        },
+        {
+          "num": 39,
+          "answers": [
+            "there"
+          ]
+        },
+        {
+          "num": 40,
+          "answers": [
+            "At"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 41,
+          "prompt": "All the flowers for the wedding ___ tomorrow.",
+          "options": [
+            "will be delivering",
+            "will have delivered by",
+            "are going to deliver",
+            "are going to be delivered"
+          ],
+          "answer": "are going to be delivered"
+        },
+        {
+          "num": 42,
+          "prompt": "'Have we still got lots of time?' 'No, ___ get a move on. We're going to be late.'",
+          "options": [
+            "you'd rather",
+            "you'd better",
+            "you'd prefer to",
+            "you'd be better off"
+          ],
+          "answer": "you'd better"
+        },
+        {
+          "num": 43,
+          "prompt": "Let's order a pizza, ___ we?",
+          "options": [
+            "should",
+            "will",
+            "shall",
+            "could"
+          ],
+          "answer": "shall"
+        },
+        {
+          "num": 44,
+          "prompt": "I wonder ___ mind watching this bag for me for a moment.",
+          "options": [
+            "would you",
+            "you would",
+            "if would you",
+            "whether you would"
+          ],
+          "answer": "whether you would"
+        },
+        {
+          "num": 45,
+          "prompt": "The prime minister denied ___ anything wrong.",
+          "options": [
+            "to do",
+            "having done",
+            "to have done",
+            "to be doing"
+          ],
+          "answer": "having done"
+        },
+        {
+          "num": 46,
+          "prompt": "The woman ___ purse I found has offered to give me a reward.",
+          "options": [
+            "whose",
+            "who",
+            "who's",
+            "to whom"
+          ],
+          "answer": "whose"
+        },
+        {
+          "num": 47,
+          "prompt": "It's high time they ___.",
+          "options": [
+            "are leaving",
+            "were leaving",
+            "have to leave",
+            "had been leaving"
+          ],
+          "answer": "were leaving"
+        },
+        {
+          "num": 48,
+          "prompt": "I wish you ___ so rude to Rosalind last night.",
+          "options": [
+            "weren't",
+            "wouldn't be",
+            "hadn't been",
+            "haven't been"
+          ],
+          "answer": "hadn't been"
+        },
+        {
+          "num": 49,
+          "prompt": "Despite ___ president, she felt totally powerless.",
+          "options": [
+            "being",
+            "she was",
+            "of having been",
+            "to be"
+          ],
+          "answer": "being"
+        },
+        {
+          "num": 50,
+          "prompt": "We ___ today and I got into trouble because I hadn't done it.",
+          "options": [
+            "had checked our homework",
+            "had our homework checked",
+            "were checked our homework",
+            "have checking our homework"
+          ],
+          "answer": "had our homework checked"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Match to make sentences. There is one extra letter you will not use. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 51,
+          "text": "When we can afford it, we're going to do"
+        },
+        {
+          "num": 52,
+          "text": "Jason's thinking of dropping"
+        },
+        {
+          "num": 53,
+          "text": "When the factory closed"
+        },
+        {
+          "num": 54,
+          "text": "They should do away"
+        },
+        {
+          "num": 55,
+          "text": "Let me take you out to dinner to make"
+        },
+        {
+          "num": 56,
+          "text": "I never wanted a mortgage but I'm coming"
+        },
+        {
+          "num": 57,
+          "text": "Cynthia's decided to set"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "round to the idea now."
+        },
+        {
+          "key": "B",
+          "text": "up for forgetting your birthday."
+        },
+        {
+          "key": "C",
+          "text": "with cheque books now that everyone has a credit card."
+        },
+        {
+          "key": "D",
+          "text": "up the attic and turn it into a spare bedroom."
+        },
+        {
+          "key": "E",
+          "text": "out of college and getting a job."
+        },
+        {
+          "key": "F",
+          "text": "out a number of different products in the next few months."
+        },
+        {
+          "key": "G",
+          "text": "up a small business producing temporary tattoos."
+        },
+        {
+          "key": "H",
+          "text": "down, hundreds of workers lost their jobs."
+        }
+      ],
+      "answers": {
+        "51": "D",
+        "52": "E",
+        "53": "H",
+        "54": "C",
+        "55": "B",
+        "56": "A",
+        "57": "G"
+      }
+    },
+    {
+      "letter": "F",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 58,
+          "prompt": "I don't think George has the ability to climb right to the top of that mountain!",
+          "keyword": "capable",
+          "prefix": "I don't think George",
+          "suffix": "right to the top of that mountain!",
+          "answers": [
+            "is capable of climbing"
+          ]
+        },
+        {
+          "num": 59,
+          "prompt": "Joanne, do you know anything about Chaos Theory?",
+          "keyword": "familiar",
+          "prefix": "Joanne,",
+          "suffix": "Chaos Theory?",
+          "answers": [
+            "are you familiar with"
+          ]
+        },
+        {
+          "num": 60,
+          "prompt": "You shouldn't have bought presents for all of us.",
+          "keyword": "expense",
+          "prefix": "You shouldn't have",
+          "suffix": "buying presents for all of us.",
+          "answers": [
+            "gone to the expense of"
+          ]
+        },
+        {
+          "num": 61,
+          "prompt": "Charles often phones up TV stations to complain about programmes.",
+          "keyword": "tendency",
+          "prefix": "Charles",
+          "suffix": "up TV stations to complain about programmes.",
+          "answers": [
+            "has a tendency to phone"
+          ]
+        },
+        {
+          "num": 62,
+          "prompt": "Alice seemed tired to me.",
+          "keyword": "impression",
+          "prefix": "Alice",
+          "suffix": "she was tired.",
+          "answers": [
+            "gave me the impression",
+            "gave me the impression that"
+          ]
+        },
+        {
+          "num": 63,
+          "prompt": "Taking out a private pension scheme will benefit you.",
+          "keyword": "interest",
+          "prefix": "It is",
+          "suffix": "out a private pension scheme.",
+          "answers": [
+            "in your interest to take"
+          ]
+        },
+        {
+          "num": 64,
+          "prompt": "I understand what Gary was saying but I don't agree with him.",
+          "keyword": "point",
+          "prefix": "I can",
+          "suffix": "but I don't agree with him.",
+          "answers": [
+            "see Gary's point"
+          ]
+        },
+        {
+          "num": 65,
+          "prompt": "They won't allow passengers to get off the train at the next station.",
+          "keyword": "prevent",
+          "prefix": "They're going",
+          "suffix": "off the train at the next station.",
+          "answers": [
+            "to prevent passengers from getting"
+          ]
+        },
+        {
+          "num": 66,
+          "prompt": "I want you to try really hard to pass this exam!",
+          "keyword": "effort",
+          "prefix": "I want you to",
+          "suffix": "to pass this exam!",
+          "answers": [
+            "make a real effort",
+            "really make an effort"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number. (1 mark per answer)",
+      "type": "passage-error",
+      "passage": "The secret of comedy\n67 It is often been said that the secret of good comedy is timing.\n68 As a comedian myself, I know that's not true. The secret\n69 of good comedy is to be funny! I was told that a joke the other\n70 day about a man whose his dog has no nose. When asked how\n71 it smells, the man replies 'Terrible!'. The problem here is\n72 that, despite of the joke having a fairly clever punchline,\n73 no one finds it a funny. However good your timing is, you\n74 can't make out people laugh at that joke. I get my friends to\n75 tell to me jokes all the time. If I've never heard them before,\n76 and if they make me laugh it out loud, I might consider\n77 using them in my comedy act. I am like jokes that rely on\n78 word play (even though the joke was about the noseless dog\n79 is rubbish!). 'My mum's from Cuba and my dad's from\n80 Iceland so I guess that makes me up an ice cube.' Now\n81 that's a classic joke however you tell it. Comedy is made not\njust to do with timing!",
+      "items": [
+        {
+          "num": 67,
+          "wrong": "It is often been said that the secret of good comedy is timing.",
+          "answers": [
+            "been"
+          ]
+        },
+        {
+          "num": 68,
+          "wrong": "As a comedian myself, I know that's not true. The secret",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 69,
+          "wrong": "of good comedy is to be funny! I was told that a joke the other",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 70,
+          "wrong": "day about a man whose his dog has no nose. When asked how",
+          "answers": [
+            "his"
+          ]
+        },
+        {
+          "num": 71,
+          "wrong": "it smells, the man replies 'Terrible!'. The problem here is",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 72,
+          "wrong": "that, despite of the joke having a fairly clever punchline,",
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 73,
+          "wrong": "no one finds it a funny. However good your timing is, you",
+          "answers": [
+            "a"
+          ]
+        },
+        {
+          "num": 74,
+          "wrong": "can't make out people laugh at that joke. I get my friends to",
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 75,
+          "wrong": "tell to me jokes all the time. If I've never heard them before,",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 76,
+          "wrong": "and if they make me laugh it out loud, I might consider",
+          "answers": [
+            "it"
+          ]
+        },
+        {
+          "num": 77,
+          "wrong": "using them in my comedy act. I am like jokes that rely on",
+          "answers": [
+            "am"
+          ]
+        },
+        {
+          "num": 78,
+          "wrong": "word play (even though the joke was about the noseless dog",
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 79,
+          "wrong": "is rubbish!). 'My mum's from Cuba and my dad's from",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 80,
+          "wrong": "Iceland so I guess that makes me up an ice cube.' Now",
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 81,
+          "wrong": "that's a classic joke however you tell it. Comedy is made not just to do with timing!",
+          "answers": [
+            "made"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Memories and reality",
+      "passage": "There is a well-known (82) ___, 'School days are the best days of your life.' No (83) ___ at school ever believes it though, and by the time you realise it's true, it's too late! It's when you're worried about your (84) ___ situation and are beginning to hate the (85) ___ of working in an office or factory every day that you look back fondly on the (86) ___ times you had at school. When you're still at school you often focus on the negatives, like having to pay (87) ___ during a tedious chemistry lesson, being punished for bad (88) ___ (when you didn't do anything wrong anyway) or feeling (89) ___ in an exam because you don't know any of the answers (and, in fact, had completely (90) ___ the questions too!). But it's quite (91) ___ to complain about things and then have great memories afterwards. Just have a good time as well!",
+      "blanks": [
+        {
+          "num": 82,
+          "hint": "SAY",
+          "answers": [
+            "saying"
+          ]
+        },
+        {
+          "num": 83,
+          "hint": "STUDY",
+          "answers": [
+            "student"
+          ]
+        },
+        {
+          "num": 84,
+          "hint": "FINANCE",
+          "answers": [
+            "financial"
+          ]
+        },
+        {
+          "num": 85,
+          "hint": "BORE",
+          "answers": [
+            "boredom"
+          ]
+        },
+        {
+          "num": 86,
+          "hint": "EXCITE",
+          "answers": [
+            "exciting"
+          ]
+        },
+        {
+          "num": 87,
+          "hint": "ATTEND",
+          "answers": [
+            "attention"
+          ]
+        },
+        {
+          "num": 88,
+          "hint": "BEHAVE",
+          "answers": [
+            "behaviour"
+          ]
+        },
+        {
+          "num": 89,
+          "hint": "HELP",
+          "answers": [
+            "helpless"
+          ]
+        },
+        {
+          "num": 90,
+          "hint": "UNDERSTAND",
+          "answers": [
+            "misunderstood"
+          ]
+        },
+        {
+          "num": 91,
+          "hint": "ACCEPT",
+          "answers": [
+            "acceptable"
+          ]
+        }
+      ]
+    }
+  ]
+}

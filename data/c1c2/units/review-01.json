@@ -1,0 +1,419 @@
+{
+  "id": "review-1",
+  "number": 1,
+  "type": "review",
+  "title": "Review 1",
+  "subtitle": "Units 1 and 2",
+  "unitsCovered": [
+    1,
+    2
+  ],
+  "bookPages": "20-21",
+  "pdfPages": [
+    20,
+    21
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals to form a word that fits in the space. (1 mark per answer)",
+      "type": "passage-fill",
+      "passage": "Students learning English as a second language are sometimes given a word by their teacher and asked to give an (1) ___ (EXPLAIN) as to what that word means; in other words, to provide a (2) ___ (DEFINE). The (3) ___ (ASSUME) is that if you know a word, you can define it. (4) ___ (LOGIC), that might make sense, but in reality it is not always (5) ___ (REASON) to assume that. There are words and phrases that even native speakers use in conversation without much (6) ___ (THINK) which can lead to (7) ___ (CONFUSE) when you ask a native speaker to define them. Take the (8) ___ (CONCEIVE) of 'zeitgeist', for example, which has entered English from German. It's (9) ___ (DOUBT) much easier to use than it is to define. With a word like 'zeitgeist', it may be more (10) ___ (SENSE) to test the student's understanding in ways other than asking them to define it.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "explanation"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "definition"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "assumption"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "Logically"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "reasonable"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "thought"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "confusion"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "concept"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "undoubtedly"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "sensible"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "I'm never going to forget to consider Darren's views when I make a decision again. **account**\nThat's the last time I ___ when I make a decision.",
+          "answers": [
+            "forget to take Darren's views into account",
+            "forget to take into account Darren's views",
+            "forget to take account of Darren's views"
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I don't know how on earth she thinks of such brilliant plots for her novels. **come**\nHow on earth ___ such brilliant plots for her novels?",
+          "answers": [
+            "does she come up with"
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I'm sure Nancy is still presuming that the party starts at nine. **impression**\nI'm sure Nancy ___ that the party starts at nine.",
+          "answers": [
+            "is still under the impression"
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Sean, do you know yet what you're doing this evening? **mind**\nSean, ___ yet what you're doing this evening?",
+          "answers": [
+            "have you made up your mind",
+            "have you made your mind up"
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "I told Jeanne, thinking that she'd be supportive – how wrong I was! **belief**\nI told Jeanne ___ that she'd be supportive – how wrong I was!",
+          "answers": [
+            "in the belief",
+            "in the mistaken belief"
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "There's no way that you're staying out all night with your friends, I'm afraid. **question**\nYour staying out all night with your friends ___, I'm afraid.",
+          "answers": [
+            "is out of the question"
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "I'm glad you now see sense and agree that your parents are right. **senses**\nI'm glad ___ and agree that your parents are right.",
+          "answers": [
+            "you've come to your senses",
+            "you've now come to your senses",
+            "you have come to your senses",
+            "you have now come to your senses"
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I think you think – wrongly – that this is all a conspiracy against you. **misapprehension**\nI think ___ that this is all a conspiracy against you.",
+          "answers": [
+            "you are under the misapprehension",
+            "you're under the misapprehension"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "You really have to have your ___ about you when driving through Birmingham.",
+          "answers": [
+            [
+              "wits"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "It's a typical example of not being able to see the ___ for the trees.",
+          "answers": [
+            [
+              "wood"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Bill Denver? That name rings a ___.",
+          "answers": [
+            [
+              "bell"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Don't let success go to your ___ whatever you do!",
+          "answers": [
+            [
+              "head"
+            ]
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "We were kept completely in the ___ about what was going on – they didn't tell us anything!",
+          "answers": [
+            [
+              "dark"
+            ]
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Am I going round the ___ or did you just ask me to marry you?",
+          "answers": [
+            [
+              "bend"
+            ]
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "He'll never win the court case. My solicitor says he doesn't have a ___ to stand on.",
+          "answers": [
+            [
+              "leg"
+            ]
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Dawn's a bit slow on the ___ sometimes, so maybe she didn't realise you were suggesting she gave you a job.",
+          "answers": [
+            [
+              "uptake"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Circle the correct word. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "We're still trying to ___ together exactly what went wrong.",
+          "options": [
+            "part",
+            "piece",
+            "set"
+          ],
+          "answer": "piece"
+        },
+        {
+          "num": 28,
+          "prompt": "It's too much information for me to ___ in in one go.",
+          "options": [
+            "take",
+            "read",
+            "get"
+          ],
+          "answer": "take"
+        },
+        {
+          "num": 29,
+          "prompt": "You'd better ___ up a very good excuse why you didn't come to the meeting.",
+          "options": [
+            "create",
+            "think",
+            "work"
+          ],
+          "answer": "think"
+        },
+        {
+          "num": 30,
+          "prompt": "Let me mull this ___ for a while and then I'll get back to you.",
+          "options": [
+            "about",
+            "in",
+            "over"
+          ],
+          "answer": "over"
+        },
+        {
+          "num": 31,
+          "prompt": "Toni was totally opposed at first but I think she's ___ around to the idea now.",
+          "options": [
+            "come",
+            "made",
+            "taken"
+          ],
+          "answer": "come"
+        },
+        {
+          "num": 32,
+          "prompt": "I think you should face up ___ the fact that our relationship's over.",
+          "options": [
+            "on",
+            "with",
+            "to"
+          ],
+          "answer": "to"
+        },
+        {
+          "num": 33,
+          "prompt": "We're still trying to ___ out how the burglars got in.",
+          "options": [
+            "figure",
+            "think",
+            "guess"
+          ],
+          "answer": "figure"
+        },
+        {
+          "num": 34,
+          "prompt": "I'm going to have to ___ up on what all the road signs mean before my driving test.",
+          "options": [
+            "learn",
+            "swot",
+            "look"
+          ],
+          "answer": "swot"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "I'm in a real ___ and I just don't know what to do.",
+          "options": [
+            "dilemma",
+            "paradox",
+            "query",
+            "hunch"
+          ],
+          "answer": "dilemma"
+        },
+        {
+          "num": 36,
+          "prompt": "They're staying in rented accommodation for the time ___.",
+          "options": [
+            "going",
+            "making",
+            "doing",
+            "being"
+          ],
+          "answer": "being"
+        },
+        {
+          "num": 37,
+          "prompt": "Is it really the first time ___ first class?",
+          "options": [
+            "you ever fly",
+            "you're ever flying",
+            "you've ever flown",
+            "you've ever been flying"
+          ],
+          "answer": "you've ever flown"
+        },
+        {
+          "num": 38,
+          "prompt": "___ getting a pet tarantula?",
+          "options": [
+            "Does Claire really think of",
+            "Is Claire really thinking of",
+            "Has Claire really thought that",
+            "Has Claire really been thinking that"
+          ],
+          "answer": "Is Claire really thinking of"
+        },
+        {
+          "num": 39,
+          "prompt": "___ Alan for hours but he just doesn't answer his mobile. I hope nothing's wrong.",
+          "options": [
+            "I call",
+            "I'm calling",
+            "I've called",
+            "I've been calling"
+          ],
+          "answer": "I've been calling"
+        },
+        {
+          "num": 40,
+          "prompt": "Looking at your CV, I ___ you used to live in Australia.",
+          "options": [
+            "gather",
+            "do gather",
+            "am gathering",
+            "have gathered"
+          ],
+          "answer": "gather"
+        },
+        {
+          "num": 41,
+          "prompt": "I ___ it's going to snow tonight, don't you?",
+          "options": [
+            "speculate",
+            "reflect",
+            "reckon",
+            "ponder"
+          ],
+          "answer": "reckon"
+        },
+        {
+          "num": 42,
+          "prompt": "'Have you finished with the paper yet?'\n'I've ___ started reading it!'",
+          "options": [
+            "even",
+            "just",
+            "still",
+            "already"
+          ],
+          "answer": "just"
+        }
+      ]
+    }
+  ]
+}

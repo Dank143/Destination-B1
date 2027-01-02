@@ -1,0 +1,1230 @@
+{
+  "id": "unit-20",
+  "number": 20,
+  "type": "vocabulary",
+  "title": "Weather and the environment",
+  "bookPages": "124-127",
+  "pdfPages": [
+    126,
+    127,
+    128,
+    129
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "urban",
+        "pos": "adjective",
+        "definition": "relating to towns and cities"
+      },
+      {
+        "word": "suburban",
+        "pos": "adjective",
+        "definition": "in a suburb, relating to a suburb, or typical of a suburb"
+      },
+      {
+        "word": "rural",
+        "pos": "adjective",
+        "definition": "relating to the countryside, or in the countryside"
+      },
+      {
+        "word": "smog",
+        "pos": "noun",
+        "definition": "polluted air that forms a cloud close to the ground"
+      },
+      {
+        "word": "fog",
+        "pos": "noun",
+        "definition": "thick clouds that form close to the ground and are difficult to see through"
+      },
+      {
+        "word": "smoke",
+        "pos": "noun",
+        "definition": "a grey, black or white cloud that is produced by something that is burning"
+      },
+      {
+        "word": "mist",
+        "pos": "noun",
+        "definition": "a mass of small drops of water in the air close to the ground"
+      },
+      {
+        "word": "weather",
+        "pos": "noun",
+        "definition": "the conditions that exist in the atmosphere, for example whether it is hot, cold, sunny or wet"
+      },
+      {
+        "word": "climate",
+        "pos": "noun",
+        "definition": "the climate of a country or region is the type of weather it has"
+      },
+      {
+        "word": "forecast",
+        "pos": "noun",
+        "definition": "a statement about what is likely to happen, usually relating to the weather, business or the economy"
+      },
+      {
+        "word": "prediction",
+        "pos": "noun",
+        "definition": "a statement about what you think will happen in the future"
+      },
+      {
+        "word": "waste",
+        "pos": "noun",
+        "definition": "the useless materials, substances or parts that are left after you have used something"
+      },
+      {
+        "word": "litter",
+        "pos": "noun",
+        "definition": "things that people have dropped on the ground in a public place, making it untidy"
+      },
+      {
+        "word": "rubbish",
+        "pos": "noun",
+        "definition": "things that you throw away because they are no longer useful"
+      },
+      {
+        "word": "clean",
+        "pos": "adjective",
+        "definition": "not dirty or polluted"
+      },
+      {
+        "word": "clear",
+        "pos": "adjective",
+        "definition": "if the sky is clear, there are no clouds"
+      },
+      {
+        "word": "pour",
+        "pos": "verb",
+        "definition": "to rain very hard"
+      },
+      {
+        "word": "drizzle",
+        "pos": "verb",
+        "definition": "to rain very lightly"
+      },
+      {
+        "word": "flood",
+        "pos": "verb",
+        "definition": "to cover a place with water, or to become covered with water"
+      },
+      {
+        "word": "environment",
+        "pos": "noun",
+        "definition": "the natural world, including the land, water, air, plants and animals"
+      },
+      {
+        "word": "surroundings",
+        "pos": "noun",
+        "definition": "a place and all the things in it"
+      },
+      {
+        "word": "wind",
+        "pos": "noun",
+        "definition": "a natural current of air that moves fast enough for you to feel it"
+      },
+      {
+        "word": "air",
+        "pos": "noun",
+        "definition": "the mixture of gases that we breathe"
+      },
+      {
+        "word": "reservoir",
+        "pos": "noun",
+        "definition": "a lake, often an artificial one, where water is stored so that it can be supplied to houses, factories, etc"
+      },
+      {
+        "word": "lake",
+        "pos": "noun",
+        "definition": "a large area of water surrounded by land"
+      },
+      {
+        "word": "puddle",
+        "pos": "noun",
+        "definition": "a small pool of water that is left on the ground after it has rained"
+      },
+      {
+        "word": "pond",
+        "pos": "noun",
+        "definition": "an area of water that is smaller than a lake"
+      },
+      {
+        "word": "thunder",
+        "pos": "noun",
+        "definition": "the loud noise that you sometimes hear in the sky during a storm"
+      },
+      {
+        "word": "lightning",
+        "pos": "noun",
+        "definition": "the bright flashes of light that you see in the sky during a storm"
+      },
+      {
+        "word": "global",
+        "pos": "adjective",
+        "definition": "including or affecting the whole world"
+      },
+      {
+        "word": "worldwide",
+        "pos": "adjective",
+        "definition": "happening or existing all over the world"
+      },
+      {
+        "word": "plain",
+        "pos": "noun",
+        "definition": "a large flat area of land"
+      },
+      {
+        "word": "land",
+        "pos": "noun",
+        "definition": "an area of ground, especially one used for a particular purpose such as farming or building"
+      },
+      {
+        "word": "field",
+        "pos": "noun",
+        "definition": "an area of land that is used for keeping animals or growing food"
+      },
+      {
+        "word": "desert",
+        "pos": "noun",
+        "definition": "a large area of land with few plants and dry weather"
+      },
+      {
+        "word": "extinct",
+        "pos": "adjective",
+        "definition": "if something such as a type of animal or plant is extinct, it no longer exists"
+      },
+      {
+        "word": "endangered",
+        "pos": "adjective",
+        "definition": "if something such as a type of animal or plant is endangered, it may soon become extinct"
+      },
+      {
+        "word": "recycle",
+        "pos": "verb",
+        "definition": "to treat waste materials so that they can be used again"
+      },
+      {
+        "word": "reuse",
+        "pos": "verb",
+        "definition": "to use something again"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "call for",
+        "meaning": "require; need; demand"
+      },
+      {
+        "verb": "call off",
+        "meaning": "cancel"
+      },
+      {
+        "verb": "clear up",
+        "meaning": "become brighter and better (for weather)"
+      },
+      {
+        "verb": "cut off",
+        "meaning": "make a place difficult or impossible to enter, leave or communicate with; disconnect"
+      },
+      {
+        "verb": "die down",
+        "meaning": "become less noisy, powerful or active"
+      },
+      {
+        "verb": "do up",
+        "meaning": "repair, paint or improve"
+      },
+      {
+        "verb": "face up to",
+        "meaning": "accept sth and try to deal with it"
+      },
+      {
+        "verb": "get (sb) down",
+        "meaning": "make sb feel sad or lose hope"
+      },
+      {
+        "verb": "put down to",
+        "meaning": "suggest that sth is the result of"
+      },
+      {
+        "verb": "put out",
+        "meaning": "make something stop burning"
+      },
+      {
+        "verb": "set in",
+        "meaning": "start and be likely to continue for a while (for rain, winter, an economic depression, etc)"
+      },
+      {
+        "verb": "stand for",
+        "meaning": "represent (for abbreviations and symbols); put up with"
+      },
+      {
+        "verb": "tear down",
+        "meaning": "destroy or remove (for buildings, statues, etc)"
+      },
+      {
+        "verb": "throw away",
+        "meaning": "get rid of, discard"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "control",
+        "example": "lose/take/have control (of sth); in control; out of control"
+      },
+      {
+        "phrase": "effect",
+        "example": "have an effect (on sth/sb); take effect"
+      },
+      {
+        "phrase": "end",
+        "example": "in the end; at the end (of sth); come to an end; come to/reach the end (of sth); happy ending"
+      },
+      {
+        "phrase": "floor",
+        "example": "on the floor; on the ground/first/second/etc floor"
+      },
+      {
+        "phrase": "fuss",
+        "example": "make/cause a fuss (about sth/doing)"
+      },
+      {
+        "phrase": "long",
+        "example": "(for) as long as; (for) a long time; take a long time (to do); long to do; long for sth (to do)"
+      },
+      {
+        "phrase": "look",
+        "example": "have/take a look at sth/sb; look like sth/sb; look at/for sth/sb"
+      },
+      {
+        "phrase": "mess",
+        "example": "make a mess (of sth); in a mess"
+      },
+      {
+        "phrase": "responsibility",
+        "example": "have/take (the) responsibility for sth/doing"
+      },
+      {
+        "phrase": "shower",
+        "example": "take/have a shower; a rain shower; a light/heavy shower of rain"
+      },
+      {
+        "phrase": "sight",
+        "example": "catch/lose sight of sth/sb; in sight of sth; at first sight"
+      },
+      {
+        "phrase": "waste",
+        "example": "a waste of time; waste your time; industrial/household waste"
+      },
+      {
+        "phrase": "weather",
+        "example": "weather forecast; under the weather"
+      },
+      {
+        "phrase": "world",
+        "example": "all over the world; around the world; throughout the world; the whole world; in the world; world record"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "accurate",
+        "forms": [
+          "accurately",
+          "inaccurate(ly)",
+          "(in)accuracy"
+        ]
+      },
+      {
+        "root": "danger",
+        "forms": [
+          "dangerous(ly)",
+          "endanger",
+          "endangered"
+        ]
+      },
+      {
+        "root": "develop",
+        "forms": [
+          "(un)developed",
+          "developing",
+          "developer",
+          "development"
+        ]
+      },
+      {
+        "root": "environment",
+        "forms": [
+          "environmental(ly)",
+          "environmentalist"
+        ]
+      },
+      {
+        "root": "extreme",
+        "forms": [
+          "extremely",
+          "extremity",
+          "extremist"
+        ]
+      },
+      {
+        "root": "freeze",
+        "forms": [
+          "froze",
+          "frozen",
+          "freezing",
+          "freezer"
+        ]
+      },
+      {
+        "root": "globe",
+        "forms": [
+          "global(ly)"
+        ]
+      },
+      {
+        "root": "great",
+        "forms": [
+          "greatly",
+          "greatness"
+        ]
+      },
+      {
+        "root": "harm",
+        "forms": [
+          "harmful(ly)",
+          "harmless(ly)",
+          "(un)harmed"
+        ]
+      },
+      {
+        "root": "likely",
+        "forms": [
+          "unlikely",
+          "likelihood"
+        ]
+      },
+      {
+        "root": "low",
+        "forms": [
+          "lower",
+          "lowness"
+        ]
+      },
+      {
+        "root": "nature",
+        "forms": [
+          "(un)natural(ly)"
+        ]
+      },
+      {
+        "root": "neighbour",
+        "forms": [
+          "neighbourly",
+          "neighbouring",
+          "neighbourhood"
+        ]
+      },
+      {
+        "root": "pollute",
+        "forms": [
+          "(un)polluted",
+          "pollution",
+          "pollutant"
+        ]
+      },
+      {
+        "root": "reside",
+        "forms": [
+          "residential",
+          "resident",
+          "residence"
+        ]
+      },
+      {
+        "root": "sun",
+        "forms": [
+          "sunny",
+          "sunshine"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "aware of sth; aware that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "covered in/with sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "disappointed with/by sth; in sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "except (for) sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "expect sth/sb (to do); expect that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "familiar with sth; familiar to sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "famous for sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "glance at sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "hard to do; hard doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "prevent sth; prevent sb from doing; prevent sth from happening"
+      },
+      {
+        "category": "patterns",
+        "pattern": "short of sth; short on sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "warn sb about/against sth/doing; warn sb of sth; warn sb not to do; warn (sb) that"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "section": "Topic vocabulary in contrast",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "title": "Local news in brief",
+      "passage": "Thresham Valley under water?\nPlans to turn much of the Thresham Valley into a large (1) ___ to provide drinking water for the local area have received mixed reactions. Local councillors have praised the scheme, arguing that the environmental and economic benefits of (2) ___ the valley will far outweigh the disadvantages. Several small (3) ___ communities – two villages, three hamlets and two farms – in the valley will disappear, however.\n\nLucky escape for farmer\nA farmer was struck by (4) ___ on Thursday evening, while mending a fence in one of his (5) ___. The farmer, Jack Dobson, received treatment for slight burns at Meldew Hospital. Talking about the incident later, he said: 'It was (6) ___ slightly when I went out, but I'd checked the weather (7) ___ and it hadn't said there was going to be a thunderstorm. It was lucky I was wearing my wellington boots!'\n\nSave bags and save money\nShoppers at a local supermarket are being urged not to throw away the supermarket's plastic shopping bags. A spokesperson for Asdo said: 'For every new bag we make, the factory has to pump out industrial (8) ___ and that's increasing pollution in the (9) ___ area. We want to reduce the number of bags we make each year. We're offering a financial incentive to our customers to (10) ___ their bags by bringing them with them every time they shop with us rather than getting new ones each time.'\n\nLocal academic causes a stir\nAn academic from Davington University has caused controversy by claiming that (11) ___ warming is not caused by human disregard for the (12) ___. In her new book entitled Are We to Blame?, Professor Angela Lucini argues that large-scale changes in the Mediterranean (13) ___, for example, have taken place ever since the world was formed. 'People weren't responsible for the Ice Ages, or their coming to an end, and we certainly weren't responsible for the fact the dinosaurs became (14) ___ so it's a bit presumptuous of us to think we're responsible for all the problems we're facing now, isn't it?' she said.\n\nCouncillor calls for an end to the fireplace\nLocal councillor Davina Forrest is calling for a ban on the use of coal fires at home. 'There's no doubt that if domestic chimneys stopped pumping out (15) ___ into the atmosphere, the (16) ___ we'd all be breathing would be much (17) ___,' she said.",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "(1) into a large ___",
+          "options": [
+            "puddle",
+            "reservoir"
+          ],
+          "answer": "reservoir"
+        },
+        {
+          "num": 2,
+          "prompt": "(2) benefits of ___ the valley",
+          "options": [
+            "flooding",
+            "pouring"
+          ],
+          "answer": "flooding"
+        },
+        {
+          "num": 3,
+          "prompt": "(3) Several small ___ communities",
+          "options": [
+            "rural",
+            "urban"
+          ],
+          "answer": "rural"
+        },
+        {
+          "num": 4,
+          "prompt": "(4) struck by ___",
+          "options": [
+            "lightning",
+            "thunder"
+          ],
+          "answer": "lightning"
+        },
+        {
+          "num": 5,
+          "prompt": "(5) in one of his ___",
+          "options": [
+            "plains",
+            "fields"
+          ],
+          "answer": "fields"
+        },
+        {
+          "num": 6,
+          "prompt": "(6) It was ___ slightly",
+          "options": [
+            "drizzling",
+            "showering"
+          ],
+          "answer": "drizzling"
+        },
+        {
+          "num": 7,
+          "prompt": "(7) the weather ___",
+          "options": [
+            "prediction",
+            "forecast"
+          ],
+          "answer": "forecast"
+        },
+        {
+          "num": 8,
+          "prompt": "(8) industrial ___",
+          "options": [
+            "waste",
+            "litter"
+          ],
+          "answer": "waste"
+        },
+        {
+          "num": 9,
+          "prompt": "(9) in the ___ area",
+          "options": [
+            "suburban",
+            "surrounding"
+          ],
+          "answer": "surrounding"
+        },
+        {
+          "num": 10,
+          "prompt": "(10) to ___ their bags",
+          "options": [
+            "reuse",
+            "repeat"
+          ],
+          "answer": "reuse"
+        },
+        {
+          "num": 11,
+          "prompt": "(11) ___ warming",
+          "options": [
+            "global",
+            "worldwide"
+          ],
+          "answer": "global"
+        },
+        {
+          "num": 12,
+          "prompt": "(12) disregard for the ___",
+          "options": [
+            "weather",
+            "environment"
+          ],
+          "answer": "environment"
+        },
+        {
+          "num": 13,
+          "prompt": "(13) the Mediterranean ___",
+          "options": [
+            "land",
+            "climate"
+          ],
+          "answer": "climate"
+        },
+        {
+          "num": 14,
+          "prompt": "(14) the dinosaurs became ___",
+          "options": [
+            "extinct",
+            "endangered"
+          ],
+          "answer": "extinct"
+        },
+        {
+          "num": 15,
+          "prompt": "(15) pumping out ___ into the atmosphere",
+          "options": [
+            "smoke",
+            "fog"
+          ],
+          "answer": "smoke"
+        },
+        {
+          "num": 16,
+          "prompt": "(16) the ___ we'd all be breathing",
+          "options": [
+            "air",
+            "wind"
+          ],
+          "answer": "air"
+        },
+        {
+          "num": 17,
+          "prompt": "(17) would be much ___",
+          "options": [
+            "cleaner",
+            "clearer"
+          ],
+          "answer": "cleaner"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "section": "Phrasal verbs",
+      "instruction": "Complete using the correct form of the phrasal verbs in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "call for",
+        "call off",
+        "clear up",
+        "cut off",
+        "die down",
+        "do up",
+        "face up to",
+        "put out"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The weather should have ___ by this evening, shouldn't it?",
+          "answers": [
+            [
+              "cleared up"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Do you think the wind has ___ enough for us to go sailing without any danger?",
+          "answers": [
+            [
+              "died down"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Environmentalists are ___ stricter controls on the use of leaded petrol.",
+          "answers": [
+            [
+              "calling for"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Why can't they ___ the fact that their products are bad for the environment?",
+          "answers": [
+            [
+              "face up to"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Firefighters managed to ___ the forest fire before it destroyed any houses.",
+          "answers": [
+            [
+              "put out"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We'll have to ___ the demonstration if the weather's really bad, won't we?",
+          "answers": [
+            [
+              "call off"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "The town was totally ___ for three days because of the floods.",
+          "answers": [
+            [
+              "cut off"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "It didn't take us long to ___ the old barn, did it?",
+          "answers": [
+            [
+              "do up"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "section": "Phrasal verbs",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Don't throw those batteries ___. They're not biodegradable!",
+          "answers": [
+            [
+              "away",
+              "out"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Rainy days always ___ me down.",
+          "answers": [
+            [
+              "get",
+              "bring"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Could you tell me what the letters 'CJD' stand ___?",
+          "answers": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "They're planning to tear ___ the old cinema and build a new shopping centre on the land.",
+          "answers": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I think the rain's set ___ for the day, don't you?",
+          "answers": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Some scientists put the extinction of the dinosaurs down ___ changes in the world's climate.",
+          "answers": [
+            [
+              "to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "section": "Phrases and collocations",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Josh isn't feeling very well today.",
+          "keyword": "weather",
+          "prefix": "Josh is feeling a bit",
+          "suffix": "today.",
+          "answers": [
+            "under the weather"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "CFC's have badly affected the ozone layer.",
+          "keyword": "effect",
+          "prefix": "CFC's have",
+          "suffix": "the ozone layer.",
+          "answers": [
+            "had a bad effect on"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Would you mind quickly looking at the engine?",
+          "keyword": "look",
+          "prefix": "Would you mind",
+          "suffix": "the engine?",
+          "answers": [
+            "taking a quick look at",
+            "having a quick look at"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Cleaning the beach took ages.",
+          "keyword": "long",
+          "prefix": "It",
+          "suffix": "clean the beach.",
+          "answers": [
+            "took a long time to"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It's Carl's job to read the barometer every morning.",
+          "keyword": "responsibility",
+          "prefix": "Carl",
+          "suffix": "the barometer every morning.",
+          "answers": [
+            "has the responsibility for reading",
+            "has responsibility for reading"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "There's no point trying to persuade him to recycle bottles and paper.",
+          "keyword": "waste",
+          "prefix": "It",
+          "suffix": "trying to persuade him to recycle bottles and paper.",
+          "answers": [
+            "is a waste of time"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We'll soon be able to see land, won't we?",
+          "keyword": "sight",
+          "prefix": "We'll soon be",
+          "suffix": "land, won't we?",
+          "answers": [
+            "in sight of"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I couldn't steer the boat because the waves were so high.",
+          "keyword": "control",
+          "prefix": "I",
+          "suffix": "the boat because the waves were so high.",
+          "answers": [
+            "lost control of"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "section": "Phrases and collocations",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The days of Athens being one of the most polluted cities in the world have ___ to an end.",
+          "options": [
+            "come",
+            "gone"
+          ],
+          "answer": "come"
+        },
+        {
+          "num": 2,
+          "prompt": "Their office is ___ the fifteenth floor.",
+          "options": [
+            "at",
+            "on"
+          ],
+          "answer": "on"
+        },
+        {
+          "num": 3,
+          "prompt": "The government's ___ a complete mess of its environmental policy.",
+          "options": [
+            "made",
+            "done"
+          ],
+          "answer": "made"
+        },
+        {
+          "num": 4,
+          "prompt": "It's so hot, I think I'm going to ___ a cold shower to cool down.",
+          "options": [
+            "do",
+            "have"
+          ],
+          "answer": "have"
+        },
+        {
+          "num": 5,
+          "prompt": "As usual, so-called nature lovers are ___ a fuss about nothing.",
+          "options": [
+            "making",
+            "taking"
+          ],
+          "answer": "making"
+        },
+        {
+          "num": 6,
+          "prompt": "I can't believe there's anyone in the ___ world who wants the hole in the ozone layer to get any bigger.",
+          "options": [
+            "complete",
+            "whole"
+          ],
+          "answer": "whole"
+        },
+        {
+          "num": 7,
+          "prompt": "It looks ___ a large number of species will become extinct over the next decade.",
+          "options": [
+            "like",
+            "as"
+          ],
+          "answer": "like"
+        },
+        {
+          "num": 8,
+          "prompt": "You used to believe there really was a pot of gold ___ the end of every rainbow, didn't you?",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": "at"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "section": "Word patterns",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "SAN FRANCISCO",
+      "passage": "Tourists to San Francisco are rarely disappointed (1) ___ the famous range of cultural and artistic attractions the city has to offer. But San Francisco is more famous (2) ___ being on the San Andreas fault, a notorious source of earthquakes. Over seven hundred people died in San Francisco in the great earthquake of 1906, and more than 70 perished in another large quake in 1989. It's hard (3) ___ imagine why anyone would want to live in such a dangerous area, but millions of people choose to do so. They are all familiar (4) ___ the faultline, and are aware (5) ___ the potential danger if there's another powerful quake. Yet nothing, it seems, will prevent people (6) ___ building in San Francisco. A quick glance (7) ___ a photo of the city shows a large number of modern skyscrapers, many of them completely covered (8) ___ glass.\nSeismologists are constantly warning residents (9) ___ the possibility of 'the next big quake'. They expect it (10) ___ happen sooner rather than later. But San Franciscans are not short (11) ___ courage. Except (12) ___ making doubly sure that their buildings are built to the highest safety standards, they carry on with their daily lives as if nothing could ever disrupt them.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "with",
+            "by"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "with",
+            "in"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "about",
+            "of"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "to",
+            "will"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "of",
+            "on"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "section": "Word formation",
+      "instruction": "Each of the words in bold is in the wrong form. Rewrite them correctly.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Most scientists accept that **globe** warming is a reality. → ___",
+          "answers": [
+            [
+              "global"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "The weather was **freeze**. I was wearing two pairs of gloves and my fingers were still cold! → ___",
+          "answers": [
+            [
+              "freezing"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "What can we do to protect **danger** species like the giant panda? → ___",
+          "answers": [
+            [
+              "endangered"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Meteorologists can forecast tomorrow's weather with incredible **accurate** these days. → ___",
+          "answers": [
+            [
+              "accuracy"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "**Develop** are planning to build a water park on the site of the old airport. → ___",
+          "answers": [
+            [
+              "Developers"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "All our products are **environment** friendly. → ___",
+          "answers": [
+            [
+              "environmentally"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Everyone should be **extreme** worried about the hole in the ozone layer. → ___",
+          "answers": [
+            [
+              "extremely"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We live in a **resident** area about twenty minutes from the town centre. → ___",
+          "answers": [
+            [
+              "residential"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "There's not much **likely** of environmental groups stopping the building of the new factory, is there? → ___",
+          "answers": [
+            [
+              "likelihood"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "Don't worry! This snake is completely **harm**. → ___",
+          "answers": [
+            [
+              "harmless"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Let's go outside and enjoy the **sunny** while it lasts. → ___",
+          "answers": [
+            [
+              "sunshine",
+              "sun"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "What kind of **neighbour** did you grow up in? → ___",
+          "answers": [
+            [
+              "neighbourhood"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I hope they don't **low** the price of petrol. → ___",
+          "answers": [
+            [
+              "lower"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "The **great** of solar power lies in its simplicity. → ___",
+          "answers": [
+            [
+              "greatness"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "A number of different **pollute** in the river have caused the death of all the fish. → ___",
+          "answers": [
+            [
+              "pollutants"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "It's **nature** dark for this time of day. They didn't say there was going to be an eclipse, did they? → ___",
+          "answers": [
+            [
+              "unnaturally"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

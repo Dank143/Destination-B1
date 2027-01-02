@@ -1,0 +1,412 @@
+{
+  "id": "review-4",
+  "number": 4,
+  "type": "review",
+  "title": "Review 4",
+  "subtitle": "Units 7 and 8",
+  "unitsCovered": [
+    7,
+    8
+  ],
+  "bookPages": "68-69",
+  "pdfPages": [
+    68,
+    69
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "The Segway",
+      "passage": "The Segway HT (Human Transporter) (1) ___ first presented to the public in 2001. It is a revolutionary form of transport, which runs (2) ___ electricity and allows the rider to balance on a small platform between two wheels. Balance (3) ___ maintained by two computers, which monitor the Segway's (4) ___ move. As the vehicle moves off balance, the computers turn the wheels to compensate, (5) ___ this way restoring balance. If the rider leans forwards or backwards, the Segway moves in that direction in an attempt to steady (6) ___. If the rider continues to lean, the vehicle continues to move at up to 10 mph. Once you are (7) ___ the move, the Segway (8) ___ be steered in the direction you want to go using the handlebars.\n(9) ___ are thought to be a number of advantages to the Segway for short, inner-city journeys. It's a very safe, environmentally-friendly means of transport, and a number of organisations, such as police forces and postal services, consider (10) ___ to be a possible alternative to cars and bicycles.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "was"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "is"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "every"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "itself"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "can"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "There"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "it"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "After a successful career, he retired in 2004, but now he's making a ___ and he's released a new CD. **COME**",
+          "answers": [
+            [
+              "comeback"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "Mum's fine after her operation, although she's still a little ___ on her feet. **STEADY**",
+          "answers": [
+            [
+              "unsteady"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "I found her last book of poetry very ___. **MOVE**",
+          "answers": [
+            [
+              "moving"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "At the back of the cave, there was a narrow ___ that seemed to lead further into the mountain. **PASS**",
+          "answers": [
+            [
+              "passage"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "The party has a number of ___ ideas which should appeal to many undecided voters. **PROGRESS**",
+          "answers": [
+            [
+              "progressive"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "The long-running civil war has ___ the whole country. **STABLE**",
+          "answers": [
+            [
+              "destabilised"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Wilkinson went on to become a great athlete, his disability ___. **STAND**",
+          "answers": [
+            [
+              "notwithstanding"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "I can't believe you got another ___ ticket! **SPEED**",
+          "answers": [
+            [
+              "speeding"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Circle the correct word. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Would you mind just ___ me a bath while I get changed?",
+          "options": [
+            "taking",
+            "running",
+            "doing"
+          ],
+          "answer": "running"
+        },
+        {
+          "num": 20,
+          "prompt": "I didn't tell you about the possibility of the trip because I didn't want to ___ your hopes.",
+          "options": [
+            "lift",
+            "raise",
+            "boost"
+          ],
+          "answer": "raise"
+        },
+        {
+          "num": 21,
+          "prompt": "The colour of the computer is beside the ___ – I want to know that it's reliable.",
+          "options": [
+            "point",
+            "subject",
+            "theme"
+          ],
+          "answer": "point"
+        },
+        {
+          "num": 22,
+          "prompt": "When I got the opportunity to go to China, I ___ at the chance.",
+          "options": [
+            "moved",
+            "jumped",
+            "ran"
+          ],
+          "answer": "jumped"
+        },
+        {
+          "num": 23,
+          "prompt": "The lecture was interesting, but I found the argument quite difficult to ___.",
+          "options": [
+            "track",
+            "watch",
+            "follow"
+          ],
+          "answer": "follow"
+        },
+        {
+          "num": 24,
+          "prompt": "I didn't think my plan was going to work, but everything ___ into place at the right time.",
+          "options": [
+            "fell",
+            "went",
+            "moved"
+          ],
+          "answer": "fell"
+        },
+        {
+          "num": 25,
+          "prompt": "We were enjoying the barbecue, but the weather started to ___ a little cold so we went inside.",
+          "options": [
+            "go",
+            "turn",
+            "do"
+          ],
+          "answer": "turn"
+        },
+        {
+          "num": 26,
+          "prompt": "Millions of children around the world will ___ hungry tonight, and I don't think that's fair.",
+          "options": [
+            "go",
+            "get",
+            "suffer"
+          ],
+          "answer": "go"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Complete the second sentence so that it has a similar meaning to the first sentence, using the word given. Do not change the word given. You must use between three and eight words, including the word given. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "Smith gave the ball to Jones just before the referee blew his whistle. **by**\nJones ___ Smith just before the referee blew his whistle.",
+          "answers": [
+            "was given the ball by"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "Reports say that police have arrested a number of people since the robbery. **reported**\nThere ___ a number of arrests since the robbery.",
+          "answers": [
+            "are reported to have been"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "Try to stay level with the other runners at the start of the race. **fall**\nTry ___ the other runners at the start of the race.",
+          "answers": [
+            "not to fall behind"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "The police have put a barrier around the building to keep people out. **cordoned**\nThe building ___ police.",
+          "answers": [
+            "has been cordoned off by"
+          ]
+        },
+        {
+          "num": 31,
+          "prompt": "A friend of ours fixed our car for us. **had**\nWe ___ our car.",
+          "answers": [
+            "had a friend of ours fix"
+          ]
+        },
+        {
+          "num": 32,
+          "prompt": "The managing director always likes to welcome new employees on their first day. **point**\nThe managing director always ___ new employees on their first day.",
+          "answers": [
+            "makes a point of welcoming"
+          ]
+        },
+        {
+          "num": 33,
+          "prompt": "After a slow start, the audience were soon laughing at the comedian's jokes. **had**\nAfter a slow start, the comedian ___ at his jokes.",
+          "answers": [
+            "soon had the audience laughing"
+          ]
+        },
+        {
+          "num": 34,
+          "prompt": "I just need to finish this work and then I'll call you. **way**\nI just need to ___ and then I'll call you.",
+          "answers": [
+            "get this work out of the way"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "Why don't you have a doctor ___ at your arm if it's hurting you?",
+          "options": [
+            "to look",
+            "looking",
+            "look",
+            "for looking"
+          ],
+          "answer": "look"
+        },
+        {
+          "num": 36,
+          "prompt": "I wonder if you could let me know what the ___ fare to Berlin is?",
+          "options": [
+            "round",
+            "double",
+            "two-way",
+            "return"
+          ],
+          "answer": "return"
+        },
+        {
+          "num": 37,
+          "prompt": "Mr Parris said he'd like ___ by Monday, if that's possible.",
+          "options": [
+            "finished the report",
+            "the report will be finished",
+            "the report finished",
+            "have the report finished"
+          ],
+          "answer": "the report finished"
+        },
+        {
+          "num": 38,
+          "prompt": "Ben crept ___ on Lisa and put his hands over her eyes.",
+          "options": [
+            "out",
+            "round",
+            "off",
+            "up"
+          ],
+          "answer": "up"
+        },
+        {
+          "num": 39,
+          "prompt": "The company is expected ___ a healthy profit this year.",
+          "options": [
+            "make",
+            "to make",
+            "making",
+            "for making"
+          ],
+          "answer": "to make"
+        },
+        {
+          "num": 40,
+          "prompt": "Maria was just walking along the road when someone on a motorbike ___ her handbag.",
+          "options": [
+            "clutched",
+            "clenched",
+            "grabbed",
+            "fumbled"
+          ],
+          "answer": "grabbed"
+        },
+        {
+          "num": 41,
+          "prompt": "Fred Astaire is one of my favourite dancers and I love the way he seems to ___ across the floor.",
+          "options": [
+            "glide",
+            "march",
+            "skid",
+            "dash"
+          ],
+          "answer": "glide"
+        },
+        {
+          "num": 42,
+          "prompt": "The new Arts Centre seems to have been ___ construction for quite some time.",
+          "options": [
+            "in",
+            "under",
+            "on",
+            "below"
+          ],
+          "answer": "under"
+        }
+      ]
+    }
+  ]
+}

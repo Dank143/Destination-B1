@@ -1,0 +1,457 @@
+{
+  "id": "revision-test-7",
+  "number": 7,
+  "type": "review",
+  "isRevisionTest": true,
+  "title": "Revision Test 7",
+  "subtitle": "Units 25–28",
+  "unitsCovered": [
+    25,
+    26,
+    27,
+    28
+  ],
+  "bookPages": "225-226",
+  "pdfPages": [
+    227,
+    228
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "Position Vacant",
+      "passage": "A major international fashion company is looking for a (1) ___ (MANAGE) for its expanding Asian department. The successful (2) ___ (APPLY) will have a good understanding of the (3) ___ (COMMERCE) world, as well as a lot of (4) ___ (ENTHUSE) for the fashion industry. Knowledge of design is an advantage since, in (5) ___ (ADD) to sales, this job involves taking (6) ___ (RESPONSIBLE) for the development of new clothing ranges. You must have a (7) ___ (PROFESSION) attitude and appearance, together with a desire to succeed in a difficult market. In return, we offer an (8) ___ (ATTRACT) salary with good chances of promotion. If you believe you have the necessary (9) ___ (QUALIFY) for this post, apply to the (10) ___ (SUPERVISE) in writing at the address below.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "manager"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "applicant"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "commercial"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "enthusiasm"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "addition"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "responsibility"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "professional"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "attractive"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "qualifications"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "supervisor"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Match to make sentences. There is one extra half you do not need. (1 mark per answer)",
+      "type": "match",
+      "left": [
+        {
+          "num": 11,
+          "text": "I complimented Sarah"
+        },
+        {
+          "num": 12,
+          "text": "The woman made a complaint"
+        },
+        {
+          "num": 13,
+          "text": "Pete gained a lot of experience"
+        },
+        {
+          "num": 14,
+          "text": "They say that a simple black dress"
+        },
+        {
+          "num": 15,
+          "text": "I really don't like Liz's taste"
+        },
+        {
+          "num": 16,
+          "text": "I was surprised when George expressed an interest"
+        },
+        {
+          "num": 17,
+          "text": "When did you make the decision"
+        },
+        {
+          "num": 18,
+          "text": "The article said that the latest trend"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "never goes out of style."
+        },
+        {
+          "key": "B",
+          "text": "in jackets is to wear them very long at the back."
+        },
+        {
+          "key": "C",
+          "text": "to become a model?"
+        },
+        {
+          "key": "D",
+          "text": "on her lovely new dress."
+        },
+        {
+          "key": "E",
+          "text": "in becoming a fashion designer."
+        },
+        {
+          "key": "F",
+          "text": "of design when he worked at Freeman's."
+        },
+        {
+          "key": "G",
+          "text": "to meet him to discuss the new designs."
+        },
+        {
+          "key": "H",
+          "text": "in clothes, but she never listens to my opinion."
+        },
+        {
+          "key": "I",
+          "text": "about the clothes she'd bought."
+        }
+      ],
+      "answers": {
+        "11": "D",
+        "12": "I",
+        "13": "F",
+        "14": "A",
+        "15": "H",
+        "16": "E",
+        "17": "C",
+        "18": "B"
+      }
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "First of all, the director explained the reason for the meeting.",
+          "keyword": "began",
+          "prefix": "The director",
+          "suffix": "the reason for the meeting.",
+          "answers": [
+            "began by explaining"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "'I don't think you should become a model,' Jane's teacher said to her.",
+          "keyword": "becoming",
+          "prefix": "Jane's teacher advised",
+          "suffix": "a model.",
+          "answers": [
+            "her against becoming"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Could you do my job while I visit the doctor this afternoon?",
+          "keyword": "stand",
+          "prefix": "Could",
+          "suffix": "while I visit the doctor this afternoon?",
+          "answers": [
+            "you stand in for me"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Even though he was rich, Bob took a job at McDonald's.",
+          "keyword": "being",
+          "prefix": "In",
+          "suffix": ", Bob took a job at McDonald's.",
+          "answers": [
+            "spite of being rich"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "As soon as I left, I realised I'd forgotten my coat.",
+          "keyword": "than",
+          "prefix": "No",
+          "suffix": "I realised I'd forgotten my coat.",
+          "answers": [
+            "sooner had I left than"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I regret not becoming a model when I had the chance.",
+          "keyword": "become",
+          "prefix": "I wish",
+          "suffix": "when I had the chance.",
+          "answers": [
+            "I had become a model"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "Stop buying exactly the same clothes as I do.",
+          "keyword": "buy",
+          "prefix": "I wish",
+          "suffix": "exactly the same clothes as I do.",
+          "answers": [
+            "you wouldn't buy",
+            "you would not buy"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "I had no idea that the man was Jean-Paul Gaultier.",
+          "keyword": "realise",
+          "prefix": "Little",
+          "suffix": "the man was Jean-Paul Gaultier.",
+          "answers": [
+            "did I realise",
+            "did I realise that"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 27,
+          "prompt": "The top is your colour, but are you sure it ___ you? It looks a bit big.",
+          "options": [
+            "suits",
+            "fits",
+            "matches",
+            "goes"
+          ],
+          "answer": "fits"
+        },
+        {
+          "num": 28,
+          "prompt": "When Ed finally ___ at the age of 65, after 40 years in the same company, they gave him a watch.",
+          "options": [
+            "resigned",
+            "promoted",
+            "retired",
+            "fired"
+          ],
+          "answer": "retired"
+        },
+        {
+          "num": 29,
+          "prompt": "When you ___ the interview, remember to bring some samples of your work.",
+          "options": [
+            "apply",
+            "attend",
+            "join",
+            "make"
+          ],
+          "answer": "attend"
+        },
+        {
+          "num": 30,
+          "prompt": "Most people who work in the centre of London ___ from the suburbs every morning.",
+          "options": [
+            "commute",
+            "deliver",
+            "connect",
+            "spread"
+          ],
+          "answer": "commute"
+        },
+        {
+          "num": 31,
+          "prompt": "When we start work in the morning, I usually ___ at the schedule for the whole day.",
+          "options": [
+            "glimpse",
+            "watch",
+            "monitor",
+            "glance"
+          ],
+          "answer": "glance"
+        },
+        {
+          "num": 32,
+          "prompt": "All the members of ___ were asked to attend the meeting.",
+          "options": [
+            "employees",
+            "workers",
+            "company",
+            "staff"
+          ],
+          "answer": "staff"
+        },
+        {
+          "num": 33,
+          "prompt": "The ___ decided to call a strike over pay and the factory was closed for 48 hours.",
+          "options": [
+            "charity",
+            "club",
+            "union",
+            "institution"
+          ],
+          "answer": "union"
+        },
+        {
+          "num": 34,
+          "prompt": "The customer was so annoyed that he ___ the receipt in front of the manager!",
+          "options": [
+            "ripped up",
+            "took over",
+            "tried on",
+            "wore out"
+          ],
+          "answer": "ripped up"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "I think you should be very proud ___ everything you've achieved.",
+          "options": [
+            "from",
+            "in",
+            "of",
+            "for"
+          ],
+          "answer": "of"
+        },
+        {
+          "num": 36,
+          "prompt": "It's about time you ___ yourself a job.",
+          "options": [
+            "got",
+            "get",
+            "will get",
+            "had got"
+          ],
+          "answer": "got"
+        },
+        {
+          "num": 37,
+          "prompt": "I know you don't like saving money, but suppose you ___ your job. What then?",
+          "options": [
+            "will lose",
+            "lost",
+            "are losing",
+            "would lose"
+          ],
+          "answer": "lost"
+        },
+        {
+          "num": 38,
+          "prompt": "'They've got some great clothes on sale in there!'\n'If only I ___ the time to go shopping!'",
+          "options": [
+            "will have",
+            "can have",
+            "had",
+            "have"
+          ],
+          "answer": "had"
+        },
+        {
+          "num": 39,
+          "prompt": "'Shall I come over at nine?'\n'I'd rather ___ at ten instead.'",
+          "options": [
+            "you come",
+            "you will come",
+            "you had come",
+            "you came"
+          ],
+          "answer": "you came"
+        },
+        {
+          "num": 40,
+          "prompt": "Rarely ___ designer labels at affordable prices.",
+          "options": [
+            "you find",
+            "are you find",
+            "find you",
+            "do you find"
+          ],
+          "answer": "do you find"
+        },
+        {
+          "num": 41,
+          "prompt": "I wish ___ about work all the time. It's so boring!",
+          "options": [
+            "you don't talk",
+            "you not talk",
+            "you wouldn't talk",
+            "you hadn't talked"
+          ],
+          "answer": "you wouldn't talk"
+        },
+        {
+          "num": 42,
+          "prompt": "In Britain, most shops close at 6 pm, ___ in other countries they often open in the evening, too.",
+          "options": [
+            "despite",
+            "moreover",
+            "nevertheless",
+            "whereas"
+          ],
+          "answer": "whereas"
+        }
+      ]
+    }
+  ]
+}

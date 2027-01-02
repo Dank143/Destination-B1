@@ -1,0 +1,1237 @@
+{
+  "id": "unit-14",
+  "number": 14,
+  "type": "vocabulary",
+  "title": "Health and fitness",
+  "bookPages": "84-87",
+  "pdfPages": [
+    86,
+    87,
+    88,
+    89
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "prescription",
+        "pos": "noun",
+        "definition": "a piece of paper that a doctor gives you that says what type of medicine you need"
+      },
+      {
+        "word": "recipe",
+        "pos": "noun",
+        "definition": "a set of instructions for cooking or preparing a particular food"
+      },
+      {
+        "word": "operation",
+        "pos": "noun",
+        "definition": "the process of cutting into someone's body for medical reasons"
+      },
+      {
+        "word": "surgery",
+        "pos": "noun",
+        "definition": "medical treatment in which a doctor cuts open someone's body"
+      },
+      {
+        "word": "sore",
+        "pos": "adjective",
+        "definition": "painful and uncomfortable, usually as a result of an injury, infection or too much exercise"
+      },
+      {
+        "word": "hurt",
+        "pos": "verb",
+        "definition": "to feel pain somewhere in your body"
+      },
+      {
+        "word": "pain",
+        "pos": "noun",
+        "definition": "a bad feeling in part of your body when you are hurt or become ill"
+      },
+      {
+        "word": "illness",
+        "pos": "noun",
+        "definition": "a particular disease, or a period of being ill"
+      },
+      {
+        "word": "disease",
+        "pos": "noun",
+        "definition": "an illness that affects people, animals or plants"
+      },
+      {
+        "word": "injured",
+        "pos": "adjective",
+        "definition": "hurt in an accident or attack"
+      },
+      {
+        "word": "damaged",
+        "pos": "adjective",
+        "definition": "harmed physically"
+      },
+      {
+        "word": "thin",
+        "pos": "adjective",
+        "definition": "someone who is thin has very little fat on their body"
+      },
+      {
+        "word": "slim",
+        "pos": "adjective",
+        "definition": "thin in an attractive way"
+      },
+      {
+        "word": "remedy",
+        "pos": "noun",
+        "definition": "a cure for pain or for a minor illness"
+      },
+      {
+        "word": "cure",
+        "pos": "noun",
+        "definition": "a medicine or treatment that makes someone who is ill become healthy"
+      },
+      {
+        "word": "therapy",
+        "pos": "noun",
+        "definition": "a form of treatment for an illness or medical condition"
+      },
+      {
+        "word": "effect",
+        "pos": "noun",
+        "definition": "a change that is produced in one person or thing by another"
+      },
+      {
+        "word": "result",
+        "pos": "noun",
+        "definition": "something that is caused directly by something else"
+      },
+      {
+        "word": "healthy",
+        "pos": "adjective",
+        "definition": "physically strong and not ill"
+      },
+      {
+        "word": "fit",
+        "pos": "adjective",
+        "definition": "healthy, strong and able to do physical exercise"
+      },
+      {
+        "word": "examine",
+        "pos": "verb",
+        "definition": "to look at something or someone carefully"
+      },
+      {
+        "word": "investigate",
+        "pos": "verb",
+        "definition": "to try to find out all the facts about something in order to learn the truth about it"
+      },
+      {
+        "word": "infection",
+        "pos": "noun",
+        "definition": "the process of becoming infected with a disease"
+      },
+      {
+        "word": "pollution",
+        "pos": "noun",
+        "definition": "chemicals and other substances that have a harmful effect on air, water or land"
+      },
+      {
+        "word": "plaster",
+        "pos": "noun",
+        "definition": "a thin piece of cloth or plastic that sticks to your skin to cover a cut"
+      },
+      {
+        "word": "bandage",
+        "pos": "noun",
+        "definition": "a long thin piece of cloth that you wrap around an injured part of your body"
+      },
+      {
+        "word": "ward",
+        "pos": "noun",
+        "definition": "a large room in a hospital with beds for people to stay in"
+      },
+      {
+        "word": "clinic",
+        "pos": "noun",
+        "definition": "a place where people go to receive a particular type of medical treatment or advice"
+      },
+      {
+        "word": "dose",
+        "pos": "noun",
+        "definition": "a particular amount of a drug or medicine that has been measured so that you can take it"
+      },
+      {
+        "word": "fix",
+        "pos": "noun",
+        "definition": "an amount of a drug that someone feels that they need to take regularly"
+      },
+      {
+        "word": "fever",
+        "pos": "noun",
+        "definition": "a medical condition in which the temperature of your body is very high"
+      },
+      {
+        "word": "rash",
+        "pos": "noun",
+        "definition": "an area of small red spots on your skin that is caused by an illness or a reaction to something"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "break out",
+        "meaning": "start suddenly (for a war, fire, etc)"
+      },
+      {
+        "verb": "bring on",
+        "meaning": "cause (an illness, etc)"
+      },
+      {
+        "verb": "come down with",
+        "meaning": "start to suffer from a minor illness"
+      },
+      {
+        "verb": "come round/to",
+        "meaning": "become conscious"
+      },
+      {
+        "verb": "cut down (on)",
+        "meaning": "do less of (smoking, etc); reduce an amount of"
+      },
+      {
+        "verb": "feel up to",
+        "meaning": "feel well enough to do"
+      },
+      {
+        "verb": "get over",
+        "meaning": "recover from (an illness, etc)"
+      },
+      {
+        "verb": "give up",
+        "meaning": "stop doing sth you do regularly"
+      },
+      {
+        "verb": "look after",
+        "meaning": "take care of"
+      },
+      {
+        "verb": "pass out",
+        "meaning": "suddenly become unconscious"
+      },
+      {
+        "verb": "pull through",
+        "meaning": "survive (a serious illness, etc)"
+      },
+      {
+        "verb": "put down",
+        "meaning": "kill (a sick/old animal)"
+      },
+      {
+        "verb": "put on",
+        "meaning": "gain (weight)"
+      },
+      {
+        "verb": "wear off",
+        "meaning": "stop being effective (for a drug, etc)"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "alternative",
+        "example": "alternative medicine/therapy; find an alternative (to sth)"
+      },
+      {
+        "phrase": "appointment",
+        "example": "make/have/break an appointment"
+      },
+      {
+        "phrase": "bath",
+        "example": "have/take a bath; run a bath (for sb)"
+      },
+      {
+        "phrase": "danger",
+        "example": "in danger; out of danger"
+      },
+      {
+        "phrase": "exercise",
+        "example": "do an exercise; do exercise; take/get (some) exercise"
+      },
+      {
+        "phrase": "fit",
+        "example": "get/stay/keep/be fit; fit and healthy"
+      },
+      {
+        "phrase": "good",
+        "example": "do sb good; sth does you good; good for sb (to do)"
+      },
+      {
+        "phrase": "health",
+        "example": "in good/bad/poor/etc health; health centre; health care"
+      },
+      {
+        "phrase": "injection",
+        "example": "have an injection (for/against sth); give sb an injection"
+      },
+      {
+        "phrase": "medicine",
+        "example": "take/prescribe medicine; practise/study medicine; the best medicine; alternative medicine"
+      },
+      {
+        "phrase": "shape",
+        "example": "get in/into shape; stay/keep in shape; the shape of sth; in the shape of"
+      },
+      {
+        "phrase": "spread",
+        "example": "spread sth; spread sth over/on sth; spread to a place"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "allergy",
+        "forms": [
+          "allergic"
+        ]
+      },
+      {
+        "root": "aware",
+        "forms": [
+          "unaware",
+          "awareness"
+        ]
+      },
+      {
+        "root": "benefit",
+        "forms": [
+          "beneficial"
+        ]
+      },
+      {
+        "root": "comfort",
+        "forms": [
+          "discomfort",
+          "(un)comfortable",
+          "(un)comfortably"
+        ]
+      },
+      {
+        "root": "emphasis",
+        "forms": [
+          "emphasise",
+          "emphatic"
+        ]
+      },
+      {
+        "root": "fit",
+        "forms": [
+          "unfit",
+          "fitness"
+        ]
+      },
+      {
+        "root": "ill",
+        "forms": [
+          "illness"
+        ]
+      },
+      {
+        "root": "inject",
+        "forms": [
+          "injection"
+        ]
+      },
+      {
+        "root": "injure",
+        "forms": [
+          "injury",
+          "injuries"
+        ]
+      },
+      {
+        "root": "operate",
+        "forms": [
+          "operation",
+          "operator",
+          "operating",
+          "cooperate",
+          "cooperation",
+          "(un)cooperative"
+        ]
+      },
+      {
+        "root": "poison",
+        "forms": [
+          "poisonous",
+          "poisoning"
+        ]
+      },
+      {
+        "root": "recover",
+        "forms": [
+          "recovery"
+        ]
+      },
+      {
+        "root": "strong",
+        "forms": [
+          "strength",
+          "strengthen",
+          "strongly"
+        ]
+      },
+      {
+        "root": "surgery",
+        "forms": [
+          "surgeon",
+          "surgical(ly)"
+        ]
+      },
+      {
+        "root": "treat",
+        "forms": [
+          "treatment"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "addicted to sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "attempt to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "benefit from sth; a benefit of sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "complain (to sb) (about sth/sb doing); complain of sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "cope with sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "inject sth into sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "lead to sth/(your) doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "likely to do; it is (un)likely that"
+      },
+      {
+        "category": "patterns",
+        "pattern": "need to do; need doing; in need of; no need for"
+      },
+      {
+        "category": "patterns",
+        "pattern": "operate on sb/sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "suffer from sth; suffer sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "tired of sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "try to do; try sth/sb/doing; try and do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "worry about sth/sb doing; worried that; worried about/by"
+      },
+      {
+        "category": "patterns",
+        "pattern": "worth sth/doing"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "prescription",
+        "recipe",
+        "remedy",
+        "cure",
+        "therapy",
+        "examine",
+        "investigate",
+        "operation",
+        "surgery",
+        "pain",
+        "sore",
+        "hurt"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "My doctor said I have to stay in bed and gave me a ___ for some medicine.",
+          "answers": [
+            [
+              "prescription"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "You must give me the ___ for that wonderful chocolate cake you made!",
+          "answers": [
+            [
+              "recipe"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Many rock stars seem to end up in drug ___.",
+          "answers": [
+            [
+              "therapy"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Do you think a ___ for cancer will ever be found?",
+          "answers": [
+            [
+              "cure"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "My grandma uses an old-fashioned ___ for her arthritis.",
+          "answers": [
+            [
+              "remedy"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I lifted my shirt so the doctor could ___ my chest.",
+          "answers": [
+            [
+              "examine"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Police have begun to ___ the break-in at the hospital.",
+          "answers": [
+            [
+              "investigate"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "My mum's thinking of having an ___ to have her nose straightened.",
+          "answers": [
+            [
+              "operation"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Dr Key told the old man that he needed ___ on his leg.",
+          "answers": [
+            [
+              "surgery"
+            ]
+          ]
+        },
+        {
+          "num": 10,
+          "prompt": "My arm is really ___ and I can't move it.",
+          "answers": [
+            [
+              "sore"
+            ]
+          ]
+        },
+        {
+          "num": 11,
+          "prompt": "Mind you don't ___ yourself! Oh, too late. Sorry.",
+          "answers": [
+            [
+              "hurt"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "I had a really bad ___ in my foot so I decided to see a doctor.",
+          "answers": [
+            [
+              "pain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Tim looks really pale and ___. I'm worried he might be ill.",
+          "options": [
+            "thin",
+            "slim"
+          ],
+          "answer": "thin"
+        },
+        {
+          "num": 2,
+          "prompt": "It's important to eat a ___ diet with lots of vegetables.",
+          "options": [
+            "fit",
+            "healthy"
+          ],
+          "answer": "healthy"
+        },
+        {
+          "num": 3,
+          "prompt": "After picking the flowers, I noticed I had a ___ all over my hands.",
+          "options": [
+            "fever",
+            "rash"
+          ],
+          "answer": "rash"
+        },
+        {
+          "num": 4,
+          "prompt": "When I broke a rib, I had to wear a ___ around my chest.",
+          "options": [
+            "bandage",
+            "plaster"
+          ],
+          "answer": "bandage"
+        },
+        {
+          "num": 5,
+          "prompt": "Make sure you wash your cut properly so that you don't get a/an ___.",
+          "options": [
+            "infection",
+            "pollution"
+          ],
+          "answer": "infection"
+        },
+        {
+          "num": 6,
+          "prompt": "Half an hour after taking the pill, I began to feel the ___.",
+          "options": [
+            "results",
+            "effects"
+          ],
+          "answer": "effects"
+        },
+        {
+          "num": 7,
+          "prompt": "The doctor walked along the ___, chatting to all the patients she passed.",
+          "options": [
+            "ward",
+            "clinic"
+          ],
+          "answer": "ward"
+        },
+        {
+          "num": 8,
+          "prompt": "Two people have been slightly ___ in an accident on the M1.",
+          "options": [
+            "injured",
+            "damaged"
+          ],
+          "answer": "injured"
+        },
+        {
+          "num": 9,
+          "prompt": "It's good for children to get minor ___, such as colds.",
+          "options": [
+            "diseases",
+            "illnesses"
+          ],
+          "answer": "illnesses"
+        },
+        {
+          "num": 10,
+          "prompt": "The medicine bottle said the recommended ___ was two teaspoons twice a day.",
+          "options": [
+            "dose",
+            "fix"
+          ],
+          "answer": "dose"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete each second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Dan couldn't work because he caught the flu.",
+          "keyword": "down",
+          "prefix": "Dan",
+          "suffix": ", which meant he couldn't work.",
+          "answers": [
+            "came down with the flu"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "If you smoke, then stopping can really improve your health.",
+          "keyword": "up",
+          "prefix": "If you",
+          "suffix": ", you'll really improve your health.",
+          "answers": [
+            "give up smoking"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "We asked the vet to kill the dog to stop her suffering any longer.",
+          "keyword": "put",
+          "prefix": "We asked the vet",
+          "suffix": "to stop her suffering any longer.",
+          "answers": [
+            "to put the dog down",
+            "to put down the dog"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "I don't really have enough energy to play tennis.",
+          "keyword": "up",
+          "prefix": "I don't really",
+          "suffix": "tennis.",
+          "answers": [
+            "feel up to playing"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Is it true that getting wet can cause a cold?",
+          "keyword": "on",
+          "prefix": "Is it true that getting wet can",
+          "suffix": "a cold?",
+          "answers": [
+            "bring on"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "The flu epidemic started suddenly in June and lots of people got ill.",
+          "keyword": "out",
+          "prefix": "Lots of people got ill when the flu epidemic",
+          "suffix": "in June.",
+          "answers": [
+            "broke out"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Write a phrasal verb in the correct form to replace the words in bold.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Gill slowly ___ after the operation. (**became conscious**)",
+          "answers": [
+            [
+              "came round",
+              "came to"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "My dad is trying to ___ on smoking. (**do less**)",
+          "answers": [
+            [
+              "cut down"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "I think the medicine is beginning to ___. (**stop being effective**)",
+          "answers": [
+            [
+              "wear off"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Bill decided that he needed to go on a diet after ___ weight. (**gaining**)",
+          "answers": [
+            [
+              "putting on"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "It was so hot in the stadium that a number of people ___. (**became unconscious**)",
+          "answers": [
+            [
+              "passed out"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I finally ___ the cold that I had had all week. (**recover from**)",
+          "answers": [
+            [
+              "got over"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "We thought we were going to lose our horse when he got ill, but he managed to ___. (**survive**)",
+          "answers": [
+            [
+              "pull through"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "My dentist told me to ___ my teeth. (**take care of**)",
+          "answers": [
+            [
+              "look after"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Let me ___ you a nice warm bath and you'll feel a lot better.",
+          "options": [
+            "make",
+            "run",
+            "get",
+            "build"
+          ],
+          "answer": "run"
+        },
+        {
+          "num": 2,
+          "prompt": "When the snake bit Mike in the forest, he knew he was ___ serious danger.",
+          "options": [
+            "to",
+            "with",
+            "on",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 3,
+          "prompt": "Being ___ an injection wasn't as painful as I thought it was going to be.",
+          "options": [
+            "given",
+            "done",
+            "made",
+            "taken"
+          ],
+          "answer": "given"
+        },
+        {
+          "num": 4,
+          "prompt": "Hello? Yes, I'd like to ___ an appointment for tomorrow with Dr Fletcher, please.",
+          "options": [
+            "form",
+            "do",
+            "break",
+            "make"
+          ],
+          "answer": "make"
+        },
+        {
+          "num": 5,
+          "prompt": "My grandfather's over 95 and is ___ pretty poor health these days.",
+          "options": [
+            "on",
+            "to",
+            "with",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 6,
+          "prompt": "I was told to ___ the medicine three times a day, before meals.",
+          "options": [
+            "take",
+            "eat",
+            "get",
+            "do"
+          ],
+          "answer": "take"
+        },
+        {
+          "num": 7,
+          "prompt": "I like to ___ fit by going to the gym at least twice a week.",
+          "options": [
+            "continue",
+            "make",
+            "keep",
+            "set"
+          ],
+          "answer": "keep"
+        },
+        {
+          "num": 8,
+          "prompt": "Eat your vegetables. They'll ___ you good.",
+          "options": [
+            "make",
+            "get",
+            "have",
+            "do"
+          ],
+          "answer": "do"
+        },
+        {
+          "num": 9,
+          "prompt": "The key to losing weight is to ___ more exercise.",
+          "options": [
+            "get",
+            "make",
+            "go",
+            "create"
+          ],
+          "answer": "get"
+        },
+        {
+          "num": 10,
+          "prompt": "You should try to ___ an alternative to all those sugary snacks you eat.",
+          "options": [
+            "make",
+            "find",
+            "take",
+            "do"
+          ],
+          "answer": "find"
+        },
+        {
+          "num": 11,
+          "prompt": "I'm going to make a real effort to get ___ shape for the summer.",
+          "options": [
+            "on",
+            "to",
+            "in",
+            "from"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 12,
+          "prompt": "Try spreading something low fat ___ your bread instead of butter.",
+          "options": [
+            "in",
+            "through",
+            "around",
+            "on"
+          ],
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "It is said that people who eat poorly are likely"
+        },
+        {
+          "num": 2,
+          "text": "Did you know that you can have your eyes operated"
+        },
+        {
+          "num": 3,
+          "text": "I'm getting really tired of"
+        },
+        {
+          "num": 4,
+          "text": "Why don't you try"
+        },
+        {
+          "num": 5,
+          "text": "It really is worth"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "on with lasers these days?"
+        },
+        {
+          "key": "B",
+          "text": "going to the gym more often?"
+        },
+        {
+          "key": "C",
+          "text": "losing a bit of weight."
+        },
+        {
+          "key": "D",
+          "text": "telling my dad to give up smoking."
+        },
+        {
+          "key": "E",
+          "text": "to have health problems later in life."
+        }
+      ],
+      "answers": {
+        "1": "E",
+        "2": "A",
+        "3": "D",
+        "4": "B",
+        "5": "C"
+      }
+    },
+    {
+      "letter": "G",
+      "instruction": "Water has damaged part of this text about the drug problem. Read it and decide what you think each of the original words was. Write the words in the blank spaces.",
+      "type": "passage-fill",
+      "title": "THE DRUG PROBLEM",
+      "passage": "Many people today are worried (1) ___ drugs. It seems that more and more people are becoming addicted (2) ___ substances, such as heroine and cocaine, that damage their health. But what leads (3) ___ people becoming addicts? What makes someone inject a drug (4) ___ their veins? Is it because of their inability to cope (5) ___ problems in their everyday lives? One thing is for sure. When we complain (6) ___ the problems caused by hard drugs, we need (7) ___ remember that people suffer (8) ___ all kinds of health problems caused by legal drugs, such as alcohol and tobacco. We would all benefit (9) ___ more education and the government should attempt (10) ___ make sure we all know the risks involved.",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "about",
+            "by"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "into"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "with"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "about"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Most people seem to be ___ of the harmful effects of their diet. (AWARE)",
+          "answers": [
+            [
+              "unaware"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "I'm ___ to peanuts so I have to be very careful what I eat. (ALLERGY)",
+          "answers": [
+            [
+              "allergic"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Jade's ___ turned out to be much more serious than anyone imagined. (ILL)",
+          "answers": [
+            [
+              "illness"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Did you know Australia has the highest number of ___ species of snake? (POISON)",
+          "answers": [
+            [
+              "poisonous"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "After a couple of weeks, the plaster cast on my leg became really ___ and I couldn't wait to take it off. (COMFORT)",
+          "answers": [
+            [
+              "uncomfortable"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "I was really impressed by the ___ levels of all the athletes. (FIT)",
+          "answers": [
+            [
+              "fitness"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Luckily, Ted's ___ weren't serious. (INJURE)",
+          "answers": [
+            [
+              "injuries"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Working out can really ___ your muscles. (STRONG)",
+          "answers": [
+            [
+              "strengthen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Use the word given in capitals at the end of each line to form a word that fits in the gap in the same line.",
+      "type": "passage-fill",
+      "title": "The no-surgery solution!",
+      "passage": "These days, it seems there's an (1) ___ (OPERATE) for everything. Whether you want something made smaller or you want to (2) ___ (EMPHASIS) your best features, you can bet that plastic (3) ___ (SURGERY) claim to have the solution. We at BodySculpt know, though, that you don't want the (4) ___ (COMFORT) associated with surgery. But you can't enjoy the (5) ___ (BENEFIT) effects without going under the knife, can you? Yes! No need for (6) ___ (SURGERY) procedures with a long (7) ___ (RECOVER) period! Our unique service consists of a series of (8) ___ (INJECT) that will give you the results you've always wanted! Call now and speak to one of our (9) ___ (OPERATE).",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "operation"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "emphasise"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "surgeons"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "discomfort"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "beneficial"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "surgical"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "recovery"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "injections"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "operators"
+          ]
+        }
+      ]
+    }
+  ]
+}

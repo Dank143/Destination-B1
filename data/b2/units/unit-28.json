@@ -1,0 +1,1247 @@
+{
+  "id": "unit-28",
+  "number": 28,
+  "type": "vocabulary",
+  "title": "Work and business",
+  "bookPages": "172-175",
+  "pdfPages": [
+    174,
+    175,
+    176,
+    177
+  ],
+  "vocabulary": {
+    "topicVocabulary": [
+      {
+        "word": "employer",
+        "pos": "noun",
+        "definition": "a person or organisation that pays workers to work for them"
+      },
+      {
+        "word": "employee",
+        "pos": "noun",
+        "definition": "someone who is paid regularly to work for a person or organisation"
+      },
+      {
+        "word": "staff",
+        "pos": "noun",
+        "definition": "the people who work for a particular company, organisation or institution"
+      },
+      {
+        "word": "job",
+        "pos": "noun",
+        "definition": "work that you do regularly to earn money"
+      },
+      {
+        "word": "work",
+        "pos": "noun",
+        "definition": "a job that you are paid to do"
+      },
+      {
+        "word": "career",
+        "pos": "noun",
+        "definition": "a job or profession that you work at for some time"
+      },
+      {
+        "word": "earn",
+        "pos": "verb",
+        "definition": "to receive money for work that you do"
+      },
+      {
+        "word": "win",
+        "pos": "verb",
+        "definition": "to get something as a prize for defeating other people or because you are lucky"
+      },
+      {
+        "word": "gain",
+        "pos": "verb",
+        "definition": "to get more of something, usually as a result of a gradual process"
+      },
+      {
+        "word": "raise",
+        "pos": "noun",
+        "definition": "an increase in the amount that you are paid for work"
+      },
+      {
+        "word": "rise",
+        "pos": "noun",
+        "definition": "an increase in size, amount, quality or strength"
+      },
+      {
+        "word": "wage(s)",
+        "pos": "noun",
+        "definition": "a regular amount of money that you earn for working"
+      },
+      {
+        "word": "salary",
+        "pos": "noun",
+        "definition": "a fixed amount of money that you earn each month or year from your job"
+      },
+      {
+        "word": "pay",
+        "pos": "noun",
+        "definition": "money that you receive for doing your job"
+      },
+      {
+        "word": "commute",
+        "pos": "verb",
+        "definition": "to travel regularly to and from work"
+      },
+      {
+        "word": "deliver",
+        "pos": "verb",
+        "definition": "to take something such as goods or letters to a place and give them to someone"
+      },
+      {
+        "word": "retire",
+        "pos": "verb",
+        "definition": "to stop working permanently, especially when you are old"
+      },
+      {
+        "word": "resign",
+        "pos": "verb",
+        "definition": "to state formally that you are leaving your job"
+      },
+      {
+        "word": "fire",
+        "pos": "verb",
+        "definition": "to make someone leave their job as a punishment"
+      },
+      {
+        "word": "sack",
+        "pos": "verb",
+        "definition": "to force someone to leave their job"
+      },
+      {
+        "word": "make redundant",
+        "pos": "phrase",
+        "definition": "if someone is made redundant, they have been told that they must leave their job because they are no longer needed"
+      },
+      {
+        "word": "overtime",
+        "pos": "noun",
+        "definition": "extra hours that someone works at their job, or money that is paid for working extra hours"
+      },
+      {
+        "word": "promotion",
+        "pos": "noun",
+        "definition": "a move to a job at a higher level"
+      },
+      {
+        "word": "pension",
+        "pos": "noun",
+        "definition": "an amount of money that someone receives regularly when they no longer work because of their age or because they are ill"
+      },
+      {
+        "word": "company",
+        "pos": "noun",
+        "definition": "an organisation that sells services or goods"
+      },
+      {
+        "word": "firm",
+        "pos": "noun",
+        "definition": "a business, or a company"
+      },
+      {
+        "word": "business",
+        "pos": "noun",
+        "definition": "an organisation that buys or sells products or services"
+      },
+      {
+        "word": "union",
+        "pos": "noun",
+        "definition": "an organisation that represents the workers in a particular industry"
+      },
+      {
+        "word": "charity",
+        "pos": "noun",
+        "definition": "an organisation that gives money and help to people who need it"
+      }
+    ],
+    "phrasalVerbs": [
+      {
+        "verb": "back out",
+        "meaning": "decide not to do sth you agreed to do"
+      },
+      {
+        "verb": "bring out",
+        "meaning": "produce and start to sell a new product"
+      },
+      {
+        "verb": "close down",
+        "meaning": "stop operating (for companies)"
+      },
+      {
+        "verb": "see through (to)",
+        "meaning": "continue (or help to continue) to the end of sth unpleasant or difficult"
+      },
+      {
+        "verb": "see to",
+        "meaning": "deal with"
+      },
+      {
+        "verb": "set to",
+        "meaning": "start doing sth in a determined or enthusiastic way"
+      },
+      {
+        "verb": "set out",
+        "meaning": "start working on sth in order to achieve an aim"
+      },
+      {
+        "verb": "set up",
+        "meaning": "start (a business, organisation, etc)"
+      },
+      {
+        "verb": "slow down",
+        "meaning": "decrease speed"
+      },
+      {
+        "verb": "speed up",
+        "meaning": "increase speed"
+      },
+      {
+        "verb": "stand in for",
+        "meaning": "do sb's job for them while they are not available"
+      },
+      {
+        "verb": "take on",
+        "meaning": "start to employ; accept (work or responsibility)"
+      },
+      {
+        "verb": "take over",
+        "meaning": "take control of (a business, etc)"
+      },
+      {
+        "verb": "turn down",
+        "meaning": "not accept (an offer, request, etc)"
+      }
+    ],
+    "prepositionalPhrases": [
+      {
+        "phrase": "agreement",
+        "example": "come to/reach (an) agreement (on/about sth); in agreement (on/about/with) sth"
+      },
+      {
+        "phrase": "arrangement",
+        "example": "make an arrangement (with/for sb) (to do); have an arrangement (with sb) (to do)"
+      },
+      {
+        "phrase": "business",
+        "example": "do business (with sb); in business; go somewhere on business; business trip; small business; big business"
+      },
+      {
+        "phrase": "complaint",
+        "example": "have/make a complaint (about sth) (to sb); letter of complaint (to sb) (about sth)"
+      },
+      {
+        "phrase": "day",
+        "example": "have/take/get a day off; day job; day trip; day by day; the other/next day"
+      },
+      {
+        "phrase": "decision",
+        "example": "make/take a decision (to do sth); come to/reach/make a decision (about sth)"
+      },
+      {
+        "phrase": "duty",
+        "example": "do one's duty; a sense of duty; on/off duty; have a duty to sb/to do"
+      },
+      {
+        "phrase": "effort",
+        "example": "make an effort (to do); put effort into sth/doing"
+      },
+      {
+        "phrase": "experience",
+        "example": "have an experience; have/gain/get experience in/of sth/doing; experienced in/at sth/doing"
+      },
+      {
+        "phrase": "hold",
+        "example": "put/keep sb on hold; hold on (to sth); hold sth"
+      },
+      {
+        "phrase": "interest",
+        "example": "have/take/express an interest in sth/doing; in your interest to do; earn/get/pay interest"
+      },
+      {
+        "phrase": "interview",
+        "example": "have/go to/attend an interview; job interview"
+      },
+      {
+        "phrase": "job",
+        "example": "do a job; have a job (to do); apply for a job; take/get a job; in a job"
+      },
+      {
+        "phrase": "work",
+        "example": "do some work; have work to do; go to work; at work; work hard; out of work; place of work"
+      }
+    ],
+    "wordFormation": [
+      {
+        "root": "add",
+        "forms": [
+          "added",
+          "addition",
+          "additional(ly)"
+        ]
+      },
+      {
+        "root": "apply",
+        "forms": [
+          "(in)applicable",
+          "applied",
+          "applicant",
+          "application"
+        ]
+      },
+      {
+        "root": "commerce",
+        "forms": [
+          "commercial(ly)"
+        ]
+      },
+      {
+        "root": "dedicate",
+        "forms": [
+          "dedicated",
+          "dedication"
+        ]
+      },
+      {
+        "root": "effect",
+        "forms": [
+          "(in)effective(ly)"
+        ]
+      },
+      {
+        "root": "employ",
+        "forms": [
+          "(un)employed",
+          "(un)employable",
+          "(un)employment",
+          "employer",
+          "employee"
+        ]
+      },
+      {
+        "root": "help",
+        "forms": [
+          "(un)helpful(ly)",
+          "helpless(ly)",
+          "helping",
+          "helper"
+        ]
+      },
+      {
+        "root": "industry",
+        "forms": [
+          "industrial(ly)",
+          "industrious(ly)"
+        ]
+      },
+      {
+        "root": "machine",
+        "forms": [
+          "machinery"
+        ]
+      },
+      {
+        "root": "manage",
+        "forms": [
+          "managing",
+          "management",
+          "manager"
+        ]
+      },
+      {
+        "root": "meet",
+        "forms": [
+          "met",
+          "meeting"
+        ]
+      },
+      {
+        "root": "profession",
+        "forms": [
+          "(un)professional(ly)"
+        ]
+      },
+      {
+        "root": "qualify",
+        "forms": [
+          "(un)qualified",
+          "qualifying",
+          "qualification"
+        ]
+      },
+      {
+        "root": "responsible",
+        "forms": [
+          "irresponsible",
+          "(ir)responsibly",
+          "(ir)responsibility"
+        ]
+      },
+      {
+        "root": "supervise",
+        "forms": [
+          "supervision",
+          "supervisor"
+        ]
+      },
+      {
+        "root": "work",
+        "forms": [
+          "working",
+          "(un)workable",
+          "worker",
+          "works"
+        ]
+      }
+    ],
+    "wordPatterns": [
+      {
+        "category": "patterns",
+        "pattern": "absent from sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "apply for sth; apply in writing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "attach sth to sth; attached to sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "begin doing/to do/sth; begin by doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "depend on sth/sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "experienced in/at sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "good for sb (to do sth); good at sth/doing; good to sb"
+      },
+      {
+        "category": "patterns",
+        "pattern": "qualify as/in sth"
+      },
+      {
+        "category": "patterns",
+        "pattern": "responsible for sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "specialise in sth/doing"
+      },
+      {
+        "category": "patterns",
+        "pattern": "train to do"
+      },
+      {
+        "category": "patterns",
+        "pattern": "work as/at/in sth; work for sb"
+      }
+    ]
+  },
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Circle the correct word.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "The ___ I'm a member of is calling for a nationwide strike next week.",
+          "options": [
+            "charity",
+            "union"
+          ],
+          "answer": "union"
+        },
+        {
+          "num": 2,
+          "prompt": "It's ___ policy not to allow the use of phones for personal calls during working hours.",
+          "options": [
+            "company",
+            "firm",
+            "business"
+          ],
+          "answer": "company"
+        },
+        {
+          "num": 3,
+          "prompt": "The recent ___ in the cost of petrol has affected loads of small businesses round here.",
+          "options": [
+            "raise",
+            "rise"
+          ],
+          "answer": "rise"
+        },
+        {
+          "num": 4,
+          "prompt": "In some professions, you have to ___ when you're 60 or 65 years old.",
+          "options": [
+            "retire",
+            "resign"
+          ],
+          "answer": "retire"
+        },
+        {
+          "num": 5,
+          "prompt": "My grandfather gets a ___ from the company he used to work for.",
+          "options": [
+            "pension",
+            "promotion"
+          ],
+          "answer": "pension"
+        },
+        {
+          "num": 6,
+          "prompt": "Not only did we all have to work ___ this weekend, but we didn't get paid for it!",
+          "options": [
+            "overtime",
+            "promotion"
+          ],
+          "answer": "overtime"
+        },
+        {
+          "num": 7,
+          "prompt": "Have you had any news about that ___ you applied for yet?",
+          "options": [
+            "work",
+            "job",
+            "career"
+          ],
+          "answer": "job"
+        },
+        {
+          "num": 8,
+          "prompt": "The starting ___ is €20 000 per year.",
+          "options": [
+            "salary",
+            "wage"
+          ],
+          "answer": "salary"
+        },
+        {
+          "num": 9,
+          "prompt": "You'll get a weekly ___ of about €300 before deductions.",
+          "options": [
+            "pay",
+            "wage"
+          ],
+          "answer": "wage"
+        },
+        {
+          "num": 10,
+          "prompt": "She became a full-time member of ___ last year.",
+          "options": [
+            "employees",
+            "staff",
+            "employers"
+          ],
+          "answer": "staff"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete using the correct form of the words in the box.",
+      "type": "fill-blank",
+      "wordBank": [
+        "commute",
+        "deliver",
+        "earn",
+        "gain",
+        "make",
+        "sack",
+        "win"
+      ],
+      "items": [
+        {
+          "num": 1,
+          "prompt": "No sooner had Denzil ___ the lottery than he decided to quit his job.",
+          "answers": [
+            [
+              "won"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "How long does it take you to ___ to work every day?",
+          "answers": [
+            [
+              "commute"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "How much does a state school teacher ___ each year?",
+          "answers": [
+            [
+              "earn",
+              "make"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "Over a hundred workers were ___ redundant when the factory closed.",
+          "answers": [
+            [
+              "made"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Our next-door neighbour was ___ for stealing company property.",
+          "answers": [
+            [
+              "sacked"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "Does your local supermarket ___?",
+          "answers": [
+            [
+              "deliver"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Rarely have I ___ so much valuable experience in such a short space of time.",
+          "answers": [
+            [
+              "gained"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Write one word in each gap.",
+      "type": "passage-fill",
+      "title": "It just takes hard work and commitment",
+      "passage": "Entrepreneur Jane Dickson describes how she got started\nI was working as an IT Manager for a small publishing company (in fact, I was standing (1) ___ for the actual manager while she was away on maternity leave) when the company was taken (2) ___ by a large multinational media organisation. It was in the depths of the recession, and initially our new owners promised to see our small company (3) ___ the hard times. Things got worse, though, and they finally backed (4) ___ of their agreement. Our company closed (5) ___. We were all made redundant – it was horrible!\nI wasn't sure what I wanted to do next. I (6) ___ down several offers of work as I didn't want to rush into anything. Then, one day, I woke up and thought: 'I'm going to set (7) ___ my own business!' At first it was tough. I had to (8) ___ to everything myself – I was the only employee! – but I set (9) ___ it with dedication and refused to give up, whatever happened. Over the last five years, as the company's grown, I've taken (10) ___ more and more staff. Dickson's now employs over five hundred people! I set (11) ___ to be successful, and I've managed it. I feel very lucky, although, to be honest, luck has nothing to do with it. It just takes hard work and commitment. I don't feel satisfied yet, though. We're bringing (12) ___ new products all the time, and I want to continue doing that. I also want to speed (13) ___ our production process to make it more efficient. I'm not planning to slow (14) ___ any time soon!",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "over"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "through"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "down"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "turned"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "see"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "down"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Match to make sentences.",
+      "type": "match",
+      "left": [
+        {
+          "num": 1,
+          "text": "I put a lot of effort"
+        },
+        {
+          "num": 2,
+          "text": "They've made their decision"
+        },
+        {
+          "num": 3,
+          "text": "It's not in your interest to"
+        },
+        {
+          "num": 4,
+          "text": "The secretary's kept me"
+        },
+        {
+          "num": 5,
+          "text": "I don't know why you didn't apply"
+        },
+        {
+          "num": 6,
+          "text": "I think we're all in agreement"
+        },
+        {
+          "num": 7,
+          "text": "Dean's been out"
+        },
+        {
+          "num": 8,
+          "text": "The shop hasn't been in"
+        },
+        {
+          "num": 9,
+          "text": "I'm glad you're finally taking an interest"
+        },
+        {
+          "num": 10,
+          "text": "Jason lives fairly near his place of"
+        }
+      ],
+      "right": [
+        {
+          "key": "A",
+          "text": "on hold for ages."
+        },
+        {
+          "key": "B",
+          "text": "about who's going to get promoted."
+        },
+        {
+          "key": "C",
+          "text": "of work for over two months now."
+        },
+        {
+          "key": "D",
+          "text": "into writing this report."
+        },
+        {
+          "key": "E",
+          "text": "business long."
+        },
+        {
+          "key": "F",
+          "text": "in your work."
+        },
+        {
+          "key": "G",
+          "text": "for that position."
+        },
+        {
+          "key": "H",
+          "text": "accept a pay cut."
+        },
+        {
+          "key": "I",
+          "text": "work, doesn't he?"
+        },
+        {
+          "key": "J",
+          "text": "on this, aren't we?"
+        }
+      ],
+      "answers": {
+        "1": "D",
+        "2": "B",
+        "3": "H",
+        "4": "A",
+        "5": "G",
+        "6": "J",
+        "7": "C",
+        "8": "E",
+        "9": "F",
+        "10": "I"
+      }
+    },
+    {
+      "letter": "E",
+      "instruction": "Write one word in each gap.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Maybe you should write a letter ___ complaint to the manager.",
+          "answers": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "When was the last time you had a ___ off?",
+          "answers": [
+            [
+              "day"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "Hardly had the police officer come ___ duty when he had to respond to an emergency.",
+          "answers": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "My dad's ___ work at the moment, I'm afraid. Can you call back later?",
+          "answers": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "I am available to ___ an interview at your convenience.",
+          "answers": [
+            [
+              "attend"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "He's been ___ this job for over thirty years.",
+          "answers": [
+            [
+              "doing",
+              "in"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Our company ___ a lot of business with Altech Industries.",
+          "answers": [
+            [
+              "does"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "Sol's made an arrangement ___ the wholesalers to deliver more frequently in future.",
+          "answers": [
+            [
+              "with",
+              "for"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "June's got several years' experience ___ dealing with young children.",
+          "answers": [
+            [
+              "of",
+              "in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "F",
+      "instruction": "Choose the correct answer.",
+      "type": "choice",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Who is responsible ___ dealing with complaints?",
+          "options": [
+            "with",
+            "for",
+            "in",
+            "at"
+          ],
+          "answer": "for"
+        },
+        {
+          "num": 2,
+          "prompt": "We began ___ looking round for advertising agencies which had experience of our market.",
+          "options": [
+            "to",
+            "with",
+            "by",
+            "at"
+          ],
+          "answer": "by"
+        },
+        {
+          "num": 3,
+          "prompt": "The covering letter wasn't attached ___ the CV.",
+          "options": [
+            "to",
+            "with",
+            "from",
+            "by"
+          ],
+          "answer": "to"
+        },
+        {
+          "num": 4,
+          "prompt": "Don't you think you should apply for the job ___ writing?",
+          "options": [
+            "with",
+            "for",
+            "at",
+            "in"
+          ],
+          "answer": "in"
+        },
+        {
+          "num": 5,
+          "prompt": "I was only absent ___ the office for a few minutes!",
+          "options": [
+            "for",
+            "from",
+            "in",
+            "about"
+          ],
+          "answer": "from"
+        },
+        {
+          "num": 6,
+          "prompt": "Success in this industry depends a lot ___ luck!",
+          "options": [
+            "with",
+            "from",
+            "at",
+            "on"
+          ],
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "letter": "G",
+      "instruction": "Cross out the incorrect word in each sentence and write the correct word on the line.",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "Sadie's quite good in typing.",
+          "wrong": "in",
+          "answers": [
+            "at"
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Jimmy qualified at a doctor a couple of years ago.",
+          "wrong": "at",
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "You need to be good at languages to work in an interpreter.",
+          "wrong": "in",
+          "answers": [
+            "as"
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "It'll be good that Rudy to get some work experience this summer.",
+          "wrong": "that",
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "You've got to be experienced from dealing with difficult authors if you want to be an editor.",
+          "wrong": "from",
+          "answers": [
+            "in",
+            "with",
+            "at"
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "We specialise for manufacturing tiles for the building industry.",
+          "wrong": "for",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "After qualifying as veterinary medicine, she decided to move to Yorkshire.",
+          "wrong": "as",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "I'd love to work as advertising.",
+          "wrong": "as",
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "Joanne is training for become a trapeze artist at the moment!",
+          "wrong": "for",
+          "answers": [
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "H",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary.",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 1,
+          "prompt": "All the heavy ___ (MACHINE) in the factory has been manufactured on site.",
+          "answers": [
+            [
+              "machinery"
+            ]
+          ]
+        },
+        {
+          "num": 2,
+          "prompt": "Al is a manager at the local water ___ (WORK).",
+          "answers": [
+            [
+              "works"
+            ]
+          ]
+        },
+        {
+          "num": 3,
+          "prompt": "An ___ (INDUSTRY) dispute is threatening to delay production of the new car.",
+          "answers": [
+            [
+              "industrial"
+            ]
+          ]
+        },
+        {
+          "num": 4,
+          "prompt": "We work under close ___ (SUPERVISE), so there's not much opportunity for initiative.",
+          "answers": [
+            [
+              "supervision"
+            ]
+          ]
+        },
+        {
+          "num": 5,
+          "prompt": "Farm ___ (WORK) in Belgium have accepted a 5% pay increase.",
+          "answers": [
+            [
+              "workers"
+            ]
+          ]
+        },
+        {
+          "num": 6,
+          "prompt": "There'll be an ___ (ADD) charge of €30 for delivery.",
+          "answers": [
+            [
+              "additional"
+            ]
+          ]
+        },
+        {
+          "num": 7,
+          "prompt": "Supersonic planes have never been a ___ (COMMERCE) success.",
+          "answers": [
+            [
+              "commercial"
+            ]
+          ]
+        },
+        {
+          "num": 8,
+          "prompt": "We couldn't have built this new train without the ___ (DEDICATE) and expertise of the entire workforce.",
+          "answers": [
+            [
+              "dedication"
+            ]
+          ]
+        },
+        {
+          "num": 9,
+          "prompt": "The plan is completely ___ (WORK). Let's just forget it!",
+          "answers": [
+            [
+              "unworkable"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "I",
+      "instruction": "Complete the text by changing the form of the word in brackets.",
+      "type": "passage-fill",
+      "title": "Job fairs",
+      "passage": "Although a certain percentage of graduates will still be (1) ___ six months after leaving university, the majority will have found (2) ___ by then. Many of these will even have been offered a job while at university, as a result of visiting a job fair.\nJob fairs are held at many universities each year. Companies come along to advertise jobs, which are usually in (3) ___, and the career structures and benefit packages that go with them. Job fairs are an (4) ___ way for undergraduates to find out what kind of job they might be interested in.\nIf you go to a job fair, dress (5) ___. Don't wear jeans and a T-shirt. Wear a suit! You don't want to look (6) ___ when you have your first (7) ___ with your potential (8) ___. If you're interested in a job on offer, you may have to fill out an (9) ___ form, so it's (10) ___ to take along relevant information with you. You'll also need proof of all your (11) ___, so don't forget to take photocopies of all your certificates with you.",
+      "blanks": [
+        {
+          "num": 1,
+          "hint": "employ",
+          "answers": [
+            "unemployed"
+          ]
+        },
+        {
+          "num": 2,
+          "hint": "employ",
+          "answers": [
+            "employment"
+          ]
+        },
+        {
+          "num": 3,
+          "hint": "manage",
+          "answers": [
+            "management"
+          ]
+        },
+        {
+          "num": 4,
+          "hint": "effect",
+          "answers": [
+            "effective"
+          ]
+        },
+        {
+          "num": 5,
+          "hint": "profession",
+          "answers": [
+            "professionally"
+          ]
+        },
+        {
+          "num": 6,
+          "hint": "responsible",
+          "answers": [
+            "irresponsible"
+          ]
+        },
+        {
+          "num": 7,
+          "hint": "meet",
+          "answers": [
+            "meeting"
+          ]
+        },
+        {
+          "num": 8,
+          "hint": "employ",
+          "answers": [
+            "employer",
+            "employers"
+          ]
+        },
+        {
+          "num": 9,
+          "hint": "apply",
+          "answers": [
+            "application"
+          ]
+        },
+        {
+          "num": 10,
+          "hint": "help",
+          "answers": [
+            "helpful"
+          ]
+        },
+        {
+          "num": 11,
+          "hint": "qualify",
+          "answers": [
+            "qualifications"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "id": "review-10",
+  "number": 10,
+  "type": "review",
+  "title": "Review 10",
+  "subtitle": "Units 19 and 20",
+  "unitsCovered": [
+    19,
+    20
+  ],
+  "bookPages": "128-129",
+  "pdfPages": [
+    130,
+    131
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "If a line is correct, put a tick (✓) next to the number. If there is an extra word in a line, write it next to the number. (1 mark per answer)",
+      "type": "passage-error",
+      "passage": "Weather control\n1 Forecasts might warn to us about threats posed by the weather,\n2 but imagine if we could take out control of the weather and\n3 prevent dangerous weather conditions from in the first place.\n4 Controlling the weather may be the biggest technological\n5 challenge we face. For a long of time, scientists have dreamed\n6 of creating artificial clouds to bring rain to areas hit by drought,\n7 but it's much harder to do than they expected that. The global\n8 weather system is very complicated, with each part having an\n9 effect taken on all the others. The scientists may feel they are\n10 wasting up their time, but success could save millions of lives.",
+      "items": [
+        {
+          "num": 1,
+          "wrong": "Forecasts might warn to us about threats posed by the weather,",
+          "answers": [
+            "to"
+          ]
+        },
+        {
+          "num": 2,
+          "wrong": "but imagine if we could take out control of the weather and",
+          "answers": [
+            "out"
+          ]
+        },
+        {
+          "num": 3,
+          "wrong": "prevent dangerous weather conditions from in the first place.",
+          "answers": [
+            "from"
+          ]
+        },
+        {
+          "num": 4,
+          "wrong": "Controlling the weather may be the biggest technological",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 5,
+          "wrong": "challenge we face. For a long of time, scientists have dreamed",
+          "answers": [
+            "of"
+          ]
+        },
+        {
+          "num": 6,
+          "wrong": "of creating artificial clouds to bring rain to areas hit by drought,",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 7,
+          "wrong": "but it's much harder to do than they expected that. The global",
+          "answers": [
+            "that"
+          ]
+        },
+        {
+          "num": 8,
+          "wrong": "weather system is very complicated, with each part having an",
+          "answers": [
+            "✓",
+            "correct"
+          ]
+        },
+        {
+          "num": 9,
+          "wrong": "effect taken on all the others. The scientists may feel they are",
+          "answers": [
+            "taken"
+          ]
+        },
+        {
+          "num": 10,
+          "wrong": "wasting up their time, but success could save millions of lives.",
+          "answers": [
+            "up"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 11,
+          "prompt": "The forecast said there was a high ___ (LIKELY) of rain this weekend.",
+          "answers": [
+            [
+              "likelihood"
+            ]
+          ]
+        },
+        {
+          "num": 12,
+          "prompt": "We all know that using our cars causes ___ (POLLUTE), but we still do it.",
+          "answers": [
+            [
+              "pollution"
+            ]
+          ]
+        },
+        {
+          "num": 13,
+          "prompt": "Forecasting the weather ___ (ACCURATE) takes a great deal of training.",
+          "answers": [
+            [
+              "accurately"
+            ]
+          ]
+        },
+        {
+          "num": 14,
+          "prompt": "Litter is often a problem in ___ (RESIDENT) areas.",
+          "answers": [
+            [
+              "residential"
+            ]
+          ]
+        },
+        {
+          "num": 15,
+          "prompt": "According to ___ (ENVIRONMENT), we could be facing a crisis within fifty years.",
+          "answers": [
+            [
+              "environmentalists"
+            ]
+          ]
+        },
+        {
+          "num": 16,
+          "prompt": "It was a wonderfully ___ (SUN) day, so we decided to go to the beach.",
+          "answers": [
+            [
+              "sunny"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "The giant panda is ___ (DANGER) because its habitat is being destroyed.",
+          "answers": [
+            [
+              "endangered"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "We didn't enjoy our walk because it was absolutely ___ (FREEZE)!",
+          "answers": [
+            [
+              "freezing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 19,
+          "prompt": "Did you see the documentary about the ozone layer?",
+          "keyword": "saw",
+          "prefix": "I wonder",
+          "suffix": "the documentary about the ozone layer.",
+          "answers": [
+            "if you saw",
+            "whether you saw"
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "I saw a badger for a moment before it disappeared into the woods.",
+          "keyword": "sight",
+          "prefix": "I",
+          "suffix": "a badger before it disappeared into the woods.",
+          "answers": [
+            "caught sight of"
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "I hope the weather gets better for our trip to the mountains this weekend.",
+          "keyword": "up",
+          "prefix": "I hope",
+          "suffix": "for our trip to the mountains this weekend.",
+          "answers": [
+            "the weather clears up",
+            "the weather brightens up"
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "Did you hear that the greenhouse in the park had been demolished?",
+          "keyword": "torn",
+          "prefix": "Did you hear that they",
+          "suffix": "the greenhouse in the park?",
+          "answers": [
+            "had torn down"
+          ]
+        },
+        {
+          "num": 23,
+          "prompt": "Everything we do affects the environment in one way or another.",
+          "keyword": "effect",
+          "prefix": "Everything we do",
+          "suffix": "the environment in one way or another.",
+          "answers": [
+            "has an effect on"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "I don't really know a lot about the work that Greenpeace does.",
+          "keyword": "familiar",
+          "prefix": "I",
+          "suffix": "the work that Greenpeace does.",
+          "answers": [
+            "am not really familiar with"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "The builders have spoiled our garden.",
+          "keyword": "mess",
+          "prefix": "The builders have",
+          "suffix": "our garden.",
+          "answers": [
+            "made a mess of"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Dr Trent said the problems were caused by rubbish in the streets.",
+          "keyword": "put",
+          "prefix": "Dr Trent",
+          "suffix": "rubbish in the streets.",
+          "answers": [
+            "put the problems down to"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "Most people know that wasting water causes problems.",
+          "keyword": "aware",
+          "prefix": "Most people",
+          "suffix": "the problems caused by wasting water.",
+          "answers": [
+            "are aware of"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 28,
+          "prompt": "No one seems to care about the environment, ___?",
+          "options": [
+            "does he",
+            "are they",
+            "is he",
+            "do they"
+          ],
+          "answer": "do they"
+        },
+        {
+          "num": 29,
+          "prompt": "Do you know where ___ a book about insects?",
+          "options": [
+            "can I find",
+            "I find",
+            "I can find",
+            "do I find"
+          ],
+          "answer": "I can find"
+        },
+        {
+          "num": 30,
+          "prompt": "The new law prevents people ___ their rubbish in certain areas.",
+          "options": [
+            "to leave",
+            "from leaving",
+            "of leaving",
+            "leave"
+          ],
+          "answer": "from leaving"
+        },
+        {
+          "num": 31,
+          "prompt": "Let's walk to the shops instead of taking the car, ___?",
+          "options": [
+            "shall we",
+            "don't we",
+            "will we",
+            "won't we"
+          ],
+          "answer": "shall we"
+        },
+        {
+          "num": 32,
+          "prompt": "There isn't much point in trying to save electricity, ___?",
+          "options": [
+            "is it",
+            "isn't there",
+            "isn't it",
+            "is there"
+          ],
+          "answer": "is there"
+        },
+        {
+          "num": 33,
+          "prompt": "Don't drop your sweet wrapper on the floor, ___?",
+          "options": [
+            "do you",
+            "aren't you",
+            "will you",
+            "won't you"
+          ],
+          "answer": "will you"
+        },
+        {
+          "num": 34,
+          "prompt": "'I went to the exhibition at the natural history museum.' 'Oh, yes? What ___ there?'",
+          "options": [
+            "saw you",
+            "you did see",
+            "you saw",
+            "did you see"
+          ],
+          "answer": "did you see"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 35,
+          "prompt": "There's been a ___ in Germany and a village was completely destroyed.",
+          "options": [
+            "flood",
+            "drizzle",
+            "shower",
+            "smog"
+          ],
+          "answer": "flood"
+        },
+        {
+          "num": 36,
+          "prompt": "Do you know what CFC ___?",
+          "options": [
+            "sets in",
+            "does up",
+            "stands for",
+            "gets down"
+          ],
+          "answer": "stands for"
+        },
+        {
+          "num": 37,
+          "prompt": "Dinosaurs have been ___ for millions of years.",
+          "options": [
+            "endangered",
+            "extinct",
+            "threatened",
+            "disappeared"
+          ],
+          "answer": "extinct"
+        },
+        {
+          "num": 38,
+          "prompt": "It's sunny, but there's a very cold ___ so don't forget your coat.",
+          "options": [
+            "blowing",
+            "air",
+            "wind",
+            "gas"
+          ],
+          "answer": "wind"
+        },
+        {
+          "num": 39,
+          "prompt": "If you ask me, ___ waste is a much bigger problem than ordinary household waste.",
+          "options": [
+            "industrial",
+            "business",
+            "working",
+            "employer"
+          ],
+          "answer": "industrial"
+        },
+        {
+          "num": 40,
+          "prompt": "As towns grow, they tend to destroy the surrounding ___ areas.",
+          "options": [
+            "urban",
+            "commercial",
+            "land",
+            "rural"
+          ],
+          "answer": "rural"
+        },
+        {
+          "num": 41,
+          "prompt": "Jill put her wellington boots on and, as soon as it stopped raining, went out to play in the ___.",
+          "options": [
+            "reservoirs",
+            "lakes",
+            "puddles",
+            "ponds"
+          ],
+          "answer": "puddles"
+        }
+      ]
+    }
+  ]
+}

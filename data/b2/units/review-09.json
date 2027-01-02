@@ -1,0 +1,429 @@
+{
+  "id": "review-9",
+  "number": 9,
+  "type": "review",
+  "title": "Review 9",
+  "subtitle": "Units 17 and 18",
+  "unitsCovered": [
+    17,
+    18
+  ],
+  "bookPages": "116-117",
+  "pdfPages": [
+    118,
+    119
+  ],
+  "totalMarks": 50,
+  "exercises": [
+    {
+      "letter": "A",
+      "instruction": "Write one word in each gap. (1 mark per answer)",
+      "type": "passage-fill",
+      "title": "The Exam",
+      "passage": "It may sound strange, but Ben was looking forward to the English exam. Now, don't imagine that Ben was a great student. He was always slow to catch (1) ___ in class and couldn't really keep (2) ___ with the other students. And he hadn't even studied (3) ___ the exam. The real reason he thought he was going to sail (4) ___ was that he had all the answers!\nTwo days before, he had found a piece of paper with all the questions and answers on it on his teacher's desk. It suddenly (5) ___ his mind that maybe for once he could pass the exam. 'What's the point (6) ___ studying?' he asked himself. After thinking it (7) ___ for a second, he (8) ___ his mind up. He copied the piece of paper and his teacher (9) ___ no idea what had happened.\nWhen the exam started, Ben sat down and turned the question paper over. He looked, and then looked again. It was the wrong paper! It dawned (10) ___ Ben that he had copied the wrong exam paper! His teacher was looking at him, so Ben thought he'd better get (11) ___ with it. He knew he would never succeed (12) ___ passing the exam. Not all of it (13) ___ sense to him, but he did his best.\nThe next day, his teacher gave him his paper back and said 'Well done, Ben. Much better.' Ben couldn't believe it! He had passed with a B! He realised he had (14) ___ an important lesson. With a little work, who knew what he would be capable (15) ___ ?",
+      "blanks": [
+        {
+          "num": 1,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 2,
+          "answers": [
+            "up"
+          ]
+        },
+        {
+          "num": 3,
+          "answers": [
+            "for"
+          ]
+        },
+        {
+          "num": 4,
+          "answers": [
+            "through"
+          ]
+        },
+        {
+          "num": 5,
+          "answers": [
+            "crossed"
+          ]
+        },
+        {
+          "num": 6,
+          "answers": [
+            "of",
+            "in"
+          ]
+        },
+        {
+          "num": 7,
+          "answers": [
+            "over"
+          ]
+        },
+        {
+          "num": 8,
+          "answers": [
+            "made"
+          ]
+        },
+        {
+          "num": 9,
+          "answers": [
+            "had"
+          ]
+        },
+        {
+          "num": 10,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 11,
+          "answers": [
+            "on"
+          ]
+        },
+        {
+          "num": 12,
+          "answers": [
+            "in"
+          ]
+        },
+        {
+          "num": 13,
+          "answers": [
+            "made"
+          ]
+        },
+        {
+          "num": 14,
+          "answers": [
+            "learned",
+            "learnt"
+          ]
+        },
+        {
+          "num": 15,
+          "answers": [
+            "of"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "instruction": "Complete the sentences by changing the form of the word in capitals when this is necessary. (1 mark per answer)",
+      "type": "fill-blank",
+      "items": [
+        {
+          "num": 16,
+          "prompt": "I passed the exam, but I'm still waiting to get my ___ (CERTIFY).",
+          "answers": [
+            [
+              "certificate"
+            ]
+          ]
+        },
+        {
+          "num": 17,
+          "prompt": "Have you done any ___ (REVISE) for the test?",
+          "answers": [
+            [
+              "revision",
+              "revising"
+            ]
+          ]
+        },
+        {
+          "num": 18,
+          "prompt": "Please pay ___ (ATTEND), Rita, when I'm explaining what your homework is.",
+          "answers": [
+            [
+              "attention"
+            ]
+          ]
+        },
+        {
+          "num": 19,
+          "prompt": "I spent a long time on the maths problem but I still came up with the wrong ___ (SOLVE).",
+          "answers": [
+            [
+              "solution"
+            ]
+          ]
+        },
+        {
+          "num": 20,
+          "prompt": "One of my classmates was suspended for a week for bad ___ (BEHAVE).",
+          "answers": [
+            [
+              "behaviour"
+            ]
+          ]
+        },
+        {
+          "num": 21,
+          "prompt": "Well, Mrs Turner, you'll be pleased to hear that Georgia has made a big ___ (IMPROVE) in geography.",
+          "answers": [
+            [
+              "improvement"
+            ]
+          ]
+        },
+        {
+          "num": 22,
+          "prompt": "I'm hoping to study English ___ (LITERATE) at university.",
+          "answers": [
+            [
+              "literature"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "instruction": "Complete the second sentence using the word given, so that it has a similar meaning to the first sentence. Write between two and five words in each gap. (2 marks per answer)",
+      "type": "rewrite",
+      "items": [
+        {
+          "num": 23,
+          "prompt": "The headmaster made the pupil wait outside his door.",
+          "keyword": "made",
+          "prefix": "The pupil",
+          "suffix": "outside the headmaster's door.",
+          "answers": [
+            "was made to wait"
+          ]
+        },
+        {
+          "num": 24,
+          "prompt": "Please don't leave your books on my desk.",
+          "keyword": "rather",
+          "prefix": "I",
+          "suffix": "leave your books on my desk.",
+          "answers": [
+            "would rather you didn't",
+            "would rather you did not",
+            "'d rather you didn't",
+            "'d rather you did not"
+          ]
+        },
+        {
+          "num": 25,
+          "prompt": "I didn't understand what my teacher was trying to express so I asked her again.",
+          "keyword": "getting",
+          "prefix": "I didn't understand what my teacher",
+          "suffix": "so I asked her again.",
+          "answers": [
+            "was getting at"
+          ]
+        },
+        {
+          "num": 26,
+          "prompt": "Counting the words in your composition is a waste of time.",
+          "keyword": "point",
+          "prefix": "There",
+          "suffix": "the words in your composition.",
+          "answers": [
+            "is no point in counting",
+            "is no point counting"
+          ]
+        },
+        {
+          "num": 27,
+          "prompt": "I just can't decide whether to go to university or not.",
+          "keyword": "minds",
+          "prefix": "I'm",
+          "suffix": "whether to go to university or not.",
+          "answers": [
+            "in two minds about",
+            "in two minds"
+          ]
+        },
+        {
+          "num": 28,
+          "prompt": "My cousin has decided that he isn't going to finish his engineering course.",
+          "keyword": "drop",
+          "prefix": "My cousin has decided",
+          "suffix": "his engineering course.",
+          "answers": [
+            "to drop out of"
+          ]
+        },
+        {
+          "num": 29,
+          "prompt": "All Emma's teachers say that she is able to do much more.",
+          "keyword": "capable",
+          "prefix": "All Emma's teachers say that she",
+          "suffix": "much more.",
+          "answers": [
+            "is capable of doing"
+          ]
+        },
+        {
+          "num": 30,
+          "prompt": "I was really pleased that I managed to pass the exam.",
+          "keyword": "succeeded",
+          "prefix": "I was really pleased that I",
+          "suffix": "the exam.",
+          "answers": [
+            "succeeded in passing"
+          ]
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 31,
+          "prompt": "I didn't expect our history teacher ___ us so much homework.",
+          "options": [
+            "giving",
+            "give",
+            "to give",
+            "to giving"
+          ],
+          "answer": "to give"
+        },
+        {
+          "num": 32,
+          "prompt": "Do you remember ___ to school for the very first time?",
+          "options": [
+            "go",
+            "to go",
+            "of going",
+            "going"
+          ],
+          "answer": "going"
+        },
+        {
+          "num": 33,
+          "prompt": "I started doing my homework when I got home from school but I stopped ___ my favourite show.",
+          "options": [
+            "watch",
+            "to watch",
+            "watching",
+            "from watching"
+          ],
+          "answer": "to watch"
+        },
+        {
+          "num": 34,
+          "prompt": "Please don't forget ___ your essays during Friday's lesson.",
+          "options": [
+            "handing in",
+            "to hand in",
+            "hand in",
+            "to handing in"
+          ],
+          "answer": "to hand in"
+        },
+        {
+          "num": 35,
+          "prompt": "Our teacher made the whole class ___ after the lesson because we had been so noisy.",
+          "options": [
+            "staying",
+            "to stay",
+            "for staying",
+            "stay"
+          ],
+          "answer": "stay"
+        },
+        {
+          "num": 36,
+          "prompt": "'What was Derek's reaction to the accusation?' 'Well, he denied ___ anywhere near the house at the time.'",
+          "options": [
+            "being",
+            "to be",
+            "be",
+            "of being"
+          ],
+          "answer": "being"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "instruction": "Choose the correct answer. (1 mark per answer)",
+      "type": "choice",
+      "items": [
+        {
+          "num": 37,
+          "prompt": "I was very proud when I was told that I'd been made into a ___.",
+          "options": [
+            "pupil",
+            "student",
+            "prefect",
+            "classmate"
+          ],
+          "answer": "prefect"
+        },
+        {
+          "num": 38,
+          "prompt": "With a little hard work, I'm sure you'll ___ a lot this year.",
+          "options": [
+            "reach",
+            "succeed",
+            "achieve",
+            "qualify"
+          ],
+          "answer": "achieve"
+        },
+        {
+          "num": 39,
+          "prompt": "Who ___ you how to cook so well?",
+          "options": [
+            "taught",
+            "learned",
+            "made",
+            "explained"
+          ],
+          "answer": "taught"
+        },
+        {
+          "num": 40,
+          "prompt": "Lee didn't do so well in the test because he hadn't ___.",
+          "options": [
+            "written",
+            "studied",
+            "read",
+            "learned"
+          ],
+          "answer": "studied"
+        },
+        {
+          "num": 41,
+          "prompt": "I think you need to ___ your ideas more clearly so that the reader doesn't get confused.",
+          "options": [
+            "dawn on",
+            "get on with",
+            "set out",
+            "give in"
+          ],
+          "answer": "set out"
+        },
+        {
+          "num": 42,
+          "prompt": "Oh, no! We've got a double maths ___ next!",
+          "options": [
+            "subject",
+            "interval",
+            "lesson",
+            "task"
+          ],
+          "answer": "lesson"
+        }
+      ]
+    }
+  ]
+}
