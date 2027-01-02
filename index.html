@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400..700&family=DM+Sans:wght@400..700&family=EB+Garamond:wght@400..700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Literata:opsz,wght@7..72,400..700&family=Lora:wght@400..700&family=Merriweather:wght@300;400;700&family=Nunito:wght@400..700&family=Plus+Jakarta+Sans:wght@400..700&family=Roboto+Slab:wght@400..700&family=Source+Serif+4:opsz,wght@8..60,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=55" />
+  <link rel="stylesheet" href="styles.css?v=61" />
 </head>
 <body>
   <div class="app">
@@ -93,6 +93,8 @@
             <button type="button" class="sf-link" data-open-about>Guide</button>
             <span class="sf-sep">·</span>
             <button type="button" class="sf-link" data-open-verbs>Irregular verbs</button>
+            <span class="sf-sep">·</span>
+            <button type="button" class="sf-link" data-open-ack>Copyright</button>
             <span class="sf-sep">·</span>
             <button type="button" class="sf-link" data-open-settings>Settings</button>
           </div>
@@ -323,12 +325,70 @@
     </div>
   </div>
 
+  <!-- ============ Copyright / Buy Official Books ============ -->
+  <div class="overlay" id="ackModal" hidden>
+    <div class="modal modal-ack" role="dialog" aria-modal="true" aria-labelledby="ackTitle">
+      <header class="modal-head">
+        <div>
+          <h3 id="ackTitle">Copyright &amp; Acknowledgement</h3>
+          <span class="muted">Please read before continuing</span>
+        </div>
+        <div class="modal-tools"><button class="icon-btn" id="ackCloseBtn" data-close aria-label="Close" hidden><span data-icon="x"></span></button></div>
+      </header>
+      <div class="modal-body ack-body">
+        <p class="ack-lead">
+          All content, exercises, and vocabulary lists referenced in this app are based on the
+          <strong>Destination B1, B2, and C1 &amp; C2: Grammar &amp; Vocabulary</strong> series by
+          <strong>Malcolm Mann &amp; Steve Taylore-Knowles</strong>, published by
+          <strong>Macmillan Education</strong> (licensed in Vietnam via <strong>MCBooks</strong>).
+        </p>
+        <p class="ack-disclaimer">
+          This website is an independent, non-commercial personal study companion built for interactive practice.
+          It is <strong>not</strong> affiliated with, endorsed by, or sponsored by Macmillan Education or MCBooks.
+          To support the authors and publishers, please purchase the official, copyrighted printed books below:
+        </p>
+
+        <ol class="ack-list">
+          <li>
+            <strong>Official Vietnam Publisher:</strong>
+            <a href="https://mcbooks.vn/?post_type=product&amp;s=destination&amp;product_cat=" target="_blank" rel="noopener noreferrer">MCBooks</a> — official licensed publisher and distributor of the <em>Destination</em> series in Vietnam.
+          </li>
+          <li>
+            <strong>Physical Bookstores (Vietnam):</strong>
+            <ul>
+              <li><a href="https://www.fahasa.com/searchengine?q=destination+grammar+vocabulary" target="_blank" rel="noopener noreferrer">Fahasa</a> — available in-store nationwide and online.</li>
+              <li><a href="https://nhasachphuongnam.com/vi/tim-kiem.html?q=destination" target="_blank" rel="noopener noreferrer">Nhà Sách Phương Nam (PNC)</a> — available in-store nationwide and online.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Online Marketplaces:</strong>
+            <ul>
+              <li><a href="https://shopee.vn/Sa%CC%81ch-Tro%CC%A3n-B%C3%B4%CC%A3-Gia%CC%81o-Tri%CC%80nh-Destination-Grammar-Vocabulary-B1-B2-C1-C2-Ph%C3%A2n-lo%E1%BA%A1i-L%E1%BA%BB-Combo-PB-2026-T%E1%BA%B7ng-K%C3%A8m-kh%C3%B3a-i.371367657.18989502528" target="_blank" rel="noopener noreferrer">Shopee</a> — individual volumes and full combo listings.</li>
+              <li><a href="https://www.lazada.vn/products/pdp-i2278721108-s11020413959.html" target="_blank" rel="noopener noreferrer">Lazada</a> — official <em>Destination</em> series listing.</li>
+              <li><a href="https://tiki.vn/combo-3-cuo-n-destination-grammar-vocabulary-b1-b2-c1-c2-kem-dap-an-p278690058.html?spid=278690059" target="_blank" rel="noopener noreferrer">Tiki</a> — combo 3 books (B1, B2, C1 &amp; C2) with answer keys.</li>
+            </ul>
+          </li>
+        </ol>
+        <p class="ack-note">
+          <em>Note:</em> Many other bookstores and sellers also carry these titles. The links above are provided solely as convenient recommendations — we are <strong>not</strong> sponsored by, affiliated with, or compensated by any of these stores or platforms.
+        </p>
+      </div>
+      <footer class="ack-foot">
+        <label class="ack-check">
+          <input type="checkbox" id="ackDontShow" />
+          <span>Do not show this again</span>
+        </label>
+        <button type="button" class="btn btn-primary" id="ackAcceptBtn">I understand &amp; continue</button>
+      </footer>
+    </div>
+  </div>
+
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="data/books.js?v=4"></script>
   <script src="data/b1/units-data.js?v=5"></script>
   <script src="data/b1/i18n-vi.js?v=12"></script>
-  <script src="app.js?v=54"></script>
+  <script src="app.js?v=57"></script>
   <script type="module" src="firebase-sync.js?v=4"></script>
 </body>
 </html>

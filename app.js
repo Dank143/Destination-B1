@@ -2918,11 +2918,28 @@
     jump.querySelectorAll(".vj-btn").forEach((b) => b.classList.toggle("active", b.dataset.jumpLetter === current));
   }
 
+  function hideOverlay(el) {
+    if (!el || el.hidden || el.dataset.locked) return;
+    if (el.id === "settings") {
+      if (el.classList.contains("closing")) return;
+      el.classList.add("closing");
+      clearTimeout(el._closeTimer);
+      el._closeTimer = setTimeout(() => {
+        el.classList.remove("closing");
+        el.hidden = true;
+      }, 180);
+      return;
+    }
+    el.hidden = true;
+  }
   function openSettings() {
     applyAppearance();
     updateLinkButton();
-    $("#settings").hidden = false;
-    syncSegThumbs($("#settings"));
+    const s = $("#settings");
+    clearTimeout(s._closeTimer);
+    s.classList.remove("closing");
+    s.hidden = false;
+    syncSegThumbs(s);
   }
   function toggleTheme() {
     const cur = document.documentElement.dataset.theme;
@@ -2955,7 +2972,53 @@
   const anyOverlayOpen = () => $$(".overlay").some((o) => !o.hidden);
   function closeTopOverlay() {
     const open = $$(".overlay").filter((o) => !o.hidden);
-    if (open.length) open[open.length - 1].hidden = true;
+    const top = open[open.length - 1];
+    if (top) hideOverlay(top);
+  }
+  const ACK_KEY = "destination_ack_v1";
+  const ACK_SEEN_KEY = "destination_ack_seen_v1";
+  let _ackTimer = null;
+  function openAck(locked = false) {
+    const m = $("#ackModal");
+    if (!m) return;
+    const closeBtn = $("#ackCloseBtn");
+    const acceptBtn = $("#ackAcceptBtn");
+    const dontShow = $("#ackDontShow");
+    if (dontShow) {
+      let saved = false;
+      try { saved = localStorage.getItem(ACK_KEY) === "1"; } catch {}
+      dontShow.checked = saved;
+    }
+    if (locked) {
+      m.dataset.locked = "1";
+      if (closeBtn) closeBtn.hidden = true;
+    } else {
+      delete m.dataset.locked;
+      if (closeBtn) closeBtn.hidden = false;
+    }
+    clearInterval(_ackTimer);
+    let firstTime = false;
+    try { firstTime = localStorage.getItem(ACK_SEEN_KEY) !== "1"; } catch {}
+    if (locked && firstTime && acceptBtn) {
+      let left = 5;
+      acceptBtn.disabled = true;
+      acceptBtn.textContent = `I understand & continue (${left}s)`;
+      _ackTimer = setInterval(() => {
+        left -= 1;
+        if (left <= 0) {
+          clearInterval(_ackTimer);
+          acceptBtn.disabled = false;
+          acceptBtn.textContent = "I understand & continue";
+          try { localStorage.setItem(ACK_SEEN_KEY, "1"); } catch {}
+        } else {
+          acceptBtn.textContent = `I understand & continue (${left}s)`;
+        }
+      }, 1000);
+    } else if (acceptBtn) {
+      acceptBtn.disabled = false;
+      acceptBtn.textContent = "I understand & continue";
+    }
+    m.hidden = false;
   }
 
   /* ---------------------------------------------------------------------- */
@@ -3150,14 +3213,23 @@
         e.preventDefault();
         return switchBook(sb.dataset.switchBook);
       }
+      const ak = e.target.closest("[data-open-ack]");
+      if (ak) {
+        e.preventDefault();
+        closeDrawer();
+        return openAck(false);
+      }
       const os = e.target.closest("[data-open-settings]");
       if (os) {
         e.preventDefault();
         closeDrawer();
         return openSettings();
       }
-      if (e.target.closest("[data-close]")) return (e.target.closest(".overlay").hidden = true);
-      if (e.target.classList.contains("overlay")) e.target.hidden = true;
+      if (e.target.closest("[data-close]")) {
+        hideOverlay(e.target.closest(".overlay"));
+        return;
+      }
+      if (e.target.classList.contains("overlay")) hideOverlay(e.target);
     });
 
     // Search
@@ -3327,8 +3399,27 @@
       }
     });
 
+    $("#ackAcceptBtn")?.addEventListener("click", () => {
+      const btn = $("#ackAcceptBtn");
+      if (btn && btn.disabled) return;
+      clearInterval(_ackTimer);
+      const dontShow = $("#ackDontShow");
+      try {
+        localStorage.setItem(ACK_SEEN_KEY, "1");
+        if (dontShow && dontShow.checked) localStorage.setItem(ACK_KEY, "1");
+        else localStorage.removeItem(ACK_KEY);
+      } catch {}
+      const m = $("#ackModal");
+      if (m) {
+        delete m.dataset.locked;
+        m.hidden = true;
+      }
+    });
     window.addEventListener("hashchange", render);
     render();
+    let acked = false;
+    try { acked = localStorage.getItem(ACK_KEY) === "1"; } catch {}
+    if (!acked) openAck(true);
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
       navigator.serviceWorker.register("sw.js").catch(() => {});
     }
