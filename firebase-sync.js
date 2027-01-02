@@ -153,8 +153,14 @@ async function doPush(progress) {
   }
 }
 
+const NAME_CACHE_KEY = "destination_user_name_v1";
 onAuthStateChanged(auth, (user) => {
   currentUser = user || null;
+  try {
+    const first = currentUser && (currentUser.displayName || "").trim().split(/\s+/)[0];
+    if (first) localStorage.setItem(NAME_CACHE_KEY, first);
+    else localStorage.removeItem(NAME_CACHE_KEY);
+  } catch {}
   if (currentUser) startSyncForUser(currentUser);
   else {
     stopListener();

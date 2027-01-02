@@ -795,13 +795,16 @@
   };
   const GUEST_NAMES = ["friend", "scholar", "learner", "champ", "mate"];
   const _greetPick = { phraseIdx: Math.floor(Math.random() * 5), guestIdx: Math.floor(Math.random() * GUEST_NAMES.length) };
+  const USER_NAME_CACHE_KEY = "destination_user_name_v1";
   function getGreeting() {
     const h = new Date().getHours();
     const bucket = h < 5 ? "night" : h < 12 ? "morning" : h < 18 ? "afternoon" : "evening";
     const phrase = GREETINGS[bucket][_greetPick.phraseIdx % GREETINGS[bucket].length];
     const user = window.DB1_CLOUD && window.DB1_CLOUD.getUser && window.DB1_CLOUD.getUser();
     const rawName = user && (user.displayName || "").trim();
-    const name = rawName ? rawName.split(/\s+/)[0] : GUEST_NAMES[_greetPick.guestIdx];
+    let cached = "";
+    try { cached = localStorage.getItem(USER_NAME_CACHE_KEY) || ""; } catch {}
+    const name = rawName ? rawName.split(/\s+/)[0] : (cached || GUEST_NAMES[_greetPick.guestIdx]);
     return `${phrase}, ${name}!`;
   }
 
@@ -893,14 +896,18 @@
       const total = isCur ? g.totalEx : (b.modules || []).reduce((n, m) => n + (m.ids || []).length, 0);
       const label = isCur ? `${done} / ${total} exercises` : (done ? `${done} exercises checked` : (total ? `${total} units & tests` : "Ready"));
       const barPct = isCur ? pct(done, total) : 0;
+      const mobLevel = (b.level || "").replace("Upper-Intermediate", "Upper-Int.").replace("Advanced & Proficiency", "Adv. / Prof.");
+      const mobMeta = isCur ? `${done}/${total} · ${barPct}%` : (done ? `${done} done` : (total ? `${total} units` : "Ready"));
       return `<button type="button" class="card book-card ${isCur ? "active" : ""}" data-switch-book="${esc(b.id)}" ${b.available ? "" : "disabled"}>
         <div class="book-card-top">
           <span class="book-code">${esc(b.code)}</span>
           <span class="book-level">${esc(b.level || "")}</span>
         </div>
-        <strong>${esc(b.title)}</strong>
+        <strong class="bk-full">${esc(b.title)}</strong>
+        <strong class="bk-short">${esc(mobLevel || b.title)}</strong>
         ${isCur ? `<div class="bar thin"><i style="width:${barPct}%"></i></div>` : ""}
-        <span class="book-meta">${esc(label)}${isCur ? ` · ${barPct} %` : ""}</span>
+        <span class="book-meta bk-full">${esc(label)}${isCur ? ` · ${barPct} %` : ""}</span>
+        <span class="book-meta bk-short">${esc(mobMeta)}</span>
       </button>`;
     }).join("")}</section>` : "";
 
